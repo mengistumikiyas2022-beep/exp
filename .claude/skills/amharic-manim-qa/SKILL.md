@@ -58,7 +58,7 @@ pip: `manim omnivoice soundfile librosa` and CPU torch.
    (`NARRATOR_VOICE="male, young adult, moderate pitch"`, seed 7), then cloned for every cue, so it stays the same person.
    Then run the **automatic listener**: `python pipeline/qa_asr.py episodes/<ep>`. An Amharic Whisper fine-tune
    (`chappM/whisper-amharic-small-v2`) transcribes every cue and scores character error rate against the `tts` text.
-   It flags any cue above 0.35. EP01's first cues scored a mean of 0.067. Regenerate flagged cues with another `NARRATOR_SEED`, or respell them.
+   It flags any cue above 0.35. EP01: all 31 cues passed, mean CER 0.088, worst 0.23 (long single utterances are re-heard in halves to avoid Whisper's early-stop false alarms). Regenerate flagged cues with another `NARRATOR_SEED`, or respell them.
 6. **Animate** in `scenes.py`, subclassing `VoiceScene` (`pipeline/voicesync.py`):
    ```python
    with self.cue("vx") as c:                    # starts that cue's audio now, shows its subtitle

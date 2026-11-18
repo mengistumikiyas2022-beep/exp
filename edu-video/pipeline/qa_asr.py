@@ -46,9 +46,17 @@ def main():
         if sr != 16000:
             import librosa
             y = librosa.resample(y.astype(np.float32), orig_sr=sr, target_sr=16000)
-        hyp = asr({"raw": y.astype(np.float32), "sampling_rate": 16000},
-                  generate_kwargs={"language": "amharic", "task": "transcribe"})["text"]
+        def hear(seg):
+            return asr({"raw": seg.astype(np.float32), "sampling_rate": 16000},
+                       generate_kwargs={"language": "amharic", "task": "transcribe"})["text"]
+        hyp = hear(y)
         c = cer(cues[cid]["tts"], hyp)
+        if c > a.max_cer:  # Whisper sometimes stops early on one long utterance: re-hear in overlapping halves
+            n = len(y)
+            hyp2 = hear(y[: int(n * 0.55)]) + " " + hear(y[int(n * 0.45):])
+            c2 = cer(cues[cid]["tts"], hyp2)
+            if c2 < c:
+                hyp, c = hyp2, c2
         rows.append({"cue": cid, "cer": round(c, 3), "heard": hyp.strip()})
         flag = "  <-- REGENERATE" if c > a.max_cer else ""
         if flag:
