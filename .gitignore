@@ -4,3 +4,5 @@
 *.out
 __pycache__/
 .venv/
+edu-video/**/media/
+edu-video/**/__pycache__/
