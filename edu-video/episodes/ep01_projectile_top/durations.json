@@ -23,5 +23,10 @@
   "file": "q2.wav",
   "dur": 9.71,
   "hash": "7af3810fef"
+ },
+ "options": {
+  "file": "options.wav",
+  "dur": 5.36,
+  "hash": "b42b6457aa"
  }
 }
