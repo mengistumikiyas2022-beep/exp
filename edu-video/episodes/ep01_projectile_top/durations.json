@@ -28,5 +28,10 @@
   "file": "options.wav",
   "dur": 5.36,
   "hash": "b42b6457aa"
+ },
+ "pause": {
+  "file": "pause.wav",
+  "dur": 7.59,
+  "hash": "3a4f8c8c75"
  }
 }
