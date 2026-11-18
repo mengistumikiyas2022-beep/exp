@@ -1,0 +1,95 @@
+---
+name: amharic-manim-qa
+description: Produce 3Blue1Brown-style animated question-and-answer videos (Manim) narrated in Amharic for Ethiopian EUEE / ESSLCE students, as a YouTube 16:9 cut and a TikTok/Shorts 9:16 cut, with voice and picture in exact sync, using only free/open models. Use when asked to make, script, animate, narrate, re-render or extend an exam-question explainer video, or to add a new episode to edu-video/.
+---
+
+# Amharic Manim Q&A video pipeline
+
+Everything lives in `edu-video/`. The pipeline is **audio-first**: narration is synthesized and
+measured *before* any animation runs, and each animated beat is fitted to the measured length
+of its voice cue. That one rule keeps picture and voice in sync.
+
+```
+script.json ──▶ tts_amharic.py ──▶ audio/*.wav + durations.json
+                                         │
+scenes.py (VoiceScene) ◀─────────────────┘  cue() blocks timed to the audio, subtitles + .srt from the same clock
+     │ manim 1920x1080 / 1080x1920
+     ▼
+mix.py: music bed ducked under voice → loudnorm -14 LUFS / -1 dBTP → out/*.mp4
+```
+
+One command: `edu-video/pipeline/build.sh episodes/<ep> [draft]`.
+
+## Free stack (no paid APIs)
+| Job | Tool | License |
+|---|---|---|
+| Amharic voice | `african-low-resource/omnivoice-amharic` (OmniVoice, 612M, CPU OK, ~90 s/cue on 4 cores) | Apache-2.0 |
+| Fallback voice | `facebook/mms-tts-amh` | CC-BY-NC (non-commercial only, no monetized channel) |
+| Animation | Manim Community 0.22 + LaTeX | MIT |
+| Ge'ez font | Noto Sans Ethiopic / Abyssinica SIL | OFL |
+| Music + SFX | `pipeline/sound_design.py` (generated from code, Tizita pentatonic bed) | yours |
+| Mix/master | ffmpeg sidechaincompress + 2-pass loudnorm | LGPL |
+
+Network: the environment must allow `huggingface.co` and `us.aws.cdn.hf.co` (plus `cas-bridge.xethub.hf.co`);
+set `HF_HUB_DISABLE_XET=1`. apt: `fonts-noto-core fonts-sil-abyssinica texlive-latex-extra texlive-science dvisvgm libpango1.0-dev sox`;
+pip: `manim omnivoice soundfile librosa` and CPU torch.
+
+## Making a new episode
+1. **Pick a real past-paper item** (EUEE/UEE/ESSLCE). Record the source and year in `script.json.source`.
+   Never invent statistics ("90 % fail"). Say "ብዙዎች" (many) instead.
+2. **Solve it yourself first** and check the physics numerically. Choose concrete numbers for the animation
+   (e.g. v₀ = 20 m/s) and say on screen that they are chosen for the demo when the question doesn't give them.
+3. **Write `script.json`.** Copy `episodes/ep01_projectile_top/script.json`. Each cue has:
+   - `sub`: on-screen Amharic subtitle. Technical terms stay in English/Latin (`acceleration`, `vₓ`, `v_y`, `g`).
+     These words are colour-coded automatically.
+   - `tts`: what the voice reads. Technical terms are **transliterated into Ge'ez** (አክስለሬሽን, ቬሎሲቲ, ግራቪቲ,
+     ፕሮጀክታይል, ስሎፕ, ግራፍ). Numbers and units are **spelled out** (ሃያ ሜትር በሰከንድ ስኩዌር). Use `፣` and `።`,
+     because the pauses they create become the phrase onsets the animation locks onto.
+   - One idea per cue, 1–2 sentences, at most about 12 s. Short cues mean tighter sync.
+   - `timelines.youtube` (about 2–3 min) and `timelines.tiktok` (≤ 60 s) list cue ids. Shared cues reuse the same audio.
+4. **Story beats** (3b1b structure, proven retention):
+   hook (first 2 s: the trap, as a question) → brand → read question + options → **pause & think countdown** →
+   name the common wrong answer and why it's tempting → *experiment*: animate it, decompose vectors, live
+   readouts → reveal at the key moment → "what if?" counterfactual (fun, wrong world) → second representation
+   (graph) → key idea card → answer with ✓ → why the other options fail → exam tip → CTA.
+   TikTok: same arc but hook2 → question → 3-2-1 → trap → animation → reveal → answer → CTA.
+5. **Synthesize:** `python pipeline/tts_amharic.py episodes/<ep>`. It is cached per cue by text hash, so edit one
+   cue and only that cue regenerates. `--only id1,id2` to redo a few, `--force` to redo all. The voice is designed once
+   (`NARRATOR_VOICE="male, young adult, moderate pitch"`, seed 7), then cloned for every cue, so it stays the same person.
+6. **Animate** in `scenes.py`, subclassing `VoiceScene` (`pipeline/voicesync.py`):
+   ```python
+   with self.cue("vx") as c:                    # starts that cue's audio now, shows its subtitle
+       self.play(Write(eq), run_time=c.t(0.35))  # 35 % of the cue's spoken length
+       c.until(c.onset(1))                      # wait for the 2nd spoken phrase
+       self.play(Indicate(eq), run_time=c.left(0.8))   # 80 % of what's left
+   # exiting waits out the remaining audio, so picture never cuts the voice
+   ```
+   `subtitle=False` when the same words are already on screen (question card). `self.sfx("pop")` for accents.
+   Wrap animations on mobjects with live counters in `self.frozen(mob, ...)`.
+7. **Draft → look → fix → final.** `build.sh <ep> draft` renders 480p fast. Make a contact sheet and LOOK at it:
+   `ffmpeg -i media/videos/scenes/480p15/YouTube.mp4 -vf "fps=1/5,scale=480:-1,tile=4x7" -frames:v 1 sheet.png`.
+   The render log prints `sync drift`. It must say `none`; any listed cue has animations longer than its voice.
+8. **Final:** `build.sh <ep>` → `out/<ep>/…_youtube_16x9.mp4`, `…_tiktok_9x16.mp4`, `…_youtube_am.srt`, `…_thumbnail.png`.
+   The mix prints integrated LUFS (target −14) and true peak (≤ −1 dBFS).
+
+## Visual style rules
+- Dark canvas `#0E1116`, **one colour per physical idea, everywhere** (picture, equations, subtitles):
+  velocity green, vₓ blue, v_y red, acceleration/g yellow, wrong red, right green, brand violet.
+- Show, then name: the vector appears before the word. Minimal on-screen text; let the narrator carry it.
+- One new thing moves at a time. Fade/dim what is not being discussed.
+- Live numeric readouts (DecimalNumber) beside any motion, so students *see* vₓ stay constant and v_y hit 0.
+- Every claim gets a picture (e.g. stamp the yellow `a` arrow at 3 positions to *show* it is identical).
+
+## Platform specs
+- **YouTube:** 1920×1080, 30 fps, H.264 high, AAC 192k, −14 LUFS. Upload the Amharic `.srt` as CC. Chapters: first at 0:00,
+  at least 3 chapters, each at least 10 s. Thumbnail 1280×720 with ≤ 4 big Amharic words plus the visual trap.
+- **TikTok/Shorts:** 1080×1920, ≤ 60 s, hook in second one. Safe box: keep content within x 60–900 px, y 240–1440 px
+  (right rail and bottom caption area are covered by the app UI). Captions are burned in, bold and large.
+
+## Quality gates (do not ship without)
+- [ ] Physics answer verified; source cited in description
+- [ ] `sync drift: none` for both cuts
+- [ ] Contact sheet reviewed: no overlaps, nothing clipped, Ge'ez renders (no tofu boxes), TikTok inside safe box
+- [ ] Listen to a few cues: names of technical terms pronounced acceptably. If not, respell the `tts` field (not `sub`)
+- [ ] LUFS ≈ −14, peak ≤ −1 dBTP
+- [ ] Have an Amharic-speaking teacher proofread `sub` and `tts` before publishing

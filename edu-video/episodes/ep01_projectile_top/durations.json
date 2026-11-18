@@ -1,0 +1,27 @@
+{
+ "hook1": {
+  "file": "hook1.wav",
+  "dur": 3.96,
+  "hash": "4930389c00"
+ },
+ "hook2": {
+  "file": "hook2.wav",
+  "dur": 5.07,
+  "hash": "727c1de0f2"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 9.37,
+  "hash": "634ad13683"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 10.31,
+  "hash": "8460ec9ae5"
+ },
+ "q2": {
+  "file": "q2.wav",
+  "dur": 9.71,
+  "hash": "7af3810fef"
+ }
+}
