@@ -101,8 +101,9 @@ class Ep01(VoiceScene):
             vt.move_to(box).shift(RIGHT * 0.25)
             opts.add(VGroup(box, lt, vt))
         opts.arrange_in_grid(2, 2, buff=(0.35, 0.3))
-        stem = VGroup(l1, VGroup(l2, gchip).arrange(DOWN if PORTRAIT else RIGHT, buff=0.25)).arrange(DOWN, buff=0.3)
-        card = VGroup(badge, stem, opts).arrange(DOWN, buff=0.5)
+        stem = VGroup(l1, VGroup(l2, gchip).arrange(DOWN, buff=0.22)).arrange(DOWN, buff=0.3)
+        card = VGroup(badge, stem, opts).arrange(DOWN, buff=0.45)
+        self.qcard = card
         card.move_to(L["cx"] * RIGHT + (UP * 1.6 if PORTRAIT else UP * 0.15))
         self.q_badge, self.q_l1, self.q_l2, self.q_g, self.opts = badge, l1, l2, gchip, opts
         return card
@@ -251,6 +252,10 @@ class Ep01(VoiceScene):
         bubble.next_to(self.opts, DOWN, buff=0.6).align_to(D, RIGHT)
         fit(bubble)
         dots.arrange(DOWN, buff=0.06).next_to(bubble, UP, buff=0.06).align_to(D, RIGHT).shift(LEFT * 0.6)
+        if not PORTRAIT:
+            self.play(self.qcard.animate.scale(0.8, about_edge=UP), run_time=0.3)
+            bubble.scale(0.9).next_to(self.opts, DOWN, buff=0.4).align_to(D, RIGHT)
+            dots.next_to(bubble, UP, buff=0.04).align_to(D, RIGHT).shift(LEFT * 0.6)
         self.play(D[0].animate.set_stroke(C_BAD, width=6), D.animate.scale(1.08), run_time=c.t(0.15))
         self.play(FadeIn(dots, lag_ratio=0.5), FadeIn(bubble, shift=UP * 0.2), run_time=c.t(0.25))
         self.play(Wiggle(D), run_time=c.left(0.6))
@@ -480,10 +485,11 @@ class YouTube(Ep01):
         with self.cue("whatif2") as c:
             start = self.P()
             ghost = Dot(start, radius=0.13, color=C_ACCENT)
-            path = DashedLine(start, start + RIGHT * 12, color=C_ACCENT, dash_length=0.15)
-            inf = MathTex(r"\infty", font_size=90, color=C_ACCENT).move_to(RIGHT * 5.6 + UP * 2.7)
+            end = np.array([self.ax.c2p(40, 0)[0] + 0.2, start[1], 0])
+            path = DashedLine(start, end, color=C_ACCENT, dash_length=0.15)
+            inf = MathTex(r"\infty", font_size=90, color=C_ACCENT).next_to(end, UP, buff=0.3)
             self.sfx("boing", -8)
-            self.play(Create(path), ghost.animate.move_to(start + RIGHT * 12), run_time=c.t(0.55), rate_func=linear)
+            self.play(Create(path), ghost.animate.move_to(end), run_time=c.t(0.55), rate_func=linear)
             self.play(FadeIn(inf, scale=0.4), Wiggle(inf), run_time=c.left(0.7))
             self.ghost = VGroup(ghost, path, inf, ifa)
         with self.cue("whatif3") as c:
@@ -614,9 +620,8 @@ class TikTok(Ep01):
             self.t.set_value(0)
             self.op["trail"].set_value(1)
             self.beat_top1(c)
-        with self.cue("top2") as c:
-            self.beat_top2(c)
         with self.cue("acc2") as c:
+            self.play(FadeOut(self.top_labels), run_time=0.25)
             self.beat_acc2(c)
         with self.cue("key") as c:
             self.clear(c.t(0.1))
@@ -624,9 +629,6 @@ class TikTok(Ep01):
         with self.cue("answer") as c:
             self.clear(c.t(0.1))
             self.beat_answer(c)
-        with self.cue("tip") as c:
-            self.clear(c.t(0.1))
-            self.beat_tip(c)
         with self.cue("tt_cta") as c:
             self.clear(c.t(0.1))
             brand = self.build_brand().shift(UP * 2.2)

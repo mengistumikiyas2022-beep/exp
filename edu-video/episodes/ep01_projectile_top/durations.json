@@ -33,5 +33,125 @@
   "file": "pause.wav",
   "dur": 7.59,
   "hash": "3a4f8c8c75"
+ },
+ "trap1": {
+  "file": "trap1.wav",
+  "dur": 9.57,
+  "hash": "841543b999"
+ },
+ "trap2": {
+  "file": "trap2.wav",
+  "dur": 7.02,
+  "hash": "f35945628e"
+ },
+ "launch": {
+  "file": "launch.wav",
+  "dur": 6.96,
+  "hash": "d9258385b6"
+ },
+ "split": {
+  "file": "split.wav",
+  "dur": 8.81,
+  "hash": "01dadf23ce"
+ },
+ "vx": {
+  "file": "vx.wav",
+  "dur": 10.18,
+  "hash": "a93f5d84f9"
+ },
+ "vy": {
+  "file": "vy.wav",
+  "dur": 9.45,
+  "hash": "7f8d046e74"
+ },
+ "top1": {
+  "file": "top1.wav",
+  "dur": 9.33,
+  "hash": "0bdef51e2f"
+ },
+ "top2": {
+  "file": "top2.wav",
+  "dur": 5.51,
+  "hash": "b0720046e3"
+ },
+ "acc1": {
+  "file": "acc1.wav",
+  "dur": 5.67,
+  "hash": "a9ec40c497"
+ },
+ "acc2": {
+  "file": "acc2.wav",
+  "dur": 8.03,
+  "hash": "b8a298b74d"
+ },
+ "whatif1": {
+  "file": "whatif1.wav",
+  "dur": 6.72,
+  "hash": "a85709f0bc"
+ },
+ "whatif2": {
+  "file": "whatif2.wav",
+  "dur": 6.38,
+  "hash": "bba56a7916"
+ },
+ "whatif3": {
+  "file": "whatif3.wav",
+  "dur": 6.77,
+  "hash": "ea7475d6a5"
+ },
+ "graph1": {
+  "file": "graph1.wav",
+  "dur": 5.59,
+  "hash": "cd6906912f"
+ },
+ "graph2": {
+  "file": "graph2.wav",
+  "dur": 9.89,
+  "hash": "b763ea2c89"
+ },
+ "key": {
+  "file": "key.wav",
+  "dur": 8.37,
+  "hash": "0ff5b74d65"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 7.76,
+  "hash": "43121a7b1b"
+ },
+ "whynot": {
+  "file": "whynot.wav",
+  "dur": 9.33,
+  "hash": "db183f4125"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.2,
+  "hash": "add4151411"
+ },
+ "outro": {
+  "file": "outro.wav",
+  "dur": 11.18,
+  "hash": "9048c0c0bb"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 9.38,
+  "hash": "1c783b7629"
+ },
+ "tt_pause": {
+  "file": "tt_pause.wav",
+  "dur": 2.1,
+  "hash": "67b1fb623d"
+ },
+ "tt_launch": {
+  "file": "tt_launch.wav",
+  "dur": 4.38,
+  "hash": "6d014c3f26"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 8.21,
+  "hash": "cd9f96954d"
  }
 }

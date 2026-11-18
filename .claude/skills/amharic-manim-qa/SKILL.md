@@ -56,6 +56,9 @@ pip: `manim omnivoice soundfile librosa` and CPU torch.
 5. **Synthesize:** `python pipeline/tts_amharic.py episodes/<ep>`. It is cached per cue by text hash, so edit one
    cue and only that cue regenerates. `--only id1,id2` to redo a few, `--force` to redo all. The voice is designed once
    (`NARRATOR_VOICE="male, young adult, moderate pitch"`, seed 7), then cloned for every cue, so it stays the same person.
+   Then run the **automatic listener**: `python pipeline/qa_asr.py episodes/<ep>`. An Amharic Whisper fine-tune
+   (`chappM/whisper-amharic-small-v2`) transcribes every cue and scores character error rate against the `tts` text.
+   It flags any cue above 0.35. EP01's first cues scored a mean of 0.067. Regenerate flagged cues with another `NARRATOR_SEED`, or respell them.
 6. **Animate** in `scenes.py`, subclassing `VoiceScene` (`pipeline/voicesync.py`):
    ```python
    with self.cue("vx") as c:                    # starts that cue's audio now, shows its subtitle
@@ -90,6 +93,7 @@ pip: `manim omnivoice soundfile librosa` and CPU torch.
 - [ ] Physics answer verified; source cited in description
 - [ ] `sync drift: none` for both cuts
 - [ ] Contact sheet reviewed: no overlaps, nothing clipped, Ge'ez renders (no tofu boxes), TikTok inside safe box
+- [ ] `qa_asr.py` passes (no cue flagged)
 - [ ] Listen to a few cues: names of technical terms pronounced acceptably. If not, respell the `tts` field (not `sub`)
 - [ ] LUFS ≈ −14, peak ≤ −1 dBTP
 - [ ] Have an Amharic-speaking teacher proofread `sub` and `tts` before publishing
