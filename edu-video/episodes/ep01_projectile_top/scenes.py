@@ -45,7 +45,7 @@ def arrow(start, vec, color, op=1.0, width=6):
 # safe-zone aware layout ------------------------------------------------------
 if PORTRAIT:  # TikTok/Shorts: keep inside x∈[-3.5, 2.9], y∈[-3.5, 5.3]
     L = dict(cx=-0.3, header=UP * 4.55 + LEFT * 0.3, stage=UP * 1.45 + LEFT * 0.3,
-             ax_w=5.9, ax_h=3.4, panel=DOWN * 1.35 + LEFT * 0.3, graph=DOWN * 1.35 + LEFT * 0.3,
+             ax_w=5.9, ax_h=3.4, panel=DOWN * 1.95 + LEFT * 0.3, graph=DOWN * 1.35 + LEFT * 0.3,
              gr_w=5.2, gr_h=2.4, K=0.07, KA=0.12, title=60, body=36, opt_w=2.95, opt_h=0.95,
              max_w=6.2)
 else:         # YouTube 16:9
@@ -252,7 +252,7 @@ class Ep01(VoiceScene):
         bubble.next_to(self.opts, DOWN, buff=0.6).align_to(D, RIGHT)
         fit(bubble)
         dots.arrange(DOWN, buff=0.06).next_to(bubble, UP, buff=0.06).align_to(D, RIGHT).shift(LEFT * 0.6)
-        if not PORTRAIT:
+        if True:  # make room for the bubble above the subtitle band
             self.play(self.qcard.animate.scale(0.8, about_edge=UP), run_time=0.3)
             bubble.scale(0.9).next_to(self.opts, DOWN, buff=0.4).align_to(D, RIGHT)
             dots.next_to(bubble, UP, buff=0.04).align_to(D, RIGHT).shift(LEFT * 0.6)
@@ -355,6 +355,8 @@ class Ep01(VoiceScene):
         tick = VMobject(stroke_color=WHITE, stroke_width=8).set_points_as_corners(
             [LEFT * 0.15 + UP * 0.01, DOWN * 0.13, RIGHT * 0.2 + UP * 0.2]).move_to(disc)
         check = VGroup(disc, tick).move_to(B[0].get_corner(UR) + LEFT * 0.1 + DOWN * 0.05)
+        if PORTRAIT:
+            check.scale(0.8).move_to(B[0].get_corner(UR) + UP * 0.12 + RIGHT * 0.05)
         check.set_z_index(5)
         self.sfx("sparkle", -6)
         self.sfx("ding", -10, 0.1)

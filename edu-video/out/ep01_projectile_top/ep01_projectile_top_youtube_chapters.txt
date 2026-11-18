@@ -1,0 +1,8 @@
+0:00 መግቢያ (Hook)
+0:19 ጥያቄው (Question)
+0:53 የተለመደው ስህተት (Common trap)
+1:10 ሙከራ፦ ኳሷን እንተኩስ (Experiment)
+2:16 ቢሆንስ? (What if a = 0?)
+2:36 v_y–t graph
+2:52 ቁልፍ ሃሳብ እና መልስ (Answer)
+3:18 የፈተና ምክር (Exam tip)
