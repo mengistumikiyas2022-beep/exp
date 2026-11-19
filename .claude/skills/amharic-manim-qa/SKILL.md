@@ -75,6 +75,25 @@ pip: `manim omnivoice soundfile librosa` and CPU torch.
 8. **Final:** `build.sh <ep>` → `out/<ep>/…_youtube_16x9.mp4`, `…_tiktok_9x16.mp4`, `…_youtube_am.srt`, `…_thumbnail.png`.
    The mix prints integrated LUFS (target −14) and true peak (≤ −1 dBFS).
 
+## Series workflow (2018 E.C. Physics, Version 1: one episode per question, in order)
+- **Manifest:** `edu-video/series/2018_ec_physics_v1.json` holds the exact question text (stem, options, key) copied
+  verbatim from the source paper, plus each question's episode dir and status. Never paraphrase the exam
+  wording on screen; the narrator translates and explains in Amharic. Solutions are always worked out
+  independently (do not copy the archive's explanations).
+- **Next question N:**
+  1. Take Q N from the manifest. If it is in `missing_publicly`, ask the user for the booklet page (photo/PDF) first.
+  2. Solve it and verify it numerically. If the key looks wrong or ambiguous, say so in `question.md` and in the video.
+  3. `cp -r episodes/2018v1_q01_uniform_motion episodes/2018v1_qNN_<topic>`. Delete `audio/`, `durations.json` and `media/`.
+     Rewrite `script.json` (`question` block verbatim from the manifest; cues; `next` cue announces Q N+1).
+  4. In `scenes.py`, keep the YouTube/TikTok skeleton (kit beats: `build_question`, `beat_card_in`,
+     `beat_highlight_word`, `beat_read_option`, `beat_countdown`, `beat_answer(key, verdicts)`, `beat_card`,
+     `beat_next`, `beat_outro`) and replace only the **lab** beats with this question's physics.
+  5. `pipeline/build.sh episodes/2018v1_qNN_<topic>`, then `qa_asr.py`, then contact sheets. Set the manifest status to `done`.
+- **Shared kit:** `pipeline/qa_kit.py` (layout, safe zones, question card with word-wrap for the exact English text,
+  "not" highlighting, ✓/✗ marks, ANSWER tag, cards, next-question card, CTA). Fix layout bugs there once, for all episodes.
+- **One narrator for the whole series:** `assets/voice/narrator.wav` + `.txt` are cloned for every cue
+  (`OWN_VOICE=1` to design a new one).
+
 ## Visual style rules
 - Dark canvas `#0E1116`, **one colour per physical idea, everywhere** (picture, equations, subtitles):
   velocity green, vₓ blue, v_y red, acceleration/g yellow, wrong red, right green, brand violet.

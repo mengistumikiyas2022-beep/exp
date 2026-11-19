@@ -1,0 +1,59 @@
+{
+  "episode": "2018v1_q01_uniform_motion",
+  "series": "2018v1",
+  "question_no": 1,
+  "title_am": "2018 መግቢያ ፈተና ፊዚክስ · ጥያቄ 1 — Uniform motion",
+  "source": "Grade 12 national (university entrance) exam, Physics, 2018 E.C. (2026), Version 1, Question 1 — verbatim from the Temari.et archive (third-party, not an official EAES paper)",
+  "question": {
+    "stem": "Which of the following is not true about uniform motion?",
+    "options": {
+      "A": "It covers equal interval of distance at equal interval of time in a fixed direction.",
+      "B": "Its speed remains constant throughout its motion along straight line.",
+      "C": "Its acceleration stays uniform throughout its motion on its way at a given time.",
+      "D": "Its graph is a straight line with constant positive slope."
+    },
+    "key": "C"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1":   {"sub": "ቀላል ይመስላል… ግን አንድ ቃል ብቻ ያሳስታል!", "tts": "ቀላል ይመስላል። ግን አንድ ቃል ብቻ፣ ብዙዎችን ያሳስታል!"},
+    "hook2":   {"sub": "uniform motion ውስጥ acceleration 'uniform' ነው… ወይስ ዜሮ?", "tts": "ዩኒፎርም ሞሽን ውስጥ፣ አክስለሬሽኑ ዩኒፎርም ነው፣ ወይስ ዜሮ?"},
+    "intro":   {"sub": "የ2018 መግቢያ ፈተና ፊዚክስ — ጥያቄ 1። አንድ በአንድ እንቀጥላለን!", "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ስምንት መግቢያ ፈተና፣ ፊዚክስ፣ ጥያቄ ቁጥር አንድ። አንድ በአንድ፣ ሁሉንም እንፈታለን።"},
+    "q1":      {"sub": "ስለ uniform motion ከሚከተሉት ውስጥ እውነት ያልሆነው የትኛው ነው?", "tts": "ጥያቄው እንዲህ ይላል። ስለ ዩኒፎርም ሞሽን፣ ከሚከተሉት ውስጥ፣ እውነት ያልሆነው የትኛው ነው?"},
+    "qnot":    {"sub": "ልብ በሉ፦ 'not true' — ስህተት የሆነውን ነው የምንፈልገው!", "tts": "ልብ በሉ! የምንፈልገው፣ እውነት ያልሆነውን ነው።"},
+    "optA":    {"sub": "A፦ በእኩል የጊዜ ልዩነት እኩል ርቀት ይሸፍናል፤ አቅጣጫው አይቀየርም", "tts": "ኤ፣ በእኩል የጊዜ ልዩነት፣ እኩል ርቀት ይሸፍናል። አቅጣጫውም አይቀየርም።"},
+    "optB":    {"sub": "B፦ በቀጥተኛ መስመር ሲጓዝ speed-ው ሁልጊዜ ቋሚ ነው", "tts": "ቢ፣ በቀጥተኛ መስመር ሲጓዝ፣ ስፒዱ ሁልጊዜ ቋሚ ነው።"},
+    "optC":    {"sub": "C፦ acceleration-ኑ በጉዞው ሁሉ uniform ሆኖ ይቆያል", "tts": "ሲ፣ አክስለሬሽኑ፣ በጉዞው ሁሉ ዩኒፎርም ሆኖ ይቆያል።"},
+    "optD":    {"sub": "D፦ graph-ው ቋሚ positive slope ያለው ቀጥተኛ መስመር ነው", "tts": "ዲ፣ ግራፉ፣ ቋሚ ፖዘቲቭ ስሎፕ ያለው፣ ቀጥተኛ መስመር ነው።"},
+    "pause":   {"sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…", "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"},
+    "trap":    {"sub": "'uniform' የሚለው ቃል C ን እውነት ያስመስለዋል፤ 'positive slope' ደግሞ D ን ያጠራጥራል", "tts": "ዩኒፎርም የሚለው ቃል፣ ሲን እውነት ያስመስለዋል። ፖዘቲቭ ስሎፕ የሚለው ደግሞ፣ ዲን ያጠራጥራል።"},
+    "lab":     {"sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!", "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"},
+    "car1":    {"sub": "ይህች መኪና በ 10 m/s በቀጥተኛ መስመር ትጓዛለች", "tts": "ይህች መኪና፣ በአስር ሜትር በሰከንድ፣ በቀጥተኛ መስመር ትጓዛለች።"},
+    "ticks":   {"sub": "በየሰከንዱ ምልክት እናድርግ… 10 m፣ 10 m፣ 10 m — እኩል ናቸው!", "tts": "በየሰከንዱ ምልክት እናድርግ። አስር ሜትር፣ አስር ሜትር፣ አስር ሜትር። ርቀቶቹ እኩል ናቸው!"},
+    "checkA":  {"sub": "ስለዚህ A እውነት ነው", "tts": "ስለዚህ፣ ኤ እውነት ነው።"},
+    "speedo":  {"sub": "speedometer-ው ሁልጊዜ 10 m/s ያሳያል — B እውነት ነው", "tts": "ስፒዶሜትሩ ሁልጊዜ፣ አስር ሜትር በሰከንድ ያሳያል። ስለዚህ ቢም እውነት ነው።"},
+    "xt1":     {"sub": "አሁን position–time graph እንሳል", "tts": "አሁን፣ የፖዚሽን እና የጊዜ ግራፍ እንሳል።"},
+    "xt2":     {"sub": "ቀጥተኛ መስመር፤ slope = velocity = +10 m/s ቋሚና positive — D እውነት ነው", "tts": "ቀጥተኛ መስመር ነው። ስሎፑ ቬሎሲቲው ነው፣ ፕላስ አስር። ቋሚ እና ፖዘቲቭ ነው። ስለዚህ ዲም እውነት ነው።"},
+    "vt":      {"sub": "velocity–time graph ደግሞ ጠፍጣፋ (horizontal) መስመር ነው", "tts": "የቬሎሲቲ እና የጊዜ ግራፍ ደግሞ፣ ጠፍጣፋ መስመር ነው።"},
+    "at":      {"sub": "velocity ካልተቀየረ፦ a = Δv / Δt = 0", "tts": "ቬሎሲቲው ካልተቀየረ፣ አክስለሬሽን፣ ማለትም ዴልታ ቪ በዴልታ ቲ፣ ዜሮ ነው።"},
+    "cmp1":    {"sub": "'uniform acceleration' ግን ሌላ እንቅስቃሴ ነው — ሁለተኛዋን መኪና ተመልከቱ", "tts": "ዩኒፎርም አክስለሬሽን ግን፣ ፍጹም ሌላ እንቅስቃሴ ነው። ይህችን ሁለተኛ መኪና ተመልከቱ።"},
+    "cmp2":    {"sub": "በየሰከንዱ ርቀቱ ይጨምራል፤ speedometer-ውም ወደ ላይ ይወጣል", "tts": "በየሰከንዱ ርቀቱ እየጨመረ ይሄዳል። ስፒዶሜትሩም ወደ ላይ ይወጣል።"},
+    "cmp3":    {"sub": "ይህ ከ B ጋር ይጋጫል፦ speed ቋሚ ከሆነ acceleration ሊኖር አይችልም", "tts": "ይህ ከቢ ጋር ይጋጫል። ስፒዱ ቋሚ ከሆነ፣ አክስለሬሽን ሊኖር አይችልም።"},
+    "key":     {"sub": "ቁልፍ ሃሳብ፦ uniform motion ⇒ velocity ቋሚ ⇒ acceleration = 0", "tts": "ቁልፍ ሃሳቡ ይህ ነው። ዩኒፎርም ሞሽን ማለት፣ ቬሎሲቲ ቋሚ ማለት ነው። ስለዚህ አክስለሬሽን ዜሮ ነው።"},
+    "answer":  {"sub": "እውነት ያልሆነው፦ C", "tts": "ስለዚህ፣ እውነት ያልሆነው፣ ሲ ነው።"},
+    "whynot":  {"sub": "A፣ B እና D ሶስቱም ስለ uniform motion እውነት ናቸው", "tts": "ኤ፣ ቢ እና ዲ፣ ሶስቱም ስለ ዩኒፎርም ሞሽን እውነት ናቸው።"},
+    "tip":     {"sub": "የፈተና ምክር፦ uniform motion ≠ uniformly accelerated motion። 'not' ያለበትን ጥያቄ ሁለት ጊዜ አንብቡ!", "tts": "የፈተና ምክር። ዩኒፎርም ሞሽን፣ እና ዩኒፎርምሊ አክስለሬትድ ሞሽን፣ አንድ አይደሉም። ኖት ያለበትን ጥያቄ፣ ሁለት ጊዜ አንብቡ!"},
+    "next":    {"sub": "ቀጣይ ክፍል፦ ጥያቄ 2 — distance እና displacement", "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሁለትን እንፈታለን። ርቀት እና ዲስፕሌስመንት!"},
+    "outro":   {"sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!", "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"},
+
+    "tt_q":    {"sub": "2018 ፈተና ጥያቄ 1፦ ስለ uniform motion እውነት ያልሆነው የትኛው ነው?", "tts": "የሁለት ሺህ አስራ ስምንት ፈተና፣ ጥያቄ አንድ። ስለ ዩኒፎርም ሞሽን፣ እውነት ያልሆነው የትኛው ነው?"},
+    "tt_opts": {"sub": "A እኩል ርቀት በእኩል ጊዜ · B ቋሚ speed · C uniform acceleration · D ቋሚ positive slope", "tts": "ኤ፣ እኩል ርቀት በእኩል ጊዜ። ቢ፣ ቋሚ ስፒድ። ሲ፣ ዩኒፎርም አክስለሬሽን። ዲ፣ ቋሚ ፖዘቲቭ ስሎፕ።"},
+    "tt_pause":{"sub": "3… 2… 1…", "tts": "ሶስት፣ ሁለት፣ አንድ።"},
+    "tt_cta":  {"sub": "ጥያቄ 2 ይቀጥላል — follow አድርጉ!", "tts": "ጥያቄ ሁለት ይቀጥላል። እንዳያመልጣችሁ፣ ፎሎው አድርጉ!"}
+  },
+  "timelines": {
+    "youtube": ["hook1","hook2","intro","q1","qnot","optA","optB","optC","optD","pause","trap","lab","car1","ticks","checkA","speedo","xt1","xt2","vt","at","cmp1","cmp2","cmp3","key","answer","whynot","tip","next","outro"],
+    "tiktok":  ["hook2","tt_q","tt_opts","tt_pause","ticks","speedo","xt2","at","key","answer","tt_cta"]
+  },
+  "chapters": {"hook1":"መግቢያ (Intro)","q1":"ጥያቄ 1 (Question)","trap":"ወጥመዱ (The trap)","lab":"ሙከራ፦ A፣ B፣ D (Testing the options)","cmp1":"uniform acceleration ምን ይመስላል?","key":"ቁልፍ ሃሳብ እና መልስ (Answer)","tip":"የፈተና ምክር እና ቀጣይ (Tip & next)"}
+}

@@ -1,0 +1,303 @@
+"""Shared episode kit for the exam-question series.
+
+Everything that is the same in every episode lives here, so a new question only
+needs its own physics "lab" animation:
+
+    question card (exact exam wording, English) · reading each option · 3-2-1 pause ·
+    ✓ / ✗ marks · answer reveal (works for "which is NOT true" questions too) ·
+    key-idea card · exam tip · "next question" card (series continuity) · outro
+
+Import this module FIRST in an episode's scenes.py: it sets the 9:16 frame when
+ASPECT=9:16, before any mobject is built.
+"""
+import os
+
+from manim import *  # noqa: F401,F403
+
+PORTRAIT = os.environ.get("ASPECT") == "9:16"
+if PORTRAIT:
+    config.pixel_width, config.pixel_height = 1080, 1920
+    config.frame_height, config.frame_width = 14.222, 8.0
+
+from voicesync import (AM_FONT, BG, C_ACC, C_ACCENT, C_BAD, C_GOOD, C_VEL, C_VX, C_VY,  # noqa: E402,F401
+                       DIM, INK, VoiceScene, am)
+
+LAT_FONT = "Noto Sans"
+C_CARD = "#1B2130"
+C_PANEL = "#151A24"
+
+# safe-zone aware layout -------------------------------------------------------
+if PORTRAIT:   # TikTok/Shorts: keep inside x∈[-3.5, 2.9], y∈[-3.5, 5.3]
+    L = dict(cx=-0.3, max_w=6.4, title=58, body=32, opt=27, top=5.0, sub_top=-2.5)
+else:          # YouTube 16:9
+    L = dict(cx=0.0, max_w=12.6, title=66, body=38, opt=29, top=3.55, sub_top=-2.95)
+
+
+def fit(m, w=None):
+    w = w or L["max_w"]
+    if m.width > w:
+        m.scale_to_fit_width(w)
+    return m
+
+
+def lat(text, size=30, color=INK, weight=NORMAL, **kw):
+    return Text(text, font=LAT_FONT, font_size=size, color=color, weight=weight, **kw)
+
+
+def wrap(text, width, size, maker=lat, color=INK, line_buff=0.12, **kw):
+    """Greedy word wrap measured with real glyph widths; returns a left-aligned VGroup of lines."""
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        trial = (cur + " " + w).strip()
+        if cur and maker(trial, size, **kw).width > width:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = trial
+    lines.append(cur)
+    return VGroup(*[maker(s, size, color=color, **kw) for s in lines]).arrange(DOWN, aligned_edge=LEFT, buff=line_buff)
+
+
+def check_mark(color=C_GOOD, r=0.26):
+    disc = Circle(radius=r, fill_color=color, fill_opacity=1, stroke_color=WHITE, stroke_width=3)
+    tick = VMobject(stroke_color=WHITE, stroke_width=7).set_points_as_corners(
+        [LEFT * 0.45 * r + UP * 0.03, DOWN * 0.38 * r, RIGHT * 0.6 * r + UP * 0.6 * r]).move_to(disc)
+    return VGroup(disc, tick)
+
+
+def x_mark(color=C_BAD, r=0.26):
+    disc = Circle(radius=r, fill_color=color, fill_opacity=1, stroke_color=WHITE, stroke_width=3)
+    d = 0.42 * r
+    x = VGroup(Line(UL * d, DR * d, stroke_width=7, color=WHITE), Line(UR * d, DL * d, stroke_width=7, color=WHITE)).move_to(disc)
+    return VGroup(disc, x)
+
+
+class QAScene(VoiceScene):
+    PORTRAIT = PORTRAIT
+    SUB_SIZE = 34 if PORTRAIT else 30
+    BADGE = "EUEE · Physics"          # e.g. "EUEE 2018 E.C. · Physics · Version 1 · Q1"
+    CHANNEL = "ፊዚክስ በዓይን"
+
+    def sub_anchor(self):
+        return DOWN * 3.15 if PORTRAIT else DOWN * (config.frame_height / 2 - 0.55)
+
+    # ------------------------------------------------------------------ helpers
+    def clear(self, rt=0.5, keep=()):
+        mobs = [m for m in self.mobjects if m not in keep and m is not self._sub]
+        for m in mobs:
+            m.suspend_updating()
+        if mobs:
+            self.play(*[FadeOut(m) for m in mobs], run_time=rt)
+        for m in mobs:
+            self.remove(m)
+
+    def frozen(self, mob, *anims, **kw):
+        mob.suspend_updating()
+        self.play(*anims, **kw)
+        mob.resume_updating()
+
+    def badge(self, text, color=C_ACCENT, size=24):
+        t = lat(text, size, color=BG, weight=BOLD)
+        return VGroup(RoundedRectangle(corner_radius=0.16, width=t.width + 0.5, height=t.height + 0.3,
+                                       fill_color=color, fill_opacity=1, stroke_width=0), t)
+
+    # ------------------------------------------------------------------ brand / hook
+    def build_brand(self):
+        ring = Circle(radius=0.55, color=C_ACCENT, stroke_width=6)
+        arc = ParametricFunction(lambda s: np.array([s, 1.6 * (0.25 - s * s), 0]), t_range=[-0.45, 0.45],
+                                 color=C_ACC, stroke_width=5).move_to(ring)
+        logo = VGroup(ring, arc, Dot(arc.get_end(), radius=0.07, color=WHITE)).scale(1.3)
+        name = am(self.CHANNEL, 64 if PORTRAIT else 70, weight=BOLD)
+        tag = lat("Physics you can SEE · EUEE / ESSLCE prep", 24, color=DIM)
+        g = VGroup(logo, VGroup(name, tag).arrange(DOWN, buff=0.18)).arrange(DOWN if PORTRAIT else RIGHT, buff=0.45)
+        return g.move_to(L["cx"] * RIGHT)
+
+    def beat_brand(self, c, frac=0.55):
+        brand = self.build_brand()
+        series = self.badge(self.BADGE, size=26).next_to(brand, DOWN, buff=0.6)
+        self.sfx("sparkle", -12)
+        self.play(DrawBorderThenFill(brand[0]), Write(brand[1][0]), run_time=c.t(frac * 0.6))
+        self.play(FadeIn(brand[1][1], shift=UP * 0.2), FadeIn(series, shift=UP * 0.2), run_time=c.t(frac * 0.4))
+        self.brand = VGroup(brand, series)
+
+    # ------------------------------------------------------------------ question card
+    def build_question(self, q, highlight=("not",)):
+        """q = {"stem": str, "options": {"A": str, ...}}; exact exam wording."""
+        W = L["max_w"]
+        badge = self.badge(self.BADGE)
+        stem = wrap(q["stem"], W, L["body"], weight=BOLD)
+        self.q_hl = VGroup()
+        for line in stem:  # colour the key word(s) ("not") on whichever line they fall
+            for h in highlight:
+                txt = line.text
+                i = txt.find(h)
+                if i >= 0 and (i == 0 or not txt[i - 1].isalpha()):
+                    k = len(txt[:i].replace(" ", ""))
+                    line[k:k + len(h)].set_color(C_BAD)
+                    self.q_hl.add(line[k:k + len(h)])
+        rows = VGroup()
+        for letter, text in q["options"].items():
+            lt = lat(letter, L["opt"] + 6, color=C_ACCENT, weight=BOLD)
+            body = wrap(text, W - (1.55 if PORTRAIT else 2.3), L["opt"])
+            h = max(body.height + 0.36, 0.78)
+            box = RoundedRectangle(corner_radius=0.14, width=W, height=h, stroke_color=DIM, stroke_width=2.5,
+                                   fill_color=C_CARD, fill_opacity=1)
+            lt.move_to(box.get_left() + RIGHT * (0.32 if PORTRAIT else 0.42))
+            body.next_to(lt, RIGHT, buff=0.28 if PORTRAIT else 0.38).align_to(box, UP).shift(DOWN * 0.18)
+            if len(body) == 1:
+                body.set_y(box.get_y())
+            rows.add(VGroup(box, lt, body))
+        rows.arrange(DOWN, buff=0.12 if PORTRAIT else 0.16)
+        card = VGroup(badge, stem, rows).arrange(DOWN, buff=0.3 if PORTRAIT else 0.38)
+        card.move_to(L["cx"] * RIGHT).align_to(UP * L["top"], UP)
+        if card.get_bottom()[1] < L["sub_top"]:
+            card.scale((L["top"] - L["sub_top"]) / card.height, about_edge=UP)
+        self.q_badge, self.q_stem, self.opts, self.qcard = badge, stem, rows, card
+        return card
+
+    def beat_card_in(self, c, frac=0.85, start=0.0):
+        self.play(FadeIn(self.q_badge, shift=DOWN * 0.2), run_time=c.t(0.08))
+        c.until(start)
+        self.play(AddTextLetterByLetter(self.q_stem[0]) if len(self.q_stem) == 1 else Write(self.q_stem),
+                  run_time=c.left(frac))
+
+    def beat_read_option(self, c, i):
+        row = self.opts[i]
+        self.sfx("pop", -14)
+        self.play(FadeIn(row, shift=RIGHT * 0.3), row[0].animate.set_stroke(C_ACCENT, width=4), run_time=c.t(0.12))
+        for j, other in enumerate(self.opts):
+            if j < i:
+                other[0].set_stroke(DIM, width=2.5)
+        self.play(Indicate(row[1], color=C_ACC, scale_factor=1.3), run_time=c.left(0.4))
+
+    def beat_highlight_word(self, c, frac=0.5):
+        """Pulse the highlighted word(s) (e.g. 'not') in the stem."""
+        grp = self.q_hl if len(self.q_hl) else self.q_stem
+        box = SurroundingRectangle(grp, color=C_BAD, buff=0.08, corner_radius=0.08)
+        self.sfx("pop", -10)
+        self.play(Create(box), grp.animate.scale(1.25), run_time=c.t(frac * 0.5))
+        self.play(grp.animate.scale(1 / 1.25), Wiggle(box), run_time=c.left(0.7))
+        self.not_box = box
+
+    def phrase(self, row, phrase):
+        """VGroup of the glyphs of `phrase` inside option row's wrapped text (for underlines/highlights)."""
+        out = VGroup()
+        for line in row[2]:
+            txt = line.text
+            i = txt.find(phrase)
+            if i >= 0:
+                k = len(txt[:i].replace(" ", ""))
+                out.add(line[k:k + len(phrase.replace(" ", ""))])
+        return out
+
+    def beat_countdown(self, c):
+        ring = Circle(radius=0.7, color=C_ACCENT, stroke_width=8, fill_color=BG, fill_opacity=0.9)
+        if PORTRAIT:
+            ring.scale(0.7).move_to(RIGHT * 2.35 + UP * 4.7)
+        else:
+            ring.scale(0.85).move_to(RIGHT * (config.frame_width / 2 - 0.8) + UP * (config.frame_height / 2 - 0.8))
+        ring.set_z_index(20)
+        icon = MathTex(r"\|", font_size=60, color=C_ACCENT).move_to(ring).set_z_index(21)
+        self.play(GrowFromCenter(ring), FadeIn(icon), run_time=0.35)
+        k = len(c.onsets)
+        starts = [c.onsets[k - 3 + i] if k >= 3 else c.dur * (0.55 + 0.15 * i) for i in range(3)]
+        prev = icon
+        for n, st in zip(("3", "2", "1"), starts):
+            c.until(st)
+            num = lat(n, 64, weight=BOLD).move_to(ring).set_z_index(21)
+            self.sfx("tick", -6)
+            self.play(FadeOut(prev, scale=1.4), FadeIn(num, scale=0.6), run_time=0.25)
+            prev = num
+        self.play(FadeOut(VGroup(ring, prev)), run_time=c.left(0.6))
+
+    def mark(self, i, ok=True, label=None):
+        """✓ or ✗ on the right edge of option row i (returns the mark, not yet added)."""
+        m = (check_mark(r=0.2 if PORTRAIT else 0.26) if ok else x_mark(r=0.2 if PORTRAIT else 0.26)).move_to(
+            self.opts[i][0].get_right() + LEFT * (0.3 if PORTRAIT else 0.42))
+        if label:
+            t = am(label, 24, color=C_GOOD if ok else C_BAD, weight=BOLD).next_to(m, LEFT, buff=0.15)
+            m = VGroup(m, t)
+        return m.set_z_index(10)
+
+    def beat_answer(self, c, key, verdicts, head="ትክክለኛው መልስ"):
+        """verdicts: {"A": True(true statement)/False, ...}; key: the answer letter."""
+        letters = list(verdicts)
+        self.qcard.move_to(L["cx"] * RIGHT).align_to(UP * L["top"], UP)
+        for r in self.opts:
+            r[0].set_stroke(DIM, width=2.5)
+        self.play(FadeIn(self.qcard), run_time=c.t(0.12))
+        marks = VGroup()
+        for i, L_ in enumerate(letters):
+            m = self.mark(i, ok=verdicts[L_])
+            marks.add(m)
+            self.sfx("pop", -16)
+            self.play(FadeIn(m, scale=0.5), run_time=c.t(0.07))
+        k = letters.index(key)
+        row = self.opts[k]
+        self.sfx("sparkle", -6)
+        self.sfx("ding", -10, 0.1)
+        tag = self.badge("ANSWER  " + key, color=C_ACC, size=22)
+        tag.move_to(row[0].get_corner(UR) + LEFT * (tag.width / 2 + 0.85)).set_z_index(15)
+        self.play(row[0].animate.set_stroke(C_ACC, width=7).set_fill("#2A2610", opacity=1),
+                  *[self.opts[j].animate.set_opacity(0.45) for j in range(len(letters)) if j != k],
+                  FadeIn(tag, shift=LEFT * 0.2), run_time=c.t(0.18))
+        self.play(Flash(row[1], color=C_ACC, line_length=0.35, num_lines=14), run_time=c.left(0.6))
+        self.answer_grp = VGroup(marks, tag)
+
+    # ------------------------------------------------------------------ cards
+    def card(self, head, body, color=C_ACC, fill="#1A1A12"):
+        h = am(head, 44, weight=BOLD, color=color)
+        content = VGroup(h, *body).arrange(DOWN, buff=0.35)
+        fit(content, L["max_w"] - 0.6)
+        box = SurroundingRectangle(content, buff=0.45, corner_radius=0.25, color=color, stroke_width=3,
+                                   fill_color=fill, fill_opacity=1)
+        return VGroup(box, content).move_to(L["cx"] * RIGHT + (UP * 1.0 if PORTRAIT else UP * 0.25))
+
+    def beat_card(self, c, head, body, color=C_ACC):
+        g = self.card(head, body, color)
+        box, content = g
+        self.sfx("pop", -10)
+        self.play(FadeIn(box, scale=0.92), Write(content[0]), run_time=c.t(0.18))
+        n = len(content) - 1
+        for i, b in enumerate(content[1:]):
+            c.until(c.onset(i + 1, 0.25 + 0.6 * i / max(n, 1)) - 0.1)
+            self.play(FadeIn(b, shift=UP * 0.2), run_time=min(0.6, c.left(0.5)))
+        self.wait(max(0, min(0.3, c.left(0.2))))
+        return g
+
+    def beat_next(self, c, qno, topic):
+        """Series continuity: what the next episode solves."""
+        nxt = lat(f"Question {qno}", 60, weight=BOLD, color=C_ACCENT)
+        t = am(topic, 40)
+        lbl = am("ቀጣይ ክፍል", 34, color=DIM)
+        arrow = Arrow(LEFT, RIGHT, color=C_ACCENT, stroke_width=8).scale(0.6)
+        g = VGroup(lbl, VGroup(nxt, arrow).arrange(RIGHT, buff=0.3), t).arrange(DOWN, buff=0.35).move_to(L["cx"] * RIGHT + UP * 0.6)
+        self.play(FadeIn(lbl, shift=DOWN * 0.2), run_time=c.t(0.12))
+        self.sfx("whoosh", -10)
+        self.play(FadeIn(nxt, shift=LEFT * 0.6), GrowArrow(arrow), run_time=c.t(0.25))
+        self.play(Write(t), run_time=c.t(0.3))
+        self.play(arrow.animate.shift(RIGHT * 0.25), rate_func=there_and_back, run_time=c.left(0.7))
+
+    def cta_icons(self):
+        bubble = VGroup(RoundedRectangle(corner_radius=0.2, width=1.2, height=0.8, color=INK, stroke_width=5),
+                        Polygon([-0.25, -0.4, 0], [0.05, -0.4, 0], [-0.3, -0.7, 0], color=INK, stroke_width=5,
+                                fill_color=BG, fill_opacity=1))
+        bubble.add(VGroup(*[Dot(radius=0.07, color=INK) for _ in range(3)]).arrange(RIGHT, buff=0.15).move_to(bubble[0]))
+        sub = VGroup(RoundedRectangle(corner_radius=0.18, width=1.4, height=0.8, fill_color=C_BAD, fill_opacity=1,
+                                      stroke_width=0), Triangle(fill_color=WHITE, fill_opacity=1, stroke_width=0)
+                     .scale(0.22).rotate(-PI / 2))
+        share = VGroup(Arrow(LEFT * 0.5 + DOWN * 0.3, RIGHT * 0.5 + UP * 0.3, color=INK, stroke_width=7, buff=0),
+                       Line(LEFT * 0.55 + DOWN * 0.45, RIGHT * 0.55 + DOWN * 0.45, color=INK, stroke_width=5))
+        labels = [lat(s, 22, color=DIM) for s in ("comment", "follow" if PORTRAIT else "subscribe", "share")]
+        icons = VGroup(*[VGroup(i, l).arrange(DOWN, buff=0.25) for i, l in zip((bubble, sub, share), labels)])
+        return icons.arrange(RIGHT, buff=0.6 if PORTRAIT else 0.9)
+
+    def beat_outro(self, c):
+        brand = self.build_brand().shift(UP * (2.2 if PORTRAIT else 1.2))
+        icons = self.cta_icons().next_to(brand, DOWN, buff=0.85)
+        self.play(FadeIn(brand, scale=0.9), run_time=c.t(0.15))
+        for i, ic in enumerate(icons):
+            c.until(c.onset(i, 0.15 + 0.22 * i))
+            self.sfx("pop", -12)
+            self.play(FadeIn(ic, scale=0.5, shift=UP * 0.2), run_time=0.35)
+        self.play(Indicate(icons[1], color=C_BAD), run_time=c.left(0.6))

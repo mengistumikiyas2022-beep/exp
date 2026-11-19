@@ -68,16 +68,22 @@ def main():
     print(f"model loaded in {time.time()-t0:.1f}s", flush=True)
     cfg = OmniVoiceGenerationConfig(num_step=a.steps, guidance_scale=2.0)
 
-    # 1) narrator reference voice (designed once, then reused for every cue)
+    # 1) narrator reference voice: the shared series voice (assets/voice) if present,
+    #    otherwise designed once for this episode and reused for every cue
     ref_id = script.get("voice_ref_cue", next(iter(cues)))
     ref_wav = out / "_narrator_ref.wav"
-    if not ref_wav.exists() or a.force:
+    shared = Path(__file__).resolve().parent.parent / "assets" / "voice"
+    ref_text = cues[ref_id]["tts"]
+    if (shared / "narrator.wav").exists() and not os.environ.get("OWN_VOICE"):
+        ref_wav, ref_text = shared / "narrator.wav", (shared / "narrator.txt").read_text().strip()
+        print("using shared series narrator voice", flush=True)
+    elif not ref_wav.exists() or a.force:
         torch.manual_seed(SEED)
         wav = model.generate(text=cues[ref_id]["tts"], language="Amharic",
                              instruct=VOICE, generation_config=cfg)[0]
         sf.write(ref_wav, trim_silence(np.asarray(wav, dtype=np.float32), SR), SR)
         print("designed narrator voice ->", ref_wav, flush=True)
-    prompt = model.create_voice_clone_prompt(ref_audio=str(ref_wav), ref_text=cues[ref_id]["tts"])
+    prompt = model.create_voice_clone_prompt(ref_audio=str(ref_wav), ref_text=ref_text)
 
     only = set(filter(None, a.only.split(",")))
     for cid, cue in cues.items():
