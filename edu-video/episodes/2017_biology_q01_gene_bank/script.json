@@ -1,0 +1,158 @@
+{
+  "episode": "2017_biology_q01_gene_bank",
+  "series": "2017_biology",
+  "question_no": 1,
+  "title_am": "2017 ማትሪክ ባዮሎጂ · ጥያቄ 1 — Gene bank",
+  "source": "EUEE 2017 E.C. Biology (natural science), Question 1 — verbatim from the series manifest (third-party archive; internal only, never cite publicly)",
+  "question": {
+    "n": 1,
+    "stem": "Which one of the following Ethiopian biological research institutes is known for housing a major gene bank in Africa?",
+    "options": {
+      "A": "Addis Ababa University Biology Department",
+      "B": "Institute of Biodiversity Conservation",
+      "C": "Aklilu Lemma Institute of Pathobiology",
+      "D": "Armauer Hansen Research Institute"
+    },
+    "key": "B"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1": {
+      "sub": "የኢትዮጵያ የጤፍ፣ የገብስና የማሽላ ዘሮች ተቀዝቅዘው የሚጠበቁት የት ነው?",
+      "tts": "የኢትዮጵያ የጤፍ፣ የገብስና የማሽላ ዘሮች፣ ተቀዝቅዘው የሚጠበቁት የት ነው?"
+    },
+    "hook2": {
+      "sub": "አራት ታዋቂ ተቋማት — ትልቁ gene bank የማን ነው?",
+      "tts": "አራት ታዋቂ ተቋማት። ትልቁ ጂን ባንክ፣ የማን ነው?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ባዮሎጂ — ጥያቄ 1። ጥያቄ በጥያቄ እንጀምራለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ባዮሎጂ፣ ጥያቄ ቁጥር አንድ። ጥያቄ በጥያቄ እንጀምራለን።"
+    },
+    "q": {
+      "sub": "ከሚከተሉት የኢትዮጵያ የባዮሎጂ ምርምር ተቋማት ውስጥ በአፍሪካ ትልቅ gene bank በመያዝ የሚታወቀው የትኛው ነው?",
+      "tts": "ጥያቄው እንዲህ ይላል። ከሚከተሉት የኢትዮጵያ የባዮሎጂ ምርምር ተቋማት ውስጥ፣ በአፍሪካ ትልቅ ጂን ባንክ በመያዝ የሚታወቀው፣ የትኛው ነው?"
+    },
+    "opts": {
+      "sub": "A · AAU Biology Department   B · Institute of Biodiversity Conservation   C · Aklilu Lemma Institute   D · Armauer Hansen Institute",
+      "tts": "ኤ፣ የአዲስ አበባ ዩኒቨርሲቲ ባዮሎጂ ዲፓርትመንት። ቢ፣ ኢንስቲትዩት ኦፍ ባዮዳይቨርሲቲ ኮንሰርቬሽን። ሲ፣ አክሊሉ ለማ ኢንስቲትዩት ኦፍ ፓቶባዮሎጂ። ዲ፣ አርማወር ሃንሰን ሪሰርች ኢንስቲትዩት።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች ዩኒቨርሲቲው ትልቅ ስለሆነ A ይመርጣሉ… ግን gene bank ምንድነው?",
+      "tts": "ብዙዎች፣ ዩኒቨርሲቲው ትልቅ ስለሆነ፣ ኤን ይመርጣሉ። ግን መጀመሪያ፣ ጂን ባንክ ምንድነው?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "bank": {
+      "sub": "gene bank እንደ ገንዘብ ባንክ ነው፤ ገንዘብ ሳይሆን የእፅዋት ዘሮችን ያስቀምጣል",
+      "tts": "ጂን ባንክ፣ እንደ ገንዘብ ባንክ ነው። ገንዘብ ሳይሆን፣ የእፅዋት ዘሮችን ለወደፊት ያስቀምጣል።"
+    },
+    "cold": {
+      "sub": "ዘሩ በደንብ ይደርቃል፣ ከዚያ በቀዝቃዛ ክፍል ይቀመጣል → ለብዙ ዓመታት በሕይወት ይቆያል",
+      "tts": "ዘሩ በደንብ ይደርቃል፣ ከዚያም በቀዝቃዛ ክፍል ይቀመጣል። እንዲህ ሲሆን፣ ለብዙ ዓመታት በሕይወት ይቆያል።"
+    },
+    "jars": {
+      "sub": "ጤፍ፣ ገብስ፣ ማሽላ፣ ስንዴ… ኢትዮጵያ በሰብል ዝርያዎች (crop diversity) ሀብታም ናት",
+      "tts": "ጤፍ፣ ገብስ፣ ማሽላ፣ ስንዴ። ኢትዮጵያ በሰብል ዝርያዎች ሀብታም ናት። እያንዳንዱ ማሰሮ፣ የተለያየ ዝርያ ይይዛል።"
+    },
+    "ibc": {
+      "sub": "ይህን የሚሰራው፦ Institute of Biodiversity Conservation — ዛሬ Ethiopian Biodiversity Institute (EBI)",
+      "tts": "ይህን ስራ የሚሰራው፣ ኢንስቲትዩት ኦፍ ባዮዳይቨርሲቲ ኮንሰርቬሽን ነው። ዛሬ፣ የኢትዮጵያ ብዝሃ ሕይወት ኢንስቲትዩት ተብሎ ይጠራል።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+    },
+    "cardA": {
+      "sub": "A፦ AAU Biology Department → ዩኒቨርሲቲ፦ በዋናነት ማስተማርና ምርምር",
+      "tts": "ኤ፣ የአዲስ አበባ ዩኒቨርሲቲ ባዮሎጂ ዲፓርትመንት፣ በዋናነት ማስተማርና ምርምር ይሰራል።"
+    },
+    "cardC": {
+      "sub": "C፦ Aklilu Lemma Institute → የበሽታ ምርምር፦ ለምሳሌ endod እና bilharzia",
+      "tts": "ሲ፣ አክሊሉ ለማ ኢንስቲትዩት፣ በበሽታዎች ላይ ይመራመራል። ለምሳሌ፣ እንዶድና የቢልሃርዚያ ጥናት።"
+    },
+    "cardD": {
+      "sub": "D፦ Armauer Hansen Institute → leprosy (ሥጋ ደዌ) እና TB ምርምር",
+      "tts": "ዲ፣ አርማወር ሃንሰን ኢንስቲትዩት፣ በሥጋ ደዌና በቲቢ ምርምር ይታወቃል።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ gene bank → ዘር · pathobiology → በሽታ",
+      "tts": "የፈተና ምክር። ጂን ባንክ ሲባል፣ ዘርን አስቡ። ፓቶባዮሎጂ ሲባል፣ በሽታን አስቡ።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 2",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ባዮሎጂ ጥያቄ 1፦ በአፍሪካ ትልቅ gene bank ያለው የትኛው ተቋም ነው?",
+      "tts": "ጥያቄ አንድ። በአፍሪካ ትልቅ ጂን ባንክ ያለው፣ የትኛው ተቋም ነው?"
+    },
+    "tt_opts": {
+      "sub": "A · AAU Biology · B · Biodiversity Conservation · C · Aklilu Lemma · D · Armauer Hansen",
+      "tts": "ኤ፣ አዲስ አበባ ዩኒቨርሲቲ። ቢ፣ ባዮዳይቨርሲቲ ኮንሰርቬሽን። ሲ፣ አክሊሉ ለማ። ዲ፣ አርማወር ሃንሰን።"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_vault": {
+      "sub": "gene bank = ዘሮች ደርቀው በቀዝቃዛ ክፍል የሚጠበቁበት ቦታ",
+      "tts": "ጂን ባንክ፣ ዘሮች ደርቀው፣ በቀዝቃዛ ክፍል የሚጠበቁበት ቦታ ነው።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 2 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "hook2",
+      "intro",
+      "q",
+      "opts",
+      "pause",
+      "trap",
+      "lab",
+      "bank",
+      "cold",
+      "jars",
+      "ibc",
+      "answer",
+      "cardA",
+      "cardC",
+      "cardD",
+      "tip",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook2",
+      "tt_q",
+      "tt_opts",
+      "tt_pause",
+      "tt_vault",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q": "ጥያቄ 1 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "lab": "Gene bank ምንድነው? (What is a gene bank?)",
+    "ibc": "መልስ (Answer)",
+    "cardA": "ሌሎቹ ተቋማት (The other institutes)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  }
+}

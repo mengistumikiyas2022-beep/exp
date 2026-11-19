@@ -1,0 +1,164 @@
+{
+  "episode": "",
+  "series": "2017_economics",
+  "question_no": 1,
+  "title_am": "2017 ማትሪክ ኢኮኖሚክስ · ጥያቄ 1 — Determinants of aggregate demand",
+  "source": "Grade 12 national (university entrance) exam, Economics, 2017 E.C., Question 1 — verbatim from the kehulum.com archive (third-party; internal only, never cite publicly). No key in the source: answer determined independently (A).",
+  "question": {
+    "n": 1,
+    "stem": "Which one of the following is a determinant of aggregate demand?",
+    "options": {
+      "A": "Availability of credit",
+      "B": "Cost of inputs",
+      "C": "State of technology",
+      "D": "Change in productivity"
+    },
+    "key": "A"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook2": {
+      "sub": "ብድር ሲቀል የሚቀየረው demand ነው ወይስ supply? ብዙዎች እዚህ ይሳሳታሉ!",
+      "tts": "ብድር በቀላሉ ሲገኝ፣ የሚቀየረው ዲማንድ ነው ወይስ ሰፕላይ? ብዙዎች እዚህ ይሳሳታሉ!"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ኢኮኖሚክስ — ጥያቄ 1። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኢኮኖሚክስ፣ ጥያቄ ቁጥር አንድ። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "ከሚከተሉት ውስጥ የ aggregate demand መወሰኛ (determinant) የትኛው ነው?",
+      "tts": "ጥያቄው እንዲህ ይላል። ከሚከተሉት ውስጥ፣ የአግሪጌት ዲማንድ መወሰኛ የሆነው፣ የትኛው ነው?"
+    },
+    "optA": {
+      "sub": "A፦ Availability of credit — የብድር (credit) መገኘት",
+      "tts": "ኤ፣ የክሬዲት፣ ማለትም የብድር፣ መገኘት።"
+    },
+    "optB": {
+      "sub": "B፦ Cost of inputs — የግብዓት (input) ዋጋ",
+      "tts": "ቢ፣ የግብዓት፣ ማለትም የኢንፑት ዋጋ።"
+    },
+    "optC": {
+      "sub": "C፦ State of technology — የቴክኖሎጂ ደረጃ",
+      "tts": "ሲ፣ የቴክኖሎጂ ደረጃ።"
+    },
+    "optD": {
+      "sub": "D፦ Change in productivity — የምርታማነት (productivity) ለውጥ",
+      "tts": "ዲ፣ የምርታማነት፣ ማለትም የፕሮዳክቲቪቲ ለውጥ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች 'technology ሁሉንም ይነካል' ብለው C ወይም D ይመርጣሉ… ግን የትኛውን curve ያንቀሳቅሳሉ?",
+      "tts": "ብዙዎች፣ ቴክኖሎጂ እና ምርታማነት፣ ኢኮኖሚውን ሁሉ ይነካሉ ብለው፣ ሲ ወይም ዲን ይመርጣሉ። ግን፣ የትኛውን ከርቭ ነው የሚያንቀሳቅሱት?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "ad_def": {
+      "sub": "aggregate demand = የሀገሪቱ ጠቅላላ ወጪ፦ AD = C + I + G + (X − M)",
+      "tts": "አግሪጌት ዲማንድ፣ የሀገሪቱ ጠቅላላ ወጪ ነው። የቤተሰብ ፍጆታ፣ ኢንቨስትመንት፣ የመንግስት ወጪ፣ እና ኔት ኤክስፖርት።"
+    },
+    "as_def": {
+      "sub": "aggregate supply = ድርጅቶች የሚያመርቱት ጠቅላላ ምርት፤ የሚወሰነው በምርት ወጪ ነው",
+      "tts": "አግሪጌት ሰፕላይ ደግሞ፣ ድርጅቶች የሚያመርቱት ጠቅላላ ምርት ነው። የሚወሰነው፣ በምርት ወጪ ነው።"
+    },
+    "sort": {
+      "sub": "እስኪ እንለያቸው፦ የገዢዎችን ወጪ የሚቀይር → demand · የምርት ወጪን የሚቀይር → supply",
+      "tts": "እስኪ ምርጫዎቹን እንለያቸው። ብድር፣ የገዢዎችን ወጪ ይቀይራል። የግብዓት ዋጋ፣ ቴክኖሎጂ፣ እና ምርታማነት ግን፣ የምርት ወጪን ይቀይራሉ።"
+    },
+    "credit": {
+      "sub": "credit ሲቀል → C እና I ይጨምራሉ → AD ወደ ቀኝ ይሄዳል (shift right)",
+      "tts": "ብድር ሲቀል፣ ቤተሰቦች ብዙ ይገዛሉ፣ ድርጅቶችም ብዙ ኢንቨስት ያደርጋሉ። ስለዚህ፣ የአግሪጌት ዲማንድ ከርቭ፣ ወደ ቀኝ ይሄዳል።"
+    },
+    "as_shift": {
+      "sub": "input ዋጋ ሲጨምር AS ወደ ግራ፤ technology ወይም productivity ሲሻሻል AS ወደ ቀኝ — AD አይንቀሳቀስም",
+      "tts": "የግብዓት ዋጋ ሲጨምር ግን፣ የአግሪጌት ሰፕላይ ከርቭ፣ ወደ ግራ ይሄዳል። ቴክኖሎጂ ወይም ምርታማነት ሲሻሻል፣ ወደ ቀኝ ይሄዳል። ዲማንድ ግን አይንቀሳቀስም።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+    },
+    "whynot": {
+      "sub": "B፣ C እና D የምርት ወጪን ይቀይራሉ → የ aggregate supply መወሰኛዎች ናቸው",
+      "tts": "ቢ፣ ሲ እና ዲ፣ የምርት ወጪን ይቀይራሉ። ስለዚህ፣ የአግሪጌት ሰፕላይ መወሰኛዎች ናቸው እንጂ፣ የዲማንድ አይደሉም።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ የገዢውን ወጪ ይነካል? → AD · የአምራቹን ወጪ ይነካል? → AS",
+      "tts": "የፈተና ምክር። የገዢውን ወጪ የሚነካ ከሆነ፣ አግሪጌት ዲማንድ ነው። የአምራቹን ወጪ የሚነካ ከሆነ፣ አግሪጌት ሰፕላይ ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 2 — የመንግስት ወጪ ሲጨምር ምን ይሆናል?",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሁለትን እንፈታለን። የመንግስት ወጪ ሲጨምር ምን ይሆናል? እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 1፦ የ aggregate demand መወሰኛ የትኛው ነው?",
+      "tts": "ጥያቄ አንድ። የአግሪጌት ዲማንድ መወሰኛ፣ የትኛው ነው?"
+    },
+    "tt_opts": {
+      "sub": "A ብድር (credit) · B የግብዓት ዋጋ · C technology · D productivity",
+      "tts": "ኤ፣ የብድር መገኘት። ቢ፣ የግብዓት ዋጋ። ሲ፣ የቴክኖሎጂ ደረጃ። ዲ፣ የምርታማነት ለውጥ።"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_sort": {
+      "sub": "B, C, D → የምርት ወጪ (supply) · A → የገዢዎች ወጪ (demand)",
+      "tts": "ቢ፣ ሲ እና ዲ፣ የምርት ወጪን ይቀይራሉ። ኤ ግን፣ የገዢዎችን ወጪ ይቀይራል።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 2 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook2",
+      "intro",
+      "q1",
+      "optA",
+      "optB",
+      "optC",
+      "optD",
+      "pause",
+      "trap",
+      "lab",
+      "ad_def",
+      "as_def",
+      "sort",
+      "credit",
+      "as_shift",
+      "answer",
+      "whynot",
+      "tip",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook2",
+      "tt_q",
+      "tt_opts",
+      "tt_pause",
+      "tt_sort",
+      "credit",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook2": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 1 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "lab": "ሙከራ፦ AD–AS diagram (Sorting the options)",
+    "credit": "ብድር እና AD (Credit shifts AD)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "episode": "2017_english_q01_find_the_evidence",
+  "series": "2017_english",
+  "question_no": 1,
+  "title_am": "2017 ማትሪክ እንግሊዝኛ · ጥያቄ 1 — Reading: find the evidence",
+  "source": "Grade 12 national exam, English, 2017 E.C. (June/July 2025), booklet 214, Question 1 (Reading Passage I, homelessness) — verbatim from a third-party archive (internal only; see series manifest). Passage text in passage.txt.",
+  "question": {
+    "n": 1,
+    "stem": "Which one of the following statements is true according to paragraph 4?",
+    "options": {
+      "A": "Some homeless who are victims of circumstances deserve help to recognize their lives again.",
+      "B": "None of those in the street deserves any effort to help them back on their feet.",
+      "C": "A woman fleeing an abusive husband is right away homeless.",
+      "D": "Everyone who finds themselves out of a job is homeless."
+    },
+    "key": "A"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "ምርጫው ከአንቀጹ ቃል በቃል የተቀዳ ይመስላል… ግን ስህተት ቢሆንስ?",
+      "tts": "ምርጫው፣ ከአንቀጹ ቃል በቃል የተቀዳ ይመስላል። ግን፣ ስህተት ቢሆንስ?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ እንግሊዝኛ — ጥያቄ 1። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ እንግሊዝኛ፣ ጥያቄ ቁጥር አንድ። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "ምንባቡ ስለ homeless ሰዎች ነው። በ paragraph 4 መሰረት የትኛው እውነት ነው?",
+      "tts": "ምንባቡ፣ ቤት አልባ ስለሆኑ ሰዎች ነው። ጥያቄው፣ በፓራግራፍ አራት መሰረት፣ ከሚከተሉት ውስጥ የትኛው እውነት ነው ይላል።"
+    },
+    "optA": {
+      "sub": "A፦ 'victims of circumstances' የሆኑ አንዳንዶቹ እርዳታ ይገባቸዋል",
+      "tts": "ኤ፣ የሁኔታዎች ሰለባ የሆኑ አንዳንድ ቤት አልባዎች፣ ህይወታቸውን መልሰው ለማደራጀት እርዳታ ይገባቸዋል።"
+    },
+    "optB": {
+      "sub": "B፦ 'None' — በመንገድ ካሉት አንዳቸውም እርዳታ አይገባቸውም",
+      "tts": "ቢ፣ በመንገድ ላይ ካሉት፣ አንዳቸውም፣ ለመርዳት ጥረት አይገባቸውም።"
+    },
+    "optC": {
+      "sub": "C፦ ከሚበድላት ባሏ የምትሸሽ ሴት 'right away' ቤት አልባ ትሆናለች",
+      "tts": "ሲ፣ ከሚበድላት ባሏ የምትሸሽ ሴት፣ ወዲያውኑ ቤት አልባ ትሆናለች።"
+    },
+    "optD": {
+      "sub": "D፦ 'Everyone' — ስራ ያጣ ሁሉ ቤት አልባ ነው",
+      "tts": "ዲ፣ ስራውን ያጣ ሰው ሁሉ፣ ቤት አልባ ነው።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች C ወይም D ይመርጣሉ — ቃላቱ ከአንቀጹ ጋር አንድ ይመስላሉ። ግን ቃል መመሳሰል ማስረጃ ነው?",
+      "tts": "ብዙዎች፣ ሲ ወይም ዲን ይመርጣሉ። ቃላቱ፣ ከአንቀጹ ጋር አንድ ይመስላሉ። ግን፣ ቃል መመሳሰል ብቻ ማስረጃ ነው?"
+    },
+    "para": {
+      "sub": "ዘዴው፦ find the evidence። መጀመሪያ paragraph 4-ን እናንብብ",
+      "tts": "ዘዴው፣ ማስረጃውን መፈለግ ነው። መጀመሪያ፣ ፓራግራፍ አራትን እናንብብ። ጸሐፊው፣ ቤት አልባ የሆነ ሁሉ በምርጫው አይደለም ይላል።"
+    },
+    "keys": {
+      "sub": "ደረጃ 1፦ በየምርጫው ቁልፍ ቃላትን አስምሩ — victims · None · right away · Everyone",
+      "tts": "ደረጃ አንድ። በየምርጫው ውስጥ፣ ቁልፍ ቃላትን አስምሩ። ቪክቲምስ፣ ናን፣ ራይት አዌይ፣ ኤቭሪዋን።"
+    },
+    "matchA": {
+      "sub": "ደረጃ 2፦ አዛምዱ። A፦ 'victims of circumstances' ↔ 'victims of tragic circumstances' · 'deserve help' ↔ 'deserve every effort to help'",
+      "tts": "ደረጃ ሁለት፣ ከአንቀጹ ጋር አዛምዱ። ኤ፣ ቪክቲምስ ኦፍ ሰርከምስታንስስ፣ በአንቀጹ ውስጥ አለ። ዲዘርቭ ሄልፕም፣ ዲዘርቭ ኤቭሪ ኤፈርት ቱ ሄልፕ ተብሏል። ይዛመዳል!"
+    },
+    "matchB": {
+      "sub": "B፦ 'None' ይላል፤ አንቀጹ ግን 'These people deserve every effort' ይላል → ተቃራኒ",
+      "tts": "ቢ፣ ናን ይላል። አንቀጹ ግን፣ እነዚህ ሰዎች፣ ሙሉ ጥረት ይገባቸዋል ይላል። ተቃራኒ ነው።"
+    },
+    "matchC": {
+      "sub": "C፦ ሴቲቱ በአንቀጹ ውስጥ አለች፤ 'right away' ግን የትም የለም → ጸሐፊው ያላለው",
+      "tts": "ሲ፣ ሴቲቱ በአንቀጹ ውስጥ አለች። ራይት አዌይ ግን፣ የትም የለም። ጸሐፊው ያላለውን ጨምሯል።"
+    },
+    "matchD": {
+      "sub": "D፦ 'Everyone' ይላል፤ አንቀጹ ግን 'Not everyone' ብሎ ይጀምራል",
+      "tts": "ዲ፣ ኤቭሪዋን ይላል። አንቀጹ ግን፣ ኖት ኤቭሪዋን ብሎ ይጀምራል። አንድ ቃል፣ ትርጉሙን ገለበጠው።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ all · none · every · always · right away ያለበትን ምርጫ ተጠራጠሩ — ማስረጃውን በአንቀጹ ፈልጉ",
+      "tts": "የፈተና ምክር። ኦል፣ ናን፣ ኤቭሪ፣ ኦልዌይስ፣ ራይት አዌይ የሚሉ ቃላትን ስታዩ፣ ተጠራጠሩ። ሁልጊዜ፣ ማስረጃውን በአንቀጹ ውስጥ ፈልጉ።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 2 — የጸሐፊው tone",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ እንግሊዝኛ ጥያቄ 1፦ በ paragraph 4 መሰረት የትኛው እውነት ነው?",
+      "tts": "ጥያቄ አንድ። ስለ ቤት አልባ ሰዎች ከሚያወራው ምንባብ፣ በፓራግራፍ አራት መሰረት፣ የትኛው እውነት ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_para": {
+      "sub": "አንቀጹ፦ 'Not everyone…' · 'Some are victims…' · 'deserve every effort to help'",
+      "tts": "አንቀጹ ይህን ይላል። ሁሉም አይደሉም። አንዳንዶቹ የሁኔታ ሰለባ ናቸው። እርዳታ ይገባቸዋል።"
+    },
+    "tt_cross": {
+      "sub": "None ✗ · right away ✗ · Everyone ✗ — ጽሑፉ ያላለውን አትመኑ!",
+      "tts": "ናን፣ ስህተት። ራይት አዌይ፣ ስህተት። ኤቭሪዋን፣ ስህተት። ጽሑፉ ያላለውን አትመኑ!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 2 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "optA",
+      "optB",
+      "optC",
+      "optD",
+      "pause",
+      "trap",
+      "para",
+      "keys",
+      "matchA",
+      "matchB",
+      "matchC",
+      "matchD",
+      "answer",
+      "tip",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_para",
+      "tt_cross",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 1 እና ወጥመዱ (Question & trap)",
+    "para": "ዘዴው፦ ማስረጃ ፈልጉ (Find the evidence)",
+    "answer": "መልስ እና የፈተና ምክር (Answer & tip)"
+  }
+}

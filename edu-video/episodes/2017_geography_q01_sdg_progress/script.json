@@ -1,0 +1,159 @@
+{
+  "episode": "2017_geography_q01_sdg_progress",
+  "series": "2017_geography",
+  "question_no": 1,
+  "title_am": "2017 ማትሪክ ጂኦግራፊ · ጥያቄ 1 — Ethiopia and the SDGs: progress vs done",
+  "source": "Grade 12 national (university entrance) exam, Geography (social science), 2017 E.C., Question 1 — verbatim from a third-party archive (see series manifest; internal only). No answer key published; answer determined independently.",
+  "question": {
+    "n": 1,
+    "stem": "What progress has been achieved by Ethiopia in relation to sustainable development goals?",
+    "options": {
+      "A": "Provision of quality education for the needy",
+      "B": "Eradication of poverty once and for all",
+      "C": "Reduction of inequalities among community members",
+      "D": "Implementation of the Paris Climate Change Agreement"
+    },
+    "key": null
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1": {
+      "sub": "ኢትዮጵያ በSDGs ምን አሳካች? ድህነትን 'once and for all' አጠፋች?",
+      "tts": "ኢትዮጵያ፣ በዘላቂ ልማት ግቦች ምን አሳካች? ድህነትን፣ ለአንዴና ለመጨረሻ ጊዜ አጠፋች?"
+    },
+    "hook2": {
+      "sub": "progress ማለት done ማለት አይደለም — ብዙዎች እዚህ ጋ ይሳሳታሉ!",
+      "tts": "ፕሮግረስ ማለት፣ ተጠናቀቀ ማለት አይደለም! ብዙዎች፣ እዚህ ጋ ይሳሳታሉ።"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ጂኦግራፊ — ጥያቄ 1። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ጂኦግራፊ፣ ጥያቄ ቁጥር አንድ። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "ኢትዮጵያ ከsustainable development goals (SDGs) አንጻር ምን progress አስመዝግባለች?",
+      "tts": "ጥያቄው እንዲህ ይላል። ኢትዮጵያ፣ ከዘላቂ ልማት ግቦች አንጻር፣ ምን እድገት አስመዝግባለች?"
+    },
+    "opts": {
+      "sub": "A ጥራት ያለው ትምህርት ለተቸገሩ · B ድህነትን once and for all ማጥፋት · C inequalities መቀነስ · D Paris Agreement-ን መተግበር",
+      "tts": "ኤ፣ ለተቸገሩ፣ ጥራት ያለው ትምህርት። ቢ፣ ድህነትን፣ ለአንዴና ለመጨረሻ ማጥፋት። ሲ፣ አለመመጣጠንን መቀነስ። ዲ፣ የፓሪሱን ስምምነት መተግበር።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች B-ን ይመርጣሉ፤ ድህነት ቀዳሚው ግብ ስለሆነ… ግን 'once and for all' የሚለውን አስተውሉ!",
+      "tts": "ብዙዎች ቢን ይመርጣሉ፣ ድህነት ቀዳሚው ግብ ስለሆነ። ግን፣ ለአንዴና ለመጨረሻ ጊዜ፣ የሚለውን ቃል አስተውሉ!"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "tiles": {
+      "sub": "SDGs = 17 ግቦች። አራቱ ምርጫዎች አራት ግቦችን ይነካሉ፦ 1፣ 4፣ 10፣ 13",
+      "tts": "ዘላቂ የልማት ግቦች፣ አስራ ሰባት ናቸው። አራቱ ምርጫዎች፣ አራቱን ግቦች ይነካሉ።"
+    },
+    "bars": {
+      "sub": "ለእያንዳንዱ ግብ 'progress bar' እናስብ፦ in progress (እየተሻሻለ) ወይስ done (ተጠናቀቀ)?",
+      "tts": "ለእያንዳንዱ ግብ፣ የእድገት መለኪያ አሞሌ እናስብ። እየተሻሻለ ነው? ወይስ ተጠናቀቀ?"
+    },
+    "barB": {
+      "sub": "B፦ 'once and for all' = ሙሉ በሙሉ done። ድህነት እየቀነሰ ነው፣ ግን አልጠፋም",
+      "tts": "ቢ፣ ለአንዴና ለመጨረሻ ማለት፣ ሙሉ በሙሉ ተጠናቀቀ ማለት ነው። ድህነት እየቀነሰ ነው፣ ግን አልጠፋም።"
+    },
+    "barD": {
+      "sub": "D፦ Paris Agreement የዓለም አቀፍ ስምምነት ነው፤ ኢትዮጵያ ተቀብላዋለች፣ ትግበራው ግን ቀጣይ ሂደት ነው",
+      "tts": "ዲ፣ የፓሪሱ ስምምነት፣ የዓለም አቀፍ ስምምነት ነው። ኢትዮጵያ ተቀብላዋለች፣ ትግበራው ግን፣ ገና ቀጣይ ሂደት ነው።"
+    },
+    "barC": {
+      "sub": "C፦ በከተማና በገጠር መካከል ያለው inequality አሁንም ትልቅ challenge ነው",
+      "tts": "ሲ፣ የኑሮ አለመመጣጠን፣ በተለይ በከተማና በገጠር መካከል፣ አሁንም ትልቅ ፈተና ነው።"
+    },
+    "barA": {
+      "sub": "A፦ ትምህርት ቤቶች በመላ አገሪቱ ተስፋፍተዋል፤ ለተቸገሩ የትምህርት ዕድል ሰፍቷል → የተመዘገበ progress",
+      "tts": "ኤ፣ ትምህርት ቤቶች በመላ አገሪቱ ተስፋፍተዋል፣ ለተቸገሩም የትምህርት ዕድል ሰፍቷል።"
+    },
+    "key": {
+      "sub": "ቁልፍ ሃሳብ፦ progress = እየተሻሻለ (in progress) · done = ተጠናቀቀ — አንድ አይደሉም",
+      "tts": "ቁልፍ ሃሳቡ ይህ ነው። እድገት ማለት፣ እየተሻሻለ ነው ማለት እንጂ፣ ተጠናቀቀ ማለት አይደለም።"
+    },
+    "answer": {
+      "sub": "ምርጡ መልስ፦ A",
+      "tts": "ስለዚህ፣ ምርጡ መልስ፣ ኤ ነው።"
+    },
+    "honest": {
+      "sub": "ማሳሰቢያ፦ ጥያቄው ትንሽ አሻሚ ነው። የትምህርት quality ገና challenge ቢሆንም፣ በጣም የሚደገፈው A ነው",
+      "tts": "ማሳሰቢያ። ጥያቄው ትንሽ አሻሚ ነው። የትምህርት ጥራት ገና ፈተና ቢሆንም፣ በጣም የሚደገፈው ኤ ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ 'once and for all'፣ 'always'፣ 'completely' ያሉ ፍፁም ቃላት → መጀመሪያ አስወግዱ",
+      "tts": "የፈተና ምክር። ለአንዴና ለመጨረሻ፣ ሁልጊዜ፣ ሙሉ በሙሉ፣ የሚሉ ፍፁም ቃላትን፣ መጀመሪያ አስወግዱ።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 2",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ጂኦግራፊ ጥያቄ 1፦ ኢትዮጵያ በSDGs ምን progress አስመዝግባለች?",
+      "tts": "ጥያቄ አንድ። ኢትዮጵያ፣ በዘላቂ ልማት ግቦች፣ ምን እድገት አስመዝግባለች?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_bars": {
+      "sub": "B ፍፁም ቃል ነው · D ቀጣይ ሂደት ነው · C ገና challenge ነው · A → የተመዘገበ progress",
+      "tts": "ቢ፣ ፍፁም ቃል ነው። ዲ፣ ገና ቀጣይ ሂደት ነው። ሲ፣ አሁንም ፈተና ነው። የተመዘገበው እድገት፣ የትምህርት መስፋፋት ነው።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 2 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "hook2",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "lab",
+      "tiles",
+      "bars",
+      "barB",
+      "barD",
+      "barC",
+      "barA",
+      "key",
+      "answer",
+      "honest",
+      "tip",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook2",
+      "tt_q",
+      "opts",
+      "tt_pause",
+      "tt_bars",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 1 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "tiles": "SDGs እና progress bar (The goals)",
+    "barB": "ምርጫዎችን ማስወገድ (Elimination)",
+    "key": "ቁልፍ ሃሳብ እና መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "episode": "2017_physics_q01_effort",
+  "series": "2017_physics",
+  "question_no": 1,
+  "title_am": "2017 ማትሪክ ፊዚክስ · ጥያቄ 1 — Effort, load, friction or normal?",
+  "source": "Grade 12 national (university entrance) exam, Physics, 2017 E.C., Question 1 — verbatim from the series manifest series/2017_physics.json (third-party archive; internal only)",
+  "question": {
+    "n": 1,
+    "stem": "A force that is exerted on a simple machine in order to produce input work is called",
+    "options": {
+      "A": "friction.",
+      "B": "load.",
+      "C": "effort.",
+      "D": "normal."
+    },
+    "key": "C"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1": {
+      "sub": "simple machine ላይ እጃችን የሚገፋው ሃይል — ስሙ ማን ይባላል?",
+      "tts": "ሲምፕል ማሽን ላይ፣ እጃችን የሚገፋው ሃይል፣ ስሙ ማን ይባላል?"
+    },
+    "hook2": {
+      "sub": "load? effort? friction? — ብዙዎች እዚህ ይሳሳታሉ!",
+      "tts": "ሎድ ነው? ኤፈርት ነው? ወይስ ፍሪክሽን? ብዙዎች እዚህ ይሳሳታሉ!"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ፊዚክስ — ጥያቄ 1። ጥያቄ በጥያቄ እንፈታለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ፊዚክስ፣ ጥያቄ ቁጥር አንድ። ጥያቄ በጥያቄ እንፈታለን።"
+    },
+    "q1": {
+      "sub": "input work ለመስራት simple machine ላይ የሚደረገው ሃይል ምን ይባላል?",
+      "tts": "ጥያቄው እንዲህ ይላል። ኢንፑት ወርክ ለመስራት፣ በሲምፕል ማሽን ላይ የሚደረገው ሃይል፣ ምን ይባላል?"
+    },
+    "optA": {
+      "sub": "A፦ friction",
+      "tts": "ኤ፣ ፍሪክሽን።"
+    },
+    "optB": {
+      "sub": "B፦ load",
+      "tts": "ቢ፣ ሎድ።"
+    },
+    "optC": {
+      "sub": "C፦ effort",
+      "tts": "ሲ፣ ኤፈርት።"
+    },
+    "optD": {
+      "sub": "D፦ normal",
+      "tts": "ዲ፣ ኖርማል።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች load ይመርጣሉ — ማሽኑ ላይ የሚጫን ሃይል ስለሚመስል። እውነት ነው?",
+      "tts": "ብዙዎች ሎድን ይመርጣሉ፣ ምክንያቱም ማሽኑ ላይ የሚጫን ሃይል ይመስላል። ግን እውነት ነው?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "lever": {
+      "sub": "ለምሳሌ፦ lever — 400 N ድንጋይ ከ fulcrum 0.5 m፣ እጃችን ደግሞ 2 m ርቆ",
+      "tts": "ለምሳሌ፣ ይህ ሊቨር ነው። አራት መቶ ኒውተን የሚመዝን ድንጋይ፣ ከፉልክረሙ ግማሽ ሜትር ርቆ አለ። እጃችን ደግሞ፣ ሁለት ሜትር ርቆ ይገፋል።"
+    },
+    "push": {
+      "sub": "እጃችን 100 N ሃይል ወደ ታች ይገፋል — ይህ የምንሰጠው ሃይል effort ነው!",
+      "tts": "እጃችን፣ አንድ መቶ ኒውተን ሃይል፣ ወደ ታች ይገፋል። ይህ የምንሰጠው ሃይል፣ ኤፈርት ይባላል።"
+    },
+    "workin": {
+      "sub": "effort 0.4 m ይጓዛል → input work = 100 N × 0.4 m = 40 J",
+      "tts": "እጃችን ዜሮ ነጥብ አራት ሜትር ይወርዳል። ስለዚህ ኢንፑት ወርክ፣ አንድ መቶ ጊዜ ዜሮ ነጥብ አራት፣ አርባ ጁል ነው።"
+    },
+    "loadout": {
+      "sub": "load = የድንጋዩ ክብደት 400 N፤ 0.1 m ይነሳል → output work = 40 J",
+      "tts": "ሎድ ደግሞ፣ ማሽኑ የሚያነሳው የድንጋዩ ክብደት ነው። አራት መቶ ኒውተን፣ ዜሮ ነጥብ አንድ ሜትር ይነሳል። ይህ አውትፑት ወርክ ነው፣ አርባ ጁል።"
+    },
+    "friction": {
+      "sub": "friction በ fulcrum ላይ እንቅስቃሴውን ይቃወማል፤ የስራውን ከፊል ወደ ሙቀት ይቀይራል — ኪሳራ እንጂ input አይደለም",
+      "tts": "ፍሪክሽን ደግሞ፣ ፉልክረሙ ላይ እንቅስቃሴውን ይቃወማል። የስራውን የተወሰነ ክፍል፣ ወደ ሙቀት ይቀይራል። ኪሳራ ነው እንጂ፣ ኢንፑት አይደለም።"
+    },
+    "normal": {
+      "sub": "normal force = fulcrum ሊቨሩን ቀጥ ብሎ (⊥) የሚገፋው የንክኪ ሃይል፤ fulcrum አይንቀሳቀስም → ስራ የለም",
+      "tts": "ኖርማል ፎርስ ደግሞ፣ ፉልክረሙ ሊቨሩን ቀጥ ብሎ የሚገፋው የንክኪ ሃይል ነው። ፉልክረሙ ስለማይንቀሳቀስ፣ ምንም ስራ አይሰራም።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ C — effort",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ፣ ኤፈርት ነው።"
+    },
+    "whynot": {
+      "sub": "A friction ኪሳራ ነው · B load የ output ሃይል ነው · D normal ስራ አይሰራም",
+      "tts": "ኤ፣ ፍሪክሽን ኪሳራ ነው። ቢ፣ ሎድ የአውትፑት ሃይል ነው። ዲ፣ ኖርማል ፎርስ ስራ አይሰራም።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ effort → እኛ የምንሰጠው (input) · load → ማሽኑ የሚያሸንፈው (output)",
+      "tts": "የፈተና ምክር። ኤፈርት፣ እኛ የምንሰጠው ሃይል ነው፣ ኢንፑት። ሎድ፣ ማሽኑ የሚያሸንፈው ሃይል ነው፣ አውትፑት።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 2",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ጥያቄ 1፦ input work ለመስራት machine ላይ የሚደረገው ሃይል — friction፣ load፣ effort ወይስ normal?",
+      "tts": "ጥያቄ አንድ። ኢንፑት ወርክ ለመስራት፣ ሲምፕል ማሽን ላይ የሚደረገው ሃይል ምን ይባላል? ፍሪክሽን፣ ሎድ፣ ኤፈርት፣ ወይስ ኖርማል?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_others": {
+      "sub": "load = የሚነሳው ክብደት · friction = ኪሳራ · normal = ቀጥ ያለ የንክኪ ሃይል",
+      "tts": "ሎድ የሚነሳው ክብደት ነው። ፍሪክሽን ኪሳራ ነው። ኖርማል ደግሞ፣ ቀጥ ያለ የንክኪ ሃይል ነው።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 2 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": ["hook1", "hook2", "intro", "q1", "optA", "optB", "optC", "optD", "pause", "trap", "lab",
+                "lever", "push", "workin", "loadout", "friction", "normal", "answer", "whynot", "tip", "next", "outro"],
+    "tiktok": ["hook2", "tt_q", "tt_pause", "push", "workin", "tt_others", "answer", "tt_cta"]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 1 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "lab": "ሙከራ፦ ሊቨር (Lever lab)",
+    "friction": "friction እና normal (The other forces)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  }
+}

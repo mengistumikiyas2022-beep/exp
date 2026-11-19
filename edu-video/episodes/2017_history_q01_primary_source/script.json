@@ -1,0 +1,162 @@
+{
+  "episode": "2017_history_q01_primary_source",
+  "series": "2017_history",
+  "question_no": 1,
+  "title_am": "2017 ማትሪክ ታሪክ · ጥያቄ 1 — Primary source",
+  "source": "Grade 12 national (university entrance) exam, History (Social Science), 2017 E.C., Question 1 — verbatim from the series manifest (third-party archive; internal only). No key supplied; answer determined independently (C).",
+  "question": {
+    "n": 1,
+    "stem": "Which one of the following is a primary source for historians?",
+    "options": {
+      "A": "Oral traditions",
+      "B": "History books",
+      "C": "Eyewitness accounts",
+      "D": "Novels"
+    },
+    "key": "C"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1": {
+      "sub": "አያታችሁ የነገራችሁ የድሮ ታሪክ — primary source ነው ወይስ አይደለም?",
+      "tts": "አያታችሁ የነገራችሁ የድሮ ታሪክ፣ ፕራይመሪ ሶርስ ነው ወይስ አይደለም?"
+    },
+    "hook2": {
+      "sub": "primary ወይስ secondary source — ብዙዎች የሚያምታቱት!",
+      "tts": "ፕራይመሪ ወይስ ሴከንደሪ ሶርስ፣ ብዙዎች የሚያምታቱት ጥያቄ ነው!"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ታሪክ — ጥያቄ 1። ጥያቄ በጥያቄ እንጀምራለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ታሪክ፣ ጥያቄ ቁጥር አንድ። ጥያቄ በጥያቄ እንጀምራለን።"
+    },
+    "q1": {
+      "sub": "ለታሪክ ተመራማሪዎች ከሚከተሉት ውስጥ primary source የትኛው ነው?",
+      "tts": "ጥያቄው እንዲህ ይላል። ለታሪክ ተመራማሪዎች፣ ከሚከተሉት ውስጥ፣ ፕራይመሪ ሶርስ የትኛው ነው?"
+    },
+    "opts": {
+      "sub": "A ቃላዊ ትውፊቶች · B የታሪክ መጻሕፍት · C የዓይን እማኞች ምስክርነት · D ልብወለዶች",
+      "tts": "ኤ፣ ቃላዊ ትውፊቶች። ቢ፣ የታሪክ መጻሕፍት። ሲ፣ የዓይን እማኞች ምስክርነት። ዲ፣ ልብወለዶች።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች oral tradition 'የድሮ ስለሆነ' primary ነው ብለው ይመርጣሉ… እውነት ነው?",
+      "tts": "ብዙዎች፣ ቃላዊ ትውፊት የድሮ ስለሆነ፣ ፕራይመሪ ነው ብለው ይመርጣሉ። እውነት ነው?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "event": {
+      "sub": "ለምሳሌ፦ ክስተቱ — የዓድዋ ጦርነት፣ 1888 ዓ.ም.",
+      "tts": "ለምሳሌ፣ በአንድ ሺህ ስምንት መቶ ሰማንያ ስምንት ዓ.ም.፣ የዓድዋ ጦርነት ተካሄደ። ይህ ክስተቱ ነው።"
+    },
+    "eye": {
+      "sub": "እዚያ የነበረ ሰው ያየውን ሲናገር → eyewitness account፤ ከክስተቱ በቀጥታ!",
+      "tts": "እዚያ የነበረ ሰው፣ ያየውን ሲጽፍ ወይም ሲናገር፣ የዓይን እማኝ ምስክርነት ይባላል። ከክስተቱ በቀጥታ ይመጣል።"
+    },
+    "oral": {
+      "sub": "oral tradition ግን ከአያት ወደ ልጅ… ለብዙ ትውልድ ይተላለፋል፤ በየመሃሉ ሊቀየር ይችላል",
+      "tts": "ቃላዊ ትውፊት ግን፣ ከአያት ወደ ልጅ፣ ከልጅ ወደ ልጅ ልጅ፣ ለብዙ ትውልድ ይተላለፋል። በመሃል ሊቀየር ይችላል።"
+    },
+    "book": {
+      "sub": "history book → ብዙ ቆይቶ ከሌሎች ምንጮች የተጻፈ → secondary source",
+      "tts": "የታሪክ መጽሐፍ ደግሞ፣ ብዙ ቆይቶ፣ ሌሎች ምንጮችን አንብቦ የሚጻፍ ነው። ይህ ሴከንደሪ ሶርስ ነው።"
+    },
+    "novel": {
+      "sub": "novel → ደራሲው በምናቡ የፈጠረው ታሪክ (fiction)፤ ማስረጃ አይደለም",
+      "tts": "ልብወለድ ደግሞ፣ ደራሲው በምናቡ የፈጠረው ታሪክ ነው። የታሪክ ማስረጃ አይደለም።"
+    },
+    "key": {
+      "sub": "ቁልፍ ሃሳብ፦ primary = በክስተቱ ጊዜ፣ የመጀመሪያ እጅ · secondary = ቆይቶ፣ ከሌሎች ምንጮች",
+      "tts": "ፕራይመሪ ሶርስ፣ በክስተቱ ጊዜ የተገኘ፣ የመጀመሪያ እጅ ማስረጃ ነው። ሴከንደሪ ሶርስ ግን፣ ቆይቶ ከሌሎች ምንጮች የተጻፈ ነው።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ C — Eyewitness accounts",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ፣ የዓይን እማኞች ምስክርነት ነው።"
+    },
+    "whynot": {
+      "sub": "B history book → secondary · D novel → fiction — ሁለቱም ስህተት!",
+      "tts": "ቢ፣ የታሪክ መጽሐፍ፣ ሴከንደሪ ነው። ዲ፣ ልብወለድ፣ ፈጠራ ነው። ሁለቱም ስህተት ናቸው።"
+    },
+    "honest": {
+      "sub": "ማሳሰቢያ፦ አንዳንድ መጻሕፍት oral tradition-ን ከምንጮች ይመድባሉ፤ ጠቃሚ ነው፣ ግን first-hand አይደለም → ምርጡ መልስ C",
+      "tts": "ማሳሰቢያ። አንዳንድ መጻሕፍት፣ ቃላዊ ትውፊትን ከምንጮች ይመድቡታል። ጠቃሚ ነው፣ ግን የመጀመሪያ እጅ አይደለም። ስለዚህ ምርጡ መልስ ሲ ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ 'ጸሐፊው እዚያ ነበር?' → primary · 'ቆይቶ ከሌሎች ምንጮች?' → secondary",
+      "tts": "የፈተና ምክር። ጸሐፊው እዚያ ነበር? ፕራይመሪ ነው። ቆይቶ ከሌሎች ምንጮች ጻፈ? ሴከንደሪ ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 2",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ታሪክ ጥያቄ 1፦ primary source የትኛው ነው?",
+      "tts": "ጥያቄ አንድ። ፕራይመሪ ሶርስ የትኛው ነው? ትውፊት፣ መጽሐፍ፣ የዓይን እማኝ፣ ወይስ ልብወለድ?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_eye": {
+      "sub": "እዚያ የነበረ ሰው ያየውን ይናገራል → eyewitness፤ ከክስተቱ በቀጥታ!",
+      "tts": "ክስተቱ ሲፈጸም፣ እዚያ የነበረ ሰው ያየውን ይናገራል። ከክስተቱ በቀጥታ ይመጣል።"
+    },
+    "tt_oral": {
+      "sub": "oral tradition በብዙ ትውልድ ያልፋል · history book ቆይቶ ይጻፋል · novel ፈጠራ ነው",
+      "tts": "ቃላዊ ትውፊት ግን፣ በብዙ ትውልድ ያልፋል። መጽሐፍ ቆይቶ ይጻፋል። ልብወለድ ፈጠራ ነው።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 2 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "hook2",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "lab",
+      "event",
+      "eye",
+      "oral",
+      "book",
+      "novel",
+      "key",
+      "answer",
+      "whynot",
+      "honest",
+      "tip",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook2",
+      "tt_q",
+      "tt_pause",
+      "tt_eye",
+      "tt_oral",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 1 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "lab": "የጊዜ መስመር፦ አራቱ ምንጮች (Timeline of the four sources)",
+    "key": "ቁልፍ ሃሳብ እና መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  }
+}

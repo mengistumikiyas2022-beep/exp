@@ -1,0 +1,159 @@
+{
+  "episode": "2017_sat_q01_analogy_password",
+  "series": "2017_sat",
+  "question_no": 1,
+  "title_am": "2017 ማትሪክ SAT · ጥያቄ 1 — KEY : LOCK analogy",
+  "source": "Grade 12 national (university entrance) exam, Scholastic Aptitude Test, 2017 E.C., Question 1 — verbatim from the series manifest (third-party archive; internal only)",
+  "question": {
+    "n": 1,
+    "stem": "KEY: LOCK; ________ : Computer",
+    "options": {
+      "A": "Monitor",
+      "B": "Password",
+      "C": "Server",
+      "D": "Screen"
+    },
+    "key": "B"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1": {
+      "sub": "KEY ለ LOCK ከሆነ… ለ Computer ምንድነው?",
+      "tts": "ኪይ ለሎክ ከሆነ፣ ለኮምፒውተር ምንድነው? ሞኒተር? ስክሪን? ወይስ ሌላ?"
+    },
+    "hook2": {
+      "sub": "የ analogy ጥያቄ — ቀላል ይመስላል፣ ግን ወጥመድ አለው!",
+      "tts": "የአናሎጂ ጥያቄ ነው። ቀላል ይመስላል፣ ግን ብዙዎች የሚወድቁበት ወጥመድ አለው!"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ SAT — ጥያቄ 1። ጥያቄ በጥያቄ እንጀምራለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኤስ ኤ ቲ፣ ጥያቄ ቁጥር አንድ። ጥያቄ በጥያቄ እንጀምራለን።"
+    },
+    "q1": {
+      "sub": "KEY ለ LOCK እንደሆነ፣ ባዶው ቦታ ለ Computer ነው — የትኛው ይሞላዋል?",
+      "tts": "ጥያቄው እንዲህ ይላል። ኪይ ለሎክ እንደሆነው፣ ባዶው ቦታ ለኮምፒውተር ነው። ባዶውን ቦታ፣ የትኛው ይሞላዋል?"
+    },
+    "opts": {
+      "sub": "A Monitor · B Password · C Server · D Screen",
+      "tts": "ኤ፣ ሞኒተር። ቢ፣ ፓስወርድ። ሲ፣ ሰርቨር። ዲ፣ ስክሪን።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች ከ Computer ጋር አብሮ የሚታየውን ቃል ይመርጣሉ፦ Monitor ወይም Screen… ትክክል ነው?",
+      "tts": "ብዙዎች፣ ከኮምፒውተር ጋር አብሮ የሚታየውን ቃል ይመርጣሉ። ሞኒተር፣ ወይም ስክሪን። ግን ትክክል ነው?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "bridge1": {
+      "sub": "መጀመሪያ፦ KEY እና LOCK ምን ያገናኛቸዋል? KEY፣ LOCK-ን ይከፍታል!",
+      "tts": "መጀመሪያ፣ ኪይ እና ሎክን ምን ያገናኛቸዋል? ኪዩ፣ ሎኩን ይከፍታል!"
+    },
+    "bridge2": {
+      "sub": "ይህ bridge sentence ነው፦ “A KEY unlocks a LOCK”",
+      "tts": "ይህ፣ የድልድይ ዓረፍተ ነገር ይባላል። ኪይ፣ ሎክን ይከፍታል።"
+    },
+    "bridge3": {
+      "sub": "ያንኑ ድልድይ ወደ Computer እንውሰድ፦ “A ____ unlocks a COMPUTER”",
+      "tts": "አሁን፣ ያንኑ ድልድይ፣ ወደ ኮምፒውተር እንውሰደው። ባዶው ቦታ፣ ኮምፒውተርን የሚከፍት መሆን አለበት።"
+    },
+    "test1": {
+      "sub": "Monitor ኮምፒውተርን ይከፍታል? አይከፍትም — ምስል ብቻ ያሳያል። Screen-ም እንዲሁ!",
+      "tts": "ሞኒተር፣ ኮምፒውተርን ይከፍታል? አይከፍትም፣ ምስል ብቻ ያሳያል። ስክሪንም፣ እንዲሁ ነው።"
+    },
+    "test2": {
+      "sub": "Server ደግሞ ራሱ ሌላ ኮምፒውተር ነው — መረጃ ያቀርባል እንጂ አይከፍትም",
+      "tts": "ሰርቨርስ? ሰርቨር ራሱ፣ ሌላ ኮምፒውተር ነው። መረጃ ያቀርባል እንጂ፣ አይከፍትም።"
+    },
+    "testB": {
+      "sub": "Password ስታስገቡ ግን… ኮምፒውተሩ ይከፈታል! ድልድዩ ይገጥማል ✓",
+      "tts": "ፓስወርድ ስታስገቡ ግን፣ ኮምፒውተሩ ይከፈታል! ድልድዩ፣ ፍጹም ይገጥማል።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B · Password",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ፣ ፓስወርድ ነው።"
+    },
+    "whynot": {
+      "sub": "A እና D የ Computer ክፍሎች ናቸው፤ C ሌላ Computer ነው — አንዳቸውም አይከፍቱም",
+      "tts": "ኤ እና ዲ፣ የኮምፒውተሩ ክፍሎች ናቸው። ሲ ደግሞ፣ ሌላ ኮምፒውተር ነው። አንዳቸውም፣ አይከፍቱም።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ ① ጥንዱን በአንድ ዓረፍተ ነገር አገናኙ ② ያንኑ ዓረፍተ ነገር በየምርጫው ሞክሩ",
+      "tts": "የፈተና ምክር። ለሁሉም የአናሎጂ ጥያቄዎች፣ መጀመሪያ ጥንዱን፣ በአንድ ዓረፍተ ነገር አገናኙ። ከዚያ፣ ያንኑ ዓረፍተ ነገር፣ በየምርጫው ሞክሩ።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 2",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ SAT ጥያቄ 1፦ KEY : LOCK ፤ ____ : Computer",
+      "tts": "ጥያቄ አንድ። ኪይ ለሎክ ከሆነ፣ ለኮምፒውተር ምንድነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_bridge": {
+      "sub": "ድልድዩ፦ KEY LOCK-ን ይከፍታል → ታዲያ Computer-ን የሚከፍተው?",
+      "tts": "ድልድዩ ይህ ነው። ኪይ፣ ሎክን ይከፍታል። ታዲያ ኮምፒውተርን የሚከፍተው ምንድነው?"
+    },
+    "tt_test": {
+      "sub": "Monitor ✗ · Server ✗ · Screen ✗ · Password ✓ ይከፍታል!",
+      "tts": "ሞኒተር አይከፍትም። ሰርቨርም፣ ስክሪንም አይከፍቱም። ፓስወርድ ግን ይከፍታል!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 2 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "hook2",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "lab",
+      "bridge1",
+      "bridge2",
+      "bridge3",
+      "test1",
+      "test2",
+      "testB",
+      "answer",
+      "whynot",
+      "tip",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook2",
+      "tt_q",
+      "opts",
+      "tt_pause",
+      "tt_bridge",
+      "tt_test",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 1 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "bridge1": "የድልድይ ዓረፍተ ነገር (Bridge sentence)",
+    "test1": "ምርጫዎቹን መፈተሽ (Testing the options)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  }
+}
