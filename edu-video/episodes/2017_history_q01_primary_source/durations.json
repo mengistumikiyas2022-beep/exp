@@ -18,5 +18,110 @@
   "file": "tt_pause.wav",
   "dur": 2.1,
   "hash": "67b1fb623d"
+ },
+ "hook1": {
+  "file": "hook1.wav",
+  "dur": 7.65,
+  "hash": "0233b1149d"
+ },
+ "hook2": {
+  "file": "hook2.wav",
+  "dur": 7.02,
+  "hash": "a8e395299f"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 11.63,
+  "hash": "474b713b3f"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 9.69,
+  "hash": "00773d50ad"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 9.24,
+  "hash": "f5548b5848"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 8.61,
+  "hash": "1a525c08aa"
+ },
+ "event": {
+  "file": "event.wav",
+  "dur": 10.23,
+  "hash": "2a35681ee9"
+ },
+ "eye": {
+  "file": "eye.wav",
+  "dur": 11.66,
+  "hash": "a7a78ac2cf"
+ },
+ "oral": {
+  "file": "oral.wav",
+  "dur": 11.3,
+  "hash": "edf1106d08"
+ },
+ "book": {
+  "file": "book.wav",
+  "dur": 10.16,
+  "hash": "be545bb317"
+ },
+ "novel": {
+  "file": "novel.wav",
+  "dur": 8.51,
+  "hash": "65715deb38"
+ },
+ "key": {
+  "file": "key.wav",
+  "dur": 13.22,
+  "hash": "5e857a44a2"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 6.62,
+  "hash": "7c42faa089"
+ },
+ "whynot": {
+  "file": "whynot.wav",
+  "dur": 8.53,
+  "hash": "6143d261e5"
+ },
+ "honest": {
+  "file": "honest.wav",
+  "dur": 14.78,
+  "hash": "f1a92048b9"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.73,
+  "hash": "6dfa528707"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.44,
+  "hash": "694fee5547"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 9.57,
+  "hash": "1ade555669"
+ },
+ "tt_eye": {
+  "file": "tt_eye.wav",
+  "dur": 8.57,
+  "hash": "32a97fcb2d"
+ },
+ "tt_oral": {
+  "file": "tt_oral.wav",
+  "dur": 9.06,
+  "hash": "0753a1cf40"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.01,
+  "hash": "6cdd351413"
  }
 }
