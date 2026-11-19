@@ -220,7 +220,7 @@ class Q01(QAScene):
             self.panel_top = UP * 0.75 + RIGHT * L["cx"]
         else:
             self.F = Fig(np.array([-1.3, 0.25, 0]), 2.25, lbl=38, stroke=4)
-            self.panel_top = UP * 2.4 + RIGHT * 3.95
+            self.panel_top = UP * 2.4 + RIGHT * 4.3
         F = self.F
         F.secAC.set_color(C_SEC); F.secAD.set_color(C_SEC); F.chord.set_color(C_CH)
         self.panel = VGroup()
@@ -234,7 +234,7 @@ class Q01(QAScene):
             m.move_to(self.panel_top + DOWN * m.height / 2)
         if PORTRAIT:
             m.scale(0.88)
-        fit(m, (L["max_w"] - 0.2) if PORTRAIT else 5.0)
+        fit(m, (L["max_w"] - 0.2) if PORTRAIT else 4.7)
         self.panel.add(m)
         return m
 
@@ -280,7 +280,7 @@ class Q01(QAScene):
             self.beat_fig2(c, quick=True)
         F = self.F
         arc = F.arcCD(C_CD, 11)
-        lbl = F.outside_label(0, r"160^\circ", C_CD, fs=36 if not PORTRAIT else 30, pad=0.62 if not PORTRAIT else 0.5)
+        lbl = F.outside_label(0, r"160^\circ", C_CD, fs=36 if not PORTRAIT else 30, pad=0.5 if not PORTRAIT else 0.5)
         rays = VGroup(Line(F.P["B"], F.P["C"], color=C_CD, stroke_width=7), Line(F.P["B"], F.P["D"], color=C_CD, stroke_width=7))
         self.play(Create(rays), Indicate(self.angB[1], color=C_CD, scale_factor=1.4), run_time=c.t(0.15))
         c.until(c.onset(1, 0.45 if not quick else 0.55) - 0.1)
