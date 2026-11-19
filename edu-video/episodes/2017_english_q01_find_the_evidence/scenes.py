@@ -389,7 +389,7 @@ class Q01(QAScene):
             self.play(Create(strike(ch[1][1])), FadeIn(ch[2]), FadeIn(m, scale=0.5),
                       ch[0].animate.set_stroke(C_BAD, width=4), run_time=0.35)
         c.until(c.onset(3, 0.75))
-        self.play(Indicate(self.panel[0], color=C_VX, scale_factor=1.03), run_time=c.left(0.6))
+        self.play(Circumscribe(self.panel, color=C_VX, buff=0.08), run_time=c.left(0.6))
 
 
 VERDICT = {"A": True, "B": False, "C": False, "D": False}
