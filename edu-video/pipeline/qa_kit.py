@@ -269,7 +269,10 @@ class QAScene(VoiceScene):
         self.sfx("sparkle", -6)
         self.sfx("ding", -10, 0.1)
         tag = self.badge("ANSWER  " + key, color=C_ACC, size=22)
-        tag.move_to(row[0].get_corner(UR) + LEFT * (tag.width / 2 + 0.85) + UP * (tag.height * 0.5 - 0.03)).set_z_index(15)
+        if k == 0:   # first row: the stem sits right above it, so hang the tag from the row's bottom edge instead
+            tag.move_to(row[0].get_corner(DR) + LEFT * (tag.width / 2 + 0.85) + DOWN * (tag.height * 0.5 - 0.03)).set_z_index(15)
+        else:
+            tag.move_to(row[0].get_corner(UR) + LEFT * (tag.width / 2 + 0.85) + UP * (tag.height * 0.5 - 0.03)).set_z_index(15)
         self.play(row[0].animate.set_stroke(C_ACC, width=7).set_fill("#2A2610", opacity=1),
                   *[self.opts[j].animate.set_opacity(0.45) for j in range(len(letters)) if j != k],
                   FadeIn(tag, shift=LEFT * 0.2), run_time=c.t(0.18))
