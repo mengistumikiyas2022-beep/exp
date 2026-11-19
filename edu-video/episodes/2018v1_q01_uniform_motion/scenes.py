@@ -22,8 +22,8 @@ T_END = 5.0
 if PORTRAIT:
     LAB = dict(road_y=4.25, road_x=(-3.25, 2.75), lane2=-0.75, clock=LEFT * 2.35 + UP * 3.05,
                speedo=RIGHT * 2.3 + UP * 2.95, sp_r=0.58,
-               xt=(UP * 0.85 + LEFT * 0.25, 5.2, 2.0), vt=(DOWN * 1.55 + LEFT * 1.75, 2.45, 1.35),
-               at=(DOWN * 1.55 + RIGHT * 1.35, 2.45, 1.35), car_s=0.8, lab_font=22)
+               xt=(UP * 1.0 + LEFT * 0.25, 5.2, 1.95), vt=(DOWN * 1.2 + LEFT * 1.75, 2.45, 1.3),
+               at=(DOWN * 1.2 + RIGHT * 1.35, 2.45, 1.3), car_s=0.8, lab_font=22)
 else:
     LAB = dict(road_y=2.05, road_x=(-6.0, 4.6), lane2=-1.05, clock=LEFT * 5.2 + UP * 3.35,
                speedo=RIGHT * 6.05 + UP * 2.45, sp_r=0.72,
@@ -279,11 +279,14 @@ class Q01(QAScene):
         zero = self.ax_at.plot(lambda s: 0, x_range=[0, 5], color=C_ACC, stroke_width=6)
         lbl = MathTex(r"a = 0", font_size=30, color=C_ACC).next_to(zero, UP, buff=0.1)
         eq = MathTex(r"a = \frac{\Delta v}{\Delta t} = \frac{0}{\Delta t} = 0", font_size=36, color=C_ACC)
-        eq.next_to(self.g_at, UP, buff=0.3) if not PORTRAIT else eq.next_to(self.g_vt, UP, buff=0.25).set_x(L["cx"])
-        if not PORTRAIT:
-            eq.align_to(self.g_at, RIGHT)
+        if PORTRAIT:   # no room beside the graphs: the x–t graph has done its job, the equation takes its place
+            eq.scale(1.25).move_to(LAB["xt"][0])
+            xt = VGroup(self.g_xt, self.xt_line, self.xt_dot, getattr(self, "xt_extra", VGroup()))
+            self.play(FadeOut(xt), Create(self.g_at), run_time=c.t(0.25))
+        else:
+            eq.next_to(self.g_at, UP, buff=0.3).align_to(self.g_at, RIGHT)
+            self.play(Create(self.g_at), run_time=c.t(0.25))
         bg = BackgroundRectangle(eq, color=BG, fill_opacity=0.9, buff=0.1)
-        self.play(Create(self.g_at), run_time=c.t(0.25))
         self.play(Create(zero), FadeIn(lbl), run_time=c.t(0.25))
         self.play(FadeIn(bg), Write(eq), run_time=c.left(0.8))
         self.at_grp = VGroup(zero, lbl, bg, eq)
