@@ -220,7 +220,7 @@ class Q01(QAScene):
             self.panel_top = UP * 0.75 + RIGHT * L["cx"]
         else:
             self.F = Fig(np.array([-1.3, 0.25, 0]), 2.25, lbl=38, stroke=4)
-            self.panel_top = UP * 2.4 + RIGHT * 4.45
+            self.panel_top = UP * 2.4 + RIGHT * 3.95
         F = self.F
         F.secAC.set_color(C_SEC); F.secAD.set_color(C_SEC); F.chord.set_color(C_CH)
         self.panel = VGroup()
@@ -232,7 +232,7 @@ class Q01(QAScene):
             m.set_x(self.panel_top[0])
         else:
             m.move_to(self.panel_top + DOWN * m.height / 2)
-        fit(m, (L["max_w"] - 0.2) if PORTRAIT else 4.6)
+        fit(m, (L["max_w"] - 0.2) if PORTRAIT else 5.0)
         self.panel.add(m)
         return m
 
