@@ -1,0 +1,158 @@
+{
+  "episode": "2017_maths_natural_q01_power_function",
+  "series": "2017_maths_natural",
+  "question_no": 1,
+  "title_am": "2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) · ጥያቄ 1 — Power function vs exponential",
+  "source": "Grade 12 national (university entrance) exam, Mathematics (Natural Science), 2017 E.C. (2025), Question 1 — verbatim from a third-party online archive (see series manifest; internal only)",
+  "question": {
+    "n": 1,
+    "stem": "Which one of the following function is NOT a power function?",
+    "options": {
+      "A": "$f(x) = x^{-\\frac{3}{5}}$",
+      "B": "$f(x) = \\sqrt{2} x^{\\frac{3}{2}}$",
+      "C": "$f(x) = \\pi x^5$",
+      "D": "$f(x) = (\\sqrt{3})^x$"
+    },
+    "key": "D"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1": {
+      "sub": "x³ እና 3ˣ… ልዩነቱ የ x ቦታ ብቻ ነው?",
+      "tts": "ኤክስ በሶስት ኃይል፣ እና ሶስት በኤክስ ኃይል። ልዩነቱ፣ የኤክስ ቦታ ብቻ ነው?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) — ጥያቄ 1። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ሒሳብ፣ የተፈጥሮ ሳይንስ፣ ጥያቄ ቁጥር አንድ። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "ከሚከተሉት functions ውስጥ power function ያልሆነው (NOT) የትኛው ነው?",
+      "tts": "ጥያቄው እንዲህ ይላል። ከሚከተሉት ፋንክሽኖች ውስጥ፣ ፓወር ፋንክሽን፣ ያልሆነው የትኛው ነው?"
+    },
+    "opts": {
+      "sub": "A x^(−3/5) · B √2·x^(3/2) · C π·x⁵ · D (√3)ˣ",
+      "tts": "ኤ፣ ኤክስ በአሉታዊ ሶስት አምስተኛ ኃይል። ቢ፣ ስኩዌር ሩት ሁለት፣ ጊዜ ኤክስ በሶስት ሁለተኛ ኃይል። ሲ፣ ፓይ ጊዜ ኤክስ በአምስት ኃይል። ዲ፣ ስኩዌር ሩት ሶስት፣ በኤክስ ኃይል።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች A-ን ይመርጣሉ፦ ኃይሉ negative fraction ነው… power function አይደለም?",
+      "tts": "ብዙዎች፣ ኃይሉ አሉታዊ ክፍልፋይ ስለሆነ፣ ኤ ፓወር ፋንክሽን አይደለም ብለው ይመርጣሉ። እውነት ነው?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "def1": {
+      "sub": "power function፦ f(x) = k·xᵃ — k እና a ቋሚ (constant) ቁጥሮች ናቸው",
+      "tts": "ፓወር ፋንክሽን፣ ኤፍ ኦፍ ኤክስ እኩል ኬ ጊዜ ኤክስ በኤ ኃይል ነው። ኬ እና ኤ፣ ቋሚ ቁጥሮች ናቸው።"
+    },
+    "def2": {
+      "sub": "ቁልፉ፦ x base ላይ ነው፤ exponent ቋሚ ነው — negative ወይም fraction ሊሆን ይችላል",
+      "tts": "ቁልፉ ይህ ነው። ተለዋዋጩ ኤክስ፣ ቤዝ ላይ ነው። ኃይሉ ግን ቋሚ ነው። አሉታዊም፣ ክፍልፋይም ሊሆን ይችላል።"
+    },
+    "scanABC": {
+      "sub": "A፣ B፣ C፦ x base ላይ፣ exponent ቋሚ → ሶስቱም power function ናቸው",
+      "tts": "ኤ፣ ቢ እና ሲ ላይ፣ ኤክስ ቤዝ ላይ ነው፣ ኃይሉም ቋሚ ነው። ሶስቱም ፓወር ፋንክሽን ናቸው።"
+    },
+    "scanD": {
+      "sub": "D ላይ ግን x ወደ exponent ወጥቷል፤ base ቋሚ (√3) ነው → exponential function",
+      "tts": "ዲ ላይ ግን፣ ኤክስ ወደ ላይ፣ ኃይሉ ውስጥ ወጥቷል። ቤዙ ቋሚ ቁጥር ነው። ይሄ፣ ኤክስፖነንሻል ፋንክሽን ነው።"
+    },
+    "graph1": {
+      "sub": "በ graph እንያቸው፦ አረንጓዴው x^(3/2) (power)፣ ብርቱካናማው (√3)ˣ (exponential)",
+      "tts": "በግራፍ እንያቸው። አረንጓዴው ፓወር፣ ብርቱካናማው ደግሞ ኤክስፖነንሻል ነው።"
+    },
+    "graph2": {
+      "sub": "x = 3 አካባቢ ይገናኛሉ… ከዚያ exponential-ው × √3 እየተባዛ ይሮጣል",
+      "tts": "ኤክስ ሶስት አካባቢ ይገናኛሉ። ከዚያ ግን፣ ኤክስፖነንሻሉ፣ በስኩዌር ሩት ሶስት እየተባዛ ይሮጣል።"
+    },
+    "whatif": {
+      "sub": "እስኪ አስቡ፦ x^√3 ቢሆንስ? x base ላይ ነው → power function ነው!",
+      "tts": "እስኪ አስቡ። ኤክስ በስኩዌር ሩት ሶስት ኃይል ቢሆንስ? ኤክስ ቤዝ ላይ ስለሆነ፣ ፓወር ፋንክሽን ነው!"
+    },
+    "answer": {
+      "sub": "power function ያልሆነው፦ D",
+      "tts": "ስለዚህ፣ ፓወር ፋንክሽን ያልሆነው፣ ዲ ነው።"
+    },
+    "whynot": {
+      "sub": "A፣ B፣ C ሁሉም k·xᵃ ናቸው (k = 1, √2, π) → power functions ናቸው",
+      "tts": "ኤ፣ ቢ እና ሲ፣ ሁሉም ኬ ጊዜ ኤክስ በኤ ኃይል ናቸው። ስለዚህ፣ ፓወር ፋንክሽኖች ናቸው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ x ታች (base) → power · x ላይ (exponent) → exponential",
+      "tts": "የፈተና ምክር። ኤክስ ታች፣ ቤዝ ላይ ከሆነ፣ ፓወር ነው። ኤክስ ላይ፣ ኃይሉ ውስጥ ከሆነ፣ ኤክስፖነንሻል ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 2",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ሒሳብ ጥያቄ 1፦ power function ያልሆነው (NOT) የትኛው ነው?",
+      "tts": "ጥያቄ አንድ። ፓወር ፋንክሽን ያልሆነው፣ የትኛው ነው? ምርጫዎቹን ተመልከቱ።"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_def": {
+      "sub": "power function = k·xᵃ፦ x base ላይ፣ exponent ቋሚ (negative ቢሆንም)",
+      "tts": "ፓወር ፋንክሽን፣ ኬ ጊዜ ኤክስ በኤ ኃይል ነው። ኤክስ ቤዝ ላይ ነው፣ ኃይሉ ቋሚ ነው፣ አሉታዊም ቢሆን።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 2 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+    },
+    "tt_scanD": {
+      "sub": "D ላይ ግን x exponent ውስጥ ነው → exponential function",
+      "tts": "ዲ ላይ ግን፣ ኤክስ ኃይሉ ውስጥ ነው። ይሄ፣ ኤክስፖነንሻል ነው።"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "lab",
+      "def1",
+      "def2",
+      "scanABC",
+      "scanD",
+      "graph1",
+      "graph2",
+      "whatif",
+      "answer",
+      "whynot",
+      "tip",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook1",
+      "tt_q",
+      "tt_pause",
+      "tt_def",
+      "tt_scanD",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 1 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "def1": "power function ምንድነው? (Definition)",
+    "graph1": "graph፦ power vs exponential",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  }
+}

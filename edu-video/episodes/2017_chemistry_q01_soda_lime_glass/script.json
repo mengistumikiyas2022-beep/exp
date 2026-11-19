@@ -1,0 +1,159 @@
+{
+  "episode": "2017_chemistry_q01_soda_lime_glass",
+  "series": "2017_chemistry",
+  "question_no": 1,
+  "title_am": "2017 ማትሪክ ኬሚስትሪ · ጥያቄ 1 — Soda-lime glass",
+  "source": "Grade 12 national (university entrance) exam, Chemistry, 2017 E.C., Question 1 — verbatim from a third-party online archive (see series/2017_chemistry.json; internal only)",
+  "question": {
+    "n": 1,
+    "stem": "Which type of glass is made by heating a mixture of silica, sodium carbonate and limestone?",
+    "options": {
+      "A": "Pyrex glass",
+      "B": "Soda-lime",
+      "C": "Borosilicate",
+      "D": "Quartz"
+    },
+    "key": "B"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1": {
+      "sub": "አሸዋ + soda + የኖራ ድንጋይ አንድ ላይ ሲቀልጡ… የትኛው glass ይሰራል?",
+      "tts": "አሸዋ፣ ሶዳ እና የኖራ ድንጋይ፣ አንድ ላይ ሲቀልጡ፣ የትኛው መስታወት ይሰራል?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ኬሚስትሪ — ጥያቄ 1። ጥያቄ በጥያቄ እንጀምራለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኬሚስትሪ፣ ጥያቄ ቁጥር አንድ። ጥያቄ በጥያቄ እንጀምራለን።"
+    },
+    "q1": {
+      "sub": "silica፣ sodium carbonate እና limestone ያሉበትን ድብልቅ በማሞቅ የሚሰራው የትኛው glass ነው?",
+      "tts": "ጥያቄው እንዲህ ይላል። ሲሊካ፣ ሶዲየም ካርቦኔት እና ላይምስቶን ያሉበት ድብልቅ ሲሞቅ፣ የትኛው መስታወት ይሰራል?"
+    },
+    "opts": {
+      "sub": "A Pyrex glass · B Soda-lime · C Borosilicate · D Quartz",
+      "tts": "ኤ፣ ፓይሬክስ መስታወት። ቢ፣ ሶዳ ላይም። ሲ፣ ቦሮሲሊኬት። ዲ፣ ኳርትዝ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች፦ silica የ quartz አሸዋ ነው… ታዲያ መልሱ Quartz ነው? እውነት ነው?",
+      "tts": "ብዙዎች፣ ሲሊካ የኳርትዝ አሸዋ ስለሆነ፣ መልሱ ኳርትዝ ነው ብለው ያስባሉ። እውነት ነው?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "jars": {
+      "sub": "ሶስቱ ጥሬ እቃዎች፦ SiO₂ (silica፣ አሸዋ) · Na₂CO₃ (soda) · CaCO₃ (limestone)",
+      "tts": "ሲሊካ፣ ማለትም አሸዋ። ሶዳ፣ ማለትም ሶዲየም ካርቦኔት። ላይምስቶን፣ ማለትም ካልሲየም ካርቦኔት።"
+    },
+    "furnace": {
+      "sub": "ምድጃው ውስጥ በ1500 °C ገደማ ይቀልጣሉ… CO₂ ደግሞ ይወጣል",
+      "tts": "ምድጃው ውስጥ፣ በአንድ ሺህ አምስት መቶ ዲግሪ ገደማ ይቀልጣሉ። ካርቦን ዳይኦክሳይድም ይወጣል።"
+    },
+    "react": {
+      "sub": "Na₂CO₃ + SiO₂ → Na₂SiO₃ (sodium silicate) · CaCO₃ + SiO₂ → CaSiO₃ (calcium silicate)",
+      "tts": "ሶዲየም ካርቦኔት ከሲሊካ ጋር፣ ሶዲየም ሲሊኬት ይሆናል። ካልሲየም ካርቦኔትም፣ ካልሲየም ሲሊኬት ይሆናል።"
+    },
+    "pane": {
+      "sub": "የቀለጠው ፈሳሽ ሲቀዘቅዝ → የመስኮት መስታወትና ጠርሙስ!",
+      "tts": "የቀለጠው ፈሳሽ ሲቀዘቅዝ፣ የመስኮት መስታወትና ጠርሙስ ይሆናል።"
+    },
+    "name": {
+      "sub": "ስሙ ከጥሬ እቃዎቹ ነው፦ soda (Na₂CO₃) + lime (CaCO₃) → Soda-lime glass!",
+      "tts": "ስሙም ከዚህ ነው። ሶዳ፣ ከሶዲየም ካርቦኔት። ላይም፣ ከላይምስቶን። ስለዚህ፣ ሶዳ ላይም መስታወት!"
+    },
+    "boro": {
+      "sub": "Borosilicate ግን B₂O₃ (boron oxide) ያስፈልገዋል · Pyrex የዚሁ glass ስም ነው",
+      "tts": "ቦሮሲሊኬት ግን፣ ቦሮን ኦክሳይድ ያስፈልገዋል። ፓይሬክስ ደግሞ፣ የዚሁ የቦሮሲሊኬት መስታወት ስም ነው።"
+    },
+    "quartz": {
+      "sub": "Quartz glass ደግሞ ንጹህ SiO₂ ብቻ ነው — soda-ም lime-ም የለውም",
+      "tts": "ኳርትዝ መስታወት ደግሞ፣ ንጹህ ሲሊካ ብቻ ነው። ሶዳም፣ ኖራም የለውም።"
+    },
+    "key": {
+      "sub": "ቁልፍ ሃሳብ፦ SiO₂ + soda + lime → soda-lime · + B₂O₃ → borosilicate · SiO₂ ብቻ → quartz",
+      "tts": "ቁልፍ ሃሳቡ ይህ ነው። ሲሊካ፣ ሶዳና ኖራ፣ ሶዳ ላይም። ቦሮን ኦክሳይድ ካለ፣ ቦሮሲሊኬት። ሲሊካ ብቻ፣ ኳርትዝ።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B · Soda-lime",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ፣ ሶዳ ላይም ነው።"
+    },
+    "whynot": {
+      "sub": "A እና C B₂O₃ ይፈልጋሉ (Pyrex = borosilicate)፤ D ደግሞ soda-ም lime-ም የለውም — ስህተት!",
+      "tts": "ኤ እና ሲ፣ ቦሮን ኦክሳይድ ይፈልጋሉ። ዲ ደግሞ፣ ሶዳም ኖራም የለውም። ሶስቱም ስህተት ናቸው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ ስሙን ከጥሬ እቃው አንብቡ — soda + lime → soda-lime · boron → borosilicate",
+      "tts": "የፈተና ምክር። ስሙን ከጥሬ እቃው አንብቡ። ሶዳና ኖራ ካለ፣ ሶዳ ላይም። ቦሮን ካለ፣ ቦሮሲሊኬት።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 2",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ጥያቄ 1፦ ይህ ድብልቅ የትኛውን glass ይሰራል? Pyrex · Soda-lime · Borosilicate · Quartz",
+      "tts": "ጥያቄ አንድ። ይህ ድብልቅ፣ የትኛውን መስታወት ይሰራል? ፓይሬክስ፣ ሶዳ ላይም፣ ቦሮሲሊኬት፣ ወይስ ኳርትዝ?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_mix": {
+      "sub": "Quartz አይደለም! soda = Na₂CO₃ · lime = CaCO₃ → Soda-lime!",
+      "tts": "ኳርትዝ አይደለም! ሶዳ፣ ሶዲየም ካርቦኔት ነው። ላይም፣ ከላይምስቶን። ስለዚህ፣ ሶዳ ላይም!"
+    },
+    "tt_others": {
+      "sub": "Borosilicate (Pyrex) B₂O₃ ይፈልጋል · Quartz ንጹህ SiO₂ ብቻ ነው",
+      "tts": "ቦሮሲሊኬትና ፓይሬክስ ቦሮን ይፈልጋሉ። ኳርትዝ ደግሞ፣ ንጹህ ሲሊካ ብቻ ነው።"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "lab",
+      "jars",
+      "furnace",
+      "react",
+      "pane",
+      "name",
+      "boro",
+      "quartz",
+      "key",
+      "answer",
+      "whynot",
+      "tip",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook1",
+      "tt_q",
+      "tt_pause",
+      "tt_mix",
+      "tt_others",
+      "answer",
+      "next"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 1 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "lab": "ሙከራ፦ መስታወት ሲሰራ (Making glass)",
+    "boro": "Borosilicate እና Quartz",
+    "key": "ቁልፍ ሃሳብ እና መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  }
+}
