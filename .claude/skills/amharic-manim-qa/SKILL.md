@@ -20,6 +20,13 @@ mix.py: music bed ducked under voice → loudnorm -14 LUFS / -1 dBTP → out/*.m
 
 One command: `edu-video/pipeline/build.sh episodes/<ep> [draft]`.
 
+## Public copy rule (owner's standing instruction)
+Never put any of these in anything viewers see: titles, descriptions, pinned comments, captions, Telegram posts, channel or playlist text, thumbnails, or the video itself.
+- where the questions came from (no Temari or any archive or website name)
+- the Ministry of Education, EAES or any "not affiliated" line
+- AI, the TTS model, or how the video was made
+Keep source notes only in internal files (`script.json.source`, `question.md`, the series manifest).
+
 ## Free stack (no paid APIs)
 | Job | Tool | License |
 |---|---|---|
@@ -120,11 +127,11 @@ pip: `manim omnivoice soundfile librosa` and CPU torch.
     - Check every variant at phone size (about 170 px wide).
 - `out/<ep>/upload_kit.html`: copy from Q1 and replace the question, chapters (from `…_chapters.txt`), title, description, tags, pinned comment, Shorts/TikTok captions and Telegram post.
   - Title rules: search words first ("2018 ማትሪክ ፊዚክስ ጥያቄ N"), then the hook, then English keywords. Keep it under 70 characters.
-  - Description rules: the first 2 lines are the hook plus keywords, then the verbatim question, timestamps, what you'll learn, next question, playlist, source note, and an "AI narration" disclosure. Add 8 hashtags; YouTube shows the first 3 above the title.
+  - Description rules: the first 2 lines are the hook plus keywords, then the verbatim question, timestamps, what you'll learn, next question and playlist. Add 8 hashtags; YouTube shows the first 3 above the title.
   - Publish it as an artifact with the PNGs as `files`.
 
 ## Quality gates (do not ship without)
-- [ ] Physics answer verified; source cited in description
+- [ ] Physics answer verified
 - [ ] `sync drift: none` for both cuts
 - [ ] Contact sheet reviewed: no overlaps, nothing clipped, Ge'ez renders (no tofu boxes), TikTok inside safe box
 - [ ] `qa_asr.py` passes (no cue flagged)
