@@ -150,7 +150,7 @@ class Q01(QAScene):
             body.next_to(lt, RIGHT, buff=0.35).set_y(box.get_y())
             rows.add(VGroup(box, lt, body))
         if PORTRAIT:
-            rows.arrange_in_grid(2, 2, buff=(0.2, 0.14))
+            rows.arrange_in_grid(2, 2, buff=(0.2, 0.44))
         else:
             rows.arrange(RIGHT, buff=0.2)
         stem = VGroup(s1, fig.all, s2).arrange(DOWN, buff=0.22)
@@ -232,6 +232,8 @@ class Q01(QAScene):
             m.set_x(self.panel_top[0])
         else:
             m.move_to(self.panel_top + DOWN * m.height / 2)
+        if PORTRAIT:
+            m.scale(0.88)
         fit(m, (L["max_w"] - 0.2) if PORTRAIT else 5.0)
         self.panel.add(m)
         return m
@@ -239,7 +241,7 @@ class Q01(QAScene):
     def beat_fig1(self, c, quick=False):
         self.build_lab()
         F = self.F
-        rt = (lambda f: c.t(f * 0.5)) if quick else c.t
+        rt = (lambda f: c.t(f * 0.3)) if quick else c.t
         self.play(Create(F.circle), run_time=rt(0.15))
         self.play(FadeIn(F.dots[0], scale=0.5), FadeIn(F.labels[0]), run_time=rt(0.08))
         if not quick:
@@ -261,7 +263,7 @@ class Q01(QAScene):
                             lbl_r=(0.95 if not PORTRAIT else 0.72))
         self.arcBE = F.arcBE(C_BE, 10)
         self.qBE = F.outside_label(180, "x", C_BE, fs=40 if not PORTRAIT else 30, pad=0.34 if not PORTRAIT else 0.26)
-        rt = (lambda f: c.t(f * 0.5)) if quick else c.t
+        rt = (lambda f: c.t(f * 0.3)) if quick else c.t
         self.sfx("pop", -12)
         self.play(Create(self.angA[0]), Write(self.angA[1]), run_time=rt(0.18))
         if not quick:
@@ -313,8 +315,9 @@ class Q01(QAScene):
         self.panel_add(e1)
         self.play(Write(e1), run_time=c.t(0.25 if not quick else 0.18))
         c.until(c.onset(3, 0.6 if not quick else 0.62) - 0.1)
-        self.panel_add(e2, buff=0.22)
-        self.play(TransformFromCopy(e1, e2), run_time=c.t(0.12))
+        if not PORTRAIT:     # 9:16 has no room for the middle step: go straight to x = 60°
+            self.panel_add(e2, buff=0.22)
+            self.play(TransformFromCopy(e1, e2), run_time=c.t(0.12))
         self.panel_add(e3, buff=0.22)
         box = SurroundingRectangle(e3, color=C_BE, buff=0.12, corner_radius=0.08)
         self.sfx("sparkle", -10)
