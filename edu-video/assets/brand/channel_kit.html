@@ -1,0 +1,299 @@
+<title>Matric Channel Kit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;800&family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: a step-by-step upload checklist. Narrow sticky step rail on desktop, single column on phones.
+   Every copy block = label + live character meter against the platform limit + one Copy button. */
+:root {
+  --bg: #F6F4FB; --surface: #FFFFFF; --ink: #1A1530; --muted: #6A6382; --line: #E3DEF0;
+  --brand: #6D28D9; --brand-soft: #EFE8FD; --hi: #FFD60A; --ok: #15803D; --warn: #B45309; --bad: #DC2626;
+  --code-bg: #FBFAFE;
+  --f-display: "Space Grotesk", "Noto Sans Ethiopic", system-ui, sans-serif;
+  --f-body: "Inter", "Noto Sans Ethiopic", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #100D1C; --surface: #1A1630; --ink: #EEEAFB; --muted: #A49CC0; --line: #2E2848;
+  --brand: #B794F6; --brand-soft: #2A2050; --hi: #FFD60A; --ok: #4ADE80; --warn: #FBBF24; --bad: #F87171;
+  --code-bg: #141126; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #100D1C; --surface: #1A1630; --ink: #EEEAFB; --muted: #A49CC0; --line: #2E2848;
+  --brand: #B794F6; --brand-soft: #2A2050; --hi: #FFD60A; --ok: #4ADE80; --warn: #FBBF24; --bad: #F87171;
+  --code-bg: #141126; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.6 var(--f-body); }
+.wrap { max-width: 1120px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.top { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: end; justify-content: space-between; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+.eyebrow { font: 600 12px/1 var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 700 clamp(26px, 4vw, 38px)/1.15 var(--f-display); margin: 8px 0 6px; text-wrap: balance; }
+h1 .tag { background: var(--hi); color: #1A1530; padding: 0 .3em; border-radius: 6px; }
+.lede { color: var(--muted); max-width: 62ch; margin: 0; }
+.stats { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 600 12px/1 var(--f-body); padding: 7px 10px; border-radius: 999px; background: var(--brand-soft); color: var(--brand); white-space: nowrap; }
+.chip.ok { color: var(--ok); }
+
+.grid { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 32px; margin-top: 28px; }
+nav.rail { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 16px); align-self: start; display: grid; gap: 2px; }
+nav.rail a { display: flex; gap: 10px; align-items: baseline; padding: 7px 10px; border-radius: 8px; color: var(--muted); text-decoration: none; font-weight: 600; font-size: 14px; }
+nav.rail a:hover, nav.rail a:focus-visible { background: var(--brand-soft); color: var(--brand); outline: none; }
+nav.rail b { font: 500 12px var(--f-mono); color: var(--brand); }
+main { display: grid; gap: 44px; min-width: 0; }
+@media (max-width: 820px) { .grid { grid-template-columns: minmax(0, 1fr); } nav.rail { display: none; } }
+
+section > h2 { font: 700 22px/1.2 var(--f-display); margin: 0 0 4px; display: flex; gap: 12px; align-items: baseline; }
+section > h2 .n { font: 500 13px var(--f-mono); color: var(--brand); }
+section > p.why { color: var(--muted); margin: 0 0 16px; max-width: 70ch; }
+
+.block { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.block + .block { margin-top: 14px; }
+.bh { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 10px 12px 10px 16px; border-bottom: 1px solid var(--line); }
+.bh .label { font-weight: 700; font-size: 14px; flex: 1 1 200px; min-width: 0; }
+.bh .label small { display: block; font-weight: 400; color: var(--muted); font-size: 12.5px; }
+.meter { font: 500 12px var(--f-mono); color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.meter.over { color: var(--bad); }
+.meter.ok { color: var(--ok); }
+button.copy { font: 600 13px var(--f-body); border: 0; border-radius: 8px; padding: 8px 14px; background: var(--brand); color: var(--surface); cursor: pointer; min-width: 84px; }
+button.copy:hover { filter: brightness(1.08); }
+button.copy:focus-visible { outline: 3px solid var(--hi); outline-offset: 2px; }
+button.copy.done { background: var(--ok); }
+pre.txt { margin: 0; padding: 14px 16px; background: var(--code-bg); font: 14.5px/1.65 "Noto Sans Ethiopic", var(--f-body); white-space: pre-wrap; word-break: break-word; overflow-x: auto; }
+.badge { font: 700 11px/1 var(--f-body); letter-spacing: .06em; text-transform: uppercase; padding: 5px 7px; border-radius: 6px; background: var(--hi); color: #1A1530; }
+
+.thumbs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 900px) { .thumbs { grid-template-columns: minmax(0, 1fr); } }
+figure { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+figure img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+figcaption { padding: 12px 14px 14px; display: grid; gap: 4px; font-size: 13.5px; color: var(--muted); }
+figcaption strong { color: var(--ink); font-size: 14.5px; display: flex; gap: 8px; align-items: center; }
+figcaption code { font: 500 12px var(--f-mono); color: var(--brand); word-break: break-all; }
+.mobile-row { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 18px; margin-top: 14px; align-items: start; }
+@media (max-width: 600px) { .mobile-row { grid-template-columns: minmax(0, 1fr); } }
+.cover img { aspect-ratio: 9 / 16; }
+.phone-test { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.phone-test h3 { margin: 0 0 8px; font: 700 15px var(--f-display); }
+.mini { display: flex; flex-wrap: wrap; gap: 10px; }
+.mini img { width: 168px; max-width: 100%; border-radius: 8px; aspect-ratio: 16/9; }
+.rules { margin: 10px 0 0; padding-left: 18px; color: var(--muted); font-size: 13.5px; }
+.rules li + li { margin-top: 4px; }
+
+.check { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.check label { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; padding: 11px 16px; border-bottom: 1px solid var(--line); cursor: pointer; }
+.check label:last-child { border-bottom: 0; }
+.check input { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--brand); }
+.check span b { font-weight: 700; }
+.check span em { font-style: normal; color: var(--muted); display: block; font-size: 13px; }
+.check input:checked + span { color: var(--muted); }
+.check input:checked + span b { text-decoration: line-through; }
+
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.two .block + .block { margin-top: 0; }
+@media (max-width: 760px) { .two { grid-template-columns: minmax(0, 1fr); } }
+.note { font-size: 13px; color: var(--muted); margin-top: 10px; }
+.note a, .src a { color: var(--brand); }
+.src { font-size: 13px; color: var(--muted); }
+.src ul { margin: 6px 0 0; padding-left: 18px; }
+@media (prefers-reduced-motion: no-preference) { button.copy { transition: background .15s; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <div class="eyebrow">YouTube channel setup</div>
+      <h1>ማትሪክ በዓይን · <span class="tag">Matric Q&amp;A</span></h1>
+      <p class="lede">One niche: Ethiopian Grade 12 national exam (ማትሪክ / EUEE) questions, solved one by one. Copy each box into YouTube Studio → Customization and Settings, in this order.</p>
+    </div>
+    <div class="stats">
+      <span class="chip">Name ≤ 50</span>
+      <span class="chip">Handle 3–30</span>
+      <span class="chip">Description ≤ 1000</span>
+      <span class="chip ok">Banner + avatar ready</span>
+    </div>
+  </header>
+
+  <div class="grid">
+    <nav class="rail" aria-label="Setup steps">
+      <a href="#name"><b>01</b> Name &amp; handle</a>
+      <a href="#about"><b>02</b> Description</a>
+      <a href="#keywords"><b>03</b> Keywords</a>
+      <a href="#art"><b>04</b> Banner &amp; picture</a>
+      <a href="#layout"><b>05</b> Home layout</a>
+      <a href="#defaults"><b>06</b> Upload defaults</a>
+      <a href="#rules"><b>07</b> Before you switch</a>
+    </nav>
+
+    <main>
+      <section id="name">
+        <h2><span class="n">01</span>Name &amp; handle</h2>
+        <p class="why">The name carries the word students actually search, “ማትሪክ”, plus “Q&amp;A”, which says what the channel does. “በዓይን” (with your own eyes) keeps the animation promise from the current brand. Studio → Customization → Basic info.</p>
+        <div class="block" data-limit="50">
+          <div class="bh"><div class="label">Channel name <small>Recommended</small></div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+          <pre class="txt">ማትሪክ በዓይን · Matric Q&amp;A</pre>
+        </div>
+        <div class="two" style="margin-top:14px">
+          <div class="block" data-limit="50">
+            <div class="bh"><div class="label">Alternative · plain keyword</div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+            <pre class="txt">ማትሪክ ጥያቄና መልስ · Entrance Exam Q&amp;A</pre>
+          </div>
+          <div class="block" data-limit="50">
+            <div class="bh"><div class="label">Alternative · English-first</div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+            <pre class="txt">Matric Q&amp;A Ethiopia | ማትሪክ በዓይን</pre>
+          </div>
+        </div>
+        <div class="block" data-limit="30" style="margin-top:14px">
+          <div class="bh"><div class="label">Handle <small>Becomes youtube.com/@MatricBeAyn. If it's taken, try @MatricQA_ET or @MatricBeAynET</small></div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+          <pre class="txt">MatricBeAyn</pre>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2><span class="n">02</span>Description</h2>
+        <p class="why">The opening line says exactly what the channel is, in the words people search. It works as the snippet in YouTube and Google results. Then comes what students get, the English version for English searches, and a reason to subscribe.</p>
+        <div class="block" data-limit="1000">
+          <div class="bh"><div class="label">Channel description <small>Replace the line in [brackets] with your real upload days, or delete it</small></div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+<pre class="txt">ማትሪክ በዓይን — የኢትዮጵያ የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ / EUEE) ጥያቄዎችን ጥያቄ በጥያቄ፣ በአኒሜሽንና በአማርኛ እንፈታለን።
+
+📌 እዚህ የምታገኙት
+• ያለፉ የማትሪክ ፈተና ጥያቄዎች — ልክ ፈተናው ላይ እንደቀረቡት
+• ደረጃ በደረጃ መፍትሄ፤ ምክንያቱን በአኒሜሽን በዓይናችሁ ታያላችሁ
+• ብዙዎች የሚሳሳቱባቸው ወጥመዶችና የፈተና ምክሮች
+• Technical terms በእንግሊዝኛ ይቆያሉ — ፈተናው ላይ እንደምታገኟቸው
+
+📚 አሁን፦ 2018 ዓ.ም. ፊዚክስ (Version 1) — ጥያቄ 1፣ 2፣ 3… በቅደም ተከተል
+⏱️ ፈጣን ጥያቄ በ Shorts፣ ሙሉ ማብራሪያ በረጅም ቪዲዮ
+[🗓️ አዲስ ጥያቄ በየ ማክሰኞና አርብ]
+
+Ethiopian Grade 12 national exam (matric / EUEE) past questions solved one by one — animated, explained in Amharic, exam wording kept exactly.
+
+🔔 Subscribe አድርጉ — ቀጣዩ ጥያቄ እንዳያመልጣችሁ!</pre>
+        </div>
+      </section>
+
+      <section id="keywords">
+        <h2><span class="n">03</span>Channel keywords</h2>
+        <p class="why">Studio → Settings → Channel → Basic info → Keywords. These help YouTube understand what the channel is about, but they count for less than your video titles. Put phrases of more than one word in quotes, exactly as below.</p>
+        <div class="block" data-limit="500">
+          <div class="bh"><div class="label">Keywords</div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+          <pre class="txt">ማትሪክ "ማትሪክ ፈተና" "ማትሪክ ፊዚክስ" "የ12ኛ ክፍል ፈተና" "ብሔራዊ ፈተና" "ፊዚክስ በአማርኛ" "entrance exam" "ethiopian entrance exam" EUEE "grade 12" "grade 12 national exam" "matric exam" "2018 entrance exam" "past exam questions" "exam solutions" "physics in amharic" ESSLCE</pre>
+        </div>
+        <div class="check" style="margin-top:14px">
+          <label><input type="checkbox" id="k1"><span><b>Country of residence</b>: Ethiopia<em>Settings → Channel → Basic info</em></span></label>
+          <label><input type="checkbox" id="k2"><span><b>Audience</b>: No, this channel is not made for kids<em>Settings → Channel → Advanced settings. “Made for kids” would turn off comments and notifications.</em></span></label>
+          <label><input type="checkbox" id="k3"><span><b>Links</b> (Customization → Basic info): your Telegram channel first, titled “Telegram — ማትሪክ ጥያቄዎች”</span></label>
+          <label><input type="checkbox" id="k4"><span><b>Contact email</b> (Basic info): an address you check, for schools and tutors who want to reach you</span></label>
+        </div>
+      </section>
+
+      <section id="art">
+        <h2><span class="n">04</span>Banner &amp; profile picture</h2>
+        <p class="why">Customization → Branding. The text on the banner stays inside YouTube's 1546×423 safe area, so it shows on phones, desktop and TV, and the faint formulas around it show only on large screens. The profile picture is an eye whose pupil is a question mark, so it still reads at the 40 px size next to comments.</p>
+        <figure>
+          <img src="img/banner.png" alt="Banner: eye logo with a question-mark pupil, 'ማትሪክ በዓይን' and 'Matric Q&amp;A', subtitle 'የመግቢያ ፈተና ጥያቄ በጥያቄ · በአኒሜሽን · በአማርኛ', chips EUEE · Grade 12, ፊዚክስ, ያለፉ ፈተናዎች" style="aspect-ratio:16/9">
+          <figcaption><strong>Banner · 2560×1440</strong><code>edu-video/assets/brand/channel_banner_2560x1440.png</code></figcaption>
+        </figure>
+        <div class="mobile-row" style="grid-template-columns:200px minmax(0,1fr)">
+          <figure>
+            <img src="img/avatar.png" alt="Profile picture: white eye with a yellow iris holding a black question mark, on violet" style="aspect-ratio:1/1;border-radius:50%;width:76%;margin:14px auto 0">
+            <figcaption><strong>Picture · 800×800</strong><code>channel_avatar_800.png</code></figcaption>
+          </figure>
+          <div class="phone-test">
+            <h3>Watermark (Branding → Video watermark)</h3>
+            <p class="note" style="margin-top:0">Use the same profile picture. Choose “End of video”, so it doesn't sit over the animation.</p>
+            <h3 style="margin-top:14px">In-video name</h3>
+            <p class="note" style="margin-top:0">The intro card and the ending of Q1 still show the old name, “ፊዚክስ በዓይን”. Once you choose the new name, I can switch it across the series and re-render Q1 with the same narration.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="layout">
+        <h2><span class="n">05</span>Home tab layout</h2>
+        <p class="why">Customization → Layout. New visitors decide in a few seconds whether the channel is for them, so show a real question straight away.</p>
+        <div class="check">
+          <label><input type="checkbox" id="l1"><span><b>Channel trailer</b> (for people who haven't subscribed): the Q1 Short, or the Q1 video until you make a trailer<em>It shows the format in under a minute: real exam question, pause, animation, answer</em></span></label>
+          <label><input type="checkbox" id="l2"><span><b>Featured video</b> (for returning subscribers): your newest question</span></label>
+          <label><input type="checkbox" id="l3"><span><b>Section 1</b>: playlist “2018 ማትሪክ ፊዚክስ — ጥያቄ በጥያቄ”</span></label>
+          <label><input type="checkbox" id="l4"><span><b>Section 2</b>: Shorts</span></label>
+          <label><input type="checkbox" id="l5"><span><b>Section 3</b> (from about 10 videos): playlist “ብዙዎች የሚሳሳቱባቸው ጥያቄዎች” for the trap questions<em>One video can be in several playlists</em></span></label>
+        </div>
+        <div class="block" data-limit="150" style="margin-top:14px">
+          <div class="bh"><div class="label">Playlist naming pattern <small>Use it for every year and subject, so the playlists look alike and are easy to search</small></div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+          <pre class="txt">{YEAR} ማትሪክ {SUBJECT} — ጥያቄ በጥያቄ | Grade 12 {Subject} Entrance Exam {YEAR} E.C. Solved</pre>
+        </div>
+      </section>
+
+      <section id="defaults">
+        <h2><span class="n">06</span>Upload defaults</h2>
+        <p class="why">Settings → Upload defaults. Every new upload starts with these filled in, so no episode is missing its keywords or source note.</p>
+        <div class="block" data-limit="5000">
+          <div class="bh"><div class="label">Default description footer</div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+<pre class="txt">——
+📚 ማትሪክ በዓይን — የ12ኛ ክፍል ብሔራዊ ፈተና (ማትሪክ / EUEE) ጥያቄዎች ጥያቄ በጥያቄ፣ በአኒሜሽንና በአማርኛ።
+🔔 Subscribe አድርጉ — ቀጣዩ ጥያቄ እንዳያመልጣችሁ!
+ℹ️ የፈተናው ጽሑፍ እንዳለ ቀርቧል፤ ማብራሪያውና አኒሜሽኑ የራሳችን ናቸው። ትረካው በ AI የአማርኛ ድምፅ ነው። ከ EAES / ትምህርት ሚኒስቴር ጋር ግንኙነት የለንም።
+#ማትሪክ #EntranceExam #Grade12</pre>
+        </div>
+        <div class="block" data-limit="500" style="margin-top:14px">
+          <div class="bh"><div class="label">Default tags</div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+          <pre class="txt">ማትሪክ, ማትሪክ ፈተና, entrance exam, ethiopian entrance exam, grade 12 national exam, EUEE, matric exam ethiopia, የ12ኛ ክፍል ፈተና</pre>
+        </div>
+        <div class="check" style="margin-top:14px">
+          <label><input type="checkbox" id="d1"><span><b>Category</b>: Education · <b>Video language</b>: Amharic · <b>Title and description language</b>: Amharic</span></label>
+          <label><input type="checkbox" id="d2"><span><b>Comments</b>: allow, but hold potentially inappropriate ones for review<em>Comments asking about the answer are the engagement you want</em></span></label>
+          <label><input type="checkbox" id="d3"><span><b>Visibility</b>: Private by default<em>Schedule each upload only after the subtitles, thumbnails and end screen are added</em></span></label>
+        </div>
+      </section>
+
+      <section id="rules">
+        <h2><span class="n">07</span>Before you switch</h2>
+        <div class="check">
+          <label><input type="checkbox" id="r1"><span><b>Name and handle can each change only twice in 14 days</b><em>Decide first, then change once</em></span></label>
+          <label><input type="checkbox" id="r2"><span><b>Changing the handle changes your channel URL</b><em>Your old @handle stops working, and others can claim it after 14 days. Update the link in your Telegram posts.</em></span></label>
+          <label><input type="checkbox" id="r3"><span><b>Changing the name removes a verification badge</b>, if the channel has one</span></label>
+          <label><input type="checkbox" id="r4"><span><b>Old videos that aren't about the exam</b>: set them to unlisted, or move them to another channel<em>A narrow channel is easier for YouTube to recommend to the right students</em></span></label>
+        </div>
+        <div class="src" style="margin-top:22px">
+          <b>Sources.</b> The limits above are as reported in current guides. Studio shows the live limits as you type.
+          <ul>
+            <li><a href="https://www.descript.com/blog/article/how-to-change-youtube-channel-name" target="_blank" rel="noopener">Descript — changing channel name and handle</a></li>
+            <li><a href="https://vidiq.com/blog/post/pick-youtube-channel-name/" target="_blank" rel="noopener">vidIQ — picking a channel name</a></li>
+            <li><a href="https://socialk.it/de/blog/youtube-channel-description-guide" target="_blank" rel="noopener">SocialKit — channel description guide</a></li>
+            <li><a href="https://www.lilachbullock.com/does-youtube-channel-description-matter-for-seo/" target="_blank" rel="noopener">Lilach Bullock — does the channel description matter for SEO</a></li>
+            <li><a href="https://tubemilestone.com/blog/youtube-channel-seo-setup" target="_blank" rel="noopener">TubeMilestone — channel SEO setup</a></li>
+            <li><a href="https://www.thereporterethiopia.com/41960/" target="_blank" rel="noopener">The Reporter — the Ethio Matric app (name already in use)</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<script>
+(function () {
+  const len = s => Array.from(s).length;
+  document.querySelectorAll('.block').forEach(b => {
+    const pre = b.querySelector('pre.txt'), m = b.querySelector('.meter'), btn = b.querySelector('button.copy');
+    const lim = +b.dataset.limit || 0, soft = +b.dataset.soft || 0, text = pre.textContent.trim();
+    if (m && lim) {
+      const n = len(text);
+      m.textContent = n + ' / ' + lim + (soft ? ' · search shows ~' + soft : '');
+      m.classList.add(n > lim ? 'over' : 'ok');
+    }
+    btn.addEventListener('click', () => {
+      const done = () => { btn.textContent = 'Copied'; btn.classList.add('done'); setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('done'); }, 1600); };
+      const select = () => { const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = 'Press Ctrl+C'; };
+      try { navigator.clipboard.writeText(text).then(done, select); } catch (e) { select(); }
+    });
+  });
+  const KEY = 'channel-kit-checklist';
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+  document.querySelectorAll('.check input').forEach(i => {
+    i.checked = !!saved[i.id];
+    i.addEventListener('change', () => { saved[i.id] = i.checked; try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {} });
+  });
+})();
+</script>
