@@ -23,4 +23,11 @@ python pipeline/mix.py "$YT" "$OUT/${NAME}_youtube_16x9.mp4"
 python pipeline/mix.py "$TT" "$OUT/${NAME}_tiktok_9x16.mp4"
 cp "$MEDIA/YouTube.srt" "$OUT/${NAME}_youtube_am.srt"; cp "$MEDIA/chapters.txt" "$OUT/${NAME}_youtube_chapters.txt"
 cp "$(find "$MEDIA/images" -name 'Thumbnail*.png' | head -1)" "$OUT/${NAME}_thumbnail.png"
+if [ -f "$EP/thumbnails.py" ]; then   # 3 Test & Compare thumbnails + 9:16 cover
+  ( cd "$EP" && manim -s -r 1280,720 --media_dir media thumbnails.py ThumbTrap ThumbVersus ThumbGrid \
+      && ASPECT=9:16 manim -s -r 1080,1920 --media_dir media thumbnails.py ShortsCover )
+  for v in ThumbTrap:thumb_A_trap ThumbVersus:thumb_B_versus ThumbGrid:thumb_C_grid ShortsCover:shorts_cover_9x16; do
+    cp "$(find "$MEDIA/images" -name "${v%%:*}_*.png" | head -1)" "$OUT/${NAME}_${v##*:}.png"; done
+fi
+[ -f "$EP/kit.json" ] && python pipeline/make_kit.py "$EP"
 ls -la "$OUT"

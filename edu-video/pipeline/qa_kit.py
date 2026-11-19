@@ -55,7 +55,26 @@ def wrap(text, width, size, maker=lat, color=INK, line_buff=0.12, **kw):
         else:
             cur = trial
     lines.append(cur)
-    return VGroup(*[maker(s, size, color=color, **kw) for s in lines]).arrange(DOWN, aligned_edge=LEFT, buff=line_buff)
+    out = VGroup()
+    for s in lines:
+        m = maker(s, size, color=color, **kw)
+        m.src = s          # Text.text drops spaces; keep the original line for word lookups
+        out.add(m)
+    return out.arrange(DOWN, aligned_edge=LEFT, buff=line_buff)
+
+
+def find_word(line, word):
+    """glyph slice of `word` (may contain spaces) inside a wrapped line, matched on word boundaries; None if absent."""
+    src = getattr(line, "src", line.text)
+    i = src.find(word)
+    while i >= 0:
+        before = src[i - 1] if i > 0 else " "
+        after = src[i + len(word)] if i + len(word) < len(src) else " "
+        if not before.isalpha() and not after.isalpha():
+            k = len(src[:i].replace(" ", ""))
+            return line[k:k + len(word.replace(" ", ""))]
+        i = src.find(word, i + 1)
+    return None
 
 
 def check_mark(color=C_GOOD, r=0.26):
@@ -122,23 +141,34 @@ class QAScene(VoiceScene):
 
     # ------------------------------------------------------------------ question card
     def build_question(self, q, highlight=("not",)):
-        """q = {"stem": str, "options": {"A": str, ...}}; exact exam wording."""
+        """q = {"stem": str, "options": {"A": str, ...}}; exact exam wording.
+        Long questions: try smaller type at full width first (re-wraps to fewer lines, stays readable),
+        and only shrink the whole card as a last resort."""
+        avail = L["top"] - L["sub_top"]
+        for k in (1.0, 0.93, 0.86, 0.8, 0.75):
+            card = self._build_question(q, highlight, k)
+            if card.height <= avail:
+                break
+        if card.height > avail:
+            card.scale(avail / card.height, about_edge=UP)
+        return card
+
+    def _build_question(self, q, highlight, k):
         W = L["max_w"]
+        f_body, f_opt = round(L["body"] * k), round(L["opt"] * k)
         badge = self.badge(self.BADGE)
-        stem = wrap(q["stem"], W, L["body"], weight=BOLD)
+        stem = wrap(q["stem"], W, f_body, weight=BOLD)
         self.q_hl = VGroup()
         for line in stem:  # colour the key word(s) ("not") on whichever line they fall
             for h in highlight:
-                txt = line.text
-                i = txt.find(h)
-                if i >= 0 and (i == 0 or not txt[i - 1].isalpha()):
-                    k = len(txt[:i].replace(" ", ""))
-                    line[k:k + len(h)].set_color(C_BAD)
-                    self.q_hl.add(line[k:k + len(h)])
+                g = find_word(line, h)
+                if g is not None:
+                    g.set_color(C_BAD)
+                    self.q_hl.add(g)
         rows = VGroup()
         for letter, text in q["options"].items():
-            lt = lat(letter, L["opt"] + 6, color=C_ACCENT, weight=BOLD)
-            body = wrap(text, W - (1.55 if PORTRAIT else 2.3), L["opt"])
+            lt = lat(letter, f_opt + 6, color=C_ACCENT, weight=BOLD)
+            body = wrap(text, W - (1.55 if PORTRAIT else 2.3), f_opt)
             h = max(body.height + 0.36, 0.78)
             box = RoundedRectangle(corner_radius=0.14, width=W, height=h, stroke_color=DIM, stroke_width=2.5,
                                    fill_color=C_CARD, fill_opacity=1)
@@ -150,8 +180,6 @@ class QAScene(VoiceScene):
         rows.arrange(DOWN, buff=0.12 if PORTRAIT else 0.16)
         card = VGroup(badge, stem, rows).arrange(DOWN, buff=0.3 if PORTRAIT else 0.38)
         card.move_to(L["cx"] * RIGHT).align_to(UP * L["top"], UP)
-        if card.get_bottom()[1] < L["sub_top"]:
-            card.scale((L["top"] - L["sub_top"]) / card.height, about_edge=UP)
         self.q_badge, self.q_stem, self.opts, self.qcard = badge, stem, rows, card
         return card
 
@@ -183,11 +211,10 @@ class QAScene(VoiceScene):
         """VGroup of the glyphs of `phrase` inside option row's wrapped text (for underlines/highlights)."""
         out = VGroup()
         for line in row[2]:
-            txt = line.text
-            i = txt.find(phrase)
-            if i >= 0:
-                k = len(txt[:i].replace(" ", ""))
-                out.add(line[k:k + len(phrase.replace(" ", ""))])
+            g = find_word(line, phrase)
+            if g is not None:
+                out.add(g)
+                break
         return out
 
     def beat_countdown(self, c):
