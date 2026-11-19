@@ -486,11 +486,11 @@ class Thumbnail(Scene):
         self.camera.background_color = BG
         q = lat("Q1", 150, weight=BOLD, color=C_ACCENT)
         yr = lat("2018 E.C. ENTRANCE · PHYSICS", 30, weight=BOLD, color=DIM)
-        t1 = lat("uniform motion", 70, weight=BOLD)
+        t1 = lat("uniform motion", 64, weight=BOLD)
         t2 = MathTex(r"a = \;?", font_size=110, color=C_ACC)
         left = VGroup(VGroup(q, yr).arrange(DOWN, aligned_edge=LEFT, buff=0.1), t1, t2).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
         left.to_edge(LEFT, buff=0.6)
-        road = Line(LEFT * 2.6, RIGHT * 2.6, color=DIM, stroke_width=5).move_to(RIGHT * 3.6 + DOWN * 0.6)
+        road = Line(LEFT * 2.6, RIGHT * 2.6, color=DIM, stroke_width=5).move_to(RIGHT * 4.0 + DOWN * 0.15)
         cars = VGroup(*[make_car(C_VX, 1.25).set_opacity(o) for o in (0.25, 0.45, 0.7, 1.0)])
         for i, car in enumerate(cars):
             car.next_to(road.get_start() + RIGHT * (0.2 + 1.45 * i), UP, buff=0.03)
