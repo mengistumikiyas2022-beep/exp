@@ -74,7 +74,7 @@ class Q01(QAScene):
         rows = VGroup()
         for letter, text in q["options"].items():
             lt = lat(letter, f_opt + 6, color=C_ACCENT, weight=BOLD)
-            body = VGroup(MathTex(text.strip("$"), font_size=f_opt * 1.55))
+            body = VGroup(MathTex(text.strip("$"), font_size=f_opt * 1.9))
             h = max(body.height + 0.36, 0.86)
             box = RoundedRectangle(corner_radius=0.14, width=W, height=h, stroke_color=DIM, stroke_width=2.5,
                                    fill_color=C_CARD, fill_opacity=1)
@@ -86,6 +86,25 @@ class Q01(QAScene):
         card.move_to(L["cx"] * RIGHT).align_to(UP * L["top"], UP)
         self.q_badge, self.q_stem, self.opts, self.qcard = badge, stem, rows, card
         return card
+
+    def beat_countdown(self, c):
+        """kit countdown, but in 9:16 the ring sits in the (silent-subtitle) caption band, clear of the card."""
+        if not PORTRAIT:
+            return super().beat_countdown(c)
+        ring = Circle(radius=0.6, color=C_ACCENT, stroke_width=8, fill_color=BG, fill_opacity=0.9)
+        ring.move_to(L["cx"] * RIGHT + DOWN * 2.85).set_z_index(20)
+        icon = MathTex(r"\|", font_size=56, color=C_ACCENT).move_to(ring).set_z_index(21)
+        self.play(GrowFromCenter(ring), FadeIn(icon), run_time=0.3)
+        k = len(c.onsets)
+        starts = [c.onsets[k - 3 + i] if k >= 3 else c.dur * (0.2 + 0.25 * i) for i in range(3)]
+        prev = icon
+        for n, st in zip(("3", "2", "1"), starts):
+            c.until(st)
+            num = lat(n, 60, weight=BOLD).move_to(ring).set_z_index(21)
+            self.sfx("tick", -6)
+            self.play(FadeOut(prev, scale=1.4), FadeIn(num, scale=0.6), run_time=0.22)
+            prev = num
+        self.play(FadeOut(VGroup(ring, prev)), run_time=c.left(0.6))
 
     # ---------------------------------------------------------------- hook: x³ vs 3ˣ
     def beat_hook(self, c):
@@ -102,7 +121,7 @@ class Q01(QAScene):
             right.move_to(RIGHT * 3.2 + DOWN * 0.1)
         vs = am("ወይስ", 44, color=DIM).move_to((left.get_center() + right.get_center()) / 2)
         title = am("x የት ነው ያለው?", L["title"] - 6, weight=BOLD)
-        title.to_edge(UP, buff=1.2 if PORTRAIT else 0.6).set_x(L["cx"])
+        title.to_edge(UP, buff=1.95 if PORTRAIT else 0.6).set_x(L["cx"])
         self.sfx("whoosh", -8)
         self.play(FadeIn(title, shift=DOWN * 0.3), Write(left), run_time=c.t(0.25))
         self.play(FadeIn(vs), TransformFromCopy(left[0], right[1], path_arc=-PI / 2),
@@ -181,7 +200,7 @@ class Q01(QAScene):
 
     # ---------------------------------------------------------------- scan the four options
     def build_scan(self):
-        fs = 64 if not PORTRAIT else 56
+        fs = 58 if not PORTRAIT else 56
         rows = VGroup()
         for letter in "ABCD":
             lt = lat(letter, 40, color=C_ACCENT, weight=BOLD)
@@ -191,7 +210,7 @@ class Q01(QAScene):
         if PORTRAIT:
             rows.arrange(DOWN, aligned_edge=LEFT, buff=0.55).move_to(L["cx"] * RIGHT + LEFT * 0.9 + UP * 1.0)
         else:
-            rows.arrange_in_grid(2, 2, buff=(2.2, 0.8), cell_alignment=LEFT).move_to(LEFT * 0.9 + DOWN * 0.25)
+            rows.arrange(DOWN, aligned_edge=LEFT, buff=0.32).move_to(LEFT * 1.6 + DOWN * 0.35)
         self.scan = rows
 
     def scan_mark(self, i, power=True):
@@ -389,7 +408,7 @@ class YouTube(Q01):
                 am("x ላይ (exponent)  →  exponential", 38, color=C_EXP, weight=BOLD)])
         with self.cue("next") as c:
             self.clear(c.t(0.08))
-            self.beat_next(c, 2, "ጥያቄ 2")
+            self.beat_next(c, 2, "ጥያቄ 2 · derivative")
         with self.cue("outro") as c:
             self.clear(c.t(0.08))
             self.beat_outro(c)
@@ -408,7 +427,7 @@ class TikTok(Q01):
             self.play(Write(self.q_stem), run_time=c.t(0.3))
             self.play(Indicate(self.q_hl, color=C_BAD, scale_factor=1.5), run_time=c.t(0.12))
             self.play(LaggedStart(*[FadeIn(r, shift=RIGHT * 0.3) for r in self.opts], lag_ratio=0.3), run_time=c.left(0.8))
-        with self.cue("tt_pause") as c:
+        with self.cue("tt_pause", subtitle=False) as c:
             self.beat_countdown(c)
         with self.cue("tt_def") as c:
             self.clear(0.3)

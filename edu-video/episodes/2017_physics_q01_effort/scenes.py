@@ -36,11 +36,11 @@ D_EFF = 0.4                           # m the hand moves down
 TH1 = np.arcsin(D_EFF / EFF_ARM)      # beam angle at the end of the push
 
 if PORTRAIT:
-    M = dict(P=np.array([-1.75, 1.15, 0]), S=1.6, fh=0.95, font=26, eq=40,
-             panel=np.array([-0.3, -1.05, 0]), pw=6.2, read=np.array([-0.3, 4.55, 0]))
+    M = dict(P=np.array([-2.25, 1.0, 0]), S=1.85, fh=0.95, font=30, eq=46, eqtop=-0.55,
+             panel=np.array([-0.3, -1.35, 0]), pw=6.2, read=np.array([-0.3, 4.5, 0]))
 else:
-    M = dict(P=np.array([-3.4, -0.35, 0]), S=2.2, fh=1.15, font=26, eq=40,
-             panel=np.array([4.55, -0.2, 0]), pw=4.4, read=np.array([4.55, 2.65, 0]))
+    M = dict(P=np.array([-3.9, -0.35, 0]), S=2.0, fh=1.15, font=30, eq=48, eqtop=1.3,
+             panel=np.array([4.7, -0.2, 0]), pw=4.4, read=np.array([4.7, 2.75, 0]))
 
 
 def hand(s=1.0):
@@ -94,7 +94,7 @@ class Lever:
     # parts ----------------------------------------------------------------
     def build(self):
         P, s = self.P, self.s
-        self.ground = Line(P + DOWN * (self.fh + self.half) + LEFT * (self.lA + 1.0),
+        self.ground = Line(P + DOWN * (self.fh + self.half) + LEFT * (self.lA + 0.55),
                            P + DOWN * (self.fh + self.half) + RIGHT * (self.eA + 0.6), color=DIM, stroke_width=4)
         hatch = VGroup(*[Line(ORIGIN, DL * 0.16, color=DIM, stroke_width=2).shift(self.ground.point_from_proportion(u))
                          for u in np.linspace(0.02, 0.98, 22)])
@@ -236,7 +236,7 @@ class Q01(QAScene):
         f = M["font"] - 2
         self.rdE = readout("effort distance  dE =", C_EFF, lambda: EFF_ARM * np.sin(self.lv.th.get_value()), f)
         self.rdL = readout("load rise  hL =", C_LOAD, lambda: LOAD_ARM * np.sin(self.lv.th.get_value()), f)
-        VGroup(self.rdE, self.rdL).arrange(DOWN, aligned_edge=LEFT, buff=0.22).move_to(M["read"])
+        fit(VGroup(self.rdE, self.rdL).arrange(DOWN, aligned_edge=LEFT, buff=0.22), M["pw"]).move_to(M["read"])
         for g in (self.rdE, self.rdL):
             go_live(g)
 
@@ -269,9 +269,10 @@ class Q01(QAScene):
         self.dims_g = VGroup(dims, flbl)
 
     def beat_push(self, c, quick=False):
-        lv = self.lv
         if quick:   # TikTok: build the lever inside this cue
             self.beat_lever(c, quick=True)
+        lv = self.lv
+        if quick:
             self.play(FadeIn(lv.hand, shift=DOWN * 0.3), run_time=c.t(0.08))
         elif hasattr(self, "dims_g"):
             self.play(FadeOut(self.dims_g), run_time=c.t(0.06))
@@ -312,7 +313,7 @@ class Q01(QAScene):
                      colors=((0, C_WORK), (2, C_EFF), (4, C_EFF)))
         e2 = self.eq("=", r"100\,\mathrm{N}", r"\times", r"0.4\,\mathrm{m}", "=", r"40\,\mathrm{J}",
                      colors=((1, C_EFF), (3, C_EFF), (5, C_WORK)))
-        grp = VGroup(e1, e2).arrange(DOWN, aligned_edge=LEFT, buff=0.18).move_to(M["panel"]).align_to(M["panel"] + UP * 1.1, UP)
+        grp = VGroup(e1, e2).arrange(DOWN, aligned_edge=LEFT, buff=0.18).move_to(M["panel"]).align_to(UP * M["eqtop"], UP)
         c.until(c.onset(1, 0.45) - 0.1)
         self.play(Write(e1), run_time=c.t(0.12))
         self.play(Write(e2), run_time=c.left(0.5))
@@ -343,12 +344,15 @@ class Q01(QAScene):
                          max_tip_length_to_length_ratio=0.5)
         rl = lat("0.1 m", M["font"] - 6, color=C_LOAD, weight=BOLD).next_to(rb, LEFT, buff=0.06)
         self.play(FadeIn(rb), FadeIn(rl), run_time=c.t(0.06))
-        e3 = self.eq(r"W_{\text{out}}", "=", r"400\,\mathrm{N}", r"\times", r"0.1\,\mathrm{m}", "=", r"40\,\mathrm{J}",
-                     colors=((0, C_WORK), (2, C_LOAD), (4, C_LOAD), (6, C_WORK)))
-        e3.next_to(self.win, DOWN, buff=0.35, aligned_edge=LEFT)
+        e3a = self.eq(r"W_{\text{out}}", "=", r"\text{load}", r"\times", r"h_L",
+                      colors=((0, C_WORK), (2, C_LOAD), (4, C_LOAD)))
+        e3b = self.eq("=", r"400\,\mathrm{N}", r"\times", r"0.1\,\mathrm{m}", "=", r"40\,\mathrm{J}",
+                      colors=((1, C_LOAD), (3, C_LOAD), (5, C_WORK)))
+        e3 = VGroup(e3a, e3b).arrange(DOWN, aligned_edge=LEFT, buff=0.18)
+        e3.next_to(self.win, DOWN, buff=0.4, aligned_edge=LEFT)
         c.until(c.onset(3, 0.7) - 0.1)
         self.play(Write(e3), run_time=c.left(0.5))
-        self.play(Indicate(e3[6], color=C_WORK), run_time=c.left(0.7))
+        self.play(Indicate(e3b[5], color=C_WORK), run_time=c.left(0.7))
         self.wout = e3
         self.ruler_L = VGroup(lvl, rb, rl)
 
@@ -414,7 +418,7 @@ class Q01(QAScene):
         t_dir = lv.rot(RIGHT)
         sq = VMobject(stroke_color=C_NORM, stroke_width=3).set_points_as_corners(
             [lv.P + t_dir * 0.22 + n_dir * 0.1, lv.P + t_dir * 0.22 + n_dir * 0.32, lv.P + n_dir * 0.32]).set_z_index(8)
-        name = lat("normal  ⊥", M["font"] + 6, color=C_NORM, weight=BOLD).next_to(n_arr.get_end(), UP, buff=0.1)
+        name = lat("normal  ⊥", M["font"] + 6, color=C_NORM, weight=BOLD).next_to(n_arr.get_end(), RIGHT, buff=0.15)
         self.sfx("pop", -10)
         self.play(GrowArrow(n_arr), run_time=c.t(0.12))
         self.play(Create(sq), FadeIn(name), run_time=c.t(0.1))
@@ -491,7 +495,7 @@ class YouTube(Q01):
             cols = {0: C_FRIC, 1: C_LOAD, 3: C_NORM}
             for k, i in enumerate((0, 1, 3)):
                 c.until(c.onset(2 * k, 0.1 + 0.25 * k))
-                self.play(Indicate(marks[i], scale_factor=1.4), self.opts[i][2].animate.set_color(cols[i]), run_time=0.45)
+                self.play(Indicate(marks[i], color=C_BAD, scale_factor=1.4), self.opts[i][2].animate.set_color(cols[i]), run_time=0.45)
             self.wait(max(0, c.left(0.3)))
         with self.cue("tip") as c:
             self.clear(c.t(0.08))
@@ -551,7 +555,7 @@ class TikTok(Q01):
             nn = lat("normal  ⊥", M["font"] + 6, color=C_NORM, weight=BOLD)
             self.add(n_arr)
             self.play(FadeOut(waves), GrowArrow(n_arr), run_time=c.t(0.12))
-            nn.next_to(n_arr.get_end(), UP, buff=0.1)
+            nn.next_to(n_arr.get_end(), RIGHT, buff=0.15)
             self.play(FadeIn(nn), run_time=c.left(0.5))
         with self.cue("answer") as c:
             self.clear(c.t(0.08))

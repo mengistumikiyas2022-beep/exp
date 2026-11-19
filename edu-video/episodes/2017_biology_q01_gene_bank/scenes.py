@@ -93,13 +93,13 @@ def jar(name_am, name_en, color, r, n, s=1.0):
     lid = RoundedRectangle(corner_radius=0.05, width=1.08, height=0.18, fill_color="#94A3B8", fill_opacity=1,
                            stroke_width=0).next_to(glass, UP, buff=0)
     rng = np.random.default_rng(len(name_en))
-    seeds = VGroup()
+    seeds = VGroup().set_z_index(3)
     rows = max(3, int(0.7 / (2.2 * r)))
     for i in range(n * rows // 3):
         x = rng.uniform(-0.38 + r, 0.38 - r)
         y = -0.5 + r + (i % rows) * (0.7 / rows) + rng.uniform(-0.02, 0.02)
         seeds.add(Ellipse(width=2 * r, height=2.6 * r, fill_color=color, fill_opacity=1, stroke_width=0)
-                  .move_to(glass.get_center() + RIGHT * x + UP * y))
+                  .move_to(glass.get_center() + RIGHT * x + UP * y).set_z_index(3))
     tag = VGroup(am(name_am, 26, weight=BOLD), lat(name_en, 18, color=DIM)).arrange(DOWN, buff=0.06).next_to(glass, DOWN, buff=0.12)
     g = VGroup(glass, lid, seeds, tag).scale(s)
     g.glass, g.seeds, g.tag = glass, seeds, tag
@@ -219,11 +219,18 @@ class Q01(QAScene):
         wheel = VGroup(Circle(radius=0.55, color=C_COLD, stroke_width=5),
                        *[Line(ORIGIN, rotate_vector(RIGHT * 0.55, a), color=C_COLD, stroke_width=4) for a in (0, PI / 2, PI, 3 * PI / 2)]
                        ).move_to(door)
-        q = lat("?", 90, color=C_ACC, weight=BOLD).move_to(door.get_top() + UP * 0.55)
-        crops = VGroup(*[jar(a, e, col, r, n, s=0.62) for a, e, col, r, n in CROPS[:3]])
+        q = lat("?", 90, color=C_ACC, weight=BOLD)
+        crops = VGroup(*[jar(a, e, col, r, n, s=0.9) for a, e, col, r, n in CROPS[:3]])
         crops.arrange(RIGHT, buff=0.35 if PORTRAIT else 0.6).next_to(title, DOWN, buff=0.35).set_x(cx)
-        if not PORTRAIT:
-            crops.arrange(DOWN, buff=0.25).scale(0.85).next_to(door, LEFT, buff=1.6)
+        if PORTRAIT:
+            crops.scale(0.8).next_to(title, DOWN, buff=0.4).set_x(cx)
+            door.next_to(crops, DOWN, buff=0.9).set_x(cx)
+            wheel.move_to(door)
+        else:
+            door.shift(RIGHT * 2.4)
+            wheel.move_to(door)
+            crops.next_to(door, LEFT, buff=1.4)
+        q.move_to(door.get_top() + UP * 0.55)
         self.sfx("whoosh", -8)
         self.play(FadeIn(title, shift=DOWN * 0.3), FadeIn(door), Create(wheel), run_time=c.t(0.2))
         self.play(LaggedStart(*[FadeIn(j, shift=DOWN * 0.3) for j in crops], lag_ratio=0.3), run_time=c.t(0.3))
@@ -334,7 +341,7 @@ class Q01(QAScene):
         name = lat("GENE BANK", 30, color=C_COLD, weight=BOLD).next_to(sf, RIGHT, buff=0.3)
         self.T = ValueTracker(25)
         th = thermometer(self.T, h=1.5 if PORTRAIT else 1.8)
-        th[0].move_to(room.get_right() + LEFT * 1.25 + DOWN * 0.15)
+        th[0].move_to(room.get_right() + LEFT * 1.35 + DOWN * 0.15)
         th[1].update(); th[2].update(); th[3].update()
         shelf = Line(room.get_left() + RIGHT * 0.4 + DOWN * h * 0.3, th[0].get_left() + LEFT * 0.35 + DOWN * h * 0.3,
                      color=C_COLD, stroke_width=3, stroke_opacity=0.6)
@@ -350,7 +357,7 @@ class Q01(QAScene):
         lbl2 = VGroup(lat("2", 26, color=C_COLD, weight=BOLD), am("ቀዝቃዛ ክፍል", 26), lat("cold", 20, color=DIM)).arrange(RIGHT, buff=0.12)
         lbl2.next_to(room[0], UP, buff=0.2)
         if PORTRAIT:
-            lbl2.next_to(room[0], DOWN, buff=0.2)
+            lbl2.next_to(room[0], UP, buff=0.15).align_to(room[0], RIGHT)
         s = seed(s=1.6).move_to(plant[2][0].get_center())
         drops = VGroup(*[droplet(0.13).move_to(s.get_center() + RIGHT * dx) for dx in (-0.25, 0.0, 0.25)])
         self.play(FadeIn(plant), FadeIn(sn), FadeIn(room), FadeIn(th[0]), FadeIn(th[1]), FadeIn(th[2]), FadeIn(th[3]),
@@ -371,6 +378,8 @@ class Q01(QAScene):
         self.sfx("whoosh", -14)
         self.play(self.T.animate.set_value(-18), Rotate(room[1], PI / 3), run_time=c.t(0.22), rate_func=smooth)
         note = lat("typical long-term storage", 18, color=DIM).next_to(th[0], DOWN, buff=0.3).shift(RIGHT * 0.2)
+        if PORTRAIT:
+            note.next_to(room[0], DOWN, buff=0.15).align_to(room[0], RIGHT)
         self.play(FadeIn(note), run_time=c.t(0.05))
         if not quick:
             c.until(self.at(c, "እንዲህ") - 0.1)
@@ -399,14 +408,14 @@ class Q01(QAScene):
         # zoom into the cold room: it becomes the whole vault
         cx = L["cx"]
         if PORTRAIT:
-            W, H, ctr = 6.4, 6.6, np.array([cx, 1.6, 0])
+            W, H, ctr = 6.4, 6.2, np.array([cx, 1.85, 0])
         else:
-            W, H, ctr = 12.4, 5.9, np.array([0, 0.45, 0])
+            W, H, ctr = 12.4, 5.0, np.array([0, 0.95, 0])
         big = RoundedRectangle(corner_radius=0.3, width=W, height=H, fill_color=VAULT_FILL, fill_opacity=1,
                                stroke_color=C_COLD, stroke_width=5).move_to(ctr)
         sf = snowflake(0.32).move_to(big.get_corner(UL) + RIGHT * 0.6 + DOWN * 0.55)
         name = lat("GENE BANK", 30, color=C_COLD, weight=BOLD).next_to(sf, RIGHT, buff=0.3)
-        th_target = big.get_corner(UR) + LEFT * (0.7 if PORTRAIT else 0.9) + DOWN * (0.6 + th[0][0].height / 2)
+        th_target = big.get_corner(UR) + LEFT * (1.0 if PORTRAIT else 1.4) + DOWN * (0.6 + th[0][0].height / 2)
         self.play(ReplacementTransform(d["room"][0], big), ReplacementTransform(d["room"][1], sf),
                   ReplacementTransform(d["room"][2], name), FadeOut(d["room"][3]),
                   th[0].animate.move_to(th_target + DOWN * 0.0 + LEFT * 0.0), run_time=c.t(0.12))
@@ -430,7 +439,7 @@ class Q01(QAScene):
         more = lat("…", 60, color=C_COLD).next_to(js, RIGHT, buff=0.25) if not PORTRAIT else lat("…", 60, color=C_COLD).next_to(js, DOWN, buff=0.0)
         self.play(GrowFromCenter(brace), FadeIn(blbl), FadeIn(more), run_time=c.t(0.1))
         c.until(self.at(c, "እያንዳንዱ") - 0.1)
-        self.play(LaggedStart(*[Indicate(j.glass, color=C_SEED, scale_factor=1.08) for j in js], lag_ratio=0.2), run_time=c.left(0.7))
+        self.play(LaggedStart(*[Indicate(j, color=C_SEED, scale_factor=1.08) for j in js], lag_ratio=0.2), run_time=c.left(0.7))
         self.vault = VGroup(big, sf, name, shelves, js, brace, blbl, more)
         self.vault_th = th
 
@@ -464,17 +473,17 @@ class Q01(QAScene):
         if PORTRAIT:
             W, H = 3.1, 3.4
         else:
-            W, H = 6.0, 2.6
+            W, H = 6.1, 2.95
         box = RoundedRectangle(corner_radius=0.2, width=W, height=H, fill_color=C_CARD, fill_opacity=1,
                                stroke_color=col, stroke_width=4)
         lt = self.badge(letter, color=col, size=24)
         icon = icon_fn()
-        icon.scale_to_fit_height(0.95 if PORTRAIT else 1.15)
+        icon.scale_to_fit_height(0.95 if PORTRAIT else 1.35)
         if icon.width > (W - 0.5 if PORTRAIT else 1.9):
             icon.scale_to_fit_width(W - 0.5 if PORTRAIT else 1.9)
-        nm = wrap(name, (W - 0.4) if PORTRAIT else (W - 2.6), 22 if PORTRAIT else 24, weight=BOLD)
-        r1 = am(role_am, 24 if PORTRAIT else 28, color=col, weight=BOLD)
-        r2 = am(role_en, 18 if PORTRAIT else 20, color=DIM)
+        nm = wrap(name, (W - 0.4) if PORTRAIT else (W - 2.6), 22 if PORTRAIT else 28, weight=BOLD)
+        r1 = am(role_am, 24 if PORTRAIT else 32, color=col, weight=BOLD)
+        r2 = am(role_en, 18 if PORTRAIT else 22, color=DIM)
         if PORTRAIT:
             text = VGroup(nm, r1, r2).arrange(DOWN, buff=0.12)
             fit(text, W - 0.35)
@@ -591,7 +600,8 @@ class TikTok(Q01):
             self.play(FadeIn(self.q_badge, shift=DOWN * 0.2), run_time=c.t(0.06))
             self.play(Write(self.q_stem), run_time=c.t(0.5))
             if len(self.q_hl):
-                self.play(self.q_hl.animate.set_color(C_COLD), Indicate(self.q_hl, color=C_COLD, scale_factor=1.3), run_time=c.left(0.7))
+                self.q_hl.set_color(C_COLD)
+                self.play(Indicate(self.q_hl, color=C_COLD, scale_factor=1.3), run_time=c.left(0.7))
         with self.cue("tt_opts", subtitle=False) as c:
             self.beat_opts(c)
         with self.cue("tt_pause") as c:

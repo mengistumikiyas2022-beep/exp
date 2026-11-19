@@ -12,6 +12,33 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "pipeline"))
 from qa_kit import *  # noqa: E402,F401,F403  (must come first: sets the 9:16 frame)
+import qa_kit  # noqa: E402
+
+
+class _NoLigText(Text):
+    """find_word() counts characters, but Pango merges 'fi'/'fl'/'ff' into one glyph, which shifts every
+    highlight after a ligature ("fleeing", "finds"). Turn ligatures off for this episode's text."""
+    def __init__(self, *a, **kw):
+        kw.setdefault("disable_ligatures", True)
+        super().__init__(*a, **kw)
+
+
+def _find_word(line, word):
+    """find_word() for ligature-free Text: there every character, spaces included, is one submobject."""
+    src = getattr(line, "src", line.text)
+    i = src.find(word)
+    while i >= 0:
+        before = src[i - 1] if i > 0 else " "
+        after = src[i + len(word)] if i + len(word) < len(src) else " "
+        if not before.isalpha() and not after.isalpha():
+            return line[i:i + len(word)]
+        i = src.find(word, i + 1)
+    return None
+
+
+qa_kit.Text = _NoLigText      # qa_kit.lat / wrap look Text up in their module globals
+qa_kit.find_word = _find_word  # ... and build_question / phrase look find_word up there too
+find_word = _find_word
 
 HERE = Path(__file__).resolve().parent
 Q = json.loads((HERE / "script.json").read_text())["question"]
@@ -31,7 +58,7 @@ OPT_KEEP = ("victims of circumstances", "deserve help", "A woman fleeing an abus
 if PORTRAIT:
     LAY = dict(p_size=23, o_size=22, p_top=5.0, w=6.3)
 else:
-    LAY = dict(p_size=25, o_size=23, p_top=3.6, w=12.8)
+    LAY = dict(p_size=23, o_size=21, p_top=3.85, w=13.5)
 
 
 # ------------------------------------------------------------------ helpers
@@ -124,13 +151,13 @@ class Q01(QAScene):
         for letter, text in Q["options"].items():
             lt = lat(letter, LAY["o_size"] + 4, color=C_ACCENT, weight=BOLD)
             body = pwrap(text, W - 1.5, LAY["o_size"], OPT_KEEP, line_buff=0.1)
-            box = RoundedRectangle(corner_radius=0.12, width=W, height=max(body.height + 0.3, 0.62), stroke_color=DIM,
+            box = RoundedRectangle(corner_radius=0.12, width=W, height=max(body.height + 0.26, 0.56), stroke_color=DIM,
                                    stroke_width=2, fill_color=C_CARD, fill_opacity=1).set_z_index(-2)
             lt.move_to(box.get_left() + RIGHT * 0.35)
             body.next_to(lt, RIGHT, buff=0.3).set_y(box.get_y())
             rows.add(VGroup(box, lt, body))
-        rows.arrange(DOWN, buff=0.13)
-        rows.move_to(L["cx"] * RIGHT).next_to(self.panel, DOWN, buff=0.75 if not PORTRAIT else 0.6)
+        rows.arrange(DOWN, buff=0.1)
+        rows.move_to(L["cx"] * RIGHT).next_to(self.panel, DOWN, buff=0.55)
         self.rows = rows
         return rows
 
@@ -160,11 +187,13 @@ class Q01(QAScene):
                                stroke_width=2.5, fill_color=C_PAPER, fill_opacity=1).set_z_index(-2)
         inner.move_to(box)
         paper = VGroup(box, inner).next_to(title, DOWN, buff=0.5).set_x(L["cx"])
-        opt = pwrap("C   A woman fleeing an abusive husband is right away homeless.", W - 0.6,
-                    28 if not PORTRAIT else 25, ("A woman fleeing", "an abusive husband"))
+        opt = pwrap(Q["options"]["C"], W - 1.3, 28 if not PORTRAIT else 25, ("A woman fleeing", "an abusive husband"))
         obox = RoundedRectangle(corner_radius=0.14, width=W, height=opt.height + 0.4, stroke_color=DIM,
                                 stroke_width=2, fill_color=C_CARD, fill_opacity=1).set_z_index(-2)
-        opt.move_to(obox)
+        letter = lat("C", 32, color=C_ACCENT, weight=BOLD).move_to(obox.get_left() + RIGHT * 0.35)
+        opt.next_to(letter, RIGHT, buff=0.3).set_y(obox.get_y())
+        opt = VGroup(*opt)
+        obox.add(letter)
         orow = VGroup(obox, opt).next_to(paper, DOWN, buff=1.1).set_x(L["cx"])
         self.sfx("whoosh", -8)
         self.play(FadeIn(title, shift=DOWN * 0.3), FadeIn(paper), run_time=c.t(0.18 * f))
@@ -178,8 +207,6 @@ class Q01(QAScene):
         self.sfx("pop", -10)
         self.play(*[GrowFromEdge(h, LEFT) for h in hls], *[Create(x) for x in arrows], run_time=c.t(0.25 * f))
         q = lat("?", 120, color=C_BAD, weight=BOLD).next_to(orow, RIGHT if not PORTRAIT else DOWN, buff=0.25)
-        if not PORTRAIT:
-            q.next_to(orow, DOWN, buff=0.15).set_x(L["cx"])
         self.play(FadeIn(q, scale=0.4), run_time=c.t(0.12 * f))
         self.play(Wiggle(q), run_time=max(1 / 30, c.left(0.6) if f >= 1 else c.t(0.1)))
         self.hook = VGroup(title, paper, orow, hls, arrows, q)
@@ -289,6 +316,8 @@ class Q01(QAScene):
         # same words: the woman + the abusive husband really are in the paragraph
         g1 = self.match_pair(self.ph(2, "A woman fleeing an abusive husband"), seek(self.pl, "an abusive husband"),
                              C_KEY, c.t(0.22), angle=-0.4)
+        hw = marker(seek(self.pl, "the woman who fled"), C_KEY)
+        self.play(GrowFromEdge(hw, LEFT), run_time=c.t(0.05))
         c.until(c.onset(1, 0.35))
         # "right away": search the paragraph — nothing there
         ra = self.ph(2, "right away")
@@ -309,7 +338,7 @@ class Q01(QAScene):
         self.play(FadeOut(mag), FadeIn(nf), Create(s), FadeIn(m, scale=0.5),
                   self.rows[2][0].animate.set_stroke(C_BAD, width=4), run_time=c.left(0.5))
         self.marks.append(m)
-        self.cleanup = VGroup(g1[1], g1[2], nf, h)
+        self.cleanup = VGroup(g1[1], g1[2], nf, h, hw)
 
     def beat_matchD(self, c):
         self.play(FadeOut(self.cleanup), run_time=c.t(0.06))
@@ -403,6 +432,8 @@ class YouTube(Q01):
             self.beat_matchD(c)
         with self.cue("answer") as c:
             self.clear(c.t(0.08))
+            for r in self.opts:          # undo the trap's yellow words before the card comes back
+                r[2].set_color(INK)
             self.beat_answer(c, "A", VERDICT)
         with self.cue("tip") as c:
             self.clear(c.t(0.06))

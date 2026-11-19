@@ -104,7 +104,7 @@ def jar(tex, color, s=1.0):
     fill = Rectangle(width=1.26, height=1.0, stroke_width=0, fill_color=color, fill_opacity=1).align_to(body, DOWN).shift(UP * 0.07)
     lid = RoundedRectangle(corner_radius=0.06, width=1.05, height=0.22, stroke_color=BLK, stroke_width=5,
                            fill_color="#64748B", fill_opacity=1).next_to(body, UP, buff=0)
-    lab = formula(tex, BLK, 40).set_stroke(width=0).move_to(fill)
+    lab = MathTex(r"\mathrm{" + tex + "}", font_size=40, color=BLK).move_to(fill)
     if lab.width > 1.15:
         lab.scale_to_fit_width(1.15)
     return VGroup(body, fill, lid, lab).scale(s)
@@ -129,7 +129,7 @@ def furnace(s=1.0):
 
 
 def pane(s=1.0, qmark=True):
-    glass = Rectangle(width=1.9, height=1.7, stroke_width=0, fill_color=C_GLASS, fill_opacity=0.55)
+    glass = Rectangle(width=1.9, height=1.7, stroke_width=0, fill_color=C_GLASS, fill_opacity=0.9)
     frame = Rectangle(width=1.9, height=1.7, stroke_color=BLK, stroke_width=12)
     inner = Rectangle(width=1.9, height=1.7, stroke_color="#B45309", stroke_width=7)
     bars = VGroup(Line(glass.get_top(), glass.get_bottom(), color="#B45309", stroke_width=7),
@@ -145,9 +145,13 @@ def recipe_scene(scale=1.0):
     """three jars → furnace → window pane with '?' (the answer is never named)."""
     jars = VGroup(jar("SiO_2", C_SI), jar("Na_2CO_3", C_NA), jar("CaCO_3", C_CA)).arrange(RIGHT, buff=0.3)
     fur = furnace(0.95).next_to(jars, DOWN, buff=0.45)
-    arrows = VGroup(*[Arrow(j.get_bottom(), fur.get_top() + RIGHT * 0.5 * (k - 1), buff=0.08, color=BLK,
-                            stroke_width=8, max_tip_length_to_length_ratio=0.35) for k, j in enumerate(jars)])
-    out = Arrow(fur.get_right(), fur.get_right() + RIGHT * 1.0, buff=0.05, color=BLK, stroke_width=10)
+    arrows = VGroup(*[Arrow(j.get_bottom(), fur.get_top() + RIGHT * 0.7 * (k - 1), buff=0.06, color=WHITE,
+                            stroke_width=10, tip_length=0.25, max_tip_length_to_length_ratio=1, max_stroke_width_to_length_ratio=100)
+                      for k, j in enumerate(jars)])
+    for a in arrows:
+        a.set_stroke(BLK, 16, background=True)
+    out = Arrow(fur.get_right(), fur.get_right() + RIGHT * 1.0, buff=0.05, color=WHITE, stroke_width=12, tip_length=0.3)
+    out.set_stroke(BLK, 18, background=True)
     p = pane(0.95).next_to(out, RIGHT, buff=0.1)
     return VGroup(jars, arrows, fur, out, p).scale(scale)
 
@@ -158,14 +162,16 @@ class ThumbTrap(Scene):
         background(self, "#7C2D12", "#F97316")
         band = exam_band()
         top = band.get_bottom()[1]
-        h1 = amb("የትኛው", 112)
-        h2 = amb("መስታወት?", 112, YEL)
+        h1 = amb("የትኛው", 104)
+        h2 = amb("መስታወት?", 96, YEL)
         head = VGroup(h1, h2).arrange(DOWN, aligned_edge=LEFT, buff=0.05).to_edge(LEFT, buff=0.55)
         head.set_y(top - 0.4 - head.height / 2)
         sub = bold("SAND + SODA + LIMESTONE", 30, WHITE, stroke=7).next_to(head, DOWN, buff=0.35, aligned_edge=LEFT)
         r = recipe_scene(1.0)
-        r.scale_to_fit_height(top - (-config.frame_height / 2) - 0.7).to_edge(RIGHT, buff=0.45)
-        r.set_y((top - config.frame_height / 2) / 2)
+        r.scale_to_fit_height(top + 2.75 - 0.35)
+        if r.width > 6.6:
+            r.scale_to_fit_width(6.6)
+        r.move_to(np.array([6.45 - r.width / 2, (top - 0.35 - 2.75) / 2, 0]))
         self.add(r, head, sub, band)
 
 
@@ -178,12 +184,13 @@ class ThumbVersus(Scene):
         row = VGroup(formula("SiO_2", C_SI, 110), formula("+", WHITE, 110), formula("Na_2CO_3", C_NA, 110),
                      formula("+", WHITE, 110), formula("CaCO_3", C_CA, 110)).arrange(RIGHT, buff=0.25)
         row.scale_to_fit_width(12.4).set_x(0).set_y(top - 0.45 - row.height / 2)
-        fl = VGroup(flame(0.9, C_HOT), flame(0.65, YEL).shift(DOWN * 0.08))
-        eq = bold("=", 150, WHITE, stroke=12)
-        p = pane(1.25)
+        fur = furnace(1.15)
+        eq = bold("→", 150, WHITE, stroke=12)
+        p = pane(1.35)
         glass = bold("GLASS", 110, WHITE, stroke=12)
-        bottom = VGroup(fl, eq, p, glass).arrange(RIGHT, buff=0.45)
-        bottom.scale_to_fit_width(min(bottom.width, 10.5)).set_x(-0.9).to_edge(DOWN, buff=0.45)
+        bottom = VGroup(fur, eq, p, glass).arrange(RIGHT, buff=0.45)
+        bottom.scale_to_fit_width(min(bottom.width, 11.2)).set_x(-0.6)
+        bottom.set_y((row.get_bottom()[1] - config.frame_height / 2) / 2 + 0.15)
         self.add(row, bottom, band)
 
 

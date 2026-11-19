@@ -106,7 +106,7 @@
       "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
     },
     "tt_q": {
-      "sub": "2017 ማትሪክ ጥያቄ 1፦ input work ለመስራት machine ላይ የሚደረገው ሃይል — friction፣ load፣ effort ወይስ normal?",
+      "sub": "ጥያቄ 1፦ input work ለመስራት machine ላይ የሚደረገው ሃይል ምን ይባላል?",
       "tts": "ጥያቄ አንድ። ኢንፑት ወርክ ለመስራት፣ ሲምፕል ማሽን ላይ የሚደረገው ሃይል ምን ይባላል? ፍሪክሽን፣ ሎድ፣ ኤፈርት፣ ወይስ ኖርማል?"
     },
     "tt_pause": {
@@ -123,9 +123,40 @@
     }
   },
   "timelines": {
-    "youtube": ["hook1", "hook2", "intro", "q1", "optA", "optB", "optC", "optD", "pause", "trap", "lab",
-                "lever", "push", "workin", "loadout", "friction", "normal", "answer", "whynot", "tip", "next", "outro"],
-    "tiktok": ["hook2", "tt_q", "tt_pause", "push", "workin", "tt_others", "answer", "tt_cta"]
+    "youtube": [
+      "hook1",
+      "hook2",
+      "intro",
+      "q1",
+      "optA",
+      "optB",
+      "optC",
+      "optD",
+      "pause",
+      "trap",
+      "lab",
+      "lever",
+      "push",
+      "workin",
+      "loadout",
+      "friction",
+      "normal",
+      "answer",
+      "whynot",
+      "tip",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook2",
+      "tt_q",
+      "tt_pause",
+      "push",
+      "workin",
+      "tt_others",
+      "answer",
+      "tt_cta"
+    ]
   },
   "chapters": {
     "hook1": "መግቢያ (Intro)",

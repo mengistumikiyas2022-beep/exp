@@ -154,11 +154,11 @@ class ThumbTrap(Scene):
         h2 = amb("ነው?", 120, YEL)
         head = VGroup(h1, h2).arrange(DOWN, aligned_edge=LEFT, buff=0.02).to_edge(LEFT, buff=0.55)
         head.set_y(top - 0.35 - head.height / 2)
-        sub = bold("POWER FUNCTION?", 34, C_POW, stroke=7).next_to(head, DOWN, buff=0.35, aligned_edge=LEFT)
-        pair = swap_pair(150).to_edge(RIGHT, buff=0.7)
-        pair.set_y((top - config.frame_height / 2) / 2 + 0.25)
+        sub = bold("POWER FUNCTION?", 40, C_POW, stroke=8).next_to(head, DOWN, buff=0.35, aligned_edge=LEFT)
+        pair = swap_pair(150).scale_to_fit_width(5.4).to_edge(RIGHT, buff=0.55)
+        pair.set_y((top - config.frame_height / 2) / 2 + 0.45)
         ring = Ellipse(width=pair[2][1].width + 0.7, height=pair[2][1].height + 0.6, color=C_BAD, stroke_width=10).move_to(pair[2][1])
-        q = bold("?", 120, YEL, stroke=12).next_to(pair, DOWN, buff=0.05).shift(LEFT * 0.4)
+        q = bold("?", 120, YEL, stroke=12).next_to(pair, DOWN, buff=0.0).set_x(pair[1].get_x())
         self.add(glow(pair, WHITE, w=24), pair, ring, q, head, sub, band)
 
 
@@ -175,8 +175,10 @@ class ThumbVersus(Scene):
         row.set_y(top - 0.45 - row.height / 2)
         f1 = mtex(["k", r"\cdot", "x", "^{a}"], 130, [WHITE, WHITE, C_X, YEL])
         f2 = mtex(["b", "^{x}"], 130, [YEL, C_X])
-        pair = VGroup(f1, f2).arrange(RIGHT, buff=1.6).set_x(-1.4).to_edge(DOWN, buff=0.6)
-        q = bold("?", 200, YEL, stroke=14).to_edge(RIGHT, buff=1.0).to_edge(DOWN, buff=0.3)
+        vs2 = bold("vs", 70, WHITE, stroke=10)
+        pair = VGroup(f1, vs2, f2).arrange(RIGHT, buff=0.8).scale_to_fit_width(8.2)
+        pair.move_to(LEFT * 1.4 + UP * ((top - config.frame_height / 2) / 2 - 0.1))
+        q = bold("?", 200, YEL, stroke=14).next_to(pair, RIGHT, buff=0.7).shift(UP * 0.4)
         self.add(pair, q, row, band)
 
 

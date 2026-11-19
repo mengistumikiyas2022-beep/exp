@@ -31,13 +31,17 @@ if PORTRAIT:
              read=np.array([1.75, 1.15, 0]), read_vertical=True,
              pane=np.array([-1.55, -1.45, 0]), bottle=np.array([0.95, -1.45, 0]), ps=0.78,
              eq_y=(4.6, 3.7), eq_font=30, name_y=4.25, name_font=60,
+             eq_park=(np.array([-0.3, 5.05, 0]), np.array([-0.3, 4.6, 0])), eq_park_s=0.7,
+             name_pos=np.array([-0.3, 3.6, 0]), name_font2=60,
              bar_w=4.7, bar_h=0.5, bar_font=19, bars_c=np.array([-0.3, 1.0, 0]))
 else:
-    G = dict(fur=np.array([-3.4, -0.45, 0]), fs=0.9, jar_y=2.75, jar_xs=(-5.6, -3.4, -1.2), js=0.9,
-             read=np.array([-3.4, -2.15, 0]), read_vertical=False,
-             pane=np.array([1.4, -0.55, 0]), bottle=np.array([3.6, -0.55, 0]), ps=1.0,
-             eq_y=(2.9, 1.95), eq_font=44, name_y=2.45, name_font=80,
-             bar_w=7.4, bar_h=0.55, bar_font=26, bars_c=np.array([0.0, 0.25, 0]))
+    G = dict(fur=np.array([-3.7, -0.8, 0]), fs=1.25, jar_y=3.0, jar_xs=(-6.0, -3.7, -1.4), js=1.0,
+             read=np.array([0.6, 0.6, 0]), read_vertical=False,
+             pane=np.array([2.3, -1.0, 0]), bottle=np.array([4.9, -1.0, 0]), ps=1.3,
+             eq_y=(2.95, 1.95), eq_font=48, name_y=2.45, name_font=80,
+             eq_park=(np.array([-4.3, 3.45, 0]), np.array([-4.3, 2.85, 0])), eq_park_s=0.6,
+             name_pos=np.array([2.4, 2.3, 0]), name_font2=64,
+             bar_w=9.0, bar_h=0.7, bar_font=30, bars_c=np.array([0.0, 0.3, 0]))
 
 
 def chem(tex, color=INK, size=40):
@@ -173,7 +177,7 @@ def comp_bar(key):
         if tex:
             lab = chem(tex, BG, G["bar_font"])
             if lab.width + 0.08 < w:
-                labels.add(lab.move_to(seg))
+                labels.add(lab.move_to(seg).set_z_index(3))
         x += w
     frame = Rectangle(width=W, height=H, stroke_color=INK, stroke_width=2)
     head = lat(title, G["bar_font"] + 6, color=INK, weight=BOLD).next_to(frame, UP, buff=0.12, aligned_edge=LEFT)
@@ -209,8 +213,9 @@ class Q01(QAScene):
         for i, (row, t) in enumerate(zip(self.opts, self.opt_times(c, 4, start, span))):
             c.until(t - 0.05)
             self.sfx("pop", -14)
-            self.play(FadeIn(row, shift=RIGHT * 0.3), Indicate(row[1], color=C_ACC, scale_factor=1.3),
-                      run_time=min(0.4, c.dur * span / 4 * 0.8))
+            rt = min(0.5, c.dur * span / 4 * 0.8)
+            self.play(FadeIn(row, shift=RIGHT * 0.3), run_time=rt * 0.5)
+            self.play(Indicate(row[1], color=C_ACC, scale_factor=1.3), run_time=rt * 0.5)
         self.wait(max(0, c.left(0.2)))
 
     # ------------------------------------------------------------------ hook
@@ -245,7 +250,8 @@ class Q01(QAScene):
         q = lat("?", 36, color=C_ACC, weight=BOLD).move_to(D[0].get_right() + LEFT * 0.45)
         eq = MathTex(r"\mathrm{SiO_2}", r"\overset{?}{=}", r"\text{quartz}", font_size=44 if PORTRAIT else 50)
         eq[0].set_color(C_SI); eq[1].set_color(C_ACC)
-        eq.next_to(self.opts, DOWN, buff=0.35).set_x(L["cx"])
+        eq.scale_to_fit_height(min(eq.height, D[0].height * 0.8))
+        eq.move_to(D[0]).set_x(D[0].get_right()[0] - (1.0 if PORTRAIT else 1.6) - eq.width / 2)
         self.play(Create(u1), Indicate(w1, color=C_SI, scale_factor=1.2), run_time=c.t(0.18))
         self.play(D[0].animate.set_stroke(C_ACC, width=5), Write(eq), run_time=c.t(0.22))
         self.play(FadeIn(q, scale=0.4), run_time=c.t(0.08))
@@ -281,6 +287,7 @@ class Q01(QAScene):
             row = VGroup(num, unit).arrange(RIGHT, buff=0.06, aligned_edge=UP)
             self.readout = VGroup(therm, lbl, row).arrange(DOWN, buff=0.15).move_to(G["read"])
             num.add_updater(lambda m: m.set_value(self.temp.get_value()))
+            unit.add_updater(lambda m: m.next_to(num, RIGHT, buff=0.06).align_to(num, UP))
         else:
             self.readout = VGroup(therm, lbl, num, unit).arrange(RIGHT, buff=0.15).move_to(G["read"])
             num.add_updater(lambda m: m.set_value(self.temp.get_value()).next_to(lbl, RIGHT, buff=0.15))
@@ -393,28 +400,26 @@ class Q01(QAScene):
                   run_time=c.left(0.6))
         self.products = VGroup(pane, bot)
 
+    def name_text(self):
+        t = lat("Soda-lime glass", G["name_font2"], color=INK, weight=BOLD)
+        t[0:4].set_color(C_NA)
+        t[5:9].set_color(C_CA)
+        return fit(t).move_to(G["name_pos"])
+
     def beat_name(self, c, srcs):
         """srcs = (soda source mobject, lime source mobject): 'Soda' and 'lime' fly out of them."""
-        f = G["name_font"]
-        soda = lat("Soda", f, color=C_NA, weight=BOLD)
-        dash = lat("-", f, color=INK, weight=BOLD)
-        lime = lat("lime", f, color=C_CA, weight=BOLD)
-        glass = lat("glass", f, color=INK, weight=BOLD)
-        name = VGroup(soda, dash, lime, glass).arrange(RIGHT, buff=0.12, aligned_edge=DOWN)
-        glass.shift(RIGHT * 0.15)
-        fit(name)
-        name.move_to(UP * G["name_y"] + RIGHT * L["cx"])
+        name = self.name_text()
         old = getattr(self, "eqs", VGroup())
         if len(old):
-            self.play(old.animate.set_opacity(0.3), run_time=c.t(0.06))
+            self.play(*[e.animate.scale(G["eq_park_s"]).move_to(P).set_opacity(0.55) for e, P in zip(old, G["eq_park"])],
+                      run_time=c.t(0.1))
         c.until(at(c, 0.25) - 0.1)
-        self.play(TransformFromCopy(srcs[0], soda), run_time=c.t(0.16))
+        self.play(TransformFromCopy(srcs[0], name[0:4]), run_time=c.t(0.16))
         c.until(at(c, 0.5) - 0.1)
-        self.play(TransformFromCopy(srcs[1], lime), run_time=c.t(0.16))
+        self.play(TransformFromCopy(srcs[1], name[5:9]), run_time=c.t(0.16))
         c.until(at(c, 0.72) - 0.1)
         self.sfx("sparkle", -8)
-        self.play(FadeIn(dash), FadeIn(glass, shift=LEFT * 0.2), *([FadeOut(old)] if len(old) else []),
-                  run_time=c.t(0.1))
+        self.play(FadeIn(name[4]), FadeIn(name[9:], shift=LEFT * 0.2), run_time=c.t(0.1))
         box = SurroundingRectangle(name, color=C_ACC, buff=0.18, corner_radius=0.12)
         self.play(Create(box), Indicate(self.products, color=WHITE, scale_factor=1.05), run_time=c.left(0.7))
         self.name_grp = VGroup(name, box)
@@ -455,22 +460,18 @@ class Q01(QAScene):
         self.ring, self.pyrex = ring, pyrex
 
     def beat_quartz(self, c, rt=None):
-        q = self.bars[2]
-        self.grow_bar(q, rt or c.t(0.35))
-        only = MathTex(r"100\%\ \mathrm{SiO_2}", font_size=G["bar_font"] + 10, color=C_SI)
+        q, sl = self.bars[2], self.bars[0]
+        T = rt or c.t(0.35)
+        self.grow_bar(q, T * (0.6 if rt else 1.0))
+        only = MathTex(r"100\%\ \mathrm{SiO_2}", font_size=G["bar_font"] + 10, color=BG)
         only.move_to(q.frame).set_z_index(3)
         bg = BackgroundRectangle(only, color=C_SI, fill_opacity=1, buff=0.05)
-        only.set_color(BG)
         q.labels.set_opacity(0)
-        self.play(FadeIn(bg), FadeIn(only), run_time=(rt or c.t(0.35)) * 0.3)
-        sl = self.bars[0]
+        self.play(FadeIn(bg), FadeIn(only), run_time=T * 0.2 if rt else T * 0.3)
         if rt is None:
             c.until(at(c, 0.55) - 0.1)
-        # "no soda, no lime": the soda & lime slices are missing from quartz
-        ghost = VGroup(*[s.copy() for s in sl.segs[1:3]])
-        self.play(ghost.animate.move_to(q.frame.get_right() + RIGHT * 0.0 + UP * 0.0).set_opacity(0.0),
-                  Indicate(sl.segs[1:3], color=WHITE), run_time=c.left(0.5) if rt is None else rt * 0.3)
-        self.remove(ghost)
+        # "no soda, no lime": point at the soda & lime slices that quartz does not have
+        self.play(Indicate(sl.segs[1:3], color=WHITE), run_time=T * 0.18 if rt else c.left(0.45))
         if rt is None:
             self.play(Circumscribe(q.frame, color=C_SI), run_time=c.left(0.7))
 
@@ -590,15 +591,11 @@ class TikTok(Q01):
             self.play(FadeIn(pane, shift=DOWN * 0.3), FadeIn(bot, shift=DOWN * 0.3), run_time=c.t(0.08))
             self.products = VGroup(pane, bot)
             src_na, src_ca = self.jars[1].formula, self.jars[2].formula
-            f = G["name_font"]
-            soda = lat("Soda", f, color=C_NA, weight=BOLD)
-            lime = lat("lime", f, color=C_CA, weight=BOLD)
-            name = VGroup(soda, lat("-", f, weight=BOLD), lime, lat("glass", f, weight=BOLD)).arrange(RIGHT, buff=0.12)
-            fit(name).move_to(UP * G["name_y"] + RIGHT * L["cx"])
-            self.play(ReplacementTransform(src_na, soda), run_time=c.t(0.07))
-            self.play(ReplacementTransform(src_ca, lime), run_time=c.t(0.07))
+            name = self.name_text()
+            self.play(ReplacementTransform(src_na, name[0:4]), run_time=c.t(0.07))
+            self.play(ReplacementTransform(src_ca, name[5:9]), run_time=c.t(0.07))
             self.sfx("sparkle", -8)
-            self.play(FadeIn(name[1]), FadeIn(name[3]), Create(SurroundingRectangle(name, color=C_ACC, buff=0.15)),
+            self.play(FadeIn(name[4]), FadeIn(name[9:]), Create(SurroundingRectangle(name, color=C_ACC, buff=0.15)),
                       run_time=c.left(0.6))
         with self.cue("tt_others") as c:
             self.clear(c.t(0.05))

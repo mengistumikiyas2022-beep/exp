@@ -221,7 +221,11 @@ class QAScene(VoiceScene):
     def beat_countdown(self, c):
         ring = Circle(radius=0.7, color=C_ACCENT, stroke_width=8, fill_color=BG, fill_opacity=0.9)
         if PORTRAIT:
-            ring.scale(0.9).move_to(L["cx"] * RIGHT + UP * (self.qcard.get_bottom()[1] - 2.0 if hasattr(self, "qcard") else -2.0))
+            cb = self.qcard.get_bottom()[1] if hasattr(self, "qcard") else 0.0
+            if cb - L["sub_top"] >= 1.6:      # room between the card and the subtitle: centre it there
+                ring.scale(0.9).move_to(L["cx"] * RIGHT + UP * (cb + L["sub_top"]) / 2)
+            else:                             # tall card: small ring right of the (short) "3… 2… 1…" subtitle
+                ring.scale(0.6).move_to(RIGHT * 2.3 + DOWN * 3.15)
         else:
             ring.scale(0.85).move_to(RIGHT * (config.frame_width / 2 - 0.8) + UP * (config.frame_height / 2 - 0.8))
         ring.set_z_index(20)

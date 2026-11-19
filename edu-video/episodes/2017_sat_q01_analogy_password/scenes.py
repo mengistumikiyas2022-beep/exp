@@ -317,11 +317,11 @@ class Q01(QAScene):
         self.reject(2, "ሌላ computer", c.left(0.8))
 
     def beat_testB(self, c, quick=False):
-        self.put_in(1, c.t(0.12) if not quick else 0.35)
+        self.put_in(1, c.t(0.12) if not quick else 0.25)
         dots = VGroup(*[Dot(radius=0.045 * M["s"], color="#0F172A") for _ in range(6)]).arrange(RIGHT, buff=0.06 * M["s"])
         dots.move_to(self.pc.field).align_to(self.pc.field, LEFT).shift(RIGHT * 0.15 * M["s"])
         self.play(LaggedStart(*[FadeIn(d, scale=0.3) for d in dots], lag_ratio=0.5),
-                  self.pc.cursor.animate.shift(RIGHT * (dots.width + 0.06)), run_time=c.t(0.18) if not quick else 0.6)
+                  self.pc.cursor.animate.shift(RIGHT * (dots.width + 0.06)), run_time=c.t(0.18) if not quick else 0.4)
         self.sfx("ding", -8)
         desk = VGroup(*[RoundedRectangle(corner_radius=0.04, width=0.32, height=0.26, fill_color=col, fill_opacity=1,
                                          stroke_width=0) for col in ("#F472B6", C_ACC, C_REL, C_VX)]).arrange(RIGHT, buff=0.14)
@@ -329,10 +329,10 @@ class Q01(QAScene):
         ok = lat("unlocked", round(M["font"] * 0.8), color=C_REL, weight=BOLD).move_to(self.pc.screen.get_center() + UP * 0.12 * M["s"])
         self.play(self.pc.lock.shackle.animate.shift(UP * 0.08), self.pc.lock.animate.set_color(C_REL),
                   self.pc.frame.animate.set_stroke(C_REL, width=7), self.arr2.animate.set_color(C_REL),
-                  self.tray[1].box.animate.set_stroke(C_REL, width=5), run_time=c.t(0.1) if not quick else 0.35)
+                  self.tray[1].box.animate.set_stroke(C_REL, width=5), run_time=c.t(0.1) if not quick else 0.25)
         self.play(FadeOut(VGroup(self.pc[4], self.pc.field, self.pc.cursor, dots, self.pc.lock)),
                   self.pc.screen.animate.set_fill("#14532D"), FadeIn(ok), FadeIn(desk, shift=UP * 0.1),
-                  run_time=c.t(0.12) if not quick else 0.4)
+                  run_time=c.t(0.12) if not quick else 0.3)
         chk = check_mark(r=0.2 if PORTRAIT else 0.24).move_to(self.slot.get_corner(UR)).set_z_index(10)
         self.sfx("sparkle", -10)
         self.play(FadeIn(chk, scale=0.5), Indicate(self.arr1[0], color=WHITE), Indicate(self.arr2[0], color=WHITE),
@@ -459,8 +459,8 @@ class TikTok(Q01):
         with self.cue("tt_test") as c:
             for i, k in ((0, 0), (2, 1), (3, 2)):
                 c.until(c.onset(k, 0.08 + 0.2 * k) - 0.05)
-                self.put_in(i, 0.35)
-                self.reject(i, "አይከፍትም", 0.6)
+                self.put_in(i, 0.25)
+                self.reject(i, "አይከፍትም", 0.45)
             c.until(c.onset(3, 0.72) - 0.1)
             self.beat_testB(c, quick=True)
         with self.cue("answer") as c:

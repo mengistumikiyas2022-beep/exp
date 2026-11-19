@@ -27,11 +27,13 @@ C_EVENT = C_ACC         # the event — gold
 SKIN = "#C68642"
 
 if PORTRAIT:
-    M = dict(xl=-3.35, xr=2.8, axis=5.0, lanes=(3.3, 1.45, -0.4, -2.2), s=0.62, f=22, lblf=20, tagf=16, dy=0.72,
-             names=("Eyewitness", "Oral tradition", "History book", "Novel"), hops="hops:")
+    M = dict(xl=-3.35, xr=2.8, axis=5.0, lanes=(3.3, 1.45, -0.4, -2.2), s=0.85, f=26, lblf=22, tagf=19, dy=0.78,
+             names=("Eyewitness", "Oral tradition", "History book", "Novel"), hops="hops:",
+             first="first-hand", later="much later", inv="invented", oral_end=0.75, xn=2.0)
 else:
-    M = dict(xl=-6.5, xr=6.5, axis=3.25, lanes=(1.95, 0.6, -0.75, -2.1), s=0.72, f=24, lblf=24, tagf=18, dy=0.62,
-             names=("Eyewitness account", "Oral tradition", "History book", "Novel"), hops="hand-offs:")
+    M = dict(xl=-6.5, xr=6.5, axis=3.3, lanes=(1.95, 0.5, -0.95, -2.35), s=0.95, f=28, lblf=27, tagf=21, dy=0.72,
+             names=("Eyewitness account", "Oral tradition", "History book", "Novel"), hops="hand-offs:",
+             first="የመጀመሪያ እጅ · first-hand", later="ብዙ ቆይቶ · much later", inv="በምናብ · invented", oral_end=0.35, xn=5.4)
 X0 = M["xl"] + 0.35            # the event column
 XT = M["xr"] - 0.3             # "today"
 LANE_LBL_DY = M["dy"]          # label row sits above each lane's content
@@ -117,9 +119,9 @@ class Q01(QAScene):
     # -------------------------------------------------------------- hook
     def beat_hook(self, c, f=1.0):
         cy = -0.2 if not PORTRAIT else 0.3
-        gp = person("#6B7280", 1.8, hair="#E5E7EB").move_to(L["cx"] * RIGHT + LEFT * 1.6 + UP * cy)
-        kid = person(C_ORAL, 1.3).move_to(L["cx"] * RIGHT + RIGHT * 1.6 + UP * (cy - 0.25))
-        b = bubble(1.6).next_to(gp, UR, buff=0.0).shift(LEFT * 0.4)
+        gp = person("#6B7280", 2.6, hair="#E5E7EB").move_to(L["cx"] * RIGHT + LEFT * 1.6 + UP * cy)
+        kid = person(C_ORAL, 1.9).move_to(L["cx"] * RIGHT + RIGHT * 1.6 + UP * (cy - 0.25))
+        b = bubble(2.0).next_to(gp, UR, buff=0.0).shift(LEFT * 0.4)
         title = VGroup(lat("PRIMARY SOURCE", 54 if not PORTRAIT else 44, weight=BOLD, color=C_EYE),
                        lat("?", 80, weight=BOLD, color=C_ACC)).arrange(RIGHT, buff=0.3)
         title.to_edge(UP, buff=1.0 if not PORTRAIT else 1.7).set_x(L["cx"])
@@ -136,7 +138,7 @@ class Q01(QAScene):
         vs = am("ወይስ", 36, color=C_ACC)
         row = VGroup(prim, vs, sec).arrange(RIGHT, buff=0.35)
         if PORTRAIT:
-            row = VGroup(prim, vs, sec).arrange(DOWN, buff=0.2)
+            row.scale_to_fit_width(min(row.width, L["max_w"] - 0.4))
         row.next_to(self.hook, DOWN, buff=0.4).set_x(L["cx"])
         self.sfx("pop", -8)
         self.play(FadeIn(prim, shift=UP * 0.3), run_time=c.t(0.15 * f))
@@ -182,14 +184,14 @@ class Q01(QAScene):
         return t
 
     def lane_tag(self, i, text, color):
-        return tag(text, color, M["tagf"]).move_to([M["xr"], M["lanes"][i] + LANE_LBL_DY, 0], aligned_edge=RIGHT)
+        return tag(text, color, M["tagf"] - (2 if PORTRAIT else 0)).move_to([M["xr"], M["lanes"][i] + LANE_LBL_DY, 0], aligned_edge=RIGHT)
 
     def hand_offs(self, i, color, value_fn):
         """live readout 'hand-offs: n' on the lane's label row, left of where its tag will go."""
         lbl = lat(M["hops"], M["tagf"] + 2, color=DIM)
         num = Integer(0, font_size=M["tagf"] * 1.9, color=color)
         g = VGroup(lbl, num)
-        x_right = M["xr"] - (2.4 if not PORTRAIT else 2.15)
+        x_right = M["xr"] - (2.9 if not PORTRAIT else 2.4)
         lbl.move_to([x_right, M["lanes"][i] + LANE_LBL_DY, 0], aligned_edge=RIGHT)
         num.add_updater(lambda m: m.set_value(value_fn()).next_to(lbl, RIGHT, buff=0.12))
         num.update()
@@ -233,7 +235,7 @@ class Q01(QAScene):
                     max_tip_length_to_length_ratio=0.25)
         ho = self.hand_offs(0, C_EYE, lambda: 0)
         tg = self.lane_tag(0, "PRIMARY", C_EYE)
-        sub = am("የመጀመሪያ እጅ · first-hand", M["tagf"] + 2, color=C_EYE).next_to(note, RIGHT, buff=0.3)
+        sub = am(M["first"], M["tagf"] + 2, color=C_EYE).next_to(note, RIGHT, buff=0.3)
         self.play(FadeIn(lbl, shift=RIGHT * 0.2), FadeIn(p, scale=0.6), run_time=c.t(0.15 * f))
         self.play(FadeIn(eye, scale=0.4), run_time=c.t(0.1 * f))
         self.play(GrowArrow(arr), run_time=c.t(0.15 * f))
@@ -249,7 +251,7 @@ class Q01(QAScene):
         s, y = M["s"], M["lanes"][1]
         lbl = self.lane_label(1, "A", M["names"][1], C_ORAL)
         n = 5
-        xs = np.linspace(X0 + 0.55 * s / 0.72, XT - 0.35, n)
+        xs = np.linspace(X0 + 0.55 * s / 0.72, XT - M["oral_end"], n)
         hairs = ("#E5E7EB", "#9CA3AF", None, None, None)
         sizes = (1.0, 0.97, 0.94, 0.9, 0.85)
         people = VGroup(*[person(C_ORAL, s * sizes[k], hair=hairs[k]).move_to([xs[k], y - 0.05, 0]) for k in range(n)])
@@ -258,10 +260,10 @@ class Q01(QAScene):
         ho = self.hand_offs(1, C_ORAL, lambda: int(round(hops.get_value())))
         b = bubble(0.55 * s / 0.72).next_to(people[0][1], RIGHT, buff=0.04)
         self.play(FadeIn(lbl, shift=RIGHT * 0.2), LaggedStart(*[FadeIn(pp, scale=0.6) for pp in people], lag_ratio=0.25),
-                  run_time=c.t(0.2 if not fast else 0.15))
-        self.play(FadeIn(gen), FadeIn(ho), GrowFromPoint(b, people[0].get_top()), run_time=c.t(0.08))
+                  run_time=c.t(0.2 if not fast else 0.1))
+        self.play(FadeIn(gen), FadeIn(ho), GrowFromPoint(b, people[0].get_top()), run_time=c.t(0.08 if not fast else 0.05))
         drift = [C_EVENT, "#FDE047", "#FDBA74", "#FCA5A5", "#D1D5DB"]
-        per = c.t(0.11 if not fast else 0.09)
+        per = c.t(0.11 if not fast else 0.06)
         for k in range(1, n):
             dest = people[k][1].get_right() + RIGHT * (0.04 + b.width / 2)
             path = ArcBetweenPoints(b.get_center(), dest, angle=-1.0)
@@ -270,11 +272,13 @@ class Q01(QAScene):
             b[2].set_fill(drift[k]).rotate(0.6)
         chain = VGroup(*[Arrow(people[k].get_right(), people[k + 1].get_left(), buff=0.08, color=C_ORAL, stroke_width=4,
                                max_tip_length_to_length_ratio=0.25) for k in range(n - 1)])
-        self.play(LaggedStart(*[GrowArrow(a) for a in chain], lag_ratio=0.2), run_time=c.t(0.08))
+        self.play(LaggedStart(*[GrowArrow(a) for a in chain], lag_ratio=0.2), run_time=c.t(0.08 if not fast else 0.05))
         tg = self.lane_tag(1, "passed down", C_ORAL)
         self.sfx("ding", -12)
-        q = lat("changed?", M["tagf"], color=C_ORAL, weight=BOLD).next_to(b, DOWN, buff=0.1).align_to([M["xr"], 0, 0], RIGHT)
-        self.play(FadeIn(tg, scale=0.6), FadeIn(q), Wiggle(b), run_time=c.left(0.6) if not fast else c.t(0.08))
+        q = lat("changed?", M["tagf"], color=C_ORAL, weight=BOLD).next_to(people[-1][1], LEFT, buff=0.25)
+        if PORTRAIT:   # no room beside the last person; the drifting star colour carries the idea
+            q.set_opacity(0)
+        self.play(FadeIn(tg, scale=0.6), FadeIn(q), Wiggle(b), run_time=c.left(0.6) if not fast else c.t(0.05))
         self.oral_lane = VGroup(lbl, people, gen, ho, b, chain, tg, q)
         self.oral_people, self.oral_bubble = people, b
 
@@ -283,44 +287,44 @@ class Q01(QAScene):
         lbl = self.lane_label(2, "B", M["names"][2], C_BOOK)
         bk = book_icon(C_BOOK, s * 1.1).move_to([XT - 0.5, y - 0.05, 0])
         hist = person(C_BOOK, s * 0.9).next_to(bk, LEFT, buff=0.15)
-        later = am("ብዙ ቆይቶ · much later", M["tagf"] + 2, color=C_BOOK).next_to(hist, LEFT, buff=0.35)
+        later = am(M["later"], M["tagf"] + 2, color=C_BOOK).next_to(hist, LEFT, buff=0.35)
         src1 = self.eye_note.copy().set_z_index(9)
         src2 = self.oral_bubble.copy().set_z_index(9)
         tg = self.lane_tag(2, "SECONDARY", C_BOOK)
         self.play(FadeIn(lbl, shift=RIGHT * 0.2), FadeIn(hist, scale=0.6), FadeIn(bk, scale=0.6),
-                  run_time=c.t(0.15 if not fast else 0.08))
-        self.play(FadeIn(later, shift=LEFT * 0.2), run_time=c.t(0.1 if not fast else 0.06))
+                  run_time=c.t(0.15 if not fast else 0.05))
+        self.play(FadeIn(later, shift=LEFT * 0.2), run_time=c.t(0.1 if not fast else 0.04))
         if not fast:
             c.until(self.at_fracs(c, "book")[0] + c.dur * 0.35)
         self.play(src1.animate.scale(0.5).move_to(bk), src2.animate.scale(0.5).move_to(bk),
-                  run_time=c.t(0.2 if not fast else 0.08), rate_func=smooth)
+                  run_time=c.t(0.2 if not fast else 0.06), rate_func=smooth)
         self.play(FadeOut(src1, scale=0.3), FadeOut(src2, scale=0.3), Indicate(bk, color=WHITE),
-                  run_time=c.t(0.08 if not fast else 0.05))
+                  run_time=c.t(0.08 if not fast else 0.03))
         if not fast:
             c.until(self.at_fracs(c, "book")[-1] - 0.1)
         self.sfx("ding", -12)
-        self.play(FadeIn(tg, scale=0.6), Indicate(bk, color=WHITE), run_time=c.left(0.6) if not fast else c.t(0.06))
+        self.play(FadeIn(tg, scale=0.6), Indicate(bk, color=WHITE), run_time=c.left(0.6) if not fast else c.t(0.04))
         self.book_lane = VGroup(lbl, bk, hist, later, tg)
 
     def beat_novel(self, c, fast=False):
         s, y = M["s"], M["lanes"][3]
         lbl = self.lane_label(3, "D", M["names"][3], C_NOVEL)
-        xn = X0 + (5.4 if not PORTRAIT else 2.8)
+        xn = X0 + M["xn"]
         bk = book_icon(C_NOVEL, s * 1.0).move_to([xn, y - 0.05, 0])
         writer = person(C_NOVEL, s * 0.9).next_to(bk, LEFT, buff=0.15)
         cl = cloud_icon("#F9A8D4", s * 0.9).next_to(writer, UR, buff=-0.05)
         link = DashedLine([X0, y, 0], writer.get_left() + LEFT * 0.1, color=DIM, stroke_width=4, dash_length=0.12)
         cut = x_icon(0.2 if PORTRAIT else 0.22).move_to(link.get_center()).set_z_index(6)
-        inv = am("በምናብ · invented", M["tagf"] + 2, color=C_NOVEL).next_to(bk, RIGHT, buff=0.3)
+        inv = am(M["inv"], M["tagf"] + 2, color=C_NOVEL).next_to(bk, RIGHT, buff=0.3)
         tg = self.lane_tag(3, "FICTION", C_NOVEL)
         self.play(FadeIn(lbl, shift=RIGHT * 0.2), FadeIn(writer, scale=0.6), FadeIn(bk, scale=0.6),
-                  run_time=c.t(0.15 if not fast else 0.06))
-        self.play(FadeIn(cl, scale=0.4, shift=DOWN * 0.1), FadeIn(inv), run_time=c.t(0.15 if not fast else 0.06))
+                  run_time=c.t(0.15 if not fast else 0.04))
+        self.play(FadeIn(cl, scale=0.4, shift=DOWN * 0.1), FadeIn(inv), run_time=c.t(0.15 if not fast else 0.04))
         if not fast:
             c.until(self.at_fracs(c, "novel")[-1] - 0.1)
-        self.play(Create(link), run_time=c.t(0.12 if not fast else 0.05))
+        self.play(Create(link), run_time=c.t(0.12 if not fast else 0.04))
         self.sfx("pop", -10)
-        self.play(FadeIn(cut, scale=0.4), FadeIn(tg, scale=0.6), run_time=c.left(0.6) if not fast else c.t(0.06))
+        self.play(FadeIn(cut, scale=0.4), FadeIn(tg, scale=0.6), run_time=c.left(0.6) if not fast else c.t(0.04))
         self.novel_lane = VGroup(lbl, bk, writer, cl, link, cut, inv, tg)
 
     def key_body(self):

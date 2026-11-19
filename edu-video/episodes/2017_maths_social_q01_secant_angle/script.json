@@ -1,0 +1,159 @@
+{
+  "episode": "2017_maths_social_q01_secant_angle",
+  "series": "2017_maths_social",
+  "question_no": 1,
+  "title_am": "2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) · ጥያቄ 1 — Angle formed by two secants",
+  "source": "Grade 12 national (university entrance) exam, Mathematics (Social Science), 2017 E.C. (2025), Question 1 — verbatim from a third-party online archive (see series manifest; internal only). No key published; answer worked out independently.",
+  "question": {
+    "n": 1,
+    "stem": "Consider the figure shown below.\n [IMG:https://kehulum.com/queimgs/files/Mathematics2017EC2025GC-690c94ce638a49.26373243.webp] \nIf $m(\\angle BAE) = 50^\\circ$ and $m(\\angle CBD) = 80^\\circ$, then $m(\\widehat{BXE})$ is equal to:",
+    "options": {
+      "A": "$65^\\circ$",
+      "B": "$20^\\circ$",
+      "C": "$60^\\circ$",
+      "D": "$30^\\circ$"
+    },
+    "key": "C"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1": {
+      "sub": "አንድ ክብ፣ ሁለት secant፣ አንድ የተደበቀ arc… ስንት ዲግሪ ነው?",
+      "tts": "አንድ ክብ፣ ሁለት ሴካንቶች፣ እና አንድ የተደበቀ አርክ። ስንት ዲግሪ ነው?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) — ጥያቄ 1። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ሒሳብ፣ የማህበራዊ ሳይንስ፣ ጥያቄ ቁጥር አንድ። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "ስዕሉን ተመልከቱ፦ m(∠BAE) = 50°፣ m(∠CBD) = 80°",
+      "tts": "ጥያቄው እንዲህ ይላል። ስዕሉን ተመልከቱ። አንግል ቢ ኤ ኢ፣ ሃምሳ ዲግሪ ነው። አንግል ሲ ቢ ዲ ደግሞ፣ ሰማንያ ዲግሪ ነው።"
+    },
+    "q2": {
+      "sub": "የ arc BXE መጠን ስንት ነው?",
+      "tts": "የአርክ ቢ ኤክስ ኢ መጠን፣ ስንት ነው?"
+    },
+    "opts": {
+      "sub": "A 65° · B 20° · C 60° · D 30°",
+      "tts": "ኤ፣ ስልሳ አምስት ዲግሪ። ቢ፣ ሃያ ዲግሪ። ሲ፣ ስልሳ ዲግሪ። ዲ፣ ሰላሳ ዲግሪ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች 30° ላይ ያቆማሉ… ወይም (80° + 50°) ÷ 2 = 65° ይላሉ። ልክ ነው?",
+      "tts": "ብዙዎች፣ ሰላሳ ዲግሪ ላይ ያቆማሉ። ወይም ሁለቱን አንግሎች ደምረው፣ ለሁለት ያካፍላሉ። ልክ ነው?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "fig1": {
+      "sub": "ከ A ሁለት secant ይወጣሉ፦ A–B–C እና A–E–D",
+      "tts": "መጀመሪያ ስዕሉን እንሳለው። ከነጥብ ኤ፣ ሁለት ሴካንቶች ክቡን ይቆርጣሉ። ኤ ቢ ሲ፣ እና ኤ ኢ ዲ።"
+    },
+    "fig2": {
+      "sub": "∠A = 50° · በ B ላይ ∠CBD = 80° · የምንፈልገው arc BXE",
+      "tts": "አንግል ኤ፣ ሃምሳ ዲግሪ ነው። በቢ ላይ ደግሞ፣ አንግል ሲ ቢ ዲ፣ ሰማንያ ዲግሪ ነው።"
+    },
+    "insc": {
+      "sub": "∠CBD inscribed angle ነው → arc CD = 2 × 80° = 160°",
+      "tts": "አንግል ሲ ቢ ዲ፣ ኢንስክራይብድ አንግል ነው። ስለዚህ፣ አርክ ሲ ዲ እጥፍ ነው። መቶ ስልሳ ዲግሪ።"
+    },
+    "secant1": {
+      "sub": "ከክቡ ውጭ፦ ∠A = ½ (ትልቁ arc − ትንሹ arc)",
+      "tts": "ሁለት ሴካንቶች ከክቡ ውጭ ሲገናኙ፣ አንግሉ፣ የሁለቱ አርኮች ልዩነት ግማሽ ነው።"
+    },
+    "secant2": {
+      "sub": "50° = ½ (160° − x) → 100° = 160° − x → x = 60°",
+      "tts": "ሃምሳ፣ እኩል ግማሽ፣ መቶ ስልሳ ሲቀነስ ኤክስ። ስለዚህ ኤክስ፣ ስልሳ ዲግሪ ነው።"
+    },
+    "check1": {
+      "sub": "ማረጋገጫ፦ △ABD ውስጥ 80° exterior angle ነው → 80° = 50° + ∠D",
+      "tts": "በሌላ መንገድ እናረጋግጥ። በትሪያንግል ኤ ቢ ዲ፣ ሰማንያ ዲግሪ የውጭ አንግል ነው። ሃምሳ ሲደመር አንግል ዲ።"
+    },
+    "check2": {
+      "sub": "∠BDE = 30° → arc BXE = 2 × 30° = 60° ✓",
+      "tts": "ስለዚህ አንግል ዲ፣ ሰላሳ ዲግሪ ነው። አርክ ቢ ኢ፣ እጥፉ ነው። ስልሳ ዲግሪ!"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ C (60°)",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ ነው። ስልሳ ዲግሪ።"
+    },
+    "whynot": {
+      "sub": "30° = ∠BDE (angle እንጂ arc አይደለም) · 65° እና 20° ደግሞ የተሳሳተ ቀመር ውጤት",
+      "tts": "ሰላሳ ዲግሪ አንግሉ ነው፣ አርኩ አይደለም። ስልሳ አምስት እና ሃያ ደግሞ፣ የተሳሳተ ቀመር ውጤት ናቸው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ inscribed angle = ½ arc · ከክቡ ውጭ = ½ (arc ልዩነት)",
+      "tts": "የፈተና ምክር። ኢንስክራይብድ አንግል፣ የአርኩ ግማሽ ነው። ከክቡ ውጭ ያለ አንግል፣ የአርኮቹ ልዩነት ግማሽ ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 2",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ሒሳብ ጥያቄ 1፦ ∠A = 50°፣ ∠CBD = 80° → arc BXE = ?",
+      "tts": "ጥያቄ አንድ። አንግል ኤ ሃምሳ፣ አንግል ሲ ቢ ዲ ሰማንያ ዲግሪ። አርክ ቢ ኤክስ ኢ ስንት ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_sec": {
+      "sub": "∠A = ½ (160° − x) → 50° = ½ (160° − x) → x = 60°",
+      "tts": "ውጭ ያለው አንግል፣ የአርኮቹ ልዩነት ግማሽ ነው። ሃምሳ፣ እኩል ግማሽ፣ መቶ ስልሳ ሲቀነስ ኤክስ። ኤክስ ስልሳ ነው።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 2 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "intro",
+      "q1",
+      "q2",
+      "opts",
+      "pause",
+      "trap",
+      "lab",
+      "fig1",
+      "fig2",
+      "insc",
+      "secant1",
+      "secant2",
+      "check1",
+      "check2",
+      "answer",
+      "whynot",
+      "tip",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook1",
+      "tt_q",
+      "tt_pause",
+      "insc",
+      "tt_sec",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 1 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "fig1": "ስዕሉ፦ ሁለት secant (The figure)",
+    "insc": "inscribed angle እና secant ቀመር",
+    "check1": "ማረጋገጫ (Second method)",
+    "answer": "መልስ፣ ምክር እና ቀጣይ (Answer & tip)"
+  }
+}

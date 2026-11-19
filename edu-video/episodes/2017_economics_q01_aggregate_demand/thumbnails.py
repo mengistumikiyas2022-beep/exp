@@ -106,7 +106,7 @@ def mini_adas(w=4.6, h=3.6, q=True):
                              stroke_color=WHITE, stroke_width=5).move_to(ax)
     g = VGroup(plate, ax, outl, ad, as_, lad, las, e)
     if q:
-        g.add(bold("?", 120, YEL, stroke=12).move_to(ax.c2p(7.6, 5.2)))
+        g.add(bold("?", 120, YEL, stroke=12).move_to(ax.c2p(5.9, 2.3)))
     return g
 
 

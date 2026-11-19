@@ -23,16 +23,17 @@ Q = json.loads((HERE / "script.json").read_text())["question"]
 C_D = C_VX            # demand side / spending — blue, everywhere
 C_S = "#FB923C"       # supply side / production costs — orange, everywhere
 C_E = C_ACC           # equilibrium point — yellow
+CHIP = {"A": "Credit", "B": "Input costs", "C": "Technology", "D": "Productivity"}   # short labels for the sorting chips
 X0, P0 = 5.3125, 5.25  # equilibrium at sD = sS = 0 (index base 100)
 
 if PORTRAIT:
-    M = dict(ax_c=np.array([-0.3, 3.15, 0]), ax_w=5.4, ax_h=3.1, read_y=5.05, read_x=-0.3, font=22,
+    M = dict(ax_c=np.array([-0.3, 2.95, 0]), ax_w=5.4, ax_h=3.0, read_y=5.05, read_x=-0.3, font=24,
              eq_c=np.array([-0.3, 0.8, 0]), eq_f=40,
-             cols=(-1.95, 1.35), col_w=3.1, b_top=0.4, slot0=-0.68, slot_dy=0.56, chip_h=0.46, chip_f=17, b_bot=-2.15)
+             cols=(-1.95, 1.35), col_w=3.1, b_top=0.4, slot0=-0.72, slot_dy=0.56, chip_h=0.48, chip_f=24, b_bot=-2.2)
 else:
-    M = dict(ax_c=np.array([-3.55, -0.3, 0]), ax_w=5.8, ax_h=4.6, read_y=2.95, read_x=-3.55, font=24,
+    M = dict(ax_c=np.array([-3.55, 0.0, 0]), ax_w=5.8, ax_h=4.4, read_y=2.95, read_x=-3.55, font=28,
              eq_c=np.array([3.6, 3.2, 0]), eq_f=50,
-             cols=(2.05, 5.15), col_w=2.95, b_top=2.35, slot0=1.1, slot_dy=0.68, chip_h=0.54, chip_f=19, b_bot=-0.8)
+             cols=(2.05, 5.15), col_w=2.95, b_top=2.35, slot0=0.95, slot_dy=0.8, chip_h=0.64, chip_f=28, b_bot=-1.45)
 
 
 # ------------------------------------------------------------------ geometry of the demo curves
@@ -147,6 +148,7 @@ class Q01(QAScene):
         self.play(FadeIn(q1, scale=0.4), FadeIn(q2, scale=0.4), Wiggle(w1), Wiggle(w2), run_time=c.t(0.22))
         c.until(c.onset(4, 0.68))
         self.play(Wiggle(q1, scale_value=1.5), Wiggle(q2, scale_value=1.5), run_time=c.left(0.7))
+        self.trap_words = VGroup(w1, w2)
 
     def beat_lab_intro(self, c):
         lab = am("ሙከራ", 72, weight=BOLD, color=C_ACCENT)
@@ -196,7 +198,7 @@ class Q01(QAScene):
             return g
         rY = readout("Y =", lambda: 100 * equil(self.sD.get_value(), self.sS.get_value())[0] / X0, C_E)
         rP = readout("P =", lambda: 100 * equil(self.sD.get_value(), self.sS.get_value())[1] / P0, C_E)
-        tag = am("ለምሳሌ · index", M["font"] - 6, color=DIM)
+        tag = am("ለምሳሌ · index", M["font"] - 4, color=DIM)
         self.readouts = VGroup(rY, rP, tag).arrange(RIGHT, buff=0.55).move_to([M["read_x"], M["read_y"], 0])
 
     def build_equation(self):
@@ -209,8 +211,8 @@ class Q01(QAScene):
         self.buckets = VGroup()
         for x, col, head, sub in ((M["cols"][0], C_D, "DEMAND side", "የገዢዎች ወጪ · spending"),
                                   (M["cols"][1], C_S, "SUPPLY side", "የምርት ወጪ · production")):
-            h = lat(head, M["chip_f"] + 6, color=col, weight=BOLD)
-            s = am(sub, M["chip_f"] - 1, color=col)
+            h = lat(head, M["chip_f"] + 2, color=col, weight=BOLD)
+            s = am(sub, M["chip_f"] - 6, color=col)
             hd = VGroup(h, s).arrange(DOWN, buff=0.08)
             fit(hd, M["col_w"] - 0.25)
             box = RoundedRectangle(corner_radius=0.18, width=M["col_w"], height=M["b_top"] - M["b_bot"],
@@ -220,9 +222,9 @@ class Q01(QAScene):
             self.buckets.add(VGroup(box, hd))
         # option chips, staged in a neutral 2×2 grid first
         self.chips = VGroup()
-        for letter, text in Q["options"].items():
-            lt = lat(letter, M["chip_f"] + 3, color=C_ACCENT, weight=BOLD)
-            tx = lat(text, M["chip_f"])
+        for letter in Q["options"]:
+            lt = lat(letter, M["chip_f"] + 2, color=C_ACCENT, weight=BOLD)
+            tx = lat(CHIP[letter], M["chip_f"])
             row = VGroup(lt, tx).arrange(RIGHT, buff=0.15)
             fit(row, M["col_w"] - 0.45)
             box = RoundedRectangle(corner_radius=0.12, width=M["col_w"] - 0.2, height=M["chip_h"], stroke_color=DIM,
@@ -388,6 +390,7 @@ class YouTube(Q01):
             self.beat_as_shift(c)
         with self.cue("answer") as c:
             self.clear(c.t(0.08))
+            self.trap_words.set_color(INK)
             self.beat_answer(c, "A", VERDICT)
         with self.cue("whynot") as c:
             self.beat_whynot(c)

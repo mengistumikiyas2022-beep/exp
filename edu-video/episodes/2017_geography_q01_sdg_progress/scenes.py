@@ -131,8 +131,9 @@ class Row(VGroup):
             w = max(0.02, W * self.v.get_value())
             return RoundedRectangle(corner_radius=min(h / 2, w / 2), width=w, height=h * 0.8,
                                     fill_color=self.bar_col, fill_opacity=1, stroke_width=0
-                                    ).move_to([x0 + 0.02 + w / 2 - 0.02, by, 0])
-        self.bar = always_redraw(mk)
+                                    ).move_to([x0 + w / 2, by, 0]).set_z_index(3)
+        self.bar = always_redraw(mk).set_z_index(3)
+        self.track.set_z_index(2)
         self.flag = VGroup(DashedLine([x0 + W, by - h * 0.9, 0], [x0 + W, by + h * 0.9, 0], color=DIM,
                                       stroke_width=2, dash_length=0.05))
         self.name = lat(name, P["name"], color=INK, weight=BOLD).next_to(self.track, UP, buff=0.1, aligned_edge=LEFT)
@@ -159,7 +160,7 @@ class Q01(QAScene):
     # ------------------------------------------------------------------ hook: "eradicated once and for all?"
     def beat_hook(self, c, f=1.0):
         title = am("ድህነት — ለአንዴና ለመጨረሻ?", L["title"] - 14, weight=BOLD).to_edge(UP, buff=1.4 if PORTRAIT else 0.6)
-        title.set_x(L["cx"])
+        fit(title).set_x(L["cx"])
         eth = ethiopia(3.0 if PORTRAIT else 2.5).move_to(L["cx"] * RIGHT + UP * (1.2 if PORTRAIT else 1.15))
         lbl = am("ኢትዮጵያ", 26, color=C_MAPS).move_to(eth)
         W = 4.6 if PORTRAIT else 6.0
@@ -388,7 +389,9 @@ class Q01(QAScene):
         stB = rB.status_lbl("DONE?", C_DONE)
         self.play(rB.v.animate.set_value(1.0), FadeIn(stB), run_time=c.t(0.08))
         rB.bar_col = C_PROG
-        self.play(rB.v.animate.set_value(FILL["B"]), rB.mark_letter(C_BAD), run_time=c.t(0.07))
+        stB2 = rB.status_lbl("in progress", C_PROG)
+        self.play(rB.v.animate.set_value(FILL["B"]), rB.mark_letter(C_BAD), FadeOut(stB), FadeIn(stB2),
+                  run_time=c.t(0.07))
         c.until(c.onset(1, 0.28) - 0.05)
         stD = rD.status_lbl("ongoing", C_ACC)
         self.play(FadeIn(stD), rD.mark_letter(C_BAD), run_time=c.t(0.08))
