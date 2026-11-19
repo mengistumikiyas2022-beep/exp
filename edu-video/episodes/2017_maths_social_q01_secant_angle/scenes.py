@@ -273,10 +273,10 @@ class Q01(QAScene):
             self.play(Indicate(self.qBE, color=C_BE, scale_factor=1.5), run_time=c.left(0.6))
 
     def beat_insc(self, c, quick=False):
-        F = self.F
         if quick:      # TikTok: draw everything first, fast
             self.beat_fig1(c, quick=True)
             self.beat_fig2(c, quick=True)
+        F = self.F
         arc = F.arcCD(C_CD, 11)
         lbl = F.outside_label(0, r"160^\circ", C_CD, fs=36 if not PORTRAIT else 30, pad=0.62 if not PORTRAIT else 0.5)
         rays = VGroup(Line(F.P["B"], F.P["C"], color=C_CD, stroke_width=7), Line(F.P["B"], F.P["D"], color=C_CD, stroke_width=7))
