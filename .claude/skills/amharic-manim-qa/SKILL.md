@@ -116,7 +116,7 @@ pip: `manim omnivoice soundfile librosa` and CPU torch.
     - Use a bright background, because dark thumbnails vanish in dark mode.
     - Keep to 4 words or fewer, in heavy type with a black outline.
     - Make a curiosity gap: circle the trap word and never show the answer.
-    - Keep the series pill top-left and leave the bottom-right empty for the duration stamp.
+    - Put the full-width yellow exam banner at the top ("YEAR ማትሪክ | ENTRANCE EXAM · subject | QN", from `exam_band()`) and leave the bottom-right empty for the duration stamp.
     - Check every variant at phone size (about 170 px wide).
 - `out/<ep>/upload_kit.html`: copy from Q1 and replace the question, chapters (from `…_chapters.txt`), title, description, tags, pinned comment, Shorts/TikTok captions and Telegram post.
   - Title rules: search words first ("2018 ማትሪክ ፊዚክስ ጥያቄ N"), then the hook, then English keywords. Keep it under 70 characters.

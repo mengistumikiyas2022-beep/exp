@@ -96,51 +96,85 @@ def car(color=C_VX, s=1.0):
     return VGroup(cab, body, win, wh).scale(s)
 
 
+def exam_band(portrait=False):
+    """the series identity, big: students scan the feed for 'ማትሪክ' + 'entrance exam' first."""
+    w = config.frame_width
+    big = Text(f"{YEAR} ማትሪክ", font=AM_FONT, font_size=104, color=BLK, weight=BOLD)
+    l1 = Text("ENTRANCE EXAM", font=LAT, font_size=46, color=BLK, weight=HEAVY)
+    l2 = Text("ፊዚክስ · PHYSICS", font=AM_FONT, font_size=34, color="#5B21B6", weight=BOLD)
+    side = VGroup(l1, l2).arrange(DOWN, aligned_edge=LEFT, buff=0.08)
+    qb_t = Text(f"Q{QNO}", font=LAT, font_size=84, color=WHITE, weight=HEAVY)
+    qb = VGroup(RoundedRectangle(corner_radius=0.2, width=qb_t.width + 0.5, height=qb_t.height + 0.36, fill_color=C_BAD,
+                                 fill_opacity=1, stroke_color=BLK, stroke_width=6), qb_t)
+    qb_t.move_to(qb[0])
+    if portrait:
+        row2 = VGroup(side, qb).arrange(RIGHT, buff=0.35)
+        content = VGroup(big, row2).arrange(DOWN, buff=0.22)
+        content.scale_to_fit_width(min(content.width, w - 1.4))
+        bar = RoundedRectangle(corner_radius=0.3, width=w - 0.6, height=content.height + 0.6, fill_color=YEL,
+                               fill_opacity=1, stroke_color=BLK, stroke_width=8)
+        return VGroup(bar, content.move_to(bar))
+    div = Line(UP * 0.6, DOWN * 0.6, color=BLK, stroke_width=6)
+    content = VGroup(big, div, side, qb).arrange(RIGHT, buff=0.35)
+    content.scale_to_fit_width(min(content.width, w - 0.9))
+    bar = Rectangle(width=w + 0.2, height=content.height + 0.5, fill_color=YEL, fill_opacity=1, stroke_width=0)
+    edge = Line(bar.get_corner(DL), bar.get_corner(DR), color=BLK, stroke_width=10)
+    band = VGroup(bar, edge, content.move_to(bar))
+    return band.to_edge(UP, buff=0)
+
+
 # ---------------------------------------------------------------- variant A: the trap (curiosity)
 class ThumbTrap(Scene):
     def construct(self):
         background(self)
-        tag = series_tag().to_corner(UL, buff=0.4)
-        h1 = amb("ብዙዎች", 112)
-        h2 = amb("ይሳሳታሉ!", 112, YEL)
-        head = VGroup(h1, h2).arrange(DOWN, aligned_edge=LEFT, buff=0.05).next_to(tag, DOWN, buff=0.45, aligned_edge=LEFT)
-        sub = bold(TOPIC.upper(), 46, C_VX, stroke=8).next_to(head, DOWN, buff=0.35, aligned_edge=LEFT)
-        card, ring = exam_card(7.3)
-        card.rotate(4 * DEGREES).to_edge(RIGHT, buff=0.3).shift(UP * 1.1)
-        q = bold("?", 260, YEL, stroke=16).move_to(RIGHT * 4.6 + DOWN * 1.9)
+        band = exam_band()
+        top = band.get_bottom()[1]
+        h1 = amb("ብዙዎች", 100)
+        h2 = amb("ይሳሳታሉ!", 100, YEL)
+        head = VGroup(h1, h2).arrange(DOWN, aligned_edge=LEFT, buff=0.02).to_edge(LEFT, buff=0.55)
+        head.set_y(top - 0.35 - head.height / 2)
+        sub = bold(TOPIC.upper(), 48, C_VX, stroke=8).next_to(head, DOWN, buff=0.35, aligned_edge=LEFT)
+        card, ring = exam_card(6.7)
+        card.rotate(4 * DEGREES).to_edge(RIGHT, buff=0.3).set_y(top - 0.45 - card.height / 2)
+        q = bold("?", 230, YEL, stroke=16).move_to(RIGHT * 4.9 + DOWN * 2.4)
         arr = arrow_to(q.get_left() + LEFT * 0.15 + UP * 0.2, ring.get_bottom() + DOWN * 0.1)
-        aq = MathTex(r"a = \,?", font_size=130, color=YEL).set_stroke(BLK, 12, background=True)
-        aq.next_to(sub, DOWN, buff=0.4, aligned_edge=LEFT)
-        self.add(glow(card[0], YEL), card, arr, q, head, sub, aq, tag)
+        aq = MathTex(r"a = \,?", font_size=120, color=YEL).set_stroke(BLK, 12, background=True)
+        aq.next_to(sub, DOWN, buff=0.35, aligned_edge=LEFT)
+        self.add(glow(card[0], YEL), card, arr, q, head, sub, aq, band)
 
 
 # ---------------------------------------------------------------- variant B: versus (a = 0 or uniform?)
 class ThumbVersus(Scene):
     def construct(self):
         background(self, "#062F4F", "#0EA5E9")
-        tag = series_tag().to_corner(UL, buff=0.4)
-        title = bold("UNIFORM MOTION", 80, stroke=12).next_to(tag, DOWN, buff=0.4).set_x(0)
+        band = exam_band()
+        top = band.get_bottom()[1]
         left = MathTex(r"a = 0", font_size=150, color=C_GOOD).set_stroke(BLK, 12, background=True)
         right = MathTex(r"a = \text{uniform}", font_size=120, color=C_BAD).set_stroke(BLK, 12, background=True)
         vs = amb("ወይስ", 64, YEL)
         row = VGroup(left, vs, right).arrange(RIGHT, buff=0.5)
-        row.scale_to_fit_width(12.4).next_to(title, DOWN, buff=0.6).set_x(0)
-        qs = bold("?", 200, YEL, stroke=14).to_edge(RIGHT, buff=0.9).to_edge(DOWN, buff=0.35)
-        road = Line(LEFT * 6.2, RIGHT * 3.2, color=WHITE, stroke_width=8).to_edge(DOWN, buff=0.95).shift(LEFT * 0.6)
-        cars = VGroup(*[car(C_ACC, 1.15).set_opacity(o) for o in (0.3, 0.55, 1.0)])
+        row.scale_to_fit_width(12.2).set_x(0).set_y(top - 0.45 - row.height / 2)
+        title = bold("UNIFORM MOTION", 62, stroke=10).next_to(row, DOWN, buff=0.4).set_x(0)
+        qs = bold("?", 190, YEL, stroke=14).to_edge(RIGHT, buff=0.9).to_edge(DOWN, buff=0.3)
+        road = Line(LEFT * 6.2, RIGHT * 3.2, color=WHITE, stroke_width=8).to_edge(DOWN, buff=0.85).shift(LEFT * 0.6)
+        cars = VGroup(*[car(C_ACC, 1.0).set_opacity(o) for o in (0.3, 0.55, 1.0)])
         for i, c in enumerate(cars):
             c.next_to(road.get_start() + RIGHT * (0.8 + 3.0 * i), UP, buff=0.02)
-        hook = amb("አንድ ቃል ብቻ!", 52, WHITE, stroke=9).next_to(road, DOWN, buff=0.18).align_to(road, LEFT)
-        self.add(road, cars, hook, title, row, qs, tag)
+        hook = amb("አንድ ቃል ብቻ!", 48, WHITE, stroke=9).next_to(road, DOWN, buff=0.15).align_to(road, LEFT)
+        self.add(road, cars, hook, title, row, qs, band)
 
 
 # ---------------------------------------------------------------- variant C: which option? (exam grid)
 class ThumbGrid(Scene):
     def construct(self):
         background(self, "#3B0764", "#DB2777")
-        tag = series_tag().to_corner(UL, buff=0.4)
-        q = bold(f"Q{QNO}", 230, YEL, stroke=16).to_edge(LEFT, buff=0.5).shift(DOWN * 0.35)
-        head = amb("የትኛው ስህተት ነው?", 66, WHITE).next_to(tag, DOWN, buff=0.4, aligned_edge=LEFT)
+        band = exam_band()
+        top = band.get_bottom()[1]
+        h1 = amb("የትኛው", 110)
+        h2 = amb("ስህተት ነው?", 96, YEL)
+        head = VGroup(h1, h2).arrange(DOWN, aligned_edge=LEFT, buff=0.05).to_edge(LEFT, buff=0.55)
+        head.set_y(top - 0.45 - head.height / 2)
+        topic = bold(TOPIC.upper(), 42, C_VX, stroke=8).next_to(head, DOWN, buff=0.35, aligned_edge=LEFT)
         tiles = VGroup()
         for i, L in enumerate("ABCD"):
             hot = L == "C"
@@ -148,25 +182,26 @@ class ThumbGrid(Scene):
                                   fill_color=YEL if hot else WHITE, fill_opacity=1 if hot else 0.92)
             t = Text(L, font=LAT, font_size=110, color=BLK, weight=HEAVY).move_to(sq)
             tiles.add(VGroup(sq, t))
-        tiles.arrange_in_grid(2, 2, buff=0.28).to_edge(RIGHT, buff=0.75).shift(DOWN * 0.5)
+        tiles.arrange_in_grid(2, 2, buff=0.28)
+        tiles.scale_to_fit_height(top - (-config.frame_height / 2) - 0.9).to_edge(RIGHT, buff=0.6)
+        tiles.set_y((top + (-config.frame_height / 2)) / 2)
         hot = tiles[2]
-        hot.scale(1.12)
-        mark = bold("?", 170, C_BAD, stroke=14).next_to(hot, LEFT, buff=0.2)
-        topic = bold(TOPIC.upper(), 44, C_VX, stroke=8).next_to(q, DOWN, buff=0.1, aligned_edge=LEFT)
-        self.add(glow(hot[0], YEL, w=40), tiles, mark, q, topic, head, tag)
+        hot.scale(1.1)
+        mark = bold("?", 160, C_BAD, stroke=14).next_to(hot, LEFT, buff=0.15)
+        self.add(glow(hot[0], YEL, w=40), tiles, mark, topic, head, band)
 
 
 # ---------------------------------------------------------------- Shorts / TikTok cover (1080x1920)
 class ShortsCover(Scene):
     def construct(self):
         background(self)
-        tag = series_tag().scale(1.15).move_to(UP * 5.0 + LEFT * 0.3)
-        h1 = amb("ብዙዎች", 120)
-        h2 = amb("ይሳሳታሉ!", 120, YEL)
-        head = VGroup(h1, h2).arrange(DOWN, buff=0.05).next_to(tag, DOWN, buff=0.5).set_x(-0.3)
+        band = exam_band(portrait=True).move_to(UP * 4.15 + LEFT * 0.3)   # inside TikTok's safe box (top ~5.3)
+        h1 = amb("ብዙዎች", 112)
+        h2 = amb("ይሳሳታሉ!", 112, YEL)
+        head = VGroup(h1, h2).arrange(DOWN, buff=0.05).next_to(band, DOWN, buff=0.45).set_x(-0.3)
         card, ring = exam_card(6.6)
-        card.rotate(-3 * DEGREES).next_to(head, DOWN, buff=0.6).set_x(-0.3)
-        q = bold("?", 190, YEL, stroke=14).next_to(card, DOWN, buff=0.05).shift(RIGHT * 2.0)
+        card.rotate(-3 * DEGREES).next_to(head, DOWN, buff=0.5).set_x(-0.3)
+        q = bold("?", 170, YEL, stroke=14).next_to(card, DOWN, buff=0.05).shift(RIGHT * 2.0)
         arr = arrow_to(q.get_left() + LEFT * 0.1, ring.get_bottom() + DOWN * 0.1)
-        topic = bold(TOPIC.upper(), 58, C_VX, stroke=9).scale_to_fit_width(6.0).move_to(DOWN * 3.15 + LEFT * 0.3)
-        self.add(glow(card[0], YEL), card, arr, q, head, topic, tag)
+        topic = bold(TOPIC.upper(), 58, C_VX, stroke=9).scale_to_fit_width(5.6).next_to(q, DOWN, buff=0.1).set_x(-0.3)
+        self.add(glow(card[0], YEL), card, arr, q, head, topic, band)
