@@ -29,7 +29,7 @@ def stroke(m, w=10):
 class PlaylistCover(Scene):
     def construct(self):
         w, h = config.frame_width, config.frame_height
-        bg = Rectangle(width=w + .1, height=h + .1, stroke_width=0).set_fill(color=["#1E0B5C", "#7C2BEA"], opacity=1)
+        bg = Rectangle(width=w + .1, height=h + .1, stroke_width=0).set_fill(color=_PL.get("bg", ["#1E0B5C", "#7C2BEA"]), opacity=1)
         self.add(bg.set_sheen_direction(UR))
 
         # big exam band, same as every episode thumbnail

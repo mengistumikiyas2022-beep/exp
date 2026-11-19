@@ -7,5 +7,9 @@
   "cover_font": 150,
   "title": "2017 ማትሪክ ባዮሎጂ — ጥያቄ በጥያቄ | Grade 12 Biology Entrance Exam 2017 E.C. Solved in Amharic",
   "intro": "የ2017 ዓ.ም. የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ) ባዮሎጂ — የተፈጥሮ ሳይንስ (Natural Science) — ሁሉንም ጥያቄዎች በቅደም ተከተል፣ አንድ በአንድ፣ በአኒሜሽንና በአማርኛ እንፈታለን።\n2017 E.C. (2025 G.C.) Ethiopian Grade 12 national exam (matric / EUEE / ESSLCE) Biology — every question solved step by step in Amharic.",
-  "stream": "natural"
+  "stream": "natural",
+  "bg": [
+    "#0B3B14",
+    "#16A34A"
+  ]
 }

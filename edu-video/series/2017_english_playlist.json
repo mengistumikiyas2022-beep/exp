@@ -7,5 +7,9 @@
   "cover_font": 120,
   "title": "2017 ማትሪክ እንግሊዝኛ — ጥያቄ በጥያቄ | Grade 12 English Entrance Exam 2017 E.C. Solved in Amharic",
   "intro": "የ2017 ዓ.ም. የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ) እንግሊዝኛ — ለተፈጥሮና ለማህበራዊ ሳይንስ (Natural & Social) — ሁሉንም ጥያቄዎች በቅደም ተከተል፣ አንድ በአንድ፣ በአኒሜሽንና በአማርኛ እንፈታለን።\n2017 E.C. (2025 G.C.) Ethiopian Grade 12 national exam (matric / EUEE / ESSLCE) English — every question solved step by step in Amharic.",
-  "stream": "both"
+  "stream": "both",
+  "bg": [
+    "#4C0519",
+    "#E11D48"
+  ]
 }

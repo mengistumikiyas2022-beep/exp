@@ -1,0 +1,319 @@
+<title>Matric Playlist Kit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;800&family=Archivo:wght@500;700;800&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* Layout: one exam-banner header, then subject groups of playlist cards (cover left, copy boxes right; stacked on phones). */
+:root {
+  --bg: #F6F5F0; --surface: #FFFFFF; --fg: #17151F; --muted: #5E5A6B; --line: #DEDAE6;
+  --band: #FFD60A; --band-ink: #05040A; --accent: #5B21B6; --ok: #15803D;
+  --f-display: "Archivo", "Noto Sans Ethiopic", system-ui, sans-serif;
+  --f-body: "Noto Sans Ethiopic", "Archivo", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121019; --surface: #1C1926; --fg: #EEEBF5; --muted: #A8A2B8; --line: #312C40; --accent: #B794F6; --ok: #4ADE80; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #121019; --surface: #1C1926; --fg: #EEEBF5; --muted: #A8A2B8; --line: #312C40; --accent: #B794F6; --ok: #4ADE80; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--f-body); font-size: 15px; line-height: 1.55; }
+.band { background: var(--band); color: var(--band-ink); border-bottom: 6px solid var(--band-ink); }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.band .wrap { padding-block: 22px 18px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; }
+.band h1 { font-family: var(--f-display); font-weight: 800; font-size: clamp(26px, 5vw, 40px); margin: 0; letter-spacing: -0.01em; }
+.band p { margin: 0; font-weight: 600; }
+main.wrap { padding-block: 24px 56px; display: grid; gap: 36px; }
+.how { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.how div { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; min-width: 0; }
+.how b { display: block; font-family: var(--f-display); margin-bottom: 4px; }
+.how p { margin: 0; color: var(--muted); font-size: 14px; }
+h2 { font-family: var(--f-display); font-size: 22px; margin: 0 0 14px; text-wrap: balance; }
+.grid { display: grid; gap: 18px; }
+.pl { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+.pl img { width: 100%; border-radius: 8px; aspect-ratio: 16 / 9; object-fit: cover; }
+.pl .body { min-width: 0; display: grid; gap: 10px; align-content: start; }
+.pl h3 { margin: 0; font-size: 20px; font-family: var(--f-body); font-weight: 800; }
+.pl h3 span { font-family: var(--f-display); font-weight: 500; color: var(--muted); font-size: 15px; margin-left: 6px; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.field { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; min-width: 0; }
+.fh { display: flex; align-items: center; gap: 10px; padding: 6px 10px; border-bottom: 1px solid var(--line); font-size: 13px; }
+.fh small { color: var(--muted); margin-left: auto; font-variant-numeric: tabular-nums; }
+.fh small.over { color: #DC2626; }
+pre { margin: 0; padding: 10px 12px; white-space: pre-wrap; word-break: break-word; font-family: var(--f-body); font-size: 14px; max-height: 260px; overflow: auto; }
+button.copy { font: 600 13px var(--f-display); border: 1px solid var(--accent); color: var(--accent); background: transparent; border-radius: 6px; padding: 3px 12px; cursor: pointer; }
+button.copy:hover { background: var(--accent); color: var(--surface); }
+button.copy:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+button.copy.done { border-color: var(--ok); color: var(--ok); background: transparent; }
+@media (max-width: 720px) { .pl { grid-template-columns: 1fr; } }
+</style>
+
+<header class="band"><div class="wrap"><h1>2017 ማትሪክ · Playlists</h1><p>10 subject playlists + 2018 Physics · titles, descriptions, covers</p></div></header>
+<main class="wrap">
+  <section>
+    <h2>Set up each playlist once</h2>
+    <div class="how">
+      <div><b>1 · Create</b><p>YouTube Studio → Content → Playlists → New playlist. Paste the Title. Visibility: Public.</p></div>
+      <div><b>2 · Describe</b><p>Edit the playlist → paste the Description. Upload the cover as the playlist thumbnail (or pick the first video's frame until you can).</p></div>
+      <div><b>3 · Order</b><p>Sort: Manual, Q1 at the top. Turn on “Set as official series” so the next question plays automatically.</p></div>
+      <div><b>4 · Home tab</b><p>Customization → Layout: one row per stream (Natural, Social, Both). Put the newest subject first.</p></div>
+    </div>
+  </section>
+  <section><h2>Natural science · የተፈጥሮ ሳይንስ</h2><div class="grid">
+      <article class="pl" id="2017_physics">
+        <img src="img/2017_physics.png" alt="Playlist cover: 2017 ማትሪክ ፊዚክስ, 60 question tiles" loading="lazy">
+        <div class="body">
+          <h3>2017 · ፊዚክስ <span>Physics</span></h3>
+          <p class="meta">60 questions · 0 published</p>
+          <div class="field"><div class="fh"><b>Title</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>2017 ማትሪክ ፊዚክስ — ጥያቄ በጥያቄ | Grade 12 Physics Entrance Exam 2017 E.C. Solved in Amharic</pre></div>
+          <div class="field"><div class="fh"><b>Description</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>የ2017 ዓ.ም. የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ) ፊዚክስ — የተፈጥሮ ሳይንስ (Natural Science) — ሁሉንም ጥያቄዎች በቅደም ተከተል፣ አንድ በአንድ፣ በአኒሜሽንና በአማርኛ እንፈታለን።
+2017 E.C. (2025 G.C.) Ethiopian Grade 12 national exam (matric / EUEE / ESSLCE) Physics — every question solved step by step in Amharic.
+
+✅ በእያንዳንዱ ቪዲዮ
+• ጥያቄው ልክ ፈተናው ላይ እንደቀረበ
+• ቆም ብላችሁ የምታስቡበት 3… 2… 1…
+• መልሱና ምክንያቱ በአኒሜሽን — በዓይናችሁ ታያላችሁ
+• ብዙዎች የሚሳሳቱበት ወጥመድና የፈተና ምክር
+
+📋 ጥያቄዎች
+Q1 · በቅርቡ
+
+💾 ይህን playlist “Save” አድርጉት — አዲስ ጥያቄ ሲጨመር እዚሁ ታገኙታላችሁ።
+🔔 Subscribe አድርጉ — ቀጣዩ ጥያቄ እንዳያመልጣችሁ!</pre></div>
+        </div>
+      </article>
+      <article class="pl" id="2017_chemistry">
+        <img src="img/2017_chemistry.png" alt="Playlist cover: 2017 ማትሪክ ኬሚስትሪ, 80 question tiles" loading="lazy">
+        <div class="body">
+          <h3>2017 · ኬሚስትሪ <span>Chemistry</span></h3>
+          <p class="meta">80 questions · 0 published</p>
+          <div class="field"><div class="fh"><b>Title</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>2017 ማትሪክ ኬሚስትሪ — ጥያቄ በጥያቄ | Grade 12 Chemistry Entrance Exam 2017 E.C. Solved in Amharic</pre></div>
+          <div class="field"><div class="fh"><b>Description</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>የ2017 ዓ.ም. የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ) ኬሚስትሪ — የተፈጥሮ ሳይንስ (Natural Science) — ሁሉንም ጥያቄዎች በቅደም ተከተል፣ አንድ በአንድ፣ በአኒሜሽንና በአማርኛ እንፈታለን።
+2017 E.C. (2025 G.C.) Ethiopian Grade 12 national exam (matric / EUEE / ESSLCE) Chemistry — every question solved step by step in Amharic.
+
+✅ በእያንዳንዱ ቪዲዮ
+• ጥያቄው ልክ ፈተናው ላይ እንደቀረበ
+• ቆም ብላችሁ የምታስቡበት 3… 2… 1…
+• መልሱና ምክንያቱ በአኒሜሽን — በዓይናችሁ ታያላችሁ
+• ብዙዎች የሚሳሳቱበት ወጥመድና የፈተና ምክር
+
+📋 ጥያቄዎች
+Q1 · በቅርቡ
+
+💾 ይህን playlist “Save” አድርጉት — አዲስ ጥያቄ ሲጨመር እዚሁ ታገኙታላችሁ።
+🔔 Subscribe አድርጉ — ቀጣዩ ጥያቄ እንዳያመልጣችሁ!</pre></div>
+        </div>
+      </article>
+      <article class="pl" id="2017_biology">
+        <img src="img/2017_biology.png" alt="Playlist cover: 2017 ማትሪክ ባዮሎጂ, 98 question tiles" loading="lazy">
+        <div class="body">
+          <h3>2017 · ባዮሎጂ <span>Biology</span></h3>
+          <p class="meta">98 questions · 0 published</p>
+          <div class="field"><div class="fh"><b>Title</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>2017 ማትሪክ ባዮሎጂ — ጥያቄ በጥያቄ | Grade 12 Biology Entrance Exam 2017 E.C. Solved in Amharic</pre></div>
+          <div class="field"><div class="fh"><b>Description</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>የ2017 ዓ.ም. የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ) ባዮሎጂ — የተፈጥሮ ሳይንስ (Natural Science) — ሁሉንም ጥያቄዎች በቅደም ተከተል፣ አንድ በአንድ፣ በአኒሜሽንና በአማርኛ እንፈታለን።
+2017 E.C. (2025 G.C.) Ethiopian Grade 12 national exam (matric / EUEE / ESSLCE) Biology — every question solved step by step in Amharic.
+
+✅ በእያንዳንዱ ቪዲዮ
+• ጥያቄው ልክ ፈተናው ላይ እንደቀረበ
+• ቆም ብላችሁ የምታስቡበት 3… 2… 1…
+• መልሱና ምክንያቱ በአኒሜሽን — በዓይናችሁ ታያላችሁ
+• ብዙዎች የሚሳሳቱበት ወጥመድና የፈተና ምክር
+
+📋 ጥያቄዎች
+Q1 · በቅርቡ
+
+💾 ይህን playlist “Save” አድርጉት — አዲስ ጥያቄ ሲጨመር እዚሁ ታገኙታላችሁ።
+🔔 Subscribe አድርጉ — ቀጣዩ ጥያቄ እንዳያመልጣችሁ!</pre></div>
+        </div>
+      </article>
+      <article class="pl" id="2017_maths_natural">
+        <img src="img/2017_maths_natural.png" alt="Playlist cover: 2017 ማትሪክ ሒሳብ, 60 question tiles" loading="lazy">
+        <div class="body">
+          <h3>2017 · ሒሳብ <span>Maths · Natural</span></h3>
+          <p class="meta">60 questions · 0 published</p>
+          <div class="field"><div class="fh"><b>Title</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) — ጥያቄ በጥያቄ | Grade 12 Maths (Natural Science) Entrance Exam 2017 E.C. Solved in Amharic</pre></div>
+          <div class="field"><div class="fh"><b>Description</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>የ2017 ዓ.ም. የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ) ሒሳብ — የተፈጥሮ ሳይንስ (Natural Science) — ሁሉንም ጥያቄዎች በቅደም ተከተል፣ አንድ በአንድ፣ በአኒሜሽንና በአማርኛ እንፈታለን።
+2017 E.C. (2025 G.C.) Ethiopian Grade 12 national exam (matric / EUEE / ESSLCE) Maths (Natural Science) — every question solved step by step in Amharic.
+
+✅ በእያንዳንዱ ቪዲዮ
+• ጥያቄው ልክ ፈተናው ላይ እንደቀረበ
+• ቆም ብላችሁ የምታስቡበት 3… 2… 1…
+• መልሱና ምክንያቱ በአኒሜሽን — በዓይናችሁ ታያላችሁ
+• ብዙዎች የሚሳሳቱበት ወጥመድና የፈተና ምክር
+
+📋 ጥያቄዎች
+Q1 · በቅርቡ
+
+💾 ይህን playlist “Save” አድርጉት — አዲስ ጥያቄ ሲጨመር እዚሁ ታገኙታላችሁ።
+🔔 Subscribe አድርጉ — ቀጣዩ ጥያቄ እንዳያመልጣችሁ!</pre></div>
+        </div>
+      </article></div></section>
+<section><h2>Social science · የማህበራዊ ሳይንስ</h2><div class="grid">
+      <article class="pl" id="2017_economics">
+        <img src="img/2017_economics.png" alt="Playlist cover: 2017 ማትሪክ ኢኮኖሚክስ, 80 question tiles" loading="lazy">
+        <div class="body">
+          <h3>2017 · ኢኮኖሚክስ <span>Economics</span></h3>
+          <p class="meta">80 questions · 0 published</p>
+          <div class="field"><div class="fh"><b>Title</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>2017 ማትሪክ ኢኮኖሚክስ — ጥያቄ በጥያቄ | Grade 12 Economics Entrance Exam 2017 E.C. Solved in Amharic</pre></div>
+          <div class="field"><div class="fh"><b>Description</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>የ2017 ዓ.ም. የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ) ኢኮኖሚክስ — የማህበራዊ ሳይንስ (Social Science) — ሁሉንም ጥያቄዎች በቅደም ተከተል፣ አንድ በአንድ፣ በአኒሜሽንና በአማርኛ እንፈታለን።
+2017 E.C. (2025 G.C.) Ethiopian Grade 12 national exam (matric / EUEE / ESSLCE) Economics — every question solved step by step in Amharic.
+
+✅ በእያንዳንዱ ቪዲዮ
+• ጥያቄው ልክ ፈተናው ላይ እንደቀረበ
+• ቆም ብላችሁ የምታስቡበት 3… 2… 1…
+• መልሱና ምክንያቱ በአኒሜሽን — በዓይናችሁ ታያላችሁ
+• ብዙዎች የሚሳሳቱበት ወጥመድና የፈተና ምክር
+
+📋 ጥያቄዎች
+Q1 · በቅርቡ
+
+💾 ይህን playlist “Save” አድርጉት — አዲስ ጥያቄ ሲጨመር እዚሁ ታገኙታላችሁ።
+🔔 Subscribe አድርጉ — ቀጣዩ ጥያቄ እንዳያመልጣችሁ!</pre></div>
+        </div>
+      </article>
+      <article class="pl" id="2017_geography">
+        <img src="img/2017_geography.png" alt="Playlist cover: 2017 ማትሪክ ጂኦግራፊ, 100 question tiles" loading="lazy">
+        <div class="body">
+          <h3>2017 · ጂኦግራፊ <span>Geography</span></h3>
+          <p class="meta">100 questions · 0 published</p>
+          <div class="field"><div class="fh"><b>Title</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>2017 ማትሪክ ጂኦግራፊ — ጥያቄ በጥያቄ | Grade 12 Geography Entrance Exam 2017 E.C. Solved in Amharic</pre></div>
+          <div class="field"><div class="fh"><b>Description</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>የ2017 ዓ.ም. የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ) ጂኦግራፊ — የማህበራዊ ሳይንስ (Social Science) — ሁሉንም ጥያቄዎች በቅደም ተከተል፣ አንድ በአንድ፣ በአኒሜሽንና በአማርኛ እንፈታለን።
+2017 E.C. (2025 G.C.) Ethiopian Grade 12 national exam (matric / EUEE / ESSLCE) Geography — every question solved step by step in Amharic.
+
+✅ በእያንዳንዱ ቪዲዮ
+• ጥያቄው ልክ ፈተናው ላይ እንደቀረበ
+• ቆም ብላችሁ የምታስቡበት 3… 2… 1…
+• መልሱና ምክንያቱ በአኒሜሽን — በዓይናችሁ ታያላችሁ
+• ብዙዎች የሚሳሳቱበት ወጥመድና የፈተና ምክር
+
+📋 ጥያቄዎች
+Q1 · በቅርቡ
+
+💾 ይህን playlist “Save” አድርጉት — አዲስ ጥያቄ ሲጨመር እዚሁ ታገኙታላችሁ።
+🔔 Subscribe አድርጉ — ቀጣዩ ጥያቄ እንዳያመልጣችሁ!</pre></div>
+        </div>
+      </article>
+      <article class="pl" id="2017_history">
+        <img src="img/2017_history.png" alt="Playlist cover: 2017 ማትሪክ ታሪክ, 100 question tiles" loading="lazy">
+        <div class="body">
+          <h3>2017 · ታሪክ <span>History</span></h3>
+          <p class="meta">100 questions · 0 published</p>
+          <div class="field"><div class="fh"><b>Title</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>2017 ማትሪክ ታሪክ — ጥያቄ በጥያቄ | Grade 12 History Entrance Exam 2017 E.C. Solved in Amharic</pre></div>
+          <div class="field"><div class="fh"><b>Description</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>የ2017 ዓ.ም. የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ) ታሪክ — የማህበራዊ ሳይንስ (Social Science) — ሁሉንም ጥያቄዎች በቅደም ተከተል፣ አንድ በአንድ፣ በአኒሜሽንና በአማርኛ እንፈታለን።
+2017 E.C. (2025 G.C.) Ethiopian Grade 12 national exam (matric / EUEE / ESSLCE) History — every question solved step by step in Amharic.
+
+✅ በእያንዳንዱ ቪዲዮ
+• ጥያቄው ልክ ፈተናው ላይ እንደቀረበ
+• ቆም ብላችሁ የምታስቡበት 3… 2… 1…
+• መልሱና ምክንያቱ በአኒሜሽን — በዓይናችሁ ታያላችሁ
+• ብዙዎች የሚሳሳቱበት ወጥመድና የፈተና ምክር
+
+📋 ጥያቄዎች
+Q1 · በቅርቡ
+
+💾 ይህን playlist “Save” አድርጉት — አዲስ ጥያቄ ሲጨመር እዚሁ ታገኙታላችሁ።
+🔔 Subscribe አድርጉ — ቀጣዩ ጥያቄ እንዳያመልጣችሁ!</pre></div>
+        </div>
+      </article>
+      <article class="pl" id="2017_maths_social">
+        <img src="img/2017_maths_social.png" alt="Playlist cover: 2017 ማትሪክ ሒሳብ, 64 question tiles" loading="lazy">
+        <div class="body">
+          <h3>2017 · ሒሳብ <span>Maths · Social</span></h3>
+          <p class="meta">64 questions · 0 published</p>
+          <div class="field"><div class="fh"><b>Title</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>2017 ማትሪክ ሒሳብ (የማህበራዊ ሳይንስ) — ጥያቄ በጥያቄ | Grade 12 Maths (Social Science) Entrance Exam 2017 E.C. Solved in Amharic</pre></div>
+          <div class="field"><div class="fh"><b>Description</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>የ2017 ዓ.ም. የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ) ሒሳብ — የማህበራዊ ሳይንስ (Social Science) — ሁሉንም ጥያቄዎች በቅደም ተከተል፣ አንድ በአንድ፣ በአኒሜሽንና በአማርኛ እንፈታለን።
+2017 E.C. (2025 G.C.) Ethiopian Grade 12 national exam (matric / EUEE / ESSLCE) Maths (Social Science) — every question solved step by step in Amharic.
+
+✅ በእያንዳንዱ ቪዲዮ
+• ጥያቄው ልክ ፈተናው ላይ እንደቀረበ
+• ቆም ብላችሁ የምታስቡበት 3… 2… 1…
+• መልሱና ምክንያቱ በአኒሜሽን — በዓይናችሁ ታያላችሁ
+• ብዙዎች የሚሳሳቱበት ወጥመድና የፈተና ምክር
+
+📋 ጥያቄዎች
+Q1 · በቅርቡ
+
+💾 ይህን playlist “Save” አድርጉት — አዲስ ጥያቄ ሲጨመር እዚሁ ታገኙታላችሁ።
+🔔 Subscribe አድርጉ — ቀጣዩ ጥያቄ እንዳያመልጣችሁ!</pre></div>
+        </div>
+      </article></div></section>
+<section><h2>Both streams · ለሁለቱም</h2><div class="grid">
+      <article class="pl" id="2017_english">
+        <img src="img/2017_english.png" alt="Playlist cover: 2017 ማትሪክ እንግሊዝኛ, 100 question tiles" loading="lazy">
+        <div class="body">
+          <h3>2017 · እንግሊዝኛ <span>English</span></h3>
+          <p class="meta">100 questions · 0 published</p>
+          <div class="field"><div class="fh"><b>Title</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>2017 ማትሪክ እንግሊዝኛ — ጥያቄ በጥያቄ | Grade 12 English Entrance Exam 2017 E.C. Solved in Amharic</pre></div>
+          <div class="field"><div class="fh"><b>Description</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>የ2017 ዓ.ም. የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ) እንግሊዝኛ — ለተፈጥሮና ለማህበራዊ ሳይንስ (Natural &amp; Social) — ሁሉንም ጥያቄዎች በቅደም ተከተል፣ አንድ በአንድ፣ በአኒሜሽንና በአማርኛ እንፈታለን።
+2017 E.C. (2025 G.C.) Ethiopian Grade 12 national exam (matric / EUEE / ESSLCE) English — every question solved step by step in Amharic.
+
+✅ በእያንዳንዱ ቪዲዮ
+• ጥያቄው ልክ ፈተናው ላይ እንደቀረበ
+• ቆም ብላችሁ የምታስቡበት 3… 2… 1…
+• መልሱና ምክንያቱ በአኒሜሽን — በዓይናችሁ ታያላችሁ
+• ብዙዎች የሚሳሳቱበት ወጥመድና የፈተና ምክር
+
+📋 ጥያቄዎች
+Q1 · በቅርቡ
+
+💾 ይህን playlist “Save” አድርጉት — አዲስ ጥያቄ ሲጨመር እዚሁ ታገኙታላችሁ።
+🔔 Subscribe አድርጉ — ቀጣዩ ጥያቄ እንዳያመልጣችሁ!</pre></div>
+        </div>
+      </article>
+      <article class="pl" id="2017_sat">
+        <img src="img/2017_sat.png" alt="Playlist cover: 2017 ማትሪክ SAT, 60 question tiles" loading="lazy">
+        <div class="body">
+          <h3>2017 · SAT <span>Scholastic Aptitude</span></h3>
+          <p class="meta">60 questions · 0 published</p>
+          <div class="field"><div class="fh"><b>Title</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>2017 ማትሪክ SAT (አፕቲትዩድ) — ጥያቄ በጥያቄ | Grade 12 Scholastic Aptitude Test (SAT) Entrance Exam 2017 E.C. Solved in Amharic</pre></div>
+          <div class="field"><div class="fh"><b>Description</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>የ2017 ዓ.ም. የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ) SAT (አፕቲትዩድ) — ለተፈጥሮና ለማህበራዊ ሳይንስ (Natural &amp; Social) — ሁሉንም ጥያቄዎች በቅደም ተከተል፣ አንድ በአንድ፣ በአኒሜሽንና በአማርኛ እንፈታለን።
+2017 E.C. (2025 G.C.) Ethiopian Grade 12 national exam (matric / EUEE / ESSLCE) Scholastic Aptitude Test (SAT) — every question solved step by step in Amharic.
+
+✅ በእያንዳንዱ ቪዲዮ
+• ጥያቄው ልክ ፈተናው ላይ እንደቀረበ
+• ቆም ብላችሁ የምታስቡበት 3… 2… 1…
+• መልሱና ምክንያቱ በአኒሜሽን — በዓይናችሁ ታያላችሁ
+• ብዙዎች የሚሳሳቱበት ወጥመድና የፈተና ምክር
+
+📋 ጥያቄዎች
+Q1 · በቅርቡ
+
+💾 ይህን playlist “Save” አድርጉት — አዲስ ጥያቄ ሲጨመር እዚሁ ታገኙታላችሁ።
+🔔 Subscribe አድርጉ — ቀጣዩ ጥያቄ እንዳያመልጣችሁ!</pre></div>
+        </div>
+      </article></div></section>
+<section><h2>2018 E.C.</h2><div class="grid">
+      <article class="pl" id="2018_ec_physics_v1">
+        <img src="img/2018_ec_physics_v1.png" alt="Playlist cover: 2018 ማትሪክ ፊዚክስ, 46 question tiles" loading="lazy">
+        <div class="body">
+          <h3>2018 · ፊዚክስ <span>Physics</span></h3>
+          <p class="meta">46 questions · 2 published</p>
+          <div class="field"><div class="fh"><b>Title</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>2018 ማትሪክ ፊዚክስ — ጥያቄ በጥያቄ | Grade 12 Physics Entrance Exam 2018 E.C. Solved in Amharic</pre></div>
+          <div class="field"><div class="fh"><b>Description</b><small class="count"></small><button type="button" class="copy">Copy</button></div><pre>የ2018 ዓ.ም. የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ) ፊዚክስ — ሁሉንም ጥያቄዎች በቅደም ተከተል፣ አንድ በአንድ፣ በአኒሜሽንና በአማርኛ እንፈታለን።
+2018 E.C. Ethiopian Grade 12 national exam (matric / EUEE) Physics — every question solved step by step in Amharic.
+
+✅ በእያንዳንዱ ቪዲዮ
+• ጥያቄው ልክ ፈተናው ላይ እንደቀረበ
+• ቆም ብላችሁ የምታስቡበት 3… 2… 1…
+• መልሱና ምክንያቱ በአኒሜሽን — በዓይናችሁ ታያላችሁ
+• ብዙዎች የሚሳሳቱበት ወጥመድና የፈተና ምክር
+
+📋 ጥያቄዎች
+Q1 · Uniform Motion — acceleration “uniform” ነው ወይስ ዜሮ?
+Q2 · Distance vs Displacement — ማን ብዙ ሄደ? distance እና displacement
+Q3 · በቅርቡ
+
+💾 ይህን playlist “Save” አድርጉት — አዲስ ጥያቄ ሲጨመር እዚሁ ታገኙታላችሁ።
+🔔 Subscribe አድርጉ — ቀጣዩ ጥያቄ እንዳያመልጣችሁ!</pre></div>
+        </div>
+      </article></div></section>
+  <p class="meta">After each new question is published, its line is added to that playlist's description; paste the updated description again.</p>
+</main>
+<script>
+document.querySelectorAll('.field').forEach(f => {
+  const pre = f.querySelector('pre'), c = f.querySelector('.count'), isTitle = f.querySelector('b').textContent === 'Title';
+  const n = [...pre.textContent].length, lim = isTitle ? 150 : 5000;
+  c.textContent = n + ' / ' + lim; if (n > lim) c.classList.add('over');
+  f.querySelector('button').addEventListener('click', e => {
+    const b = e.currentTarget, done = () => { b.textContent = 'Copied'; b.classList.add('done'); setTimeout(() => { b.textContent = 'Copy'; b.classList.remove('done'); }, 1600); };
+    navigator.clipboard.writeText(pre.textContent).then(done).catch(() => { const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected · press Copy'; });
+  });
+});
+</script>
