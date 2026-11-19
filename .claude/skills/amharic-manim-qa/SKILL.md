@@ -108,6 +108,21 @@ pip: `manim omnivoice soundfile librosa` and CPU torch.
 - **TikTok/Shorts:** 1080×1920, ≤ 60 s, hook in second one. Safe box: keep content within x 60–900 px, y 240–1440 px
   (right rail and bottom caption area are covered by the app UI). Captions are burned in, bold and large.
 
+## Thumbnails + upload kit (every episode)
+- `episodes/<ep>/thumbnails.py`: copy from Q1, change `QNO`/`TOPIC` and the circled exam line.
+  - Render the three Test & Compare variants with `manim -s -r 1280,720 thumbnails.py ThumbTrap ThumbVersus ThumbGrid`.
+  - Render the Shorts/TikTok cover with `ASPECT=9:16 manim -s -r 1080,1920 thumbnails.py ShortsCover`.
+  - Rules:
+    - Use a bright background, because dark thumbnails vanish in dark mode.
+    - Keep to 4 words or fewer, in heavy type with a black outline.
+    - Make a curiosity gap: circle the trap word and never show the answer.
+    - Keep the series pill top-left and leave the bottom-right empty for the duration stamp.
+    - Check every variant at phone size (about 170 px wide).
+- `out/<ep>/upload_kit.html`: copy from Q1 and replace the question, chapters (from `…_chapters.txt`), title, description, tags, pinned comment, Shorts/TikTok captions and Telegram post.
+  - Title rules: search words first ("2018 ማትሪክ ፊዚክስ ጥያቄ N"), then the hook, then English keywords. Keep it under 70 characters.
+  - Description rules: the first 2 lines are the hook plus keywords, then the verbatim question, timestamps, what you'll learn, next question, playlist, source note, and an "AI narration" disclosure. Add 8 hashtags; YouTube shows the first 3 above the title.
+  - Publish it as an artifact with the PNGs as `files`.
+
 ## Quality gates (do not ship without)
 - [ ] Physics answer verified; source cited in description
 - [ ] `sync drift: none` for both cuts

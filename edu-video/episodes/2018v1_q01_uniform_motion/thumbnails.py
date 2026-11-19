@@ -1,0 +1,172 @@
+"""YouTube thumbnails (3 variants for Studio "Test & Compare") + Shorts/TikTok cover.
+
+Design rules applied (see SKILL.md "Thumbnails"):
+  * bright, saturated background — dark thumbnails vanish in YouTube dark mode
+  * ≤ 4 big words, readable at phone size (heavy weight + black outline)
+  * a curiosity gap: something on the exam card is circled, the answer is NOT shown
+  * series identity in the same place every episode: yellow "2018 ማትሪክ · ፊዚክስ" pill top-left, "Q1" tag
+  * bottom-right left empty (YouTube draws the duration stamp there)
+
+    manim -s -r 1280,720 thumbnails.py ThumbTrap ThumbVersus ThumbGrid
+    ASPECT=9:16 manim -s -r 1080,1920 thumbnails.py ShortsCover
+"""
+import os
+import sys
+from pathlib import Path
+
+from manim import *
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "pipeline"))
+from voicesync import AM_FONT, C_ACC, C_BAD, C_GOOD, C_VX  # noqa: E402
+
+if os.environ.get("ASPECT") == "9:16":
+    config.frame_width, config.frame_height = 8.0, 8.0 * 16 / 9
+
+LAT = "Noto Sans"
+YEL = "#FFD60A"
+BLK = "#05040A"
+QNO, YEAR, TOPIC = 1, "2018", "uniform motion"
+
+
+def bold(text, size, color=WHITE, font=LAT, stroke=10):
+    t = Text(text, font=font, font_size=size, color=color, weight=HEAVY if font == LAT else BOLD)
+    return t.set_stroke(BLK, stroke, background=True)
+
+
+def amb(text, size, color=WHITE, stroke=10):
+    return bold(text, size, color, font=AM_FONT, stroke=stroke)
+
+
+def background(scene, c1="#1E0B5C", c2="#7C2BEA"):
+    w, h = config.frame_width, config.frame_height
+    bg = Rectangle(width=w + 0.1, height=h + 0.1, stroke_width=0)
+    bg.set_fill(color=[c1, c2], opacity=1).set_sheen_direction(UR)
+    rays = VGroup(*[Line(ORIGIN, rotate_vector(RIGHT * 14, a), stroke_width=60, color=WHITE, stroke_opacity=0.035)
+                    for a in np.linspace(0, TAU, 18, endpoint=False)]).move_to(RIGHT * w * 0.22)
+    vign = Rectangle(width=w + 0.1, height=h + 0.1, stroke_width=0).set_fill(BLK, 0)
+    scene.add(bg, rays, vign)
+
+
+def pill(text, size=30, fg=BLK, bgc=YEL, font=AM_FONT):
+    t = Text(text, font=font, font_size=size, color=fg, weight=BOLD)
+    box = RoundedRectangle(corner_radius=0.16, width=t.width + 0.45, height=t.height + 0.28,
+                           fill_color=bgc, fill_opacity=1, stroke_width=0)
+    return VGroup(box, t.move_to(box))
+
+
+def series_tag():
+    return VGroup(pill(f"{YEAR} ማትሪክ · ፊዚክስ", 30), pill(f"Q{QNO}", 30, fg=WHITE, bgc=C_BAD, font=LAT)).arrange(RIGHT, buff=0.15)
+
+
+def glow(m, color, n=6, w=26):
+    return VGroup(*[m.copy().set_stroke(color, w * (i + 1) / n, opacity=0.10).set_fill(opacity=0) for i in range(n)])
+
+
+def exam_card(width=6.2):
+    """white exam-paper snippet with the exact option C text; 'uniform' circled in red."""
+    head = Text("C", font=LAT, font_size=44, color="#5B21B6", weight=HEAVY)
+    l1 = Text("Its acceleration stays", font=LAT, font_size=34, color="#111", weight=BOLD)
+    l2a = Text("uniform", font=LAT, font_size=34, color="#111", weight=BOLD)
+    l2b = Text("throughout its motion", font=LAT, font_size=34, color="#111", weight=BOLD)
+    l2 = VGroup(l2a, l2b).arrange(RIGHT, buff=0.18, aligned_edge=DOWN)
+    body = VGroup(l1, l2).arrange(DOWN, aligned_edge=LEFT, buff=0.14)
+    row = VGroup(head, body).arrange(RIGHT, buff=0.35)
+    paper = RoundedRectangle(corner_radius=0.12, width=row.width + 0.7, height=row.height + 0.6,
+                             fill_color="#FAFAF5", fill_opacity=1, stroke_color=BLK, stroke_width=6)
+    row.move_to(paper)
+    ring = Ellipse(width=l2a.width + 0.55, height=l2a.height + 0.5, color=C_BAD, stroke_width=9).move_to(l2a)
+    ring.rotate(-6 * DEGREES)
+    card = VGroup(paper, row, ring)
+    return card.scale_to_fit_width(width), ring
+
+
+def arrow_to(start, end, color=C_BAD):
+    a = CurvedArrow(start, end, angle=-0.6, color=color, stroke_width=14, tip_length=0.42)
+    return VGroup(a.copy().set_stroke(BLK, 24), a)
+
+
+def car(color=C_VX, s=1.0):
+    body = RoundedRectangle(corner_radius=0.12, width=1.3, height=0.4, fill_color=color, fill_opacity=1, stroke_color=BLK, stroke_width=5)
+    cab = RoundedRectangle(corner_radius=0.12, width=0.7, height=0.32, fill_color=color, fill_opacity=1,
+                           stroke_color=BLK, stroke_width=5).next_to(body, UP, buff=-0.05).shift(LEFT * 0.1)
+    win = RoundedRectangle(corner_radius=0.06, width=0.5, height=0.17, fill_color="#0B1020", fill_opacity=0.9,
+                           stroke_width=0).move_to(cab).shift(DOWN * 0.02)
+    wh = VGroup(*[Circle(radius=0.15, fill_color="#111", fill_opacity=1, stroke_color=WHITE, stroke_width=3)
+                  .move_to(body.get_bottom() + RIGHT * d) for d in (-0.4, 0.4)])
+    return VGroup(cab, body, win, wh).scale(s)
+
+
+# ---------------------------------------------------------------- variant A: the trap (curiosity)
+class ThumbTrap(Scene):
+    def construct(self):
+        background(self)
+        tag = series_tag().to_corner(UL, buff=0.4)
+        h1 = amb("ብዙዎች", 112)
+        h2 = amb("ይሳሳታሉ!", 112, YEL)
+        head = VGroup(h1, h2).arrange(DOWN, aligned_edge=LEFT, buff=0.05).next_to(tag, DOWN, buff=0.45, aligned_edge=LEFT)
+        sub = bold(TOPIC.upper(), 46, C_VX, stroke=8).next_to(head, DOWN, buff=0.35, aligned_edge=LEFT)
+        card, ring = exam_card(7.3)
+        card.rotate(4 * DEGREES).to_edge(RIGHT, buff=0.3).shift(UP * 1.1)
+        q = bold("?", 260, YEL, stroke=16).move_to(RIGHT * 4.6 + DOWN * 1.9)
+        arr = arrow_to(q.get_left() + LEFT * 0.15 + UP * 0.2, ring.get_bottom() + DOWN * 0.1)
+        aq = MathTex(r"a = \,?", font_size=130, color=YEL).set_stroke(BLK, 12, background=True)
+        aq.next_to(sub, DOWN, buff=0.4, aligned_edge=LEFT)
+        self.add(glow(card[0], YEL), card, arr, q, head, sub, aq, tag)
+
+
+# ---------------------------------------------------------------- variant B: versus (a = 0 or uniform?)
+class ThumbVersus(Scene):
+    def construct(self):
+        background(self, "#062F4F", "#0EA5E9")
+        tag = series_tag().to_corner(UL, buff=0.4)
+        title = bold("UNIFORM MOTION", 80, stroke=12).next_to(tag, DOWN, buff=0.4).set_x(0)
+        left = MathTex(r"a = 0", font_size=150, color=C_GOOD).set_stroke(BLK, 12, background=True)
+        right = MathTex(r"a = \text{uniform}", font_size=120, color=C_BAD).set_stroke(BLK, 12, background=True)
+        vs = amb("ወይስ", 64, YEL)
+        row = VGroup(left, vs, right).arrange(RIGHT, buff=0.5)
+        row.scale_to_fit_width(12.4).next_to(title, DOWN, buff=0.6).set_x(0)
+        qs = bold("?", 200, YEL, stroke=14).to_edge(RIGHT, buff=0.9).to_edge(DOWN, buff=0.35)
+        road = Line(LEFT * 6.2, RIGHT * 3.2, color=WHITE, stroke_width=8).to_edge(DOWN, buff=0.95).shift(LEFT * 0.6)
+        cars = VGroup(*[car(C_ACC, 1.15).set_opacity(o) for o in (0.3, 0.55, 1.0)])
+        for i, c in enumerate(cars):
+            c.next_to(road.get_start() + RIGHT * (0.8 + 3.0 * i), UP, buff=0.02)
+        hook = amb("አንድ ቃል ብቻ!", 52, WHITE, stroke=9).next_to(road, DOWN, buff=0.18).align_to(road, LEFT)
+        self.add(road, cars, hook, title, row, qs, tag)
+
+
+# ---------------------------------------------------------------- variant C: which option? (exam grid)
+class ThumbGrid(Scene):
+    def construct(self):
+        background(self, "#3B0764", "#DB2777")
+        tag = series_tag().to_corner(UL, buff=0.4)
+        q = bold(f"Q{QNO}", 230, YEL, stroke=16).to_edge(LEFT, buff=0.5).shift(DOWN * 0.35)
+        head = amb("የትኛው ስህተት ነው?", 66, WHITE).next_to(tag, DOWN, buff=0.4, aligned_edge=LEFT)
+        tiles = VGroup()
+        for i, L in enumerate("ABCD"):
+            hot = L == "C"
+            sq = RoundedRectangle(corner_radius=0.22, width=2.25, height=2.0, stroke_color=BLK, stroke_width=7,
+                                  fill_color=YEL if hot else WHITE, fill_opacity=1 if hot else 0.92)
+            t = Text(L, font=LAT, font_size=110, color=BLK, weight=HEAVY).move_to(sq)
+            tiles.add(VGroup(sq, t))
+        tiles.arrange_in_grid(2, 2, buff=0.28).to_edge(RIGHT, buff=0.75).shift(DOWN * 0.5)
+        hot = tiles[2]
+        hot.scale(1.12)
+        mark = bold("?", 170, C_BAD, stroke=14).next_to(hot, LEFT, buff=0.2)
+        topic = bold(TOPIC.upper(), 44, C_VX, stroke=8).next_to(q, DOWN, buff=0.1, aligned_edge=LEFT)
+        self.add(glow(hot[0], YEL, w=40), tiles, mark, q, topic, head, tag)
+
+
+# ---------------------------------------------------------------- Shorts / TikTok cover (1080x1920)
+class ShortsCover(Scene):
+    def construct(self):
+        background(self)
+        tag = series_tag().scale(1.15).move_to(UP * 5.0 + LEFT * 0.3)
+        h1 = amb("ብዙዎች", 120)
+        h2 = amb("ይሳሳታሉ!", 120, YEL)
+        head = VGroup(h1, h2).arrange(DOWN, buff=0.05).next_to(tag, DOWN, buff=0.5).set_x(-0.3)
+        card, ring = exam_card(6.6)
+        card.rotate(-3 * DEGREES).next_to(head, DOWN, buff=0.6).set_x(-0.3)
+        q = bold("?", 190, YEL, stroke=14).next_to(card, DOWN, buff=0.05).shift(RIGHT * 2.0)
+        arr = arrow_to(q.get_left() + LEFT * 0.1, ring.get_bottom() + DOWN * 0.1)
+        topic = bold(TOPIC.upper(), 58, C_VX, stroke=9).scale_to_fit_width(6.0).move_to(DOWN * 3.15 + LEFT * 0.3)
+        self.add(glow(card[0], YEL), card, arr, q, head, topic, tag)
