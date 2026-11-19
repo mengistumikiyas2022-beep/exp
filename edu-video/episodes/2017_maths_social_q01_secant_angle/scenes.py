@@ -68,7 +68,9 @@ class Fig:
         self.all = VGroup(self.circle, self.secAC, self.secAD, self.chord, self.dots, self.labels)
 
     def arc(self, a0, span, color, width=10):
-        return Arc(radius=self.r, start_angle=a0 * DEG, angle=span * DEG, arc_center=self.O, color=color,
+        # use the circle's *current* centre/size, so arcs land right even after the figure was moved/scaled
+        return Arc(radius=self.circle.width / 2, start_angle=a0 * DEG, angle=span * DEG,
+                   arc_center=self.circle.get_center(), color=color,
                    stroke_width=width)
 
     def arcBE(self, color=C_BE, width=10):
@@ -133,8 +135,8 @@ class Q01(QAScene):
         first, rest = re.split(r"\s*\[IMG:[^\]]*\]\s*", q["stem"])
         s1 = texwrap(first.strip(), W, f_body * 1.12)
         s2 = texwrap(rest.strip(), W, f_body * 1.12)
-        r = (0.95 if not PORTRAIT else 0.78) * k
-        fig = Fig(ORIGIN, r, lbl=round(26 * k), stroke=3, dot=0.045)
+        r = (1.35 if not PORTRAIT else 0.95) * k
+        fig = Fig(ORIGIN, r, lbl=round(30 * k), stroke=3, dot=0.05)
         self.q_fig = fig
         rows = VGroup()
         cols = 4 if not PORTRAIT else 2
@@ -217,7 +219,7 @@ class Q01(QAScene):
             self.F = Fig(np.array([0.55, 2.75, 0]), 1.45, lbl=34, stroke=4)
             self.panel_top = UP * 0.75 + RIGHT * L["cx"]
         else:
-            self.F = Fig(np.array([-0.2, 0.25, 0]), 2.25, lbl=38, stroke=4)
+            self.F = Fig(np.array([-1.3, 0.25, 0]), 2.25, lbl=38, stroke=4)
             self.panel_top = UP * 2.4 + RIGHT * 4.45
         F = self.F
         F.secAC.set_color(C_SEC); F.secAD.set_color(C_SEC); F.chord.set_color(C_CH)
@@ -241,23 +243,24 @@ class Q01(QAScene):
         self.play(Create(F.circle), run_time=rt(0.15))
         self.play(FadeIn(F.dots[0], scale=0.5), FadeIn(F.labels[0]), run_time=rt(0.08))
         if not quick:
-            c.until(c.onset(2, 0.4) - 0.1)
-        self.play(Create(F.secAC), run_time=rt(0.14))
+            c.until(c.onset(2, 0.33) - 0.1)
+        self.play(Create(F.secAC), run_time=rt(0.12))
         self.play(*[FadeIn(F.dots[i]) for i in (1, 2)], *[FadeIn(F.labels[i]) for i in (1, 2)], run_time=rt(0.06))
         if not quick:
-            c.until(c.onset(4, 0.72) - 0.1)
-        self.play(Create(F.secAD), run_time=rt(0.14))
+            c.until(c.onset(4, 0.6) - 0.1)
+        self.play(Create(F.secAD), run_time=rt(0.12))
         self.play(*[FadeIn(F.dots[i]) for i in (3, 4)], *[FadeIn(F.labels[i]) for i in (3, 4)], run_time=rt(0.06))
         self.play(Create(F.chord), FadeIn(F.dots[5]), FadeIn(F.labels[5]), run_time=rt(0.1))
 
     def beat_fig2(self, c, quick=False):
         F = self.F
-        rA = 0.85 if not PORTRAIT else 0.6
-        self.angA = F.angle("A", "D", "C", C_A, rA, r"50^\circ", fs=34 if not PORTRAIT else 30)
+        rA = 0.6 if not PORTRAIT else 0.45
+        self.angA = F.angle("A", "D", "C", C_A, rA, r"50^\circ", fs=32 if not PORTRAIT else 26,
+                            lbl_r=rA + (0.32 if not PORTRAIT else 0.25))
         self.angB = F.angle("B", "D", "C", C_CD, 0.5 if not PORTRAIT else 0.36, r"80^\circ", fs=30 if not PORTRAIT else 26,
                             lbl_r=(0.95 if not PORTRAIT else 0.72))
         self.arcBE = F.arcBE(C_BE, 10)
-        self.qBE = F.outside_label(180, "x", C_BE, fs=40 if not PORTRAIT else 34, pad=-0.3)
+        self.qBE = F.outside_label(180, "x", C_BE, fs=40 if not PORTRAIT else 30, pad=0.34 if not PORTRAIT else 0.26)
         rt = (lambda f: c.t(f * 0.5)) if quick else c.t
         self.sfx("pop", -12)
         self.play(Create(self.angA[0]), Write(self.angA[1]), run_time=rt(0.18))
@@ -315,7 +318,7 @@ class Q01(QAScene):
         self.panel_add(e3, buff=0.22)
         box = SurroundingRectangle(e3, color=C_BE, buff=0.12, corner_radius=0.08)
         self.sfx("sparkle", -10)
-        new = self.F.outside_label(180, r"60^\circ", C_BE, fs=38 if not PORTRAIT else 32, pad=-0.52 if not PORTRAIT else -0.45)
+        new = self.F.outside_label(180, r"60^\circ", C_BE, fs=32 if not PORTRAIT else 24, pad=0.36 if not PORTRAIT else 0.27)
         self.play(Write(e3), Create(box), Transform(self.qBE, new), run_time=c.t(0.15))
         self.play(Flash(self.arcBE.point_from_proportion(0.5), color=C_BE, line_length=0.3), run_time=c.left(0.6))
         self.panel.add(box)

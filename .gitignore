@@ -6,3 +6,4 @@ __pycache__/
 .venv/
 edu-video/**/media/
 edu-video/**/__pycache__/
+edu-video/out/*/build.log
