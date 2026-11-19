@@ -432,7 +432,7 @@ class TikTok(Q01):
         with self.cue("tt_q") as c:
             self.play(FadeOut(self.hook), run_time=c.t(0.06))
             self.play(FadeIn(self.q_badge, shift=DOWN * 0.2), run_time=c.t(0.08))
-            c.until(c.onset(2, 0.35) - 0.1)
+            c.until(c.onset(1, 0.3) - 0.1)
             self.play(Write(self.q_stem), run_time=c.t(0.35))
             grp = self.q_hl
             self.play(Indicate(grp, color=C_BAD, scale_factor=1.5), run_time=c.left(0.7))
@@ -451,8 +451,6 @@ class TikTok(Q01):
             m = self.mark_lab(0, True)
             self.sfx("pop", -10)
             self.play(FadeIn(m, scale=0.5), run_time=0.3)
-        with self.cue("speedo") as c:
-            self.beat_speedo(c)
         with self.cue("xt2") as c:
             self.build_graphs()
             self.t1.set_value(0)
@@ -464,9 +462,6 @@ class TikTok(Q01):
             line = self.ax_vt.plot(lambda s: V1, x_range=[0, 5], color=C_VX, stroke_width=5)
             self.play(Create(self.g_vt), Create(line), run_time=c.t(0.2))
             self.beat_at(c)
-        with self.cue("key") as c:
-            self.clear(c.t(0.1))
-            self.beat_card(c, "ቁልፍ ሃሳብ", self.key_body())
         with self.cue("answer") as c:
             self.clear(c.t(0.08))
             self.beat_answer(c, "C", VERDICT)
