@@ -103,7 +103,7 @@ figcaption code { font: 500 12px var(--f-mono); color: var(--brand); word-break:
 <div class="wrap">
   <header class="top">
     <div>
-      <div class="eyebrow">ፊዚክስ በዓይን · YouTube upload kit</div>
+      <div class="eyebrow">{{CHANNEL}} · YouTube upload kit</div>
       <h1>2018 ማትሪክ ፊዚክስ · <span class="tag">{{QTAG}}</span> {{TOPIC_TITLE}}</h1>
       <p class="lede">Everything to paste into YouTube Studio, the Shorts upload, TikTok and Telegram, in the order you fill it in. Each box has a Copy button and a live length check against the platform limit.</p>
     </div>
@@ -150,7 +150,7 @@ figcaption code { font: 500 12px var(--f-mono); color: var(--brand); word-break:
               <li>Four words or fewer in big type, with a heavy black outline.</li>
               <li>The answer is never on the thumbnail. The question mark is the reason to click.</li>
               <li>The bottom-right corner is left empty because YouTube puts the video length there.</li>
-              <li>A full-width yellow exam banner sits at the top of every episode: <b>“2018 ማትሪክ”</b> in the biggest type, then “ENTRANCE EXAM · ፊዚክስ” and the red Q-number. Students scanning the feed for the matric exam spot it first.</li>
+              <li>A full-width yellow exam banner sits at the top of every episode: <b>“{{YEAR}} ማትሪክ”</b> in the biggest type, then “ENTRANCE EXAM · {{SUBJ_AM}}” and the red Q-number. Students scanning the feed for the matric exam spot it first.</li>
               <li>The cover keeps its content in the top two-thirds, because TikTok's caption and buttons cover the bottom.</li>
             </ul>
           </div>
@@ -160,7 +160,7 @@ figcaption code { font: 500 12px var(--f-mono); color: var(--brand); word-break:
       <!-- 02 -->
       <section id="title">
         <h2><span class="n">02</span>Title</h2>
-        <p class="why">The search words people actually type go first: “2018 ማትሪክ ፊዚክስ”. The hook comes next, and the English keywords last for students who search in English. Keep it under about 70 characters so it isn't cut off in search results.</p>
+        <p class="why">The search words people actually type go first: “{{YEAR}} ማትሪክ {{SUBJ_AM}}”. The hook comes next, and the English keywords last for students who search in English. Keep it under about 70 characters so it isn't cut off in search results.</p>
         <div class="block" data-limit="100" data-soft="70">
           <div class="bh"><div class="label">Title · main <small>Recommended</small></div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
           <pre class="txt">{{title_main}}</pre>
@@ -202,14 +202,14 @@ figcaption code { font: 500 12px var(--f-mono); color: var(--brand); word-break:
         <div class="check" id="checklist">
           <label><input type="checkbox" id="c1"><span><b>Upload</b> <code>{{EP}}_youtube_16x9.mp4</code><em>1920×1080 · 30 fps · H.264 + AAC</em></span></label>
           <label><input type="checkbox" id="c2"><span><b>Thumbnail → Test &amp; compare</b> with A, B and C<em>A/B/C images are in step 01</em></span></label>
-          <label><input type="checkbox" id="c3"><span><b>Playlist</b>: 2018 ማትሪክ ፊዚክስ — ጥያቄ በጥያቄ<em>Create it once (text in step 08). Every later question goes in the same playlist.</em></span></label>
+          <label><input type="checkbox" id="c3"><span><b>Playlist</b>: {{PL_SHORT}}<em>Create it once (text in step 08). Every later question goes in the same playlist.</em></span></label>
           <label><input type="checkbox" id="c4"><span><b>Audience</b>: No, it's not made for kids<em>Grade 12 students. “Made for kids” turns off comments and the notification bell.</em></span></label>
           <label><input type="checkbox" id="c5"><span><b>Show more → Video language</b>: Amharic · <b>Title &amp; description language</b>: Amharic</span></label>
           <label><input type="checkbox" id="c6"><span><b>Subtitles</b> → Upload file → With timing → <code>{{EP}}_youtube_am.srt</code> (Amharic)<em>The captions are searchable text, and many students watch with the sound off</em></span></label>
           <label><input type="checkbox" id="c7"><span><b>Category</b>: Education</span></label>
           <label><input type="checkbox" id="c9"><span><b>Automatic chapters</b>: leave on. Your own timestamps in the description take priority.</span></label>
           <label><input type="checkbox" id="c10"><span><b>End screen</b> ({{END_FROM}} → {{YT_LEN}}, the “ቀጣይ ክፍል” and subscribe part): Subscribe button + Playlist / Best for viewer<em>When Q2 is out, change the video element to Q2</em></span></label>
-          <label><input type="checkbox" id="c11"><span><b>Card</b> at {{TRAP_AT}} (“the trap”): link to the playlist<em>Card teaser text: ሁሉም የ2018 ጥያቄዎች</em></span></label>
+          <label><input type="checkbox" id="c11"><span><b>Card</b> at {{TRAP_AT}} (“the trap”): link to the playlist<em>Card teaser text: ሁሉም የ{{YEAR}} {{SUBJ_AM}} ጥያቄዎች</em></span></label>
           <label><input type="checkbox" id="c12"><span><b>Schedule</b>: early evening, Ethiopian time (about 6–8 PM EAT), when students are home from school<em>This is a starting point. After about 5 uploads, check Analytics → Audience → “When your viewers are on YouTube” and move the time.</em></span></label>
         </div>
       </section>

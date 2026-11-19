@@ -1,8 +1,10 @@
 """Playlist cover for "2018 ማትሪክ ፊዚክስ — ጥያቄ በጥያቄ" (1280x720).
 
-    manim -s -r 1280,720 playlist_cover.py PlaylistCover
-DONE lists the questions already published (their tiles get a green tick); re-render as the series grows.
+    SERIES=2017_physics manim -s -r 1280,720 playlist_cover.py PlaylistCover
+Labels come from series/<SERIES>_playlist.json; ticked tiles = questions whose status is "done" in series/<SERIES>.json.
 """
+import json
+import os
 import sys
 from pathlib import Path
 
@@ -11,8 +13,12 @@ from manim import *
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))
 from voicesync import AM_FONT  # noqa: E402
 
-YEAR, SUBJ_AM, SUBJ_EN, TOTAL = "2018", "ፊዚክስ", "PHYSICS", 46
-DONE = {1, 2}
+SID = os.environ.get("SERIES", "2018_ec_physics_v1")
+_HERE = Path(__file__).resolve().parent
+_PL = json.loads((_HERE / f"{SID}_playlist.json").read_text())
+_MAN = json.loads((_HERE / f"{SID}.json").read_text())
+YEAR, SUBJ_AM, SUBJ_EN, TOTAL = _PL["year"], _PL["subj_am"], _PL["subj_en"], _PL["total"]
+DONE = {q["n"] for q in _MAN["questions"] if q.get("status") == "done"}
 YEL, BLK, LAT, GRN = "#FFD60A", "#05040A", "Noto Sans", "#22C55E"
 
 
@@ -44,10 +50,13 @@ class PlaylistCover(Scene):
         top = band.get_bottom()[1]
 
         # left: the promise
-        t1 = stroke(Text(SUBJ_AM, font=AM_FONT, font_size=150, color=WHITE, weight=BOLD), 12)
+        t1 = stroke(Text(SUBJ_AM, font=AM_FONT, font_size=_PL.get("cover_font", 150), color=WHITE, weight=BOLD), 12)
         t2 = stroke(Text("ጥያቄ በጥያቄ", font=AM_FONT, font_size=80, color=YEL, weight=BOLD), 10)
         t3 = stroke(Text(f"{TOTAL} ጥያቄዎች · አንድ በአንድ", font=AM_FONT, font_size=44, color="#38BDF8", weight=BOLD), 8)
-        left = VGroup(t1, t2, t3).arrange(DOWN, aligned_edge=LEFT, buff=0.18).to_edge(LEFT, buff=0.6)
+        left = VGroup(t1, t2, t3).arrange(DOWN, aligned_edge=LEFT, buff=0.18)
+        if left.width > w * 0.46:
+            left.scale_to_fit_width(w * 0.46)
+        left.to_edge(LEFT, buff=0.6)
         left.set_y((top - h / 2) / 2)
 
         # right: one tile per exam question, published ones ticked
@@ -58,7 +67,10 @@ class PlaylistCover(Scene):
                                   fill_color=GRN if done else WHITE, fill_opacity=1 if done else 0.9)
             num = Text(str(n), font=LAT, font_size=22, color=WHITE if done else BLK, weight=HEAVY).move_to(sq)
             tiles.add(VGroup(sq, num))
-        tiles.arrange_in_grid(cols=8, buff=0.1)
-        tiles.scale_to_fit_height(min(tiles.height, top - (-h / 2) - 0.8)).to_edge(RIGHT, buff=0.55)
+        tiles.arrange_in_grid(cols=8 if TOTAL <= 48 else 10, buff=0.1)
+        tiles.scale_to_fit_height(min(tiles.height, top - (-h / 2) - 0.8))
+        if tiles.width > w * 0.42:
+            tiles.scale_to_fit_width(w * 0.42)
+        tiles.to_edge(RIGHT, buff=0.55)
         tiles.set_y((top - h / 2) / 2)
         self.add(tiles, left, band)

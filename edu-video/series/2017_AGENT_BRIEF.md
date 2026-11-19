@@ -1,0 +1,81 @@
+# Brief: one 2017 E.C. EUEE episode (Question 1 of one subject)
+
+Internal working note for episode agents. Never publish anything from this file.
+
+You are authoring ONE episode of an Amharic-narrated, 3Blue1Brown-style animated Q&A series for Ethiopian
+Grade 12 (matric / EUEE) students. The pipeline lives in `/home/user/exp/edu-video`. Read first, in this order:
+
+1. `/home/user/exp/.claude/skills/amharic-manim-qa/SKILL.md`: the full pipeline, style rules, platform specs, quality gates.
+2. The reference episode, which you copy and adapt: `episodes/2018v1_q02_distance_displacement/`
+   (`script.json`, `scenes.py`, `thumbnails.py`, `kit.json`, `question.md`), plus its finished output
+   `out/2018v1_q02_distance_displacement/` (look at the PNG thumbnails and `upload_kit.html`).
+3. `pipeline/qa_kit.py` (the `QAScene` beats: `build_question`, `beat_card_in`, `beat_read_option`,
+   `beat_countdown`, `beat_answer`, `beat_card`, `beat_next`, `beat_outro`, `phrase`, `mark`, `clear`, `frozen`) and
+   `pipeline/voicesync.py` (the `cue()` timing API).
+4. Your series manifest `series/<SID>.json` (exact question text, options, key) and `series/<SID>_playlist.json`.
+
+## What you produce: `episodes/<EP>/` (EP = `<SID>_q01_<short_slug>`)
+- `script.json`:
+  - `question` holds `n`, `stem`, `options`, `key`. Copy them verbatim from the manifest, including the paper's own grammar and typos.
+  - `cues` as `{id: {sub, tts}}`, `timelines.youtube`, `timelines.tiktok`, `chapters`. Same format as the reference.
+  - Keep it lean: about 18–24 cues in total. Aim for a YouTube cut of about 2:00–3:00 and narration ≤ 55 s on the TikTok timeline. TikTok must be ≤ 60 s. Use dedicated short `tt_*` cues where needed.
+  - Narration (`tts`) is Amharic. Technical terms are transliterated into Ge'ez script; numbers and units are spelled out in words; use `፣` and `።`.
+  - Subtitles (`sub`) are Amharic with technical terms in English/Latin.
+  - For English-subject or SAT questions, the English words being tested stay in English in `sub`. In `tts`, read them in Ge'ez transliteration.
+  - Story arc: hook (the trap, as a question) → brand → read the question and options → 3-2-1 pause → the tempting wrong answer → animated explanation → reveal → why the others fail → exam tip → "next: Question 2" → outro.
+- Reusing audio: the cues `pause`, `lab`, `outro` and `tt_pause` may be reused byte-for-byte from the reference episode when your `tts` text is IDENTICAL.
+  - Copy the wav from `episodes/2018v1_q02_distance_displacement/audio/` into your `audio/`.
+  - Copy its `durations.json` entry (file, dur, hash) into your own `durations.json`.
+  - This saves about 6 minutes of CPU each. Only do it if the text is identical.
+- `scenes.py`: subclass `QAScene` (`class Q01(QAScene)`).
+  - Set `BADGE = "EUEE 2017 E.C. · <Subject> · Q1"`, `CHANNEL = "ማትሪክ በዓይን"` and `TAGLINE = "Matric Q&A you can SEE · EUEE prep"`.
+  - Define `class YouTube(Q01)` and `class TikTok(Q01)`, a `VERDICT` dict, and at the bottom `from thumbnails import ThumbTrap as Thumbnail`.
+  - The animation must actually *show* the idea, not just display text:
+    - a lever with effort/load arrows
+    - a molecule or glass-making furnace
+    - a graph of y = a·x^n versus a^x
+    - an Ethiopia map or timeline
+    - a supply/demand diagram
+    - an analogy diagram, and so on
+  - One colour per idea. Live readouts where something changes.
+  - Portrait (`ASPECT=9:16`) layout must stay inside the safe box defined in `qa_kit.L`.
+- `thumbnails.py`: copy the reference and change the `exam_band` to year 2017 and your subject (Amharic · English), keeping the red `Q1` tag. Provide:
+  - `ThumbTrap`, `ThumbVersus` and `ThumbGrid` at 1280×720
+  - `ShortsCover` at 9:16
+  - ≤ 4 big words, bright gradient, curiosity gap, NEVER show the answer, keep the bottom-right corner empty.
+- `kit.json`: same keys as the reference, plus `"series": "<SID>"` and `"n": 1`.
+  - Fill every field for this subject: 3 titles (Amharic search words first: "2017 ማትሪክ <subject>"), `desc_hook`, `learn` bullets, `next` ("ጥያቄ 2"), hashtags, tags (≤ 450 characters total), pinned comment, poll text and options, reply, Shorts title and description, TikTok caption, Telegram post.
+  - `topic_title` (short English topic) and `playlist_hook` (short Amharic hook).
+  - `thumbs` list exactly like the reference (img names thumb_A_trap.png / thumb_B_versus.png / thumb_C_grid.png / shorts_cover.png).
+- `question.md`: internal solution notes. Include the verbatim question, your own full solution, why each wrong option fails, and the numbers you chose for the animation.
+  - **Answer check:** if the manifest key is missing, or you disagree with it, or the wording is ambiguous, write a clear `## ⚠️ Answer check` section with your reasoning and confidence.
+
+## Hard rules
+- **Public-copy rule (owner's standing instruction).** Nothing public may ever mention:
+  - the question source (kehulum, temari, any website or archive)
+  - the Ministry of Education, EAES, NEAEA
+  - "not affiliated" style disclaimers
+  - AI, TTS, or how the video was made
+  This applies to everything in `kit.json`, every `sub` and `tts`, every on-screen text and every thumbnail. `pipeline/make_kit.py` will refuse banned words; don't rely on it.
+- **Answers.** Solve the question yourself; the manifest key is a third-party key, not gospel. Social-science papers have NO key, so you must determine the answer.
+  - If the question is genuinely ambiguous, still pick the best answer.
+  - Make the video explain why (honestly, e.g. "the textbook definition is …").
+  - Flag it in `question.md` and in your final report.
+- **Images.** If the question has an `[IMG:url]` figure, download it (kehulum.com is reachable) into your episode folder, look at it with the Read tool, and redraw the figure in Manim. Don't paste the image into the video.
+- **CPU is shared by about 9 agents on 4 cores.**
+  - Do NOT run `pipeline/tts_amharic.py`, `pipeline/qa_asr.py` or `pipeline/build.sh`. The orchestrator runs TTS and the final builds one episode at a time.
+  - You MAY run fast draft renders, which estimate cue lengths from the text:
+    `cd episodes/<EP> && manim -ql --media_dir /tmp/claude-0/-home-user-exp/6f15df28-a04e-55fb-8275-8e3b8f66717d/scratchpad/drafts/<EP> scenes.py YouTube`
+    and `ASPECT=9:16 manim -ql -r 540,960 --media_dir <same> scenes.py TikTok`.
+  - Thumbnails: `manim -s -r 1280,720 --media_dir <same> thumbnails.py ThumbTrap ThumbVersus ThumbGrid` and `ASPECT=9:16 manim -s -r 1080,1920 --media_dir <same> thumbnails.py ShortsCover`.
+  - Always use your own media_dir, never the episode's `media/`. Render each at most 3 times. Check the log says `sync drift ... none`.
+  - Make a contact sheet with ffmpeg (`fps=1/5,scale=480:-1,tile=4x6`) and LOOK at it with Read: no overlaps, nothing clipped, Ge'ez renders, TikTok inside the safe box, the answer never visible before the reveal.
+- **Do not edit shared files:** `pipeline/*`, `series/*.json`, other episodes, the reference episode. Put any helpers inside your own `scenes.py` / `thumbnails.py`. If you think the shared kit needs a change, say so in your report.
+- Do not commit or push; the orchestrator does that.
+
+## Final report (your last message, ≤ 200 words)
+- EP folder name, the answer letter you chose, and whether it matches the manifest key (or "no key").
+- Any ⚠️ about the question or answer.
+- Cue count, estimated YouTube/TikTok narration lengths, and whether the drafts showed `sync drift: none`.
+- Which audio files you reused.
+- Anything the orchestrator must fix in shared code.

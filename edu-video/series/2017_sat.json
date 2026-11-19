@@ -1,0 +1,857 @@
+{
+  "series": "EUEE 2017 E.C. — Scholastic Aptitude Test",
+  "series_id": "2017_sat",
+  "stream": "natural-science",
+  "header": "",
+  "source": {
+    "name": "kehulum.com (third-party archive; internal only — never cite publicly)",
+    "url": "https://kehulum.com/entrance-exam/natural-science/2017/scholastic-aptitude-test-395",
+    "retrieved": "2026-11-19"
+  },
+  "n_items": 60,
+  "questions": [
+    {
+      "n": 1,
+      "stem": "KEY: LOCK; ________ : Computer",
+      "options": {
+        "A": "Monitor",
+        "B": "Password",
+        "C": "Server",
+        "D": "Screen"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 2,
+      "stem": "PHYSICIAN: HOSPITAL; ________ : School",
+      "options": {
+        "A": "Supervisor",
+        "B": "Teacher",
+        "C": "Administrator",
+        "D": "Student"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 3,
+      "stem": "NEST: BIRD; ________ : Lion",
+      "options": {
+        "A": "Hive",
+        "B": "Cave",
+        "C": "Backyard",
+        "D": "Den"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 4,
+      "stem": "AUTOMOBILE: GARAGE; ________ : Hangar",
+      "options": {
+        "A": "Train",
+        "B": "Airplane",
+        "C": "Deck",
+        "D": "Truck"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 5,
+      "stem": "PHONEY",
+      "options": {
+        "A": "Genuine",
+        "B": "Authentic",
+        "C": "Fake",
+        "D": "Funny"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 6,
+      "stem": "THEFT",
+      "options": {
+        "A": "Gossip",
+        "B": "Suspicion",
+        "C": "Burglary",
+        "D": "Hypocrisy"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 7,
+      "stem": "HUMOROUS",
+      "options": {
+        "A": "Amusing",
+        "B": "Doubting",
+        "C": "Satiating",
+        "D": "Satisfying"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 8,
+      "stem": "INVINCIBLE",
+      "options": {
+        "A": "Visible",
+        "B": "Conquerable",
+        "C": "Breakable",
+        "D": "Debatable"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 9,
+      "stem": "FONDLY",
+      "options": {
+        "A": "Hatred",
+        "B": "Agreeable",
+        "C": "Affectionate",
+        "D": "Sociable"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 10,
+      "stem": "SUBORDINATE",
+      "options": {
+        "A": "Soldier",
+        "B": "Inferior",
+        "C": "Superior",
+        "D": "Retainer"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 11,
+      "stem": "The government has just repealed the law segregating public facilities so that there will be no longer discrimination",
+      "options": {
+        "A": "signed",
+        "B": "cancelled",
+        "C": "approved",
+        "D": "renewed"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 12,
+      "stem": "The man was killed in a car accident. His body was dragged from the burning wreckage of his car.",
+      "options": {
+        "A": "backseats",
+        "B": "wheels",
+        "C": "remains",
+        "D": "fire"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 13,
+      "stem": "Harvard is one of the most prestigious universities in the USA.",
+      "options": {
+        "A": "furnished",
+        "B": "expensive",
+        "C": "privileged",
+        "D": "admired"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 14,
+      "stem": "",
+      "options": {
+        "A": "Strolling",
+        "B": "Striding",
+        "C": "Tiptoeing",
+        "D": "Flying"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 15,
+      "stem": "",
+      "options": {
+        "A": "Vehicle",
+        "B": "Boat",
+        "C": "Yacht",
+        "D": "Ship"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 16,
+      "stem": "",
+      "options": {
+        "A": "Signal-box",
+        "B": "Voting",
+        "C": "Election",
+        "D": "Ballot-box"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 17,
+      "stem": "",
+      "options": {
+        "A": "Polyglot",
+        "B": "Polyandry",
+        "C": "Monogamy",
+        "D": "Polygamy"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 18,
+      "stem": "Identify the correct sentence:",
+      "options": {
+        "A": "One of all-time greatest payer has recently retired from football.",
+        "B": "One of all-time greatest payers have recently retired from football.",
+        "C": "One of all-time greatest payer have recently retired from football.",
+        "D": "One of all-time greatest payers has recently retired from football."
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 19,
+      "stem": "Identify the correct sentence:",
+      "options": {
+        "A": "I wanted to first take shower and then ate snack.",
+        "B": "I wanted to first take shower and then eating snack.",
+        "C": "I wanted to first take shower and then eat snack.",
+        "D": "I wanted first take shower and then eat snack."
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 20,
+      "stem": "Identify the correct sentence:",
+      "options": {
+        "A": "Their school takes only twenty minutes on foot.",
+        "B": "They’re school takes only twenty minutes on foot.",
+        "C": "There school takes only twenty minutes on foot.",
+        "D": "Theirs school takes only twenty minutes on foot."
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 21,
+      "stem": "Identify the correct sentence:",
+      "options": {
+        "A": "If you’ll not feel well, you better go to clinic.",
+        "B": "If you’re not feeling well, you’d better go to clinic.",
+        "C": "If you’ll not feel well, you’d better go to clinic.",
+        "D": "If you’re not feeling well, you better go to clinic."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 22,
+      "stem": "The main intent of the writer in the text is to imply that __________.",
+      "options": {
+        "A": "most successful employers are those who have achieved their dreams through trade-off.",
+        "B": "there are steps that one needs to undergo in the transition from employee to employer.",
+        "C": "the transition from employee to employer does not require much effort except having the interest.",
+        "D": "smooth transition from being an employer to employee is more of a matter of destiny than hard work."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 23,
+      "stem": "What does the sentence most successful employers today have risen through the ranks, relying on their ability to manage and direct others effectively imply?",
+      "options": {
+        "A": "All successful employers today have reached their level passing through lots of ups and downs.",
+        "B": "Most successful employers have proven their leadership ability through their journey.",
+        "C": "Every successful employer is the result of his/her hard work and diligence.",
+        "D": "Having different ranks and rewards is the real manifestation of successful employers."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 24,
+      "stem": "In Paragraph 2, the phrase these two individuals refers to __________.",
+      "options": {
+        "A": "the employer and the employee.",
+        "B": "people and the community as a whole.",
+        "C": "John Smith & the person in movie industry.",
+        "D": "the grocery store and the movie theatre."
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 25,
+      "stem": "According to the passage, what does the word vices most likely denote?",
+      "options": {
+        "A": "weaknesses",
+        "B": "ambitions",
+        "C": "deputies",
+        "D": "strengths"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 26,
+      "stem": "What is described as an absurd assumption about reading according to the passage?",
+      "options": {
+        "A": "Ideas can be instantly absorbed and organized.",
+        "B": "Superior minds are easy to understand.",
+        "C": "Reading does not require physical effort.",
+        "D": "All books are equally valuable."
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 27,
+      "stem": "Which of the ideas is used as evidence for your answer to question number 26?",
+      "options": {
+        "A": "Line 2 ( We do not ... disposal of the book. )",
+        "B": "Line 11 (Hence, it follows... remains to be...)",
+        "C": "Line 3 - 4 (If we are not ... is not in us.)",
+        "D": "Line 7-9 (For we ... greater than our own.)"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 28,
+      "stem": "Why does the author emphasize the act of reflection?",
+      "options": {
+        "A": "To improve intellectual superiority.",
+        "B": "To make reading more enjoyable.",
+        "C": "To complete the reading process.",
+        "D": "To simplify the ideas encountered."
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 29,
+      "stem": "Which of the ideas is used as evidence for your answer to question number 28?",
+      "options": {
+        "A": "Line 4 (tired after reading... not in us.)",
+        "B": "Line 1 (What is the ... preoccupation.)",
+        "C": "Line 10 (The assumption ... absurdity.)",
+        "D": "Line 12 (Reading without... ridiculous.)"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 30,
+      "stem": "Which of the following can be rearranged into a 5-letter English word?",
+      "options": {
+        "A": "GOFAT",
+        "B": "PASEH",
+        "C": "PYRIO",
+        "D": "DWAEP"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 31,
+      "stem": "If two days after tomorrow is four days before Saturday, what day is it today?",
+      "options": {
+        "A": "Sunday",
+        "B": "Monday",
+        "C": "Friday",
+        "D": "Saturday"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 32,
+      "stem": "Aki is Bali's sister. Yaya is Bali's mother. Lema is Yaya's father. Gette is Lema's mother. Then how is Aki related to Lema?",
+      "options": {
+        "A": "grandson",
+        "B": "grandmother",
+        "C": "daughter",
+        "D": "granddaughter"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 33,
+      "stem": "Statement I: All football players are sportspersons.\nStatement II: All sportspersons are fit.\nConclusion: Some football players are not fit. This conclusion is:",
+      "options": {
+        "A": "reasonably correct",
+        "B": "appropriate",
+        "C": "incorrect",
+        "D": "can't be determined"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 34,
+      "stem": "How many months have a twenty-eighth day?",
+      "options": {
+        "A": "one month",
+        "B": "two months",
+        "C": "seven months",
+        "D": "twelve months"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 35,
+      "stem": "Gad is older than Dan and Dan is older than Betti. With Senni being older than Dan and younger than Gad, who is the youngest?",
+      "options": {
+        "A": "Gad",
+        "B": "Dan",
+        "C": "Betti",
+        "D": "Senni"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 36,
+      "stem": "Which one of the following statements is true?",
+      "options": {
+        "A": "Every non-negative integer is a natural number.",
+        "B": "Every integer number can be numerator of a rational number.",
+        "C": "The sum of two irrational numbers is irrational number.",
+        "D": "The intersection of the set of integers and the set of irrational numbers is non-empty set."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 37,
+      "stem": "Which one of the following is the largest number?",
+      "options": {
+        "A": "$\\sqrt[3]{2}$",
+        "B": "$\\sqrt[6]{5}$",
+        "C": "$\\sqrt[4]{3}$",
+        "D": "$\\sqrt[12]{11}$"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 38,
+      "stem": "A ball is shot into the air from the top of the building. The height in meter is given by $h(t)=kt-t^2+30$, where $t$ is the time taken in second. What is the possible value of $k$ if the maximum value of height from the ground is 34?",
+      "options": {
+        "A": "4",
+        "B": "$\\sqrt{2}$",
+        "C": "2",
+        "D": "5"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 39,
+      "stem": "If $f(x)=\\sin \\pi x + e^{x^2} + |x| + x^3$ and $g(x)=\\cos \\pi x + \\ln(x+1) + x$, then what is the value of $f(1)-2g(0)$?",
+      "options": {
+        "A": "$\\ln 2$",
+        "B": "$e$",
+        "C": "$e+2$",
+        "D": "0"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 40,
+      "stem": "Which one of the following is the domain of $g(x)=\\ln(1-x)+\\ln x$?",
+      "options": {
+        "A": "$\\mathbb{R} \\setminus \\{-1,0\\}$",
+        "B": "$(0, \\infty)$",
+        "C": "$(1, \\infty)$",
+        "D": "$(0,1)$"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 41,
+      "stem": "If $-x + 2y = 4$, then what is the value of $\\frac{25^y}{5^x}$?",
+      "options": {
+        "A": "625",
+        "B": "125",
+        "C": "25",
+        "D": "5"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 42,
+      "stem": "A farmer has ten cows. Every day, he receives the same amount of milk in liters from each cow. One day, due to the food supply, he received half of the daily amount of milk from the four cows; he received three-fourth of the daily amount of milk from the three cows, and no milk from the other three cows. In total, he didn’t receive ninety-two liters of milk on that day. How many liters of milk did he receive on that particular day?",
+      "options": {
+        "A": "16",
+        "B": "92",
+        "C": "68",
+        "D": "160"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 43,
+      "stem": "A woman burns 416 calories in an hour exercise at a fitness center. If she burns 10 calories per minute swimming in the water and 6 calories per minute pedaling on the stationary bike, then how many minutes of the hour does she spend exercising in the water?",
+      "options": {
+        "A": "14",
+        "B": "56",
+        "C": "46",
+        "D": "60"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 44,
+      "stem": "A daily profit earned by a T-shirt factory is modeled by the formula $p(x) = -x^2 + 1,400x - 80,000$, where $p$ is the profit and $x$ is the price for each T-shirt sold. What range of prices will yield a profit of at least Birr 400,000?",
+      "options": {
+        "A": "$x \\geq 800$",
+        "B": "$600 \\leq x \\leq 800$",
+        "C": "$x \\leq 600$",
+        "D": "$x \\leq 600$ or $x \\geq 800$"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 45,
+      "stem": "Which one of the following is true about the function $f(x) = x^{\\frac{2}{5}}$?",
+      "options": {
+        "A": "The range of $f$ is $\\{ y \\in \\mathbb{R} \\mid y \\geq 0 \\}$",
+        "B": "The domain of $f$ is $\\{ x \\in \\mathbb{R} \\mid x \\geq 0 \\}$",
+        "C": "The domain of $f$ is $\\{ x \\in \\mathbb{R} \\mid x \\leq 0 \\}$",
+        "D": "The range of $f$ is $\\{ y \\mid y \\in \\mathbb{R} \\}$"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 46,
+      "stem": "What is the value of $z$ in the sequence $1, 2, 4, 8, 10, 20, 22, z, \\dots$?",
+      "options": {
+        "A": "24",
+        "B": "44",
+        "C": "40",
+        "D": "32"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 47,
+      "stem": "What is the possible value of the missing term $x$ in the sequence $-1, 0, 1, 2, -1.8, 1, 26, -1, x, 1, 242, -1, 728, 1, \\dots$?",
+      "options": {
+        "A": "36",
+        "B": "54",
+        "C": "34",
+        "D": "80"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 48,
+      "stem": "How many days are there from the first day of March to the last day of May?",
+      "options": {
+        "A": "92",
+        "B": "89",
+        "C": "90",
+        "D": "91"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 49,
+      "stem": "Consider the lengths of the sides of a triangle $x, y, z$, and the quantities given below:\nQuantity PQuantity Q$3x + y - z$$4x$",
+      "options": {
+        "A": "Quantity P is greater than Quantity Q.",
+        "B": "Quantity P is less than Quantity Q.",
+        "C": "The two quantities are equal.",
+        "D": "The two quantities cannot be compared."
+      },
+      "key": null,
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 50,
+      "stem": "A corporation pays ten employees a total of Birr 100,000 every month. Six out of ten employees receives less than Birr 10,000 per month.\nQuantity PQuantity QThe average of the monthly payment of the corporationThe median of the monthly payment of the corporation",
+      "options": {
+        "A": "Quantity P is less than Quantity Q.",
+        "B": "Quantity P is greater than Quantity Q.",
+        "C": "The two quantities are equal.",
+        "D": "The two quantities cannot be compared."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 51,
+      "stem": "An engineer is putting black and white colored ceramics on a square floor of area $36\\text{m}^2$. Each ceramic has area $1\\text{m}^2$. The engineer places the black ones along both diagonals and the rest is covered by white colored ceramics. In what ratio is black to white ceramic used?",
+      "options": {
+        "A": "1:2",
+        "B": "1:6",
+        "C": "4:5",
+        "D": "1:5"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 52,
+      "stem": "A person makes a glass of juice and used half of the glass with avocado, one third of the remaining half with mangoes and the rest is filled by banana of bananas to avocadoes in the glass?",
+      "options": {
+        "A": "1:2",
+        "B": "1:6",
+        "C": "2:3",
+        "D": "1:3"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 53,
+      "stem": "Two pipes A and B are used to fill a water tank. Pipe A can fill the tank in 3 hours, and pipe B can fill the same tank in 6 hours. How long will it take in hours to fill the tank if both pipes are opened at the same time?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "2",
+        "D": "9"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 54,
+      "stem": "A milk factory has only two pipe machines used to fill bottles for market. The old and new machines can fill 35 and 50 bottles per hour, respectively, and a total of 590 bottles are filled every day. One day the old machine was broken after working for 4 hours. How long will it take in hours for the new machine to fill the remaining bottles on that day?",
+      "options": {
+        "A": "5",
+        "B": "8",
+        "C": "7",
+        "D": "13"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 55,
+      "stem": "How many triangles are there in the diagram?\n [IMG:https://kehulum.com/queimgs/files/ScholasticAptitudeTest2017EC2025GC-690c5f1facf9a8.14761550.webp]",
+      "options": {
+        "A": "14",
+        "B": "18",
+        "C": "12",
+        "D": "16"
+      },
+      "key": null,
+      "images": [
+        "https://kehulum.com/queimgs/files/ScholasticAptitudeTest2017EC2025GC-690c5f1facf9a8.14761550.webp"
+      ],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 56,
+      "stem": "If a spherical soccer ball has a volume of $36\\pi \\text{ cm}^3$, then which one of the following is the surface area of the ball in square centimeter?",
+      "options": {
+        "A": "$12\\pi$",
+        "B": "$\\frac{16\\pi}{3}$",
+        "C": "$\\frac{32\\pi}{3}$",
+        "D": "$36\\pi$"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 57,
+      "stem": "Points A, B and C are located on a circle with center O and radius 2 units long. If A, B and C are joined to form an equilateral triangle, then what is the area of triangle ABC in square units?",
+      "options": {
+        "A": "$\\sqrt{3}$",
+        "B": "3",
+        "C": "$3\\sqrt{3}$",
+        "D": "1"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 58,
+      "stem": "How many days did the student study less than 8 hours?",
+      "options": {
+        "A": "6",
+        "B": "18",
+        "C": "12",
+        "D": "24"
+      },
+      "key": null,
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 59,
+      "stem": "Which time in hours is the median amount of the study?",
+      "options": {
+        "A": "2",
+        "B": "6",
+        "C": "4",
+        "D": "8"
+      },
+      "key": null,
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 60,
+      "stem": "How many days did the student study more than the average amount of the study?",
+      "options": {
+        "A": "8",
+        "B": "5",
+        "C": "15",
+        "D": "17"
+      },
+      "key": null,
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    }
+  ],
+  "missing": []
+}

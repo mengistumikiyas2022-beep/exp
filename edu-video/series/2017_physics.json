@@ -1,0 +1,857 @@
+{
+  "series": "EUEE 2017 E.C. — Physics",
+  "series_id": "2017_physics",
+  "stream": "natural-science",
+  "header": "",
+  "source": {
+    "name": "kehulum.com (third-party archive; internal only — never cite publicly)",
+    "url": "https://kehulum.com/entrance-exam/natural-science/2017/physics-400",
+    "retrieved": "2026-11-19"
+  },
+  "n_items": 60,
+  "questions": [
+    {
+      "n": 1,
+      "stem": "A force that is exerted on a simple machine in order to produce input work is called",
+      "options": {
+        "A": "friction.",
+        "B": "load.",
+        "C": "effort.",
+        "D": "normal."
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 2,
+      "stem": "Which one of the following statements is correct about transverse and longitudinal waves?",
+      "options": {
+        "A": "The directions of wave motion and vibration of the particles are parallel for transverse waves and perpendicular for longitudinal waves.",
+        "B": "Waves on a string are longitudinal whereas sound waves are transverse.",
+        "C": "The directions of wave motion and vibration of particles are parallel for longitudinal waves but perpendicular for transverse waves.",
+        "D": "A longitudinal wave comprises a series of crests and troughs, whereas a transverse wave comprises a series of compressions and rarefactions."
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 3,
+      "stem": "An object that is partially or fully submerged in a fluid experiences an upward force from the fluid. The apparent weight of the object is the weight of the",
+      "options": {
+        "A": "fluid it displaces.",
+        "B": "object in air minus the buoyant force.",
+        "C": "object in air.",
+        "D": "fluid it displaces minus the buoyant force."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 4,
+      "stem": "A wheel and axle of radii 40 cm and 8 cm, respectively, is used to lift a bucket of 6 kg of water from a well by applying an effort of 20 N on the wheel. The percentage efficiency of this simple machine is",
+      "options": {
+        "A": "60%",
+        "B": "66.7%",
+        "C": "30%",
+        "D": "80%"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 5,
+      "stem": "Block A of mass m$_1$ = 8.0 kg travelling initially at u$_1$ = 6 m/s in the positive x-direction collides with block B of mass m$_2$ = 12 kg moving in the same direction at u$_2$ = 3 m/s. If the velocity of block A, immediately after the collision, is v$_1$ = 4 m/s to the positive x-axis, what is the velocity of block B, immediately after the collision?",
+      "options": {
+        "A": "4.33 m/s to the negative x-axis",
+        "B": "3.71 m/s to the negative x-axis",
+        "C": "3.71 m/s to the positive x-axis",
+        "D": "4.33 m/s to the positive x-axis"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 6,
+      "stem": "The magnetic field created by a long straight current-carrying wire",
+      "options": {
+        "A": "is directed in the same direction as the current.",
+        "B": "forms a circular pattern around the wire.",
+        "C": "is directly proportional to the distance from the wire.",
+        "D": "is inversely proportional to the current in the wire."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 7,
+      "stem": "What will happen to a pure semiconductor when it is doped by a group III element?",
+      "options": {
+        "A": "It becomes P-type semiconductor.",
+        "B": "It gets extra free electrons.",
+        "C": "It becomes intrinsic semiconductor.",
+        "D": "It becomes N-type semiconductor."
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 8,
+      "stem": "We usually use plastic materials to cover metallic wires that carry electricity to protect living things from danger. Which of the following statements correctly describes the nature of the plastic to use for this purpose?",
+      "options": {
+        "A": "Since every electron in plastic is slightly bound to the parent atom, it becomes a poor conductor.",
+        "B": "Since every electron in plastic is tightly bound to the parent atom, it becomes a poor conductor.",
+        "C": "Since it has free electrons, it facilitates the easy flow of electric current in the metallic wires.",
+        "D": "Since it has no free electrons, it directs the electrons in the wire to flow in the same direction."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 9,
+      "stem": "Which one of the following statements is correct about the current-voltage (I-V) characteristics of a typical semiconductor diode?",
+      "options": {
+        "A": "The region of the I-V curve that rises very rapidly after the voltage exceeds the cut-in voltage is the forward bias region.",
+        "B": "The region of the I-V curve that increases very rapidly after the bias voltage exceeds the breakdown voltage is in the forward bias region.",
+        "C": "The current due to the minority charge carriers is represented in the forward bias region of the I-V curve.",
+        "D": "The current due to the majority charge carriers is represented in the reverse bias region of the I-V curve."
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 10,
+      "stem": "Consider a circuit containing a diode and load resistor (RL) connected to an AC voltage source. If initially, polarity of 'a' is positive while 'b' is negative,\n [IMG:https://kehulum.com/queimgs/files/Physics2017EC2025GC-6916d4084a7977.34825904.webp]",
+      "options": {
+        "A": "During the second half-cycle, the diode is forward biased and current flows in the load resistor.",
+        "B": "During the first half-cycle, the diode is reverse biased and voltage is developed across the load resistor.",
+        "C": "During the first half-cycle, the diode is forward biased and voltage is developed across the load resistor.",
+        "D": "During the second half-cycle, the diode is reverse biased and no current flows in the load resistor."
+      },
+      "key": null,
+      "images": [
+        "https://kehulum.com/queimgs/files/Physics2017EC2025GC-6916d4084a7977.34825904.webp"
+      ],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 11,
+      "stem": "A force is used to push a box of mass, m along the slope of an inclined plane with constant velocity. If the coefficient of friction between the box and the inclined plane be μ, the actual mechanical advantage (AMA) of the inclined plane is\n [IMG:https://kehulum.com/queimgs/files/Physics2017EC2025GC-6916d3e58a8559.64412827.webp]",
+      "options": {
+        "A": "$1/(\\cos \\theta + \\mu \\sin \\theta)$",
+        "B": "$1/(\\sin \\theta + \\mu \\cos \\theta)$",
+        "C": "$(\\cos \\theta + \\mu \\sin \\theta)$",
+        "D": "$(\\sin \\theta + \\mu \\cos \\theta)$"
+      },
+      "key": null,
+      "images": [
+        "https://kehulum.com/queimgs/files/Physics2017EC2025GC-6916d3e58a8559.64412827.webp"
+      ],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 12,
+      "stem": "A circular coil is located in a uniform magnetic field of magnitude 0.50 T directed perpendicular to the plane of the coil. If the area of the coil changes at a uniform rate, in such a way that it increases by 4.0 × 10-3 m2 in 2 s, what is the magnitude of the induced electromotive force (emf) in the coil?",
+      "options": {
+        "A": "1.0 × 103 V",
+        "B": "2.5 × 102 V",
+        "C": "1.0 × 10-3 V",
+        "D": "4.0 × 10-3 V"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 13,
+      "stem": "Vector quantities are represented by",
+      "options": {
+        "A": "direction only.",
+        "B": "magnitude and direction.",
+        "C": "dimensionless values.",
+        "D": "magnitude only."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 14,
+      "stem": "According to Newton's first law, an object that is in motion continues its state of motion with",
+      "options": {
+        "A": "constant velocity if the resultant force exerted on it is not zero.",
+        "B": "a decreasing speed if the resultant force exerted on it is zero.",
+        "C": "constant velocity if the resultant force exerted on it is zero.",
+        "D": "an increasing speed if the resultant force exerted on it is not zero."
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 15,
+      "stem": "Which of the following correctly describes the difference between distance and displacement?",
+      "options": {
+        "A": "Distance depends on the initial and final points, while displacement depends on the path followed by a moving body.",
+        "B": "Distance can be described both in magnitude and direction, while displacement is described only by magnitude.",
+        "C": "Distance has either positive or negative values, while displacement has only positive value.",
+        "D": "Distance is always greater than or equal to the magnitude of displacement, while the magnitude of the displacement is always less than or equal to distance."
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 16,
+      "stem": "Which of the following statements is correct about uniformly accelerated motion?",
+      "options": {
+        "A": "The acceleration is constant.",
+        "B": "The velocity is constant.",
+        "C": "The displacement increases at a uniform rate.",
+        "D": "The speed is constant but the direction is changing."
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 17,
+      "stem": "Two displacement vectors have magnitudes 4 m and 3 m. Which one of the following is NOT the possible value of the magnitude of their resultant vector?",
+      "options": {
+        "A": "7 m",
+        "B": "1 m",
+        "C": "12 m",
+        "D": "5 m"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 18,
+      "stem": "A train is moving along a straight line with a constant acceleration of 5 m/s2 when it passes by a traffic light point. From there on, if the time taken by the train to reach a velocity of 30 m/s is 4 seconds, then what is the distance of the train from the traffic point after 8 seconds?",
+      "options": {
+        "A": "160 m",
+        "B": "80 m",
+        "C": "320 m",
+        "D": "240 m"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 19,
+      "stem": "Which one of the following statements is a necessary condition for an object to be in linear equilibrium?",
+      "options": {
+        "A": "The linear acceleration of the object is non-zero constant.",
+        "B": "The linear speed of the object is constant.",
+        "C": "The linear acceleration of the object is zero.",
+        "D": "The net force acting on the object is non-zero constant."
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 20,
+      "stem": "When an object tends to slide over the surface of another object, tiny bumps at the surface of the two objects knocking and locking together. This causes",
+      "options": {
+        "A": "frictional force.",
+        "B": "normal force.",
+        "C": "electrostatic force.",
+        "D": "gravitational force."
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 21,
+      "stem": "Suppose a ball is thrown vertically upward and after reaching a maximum height, it returns back to its initial position. Which of the following statement is correct about energy changes and work done on the ball?",
+      "options": {
+        "A": "On its way down, change in its potential energy is positive.",
+        "B": "On its way down, work done by gravity is positive.",
+        "C": "On its way up, change in its kinetic energy is positive.",
+        "D": "On its way up, work done by gravity is positive."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 22,
+      "stem": "The mechanical energy of an oscillating object at any point through its path is equal to",
+      "options": {
+        "A": "the difference between its kinetic and potential energies.",
+        "B": "the sum of its potential and internal energies.",
+        "C": "the sum of its kinetic and internal energies.",
+        "D": "the sum of its kinetic and potential energies."
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 23,
+      "stem": "A tennis ball of mass 0.10 kg traveling horizontally at 40.0 m/s is struck back by a racket. If the ball returns back with a speed of 30.0 m/s in the opposite direction, what is the magnitude of the impulse delivered to the ball by the racket?",
+      "options": {
+        "A": "1.0 kg m/s",
+        "B": "7.0 kg m/s",
+        "C": "4.0 kg m/s",
+        "D": "3.0 kg m/s"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 24,
+      "stem": "The flow rate of a fluid is defined as",
+      "options": {
+        "A": "the volume of the fluid crossing an area per unit time taken.",
+        "B": "the speed with which the fluid is flowing through a pipe.",
+        "C": "the mass of the fluid crossing an area per unit time taken.",
+        "D": "the rate of change of the speed with which fluid is flowing through a pipe."
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 25,
+      "stem": "At normal condition, solids are almost incompressible compared to liquids and gases. The reason is that",
+      "options": {
+        "A": "their atoms are free to slide about and interact with neighbors.",
+        "B": "their atoms are relatively fixed distance apart and held together.",
+        "C": "their atoms vibrate and are free to move.",
+        "D": "there is much space and little force between atoms."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 26,
+      "stem": "Which of the following statements is correct about magnets?",
+      "options": {
+        "A": "The north pole of one magnet repels the south pole of another magnet.",
+        "B": "Like electric charges, magnetic poles exist in a single isolated form.",
+        "C": "Unlike permanent magnets, electromagnets are magnets without poles.",
+        "D": "If you cut a bar magnet into two, each piece has both north and south poles."
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 27,
+      "stem": "A wheel of radius r = 50 cm rotates about a fixed perpendicular axis that passes through its center. If the angular speed is ω = 200 rad/s, how much is the tangential speed of a point on the rim of the wheel?",
+      "options": {
+        "A": "10,000 m/s",
+        "B": "800 m/s",
+        "C": "80,000 m/s",
+        "D": "100 m/s"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 28,
+      "stem": "Suppose your mass is measured to be 50 kg. If your friend having a mass of 55 kg is at a distance of 2 m apart from you, what is the magnitude of gravitational force between you and your friend?",
+      "options": {
+        "A": "9.2 × 10⁻⁸ N",
+        "B": "9.2 × 10⁻¹¹ N",
+        "C": "4.6 × 10⁻⁸ N",
+        "D": "4.6 × 10⁻¹¹ N"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 29,
+      "stem": "A 10 N force is applied to the smaller circular piston of a hydraulic lift of radius 0.1 m to lift a 2500 N load placed on the larger piston. What is the area of the larger piston?",
+      "options": {
+        "A": "2.50 m²",
+        "B": "0.25 m²",
+        "C": "3.14 m²",
+        "D": "7.85 m²"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 30,
+      "stem": "An electric field is defined as a region where",
+      "options": {
+        "A": "a charged particle loses its charge when it is placed in that region.",
+        "B": "a charged particle experiences no electric force when it is placed in that region.",
+        "C": "a neutral particle experiences electric force when it is placed in that region.",
+        "D": "a charged particle experiences an electric force if it is placed in that region."
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 31,
+      "stem": "Which one of the following statements is correct about the speed of sound in different mediums? The speed of sound",
+      "options": {
+        "A": "in a colder and less dense medium is faster than in hotter and denser material.",
+        "B": "in solid is less than its speed in liquid.",
+        "C": "increases as the temperature and density of a material increases.",
+        "D": "in liquid is less than its speed in gas."
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 32,
+      "stem": "What is the magnitude of electric field strength at a distance of 2.0 m from a point charge, Q = 4.0 C?",
+      "options": {
+        "A": "$9.0 \\times 10^9 \\, \\mathrm{N/C}$",
+        "B": "$72.0 \\times 10^9 \\, \\mathrm{N/C}$",
+        "C": "$54.0 \\times 10^9 \\, \\mathrm{N/C}$",
+        "D": "$18.0 \\times 10^9 \\, \\mathrm{N/C}$"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 33,
+      "stem": "A wire that has a resistance of 6 Ω is drawn out to make it into a new wire two times as long as the original and half the cross-sectional area of the original. What will be the resistance of the new wire?",
+      "options": {
+        "A": "12 Ω",
+        "B": "6 Ω",
+        "C": "3 Ω",
+        "D": "24 Ω"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 34,
+      "stem": "A long straight wire carries a current of 5.0 A. What is the magnetic field strength produced by the current at a distance of 2.0 cm from the wire?",
+      "options": {
+        "A": "$5\\pi \\times 10^{-5} \\, \\mathrm{T}$",
+        "B": "$20\\pi \\times 10^{-5} \\, \\mathrm{T}$",
+        "C": "$20 \\times 10^{-5} \\, \\mathrm{T}$",
+        "D": "$5 \\times 10^{-5} \\, \\mathrm{T}$"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 35,
+      "stem": "If two vectors $\\mathbf{a}$ and $\\mathbf{b}$, with respective magnitudes of a and b, form an angle α between them when they are connected tail to tail, then the expression ab cos α defines the value of",
+      "options": {
+        "A": "vector product of $\\mathbf{a}$ and $\\mathbf{b}$.",
+        "B": "projection of $\\mathbf{a}$ on $\\mathbf{b}$.",
+        "C": "resultant of $\\mathbf{a}$ and $\\mathbf{b}$.",
+        "D": "scalar product of $\\mathbf{a}$ and $\\mathbf{b}$."
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 36,
+      "stem": "Which one of the following statements is correct about real and virtual images?",
+      "options": {
+        "A": "Real images can be displayed on a screen unlike the virtual ones.",
+        "B": "Virtual images can be displayed on a screen unlike the real ones.",
+        "C": "Virtual images can be magnified but real images cannot.",
+        "D": "Real images can be magnified but virtual images cannot."
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 37,
+      "stem": "An object moving in one dimension with constant acceleration a travels through a displacement s in a time interval t. If its velocity at the initial time t = 0 is vᵢ and its velocity at a later time t is vₓ, which of the following is a correct relation between the given quantities?",
+      "options": {
+        "A": "$s = v_f t - \\frac{1}{2} a t^2$",
+        "B": "$s = \\frac{v_f^2 - v_i^2}{a}$",
+        "C": "$s = v_i t + \\frac{1}{2} a t^2$",
+        "D": "$s = \\frac{(v_f - v_i)}{2} t$"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 38,
+      "stem": "If the critical angle for an optically denser medium to air boundary is 53°, what will be the refractive index of the medium?",
+      "options": {
+        "A": "1.67",
+        "B": "1.33",
+        "C": "1.00",
+        "D": "1.25"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 39,
+      "stem": "Given the displacement vector $\\mathbf{A} = (3\\mathbf{i} - 4\\mathbf{j}) \\, \\mathrm{m}$, what is the unit vector in the direction of $\\mathbf{A}$?",
+      "options": {
+        "A": "$-0.6\\mathbf{i} + 0.8\\mathbf{j}$",
+        "B": "$0.6\\mathbf{i} - 0.8\\mathbf{j}$",
+        "C": "$0.8\\mathbf{i} - 0.6\\mathbf{j}$",
+        "D": "$0.6\\mathbf{i} + 0.8\\mathbf{j}$"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 40,
+      "stem": "Suppose that you are given two forces with $F_1 = 75\\, \\mathrm{N}$ in the direction of $53^\\circ$ west of north and $F_2 = 100\\, \\mathrm{N}$ in the direction of $37^\\circ$ east of north. If you add the two forces using analytical and graphical methods and represent using graphical scale of 1 cm for 10 N force, what are the possible length and direction of the arrow line for the resultant vector?",
+      "options": {
+        "A": "12.5 cm to the North",
+        "B": "17.3 cm to $45^\\circ$ North of East",
+        "C": "1.25 cm to the North",
+        "D": "1.73 cm to $45^\\circ$ North of East"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 41,
+      "stem": "Which of the following concepts of physics are the primary focus points in mechanical engineering?",
+      "options": {
+        "A": "Geometric optics, Electrostatics, Thermodynamics, and Stress",
+        "B": "Dynamics, Thermodynamics, Force, and Stress",
+        "C": "Nuclear physics, Geometric optics, Dynamics, and Force",
+        "D": "Molecular physics, Dynamics, Nuclear physics, and Force"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 42,
+      "stem": "Which one of the following defense technologies is correctly matched with its working principle?",
+      "options": {
+        "A": "Missiles radiate electromagnetic signals and examine the echo received to identify the location of the target.",
+        "B": "A radar is a rocket-propelled weapon designed to deliver an explosive weapon with great accuracy at high speed.",
+        "C": "Infrared devices use heat emission to identify objects that cannot be detected using available light sources.",
+        "D": "Drones radiate electromagnetic signals and examine the echo received to identify the location of the target."
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 43,
+      "stem": "Which one of the following phenomena occurs during the change of phases of matter? During a phase change from",
+      "options": {
+        "A": "gas to liquid, heat energy is absorbed by a substance while its temperature remains constant.",
+        "B": "solid to liquid, heat energy is released from a substance while its temperature remains constant.",
+        "C": "liquid to solid, heat energy is released from a substance while its temperature changes uniformly.",
+        "D": "liquid to gas, heat energy is absorbed by a substance while its temperature remains constant."
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 44,
+      "stem": "Assume that a ball is thrown horizontally from a building of height $h$ above the ground with initial speed $v_0$. Which one of the following statements is correct about the motion of the object?",
+      "options": {
+        "A": "Its horizontal component acceleration is zero.",
+        "B": "Its vertical component velocity remains constant.",
+        "C": "Its vertical component acceleration is zero.",
+        "D": "Its horizontal component velocity uniformly increases."
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 45,
+      "stem": "A projectile is thrown from level ground with an initial velocity $v_0$ making an angle of $\\theta$ above the horizontal. If the maximum height covered by the projectile is $H$, what is the horizontal range of the projectile in terms of $H$ and $\\theta$?",
+      "options": {
+        "A": "$H / \\tan \\theta$",
+        "B": "$H \\tan \\theta / 4$",
+        "C": "$4H / \\tan \\theta$",
+        "D": "$H / 4 \\tan \\theta$"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 46,
+      "stem": "The amount of heat energy required to raise the temperature of a given substance by $1^\\circ\\mathrm{C}$ is",
+      "options": {
+        "A": "quantity of heat.",
+        "B": "specific heat capacity.",
+        "C": "latent heat.",
+        "D": "heat capacity."
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 47,
+      "stem": "Which one of the following statements is correct about the properties of waves?",
+      "options": {
+        "A": "When two waves interfere destructively, the amplitude of the resultant wave is greater than the amplitude of each wave.",
+        "B": "Diffraction of a wave through a narrow gap is more observable than through a wider gap.",
+        "C": "When a wave is reflected, its speed and wavelength are changed.",
+        "D": "When a wave is refracted, its speed and wavelength remain the same."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 48,
+      "stem": "A square metal plate of coefficient of linear expansion $\\alpha$ has a surface area $A_0$ at a temperature $T_0$. If the temperature is raised by an amount $\\Delta T$, then the plate surface area is changed to $A$ which is expressed as",
+      "options": {
+        "A": "$A = A_0(1 + 2\\alpha\\Delta T)$",
+        "B": "$A = 2A_0(1 + \\alpha\\Delta T)$",
+        "C": "$A = A_0(1 + \\alpha\\Delta T)$",
+        "D": "$A = A_0(1 + 3\\alpha\\Delta T)$"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 49,
+      "stem": "An object dropped into a sea sinks to a depth of 100 m. Which of the following is correct about the pressure the object experiences?",
+      "options": {
+        "A": "The gauge pressure exerted on it is $P_{\\text{gauge}} = 1.01 \\times 10^5\\, \\mathrm{Pa}$.",
+        "B": "The absolute pressure exerted on it is $P_{\\text{absolute}} = 9.30 \\times 10^5\\, \\mathrm{Pa}$.",
+        "C": "The absolute pressure exerted on it is $P_{\\text{absolute}} = 1.13 \\times 10^6\\, \\mathrm{Pa}$.",
+        "D": "The gauge pressure exerted on it is $P_{\\text{gauge}} = 1.03 \\times 10^7\\, \\mathrm{Pa}$."
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 50,
+      "stem": "How much heat energy is required to change 5 kg of ice at $-20^\\circ\\mathrm{C}$ to water at $10^\\circ\\mathrm{C}$? (Specific heat capacities of water in liquid and solid phases are $4.2\\, \\mathrm{kJ/kg\\cdot^\\circ C}$ and $2.1\\, \\mathrm{kJ/kg\\cdot^\\circ C}$, respectively, and latent heat of fusion of water, $L_f=336000\\, \\mathrm{J/kg}$)",
+      "options": {
+        "A": "$4.20 \\times 10^5\\, \\mathrm{J}$",
+        "B": "$1.68 \\times 10^6\\, \\mathrm{J}$",
+        "C": "$2.10 \\times 10^6\\, \\mathrm{J}$",
+        "D": "$1.89 \\times 10^6\\, \\mathrm{J}$"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 51,
+      "stem": "Which one of the following statements is correct about the fundamental forces in nature and their applications?",
+      "options": {
+        "A": "The force that keeps the nucleus of an atom from flying apart due to the repulsive force between protons is the weak nuclear force.",
+        "B": "The gravitational force makes planets revolve around the Sun and follow their orbital path.",
+        "C": "The force that arises in most radioactive processes and in nuclear reactions that generate the Sun's energy is the strong nuclear force.",
+        "D": "The electromagnetic force is the force that keeps protons and neutrons bound together in the nucleus of an atom."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 52,
+      "stem": "A spring stores 120 J of elastic potential energy when it is stretched by 0.5 m. What is the potential energy stored by the spring when it is stretched by 1.5 m?",
+      "options": {
+        "A": "480 J",
+        "B": "960 J",
+        "C": "1080 J",
+        "D": "540 J"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 53,
+      "stem": "A crane at port is used to lift a 10,000 kg object to a height of 20 m. If the power developed by the crane is 50,000 W, how long does it take to lift the object?",
+      "options": {
+        "A": "400 s",
+        "B": "40 s",
+        "C": "4 s",
+        "D": "2 s"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 54,
+      "stem": "A system of four masses m₁ = 4 kg, m₂ = 4 kg, m₃ = 5 kg, and m₄ = 3 kg are located in the xy-plane at the coordinates of (0, 0), (30 cm, 0), (-40 cm, 0), and (0, 20 cm), respectively. What is the coordinate of the center of mass of the system?",
+      "options": {
+        "A": "(20 cm, 3.75 cm)",
+        "B": "(-6.7 cm, 5 cm)",
+        "C": "(-5 cm, 10 cm)",
+        "D": "(-5 cm, 3.75 cm)"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 55,
+      "stem": "The velocity-time graph of an object moving in a straight line is shown. \n [IMG:https://kehulum.com/queimgs/files/Physics2017EC2025GC-6916e393b50181.80279083.webp] \nWhat is the magnitude of the total displacement covered by the object in the time interval of seconds?",
+      "options": {
+        "A": "102 m",
+        "B": "90 m",
+        "C": "54 m",
+        "D": "42 m"
+      },
+      "key": null,
+      "images": [
+        "https://kehulum.com/queimgs/files/Physics2017EC2025GC-6916e393b50181.80279083.webp"
+      ],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 56,
+      "stem": "Suppose a particle of mass m is tied to a string and then whirled around in a horizontal circle of radius r about the center O. If the string makes an angle $\\theta$ to the vertical while rotating, the component of the force responsible for the circular motion of the mass providing the centripetal force is\n [IMG:https://kehulum.com/queimgs/files/Physics2017EC2025GC-6916e3ca9f0108.51311169.webp]",
+      "options": {
+        "A": "$T \\sin \\theta$",
+        "B": "$T \\cos \\theta$",
+        "C": "$mg \\sin \\theta$",
+        "D": "$mg \\cos \\theta$"
+      },
+      "key": "A",
+      "images": [
+        "https://kehulum.com/queimgs/files/Physics2017EC2025GC-6916e3ca9f0108.51311169.webp"
+      ],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 57,
+      "stem": "Four point masses m₁ = 4 kg, m₂ = 1 kg, m₅ = 3 kg, and m₄ = 5 kg are attached to a massless rod which lays on the x-axis. How much is the moment of inertia of the system about the y-axis?\n [IMG:https://kehulum.com/queimgs/files/Physics2017EC2025GC-6916e3ec8da632.08535957.webp]",
+      "options": {
+        "A": "187 kg m²",
+        "B": "184 kg m²",
+        "C": "190 kg m²",
+        "D": "84 kg m²"
+      },
+      "key": null,
+      "images": [
+        "https://kehulum.com/queimgs/files/Physics2017EC2025GC-6916e3ec8da632.08535957.webp"
+      ],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 58,
+      "stem": "Four resistors are connected to a voltage source. Which one of the following is correct about the circuit?\n [IMG:https://kehulum.com/queimgs/files/Physics2017EC2025GC-6916e4193ab720.73103855.webp]",
+      "options": {
+        "A": "R₃ is connected in parallel with R₄.",
+        "B": "R₁ is connected in parallel with R₂.",
+        "C": "R₁ is connected in series with the effective combination of R₃ and R₄.",
+        "D": "R₂ is connected in parallel with the effective combination of R₃ and R₄."
+      },
+      "key": null,
+      "images": [
+        "https://kehulum.com/queimgs/files/Physics2017EC2025GC-6916e4193ab720.73103855.webp"
+      ],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 59,
+      "stem": "A 2 kg object accelerates with 1.5 m/s² to the right on a horizontal frictionless surface under the action of two horizontal forces, F₁ and F₂. What should be the magnitude of F₁?\n [IMG:https://kehulum.com/queimgs/files/Physics2017EC2025GC-6916e43333f763.69863670.webp]",
+      "options": {
+        "A": "4 N",
+        "B": "3 N",
+        "C": "1 N",
+        "D": "2 N"
+      },
+      "key": "A",
+      "images": [
+        "https://kehulum.com/queimgs/files/Physics2017EC2025GC-6916e43333f763.69863670.webp"
+      ],
+      "verbatim": true,
+      "status": "todo"
+    }
+  ],
+  "missing": [
+    60
+  ]
+}

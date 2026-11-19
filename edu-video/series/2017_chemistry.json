@@ -1,0 +1,1130 @@
+{
+  "series": "EUEE 2017 E.C. — Chemistry",
+  "series_id": "2017_chemistry",
+  "stream": "natural-science",
+  "header": "",
+  "source": {
+    "name": "kehulum.com (third-party archive; internal only — never cite publicly)",
+    "url": "https://kehulum.com/entrance-exam/natural-science/2017/chemistry-394",
+    "retrieved": "2026-11-19"
+  },
+  "n_items": 80,
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which type of glass is made by heating a mixture of silica, sodium carbonate and limestone?",
+      "options": {
+        "A": "Pyrex glass",
+        "B": "Soda-lime",
+        "C": "Borosilicate",
+        "D": "Quartz"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 2,
+      "stem": "Consider the following galvanic cell:\n [IMG:https://kehulum.com/queimgs/files/Chemistry2017EC202425GC-6900a3f61d9be3.86023441.webp] \n﻿When the Zn strip was connected to metal 'B' at 25°C, the voltmeter shows 0.51 V. Which of the following is the standard reduction potential of metal 'B'? ($E^\\circ_{\\mathrm{Zn}^{2+}/\\mathrm{Zn}} = -0.76$ V)",
+      "options": {
+        "A": "$E^\\circ_{\\mathrm{B}^{2+}/\\mathrm{B}} = 1.27$ V",
+        "B": "$E^\\circ_{\\mathrm{B}^{2+}/\\mathrm{B}} = 0.25$ V",
+        "C": "$E^\\circ_{\\mathrm{B}^{2+}/\\mathrm{B}} = -1.27$ V",
+        "D": "$E^\\circ_{\\mathrm{B}^{2+}/\\mathrm{B}} = -0.25$ V"
+      },
+      "key": "D",
+      "images": [
+        "https://kehulum.com/queimgs/files/Chemistry2017EC202425GC-6900a3f61d9be3.86023441.webp"
+      ],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 3,
+      "stem": "Which of the following polymer is used to make ropes, clothes, hair combs and stockings?",
+      "options": {
+        "A": "Bakelite",
+        "B": "Teflon",
+        "C": "Nylon",
+        "D": "Perspex"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 4,
+      "stem": "Which of the following catalyst is used in the Ostwald process for the production of $HNO_3$?",
+      "options": {
+        "A": "CuO",
+        "B": "Fe",
+        "C": "$V_2O_5$",
+        "D": "Pt"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 5,
+      "stem": "Which of the following factors does NOT affect the rate of a chemical reaction having solid reactants?",
+      "options": {
+        "A": "Volume of reaction vessel",
+        "B": "Physical state of reactants",
+        "C": "Temperature of reaction",
+        "D": "Concentration of reactants"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 6,
+      "stem": "What is the electron configuration of $O_2^-$ molecule as per the molecular orbital model? (Atomic number of $O = 8$)",
+      "options": {
+        "A": "σ₁s² σ₁s*² σ₂s² σ₂s*² σ₂px² (π₂py² = π₂pz²) (π*₂py¹ = π*₂pz¹)",
+        "B": "σ₁s² σ₁s*² σ₂s² σ₂s*² σ₂px² (π₂py² = π₂pz²) (π*₂pz²)",
+        "C": "σ₁s² σ₁s*² σ₂s² σ₂s*² σ₂px² (π₂py² = π₂pz²) (π*₂py² = π*₂pz²)",
+        "D": "σ₁s² σ₁s*² σ₂s² σ₂s*² σ₂px² (π₂py² = π₂pz²) (π*₂py² = π*₂pz¹)"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 7,
+      "stem": "At a particular temperature, the equilibrium constant, Kc = 0.36 for the reaction SO$_3$(g) ⇌ SO$_2$(g) + O$_2$(g). Which of the following predictions can be drawn from the given data?",
+      "options": {
+        "A": "It is not possible to predict the direction of the reaction.",
+        "B": "The reaction will proceed to the right.",
+        "C": "The reaction will proceed to the left.",
+        "D": "The reaction is at equilibrium."
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 8,
+      "stem": "A mineral absorbs purple light of frequency $7.11 \\times 10^{14}\\ \\text{Hz}$. What is the wavelength (in nm) of the absorbed light? ($c = 3.00 \\times 10^8\\ \\text{m/s}$)",
+      "options": {
+        "A": "314.5 nm",
+        "B": "421.9 nm",
+        "C": "237.5 nm",
+        "D": "184.4 nm"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 9,
+      "stem": "Why do atoms absorb energy when their electrons undergo transitions from a lower energy to a higher energy level? This is because",
+      "options": {
+        "A": "The electrons of the atoms absorb energy when they go from higher to lower energy.",
+        "B": "The electrons of the atoms do not have allowable energy levels.",
+        "C": "The electrons of the atoms move from one orbit of higher radius to another one having lower radius.",
+        "D": "The electrons of the atoms move from one orbit of lower radius to another one having larger radius."
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 10,
+      "stem": "What are the quantum numbers for the 5s orbital?",
+      "options": {
+        "A": "$n=5,\\ l=0,\\ m_l=0,\\ m_s=\\pm\\frac{1}{2}$",
+        "B": "$n=5,\\ l=2,\\ m_l=-2,\\ m_s=\\pm\\frac{1}{2}$",
+        "C": "$n=5,\\ l=1,\\ m_l=-2,\\ m_s=\\pm\\frac{1}{2}$",
+        "D": "$n=5,\\ l=0,\\ m_l=-1,\\ m_s=\\pm\\frac{1}{2}$"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 11,
+      "stem": "Which of the following is CORRECT about the set of quantum numbers assigned to the two electrons of the helium atom?",
+      "options": {
+        "A": "The magnetic quantum numbers of both electrons are different.",
+        "B": "The second electron occupies the same orbital as the first with the opposite spin quantum number.",
+        "C": "The second electron occupies the same orbital as the first with the same spin quantum number.",
+        "D": "Both electrons have the same four quantum numbers."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 12,
+      "stem": "What is the bond formed between two or more atoms by sharing of electrons?",
+      "options": {
+        "A": "Valence bond",
+        "B": "Covalent bond",
+        "C": "Metallic bond",
+        "D": "Ionic bond"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 13,
+      "stem": "Which statement below CORRECTLY describes dipole-dipole forces? It is the force that exists",
+      "options": {
+        "A": "between polar and non-polar molecules.",
+        "B": "between non-polar molecules.",
+        "C": "between polar molecules.",
+        "D": "in all"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 14,
+      "stem": "Comparing the forces between molecules of similar molar masses, which one of the following produces the weakest force?",
+      "options": {
+        "A": "Van der Waals forces.",
+        "B": "Ionic forces.",
+        "C": "Hydrogen bonding.",
+        "D": "Covalent bonds"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 15,
+      "stem": "Which of the following is NOT true about greenhouse effect and greenhouse gases?",
+      "options": {
+        "A": "The greater the percentage of greenhouse gases in the atmosphere, the cooler the earth should be.",
+        "B": "Oxygen (O₂) and nitrogen (N₂) are transparent to infrared radiation.",
+        "C": "Carbon dioxide and water vapor are greenhouse gases.",
+        "D": "Greenhouse effect is the trapping of the infrared radiation by certain gases in the atmosphere"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 16,
+      "stem": "In which of the following is the type of natural resource and the given example CORRECTLY paired?",
+      "options": {
+        "A": "Non-Renewable Resources; water",
+        "B": "Non-Renewable Resources; animal wool",
+        "C": "Renewable resources; crops",
+        "D": "Renewable resources; copper"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 17,
+      "stem": "Which of the following compound is a Bronsted-Lowry base?",
+      "options": {
+        "A": "$\\ce{H2S}$",
+        "B": "$\\ce{HCl}$",
+        "C": "$\\ce{NH3}$",
+        "D": "$\\ce{BF3}$"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 18,
+      "stem": "In an activity during laboratory session a small amount of lead bromide ($\\ce{PbBr2}$) crystals were placed in a beaker. Two electrodes are inserted until they are in contact with the $\\ce{PbBr2}$ crystals. When the $\\ce{PbBr2}$ crystals in the beaker are gently heated, which of the following will be observed?",
+      "options": {
+        "A": "Lead (II) ion is oxidized at the cathode",
+        "B": "Lead (II) ion is reduced at the anode",
+        "C": "Bromide ion is oxidized at the cathode",
+        "D": "Bromine gas is evolved at the anode"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 19,
+      "stem": "What is the name given to the pollution caused by the dumping of non-biodegradable wastes into the environment?",
+      "options": {
+        "A": "Water pollution",
+        "B": "Sound pollution",
+        "C": "Land pollution",
+        "D": "Air pollution"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 20,
+      "stem": "What is the purpose of the conversion of pig iron to steel?",
+      "options": {
+        "A": "To decrease the concentration of iron in the pig iron",
+        "B": "To increase the concentration of iron in the pig iron",
+        "C": "To remove impurities by reduction",
+        "D": "To remove impurities by oxidation"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 21,
+      "stem": "Which of the following statements CORRECTLY describes the law of conservation of mass?",
+      "options": {
+        "A": "Pure compounds always contain the elements in the same percentage by mass.",
+        "B": "A particular compound is composed of the same elements in the same parts by mass.",
+        "C": "Mass is neither created nor destroyed during a chemical reaction.",
+        "D": "The total mass of substances varies during a chemical reaction."
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 22,
+      "stem": "What is the density of methane ($CH_4$) at a pressure of 900 torr and a temperature of 25°C? ($R=0.082$ atm. L/mol. K, 1 atm = 760 torr)",
+      "options": {
+        "A": "9.2",
+        "B": "1.25",
+        "C": "0.92",
+        "D": "0.78"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 23,
+      "stem": "It takes 2.25 minutes for 0.02 mol of He to diffuse. How long will it take to diffuse for the same amount of methane gas, $CH_4$? (M.wt of He = 4 g/mol, $CH_4$ = 16 g/mol)",
+      "options": {
+        "A": "6 min",
+        "B": "4.5 minutes",
+        "C": "2.25 min",
+        "D": "1.25 min"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 24,
+      "stem": "Which one of the following statement CORRECTLY defines rate of reaction? The rate of a reaction is",
+      "options": {
+        "A": "the measure of the rate of diffusion of different gases inside a tube.",
+        "B": "the study of necessary mechanisms occurred in a chemical reaction.",
+        "C": "the measure of the amount of energy change in a chemical reaction.",
+        "D": "the changes in concentration of reactants or products per unit time."
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 25,
+      "stem": "Consider the following equilibrium: $2SO_2(g) + O_2(g) \\rightleftharpoons 2SO_3(g) \\Delta H = -198.2 kJ$. Which of the following changes will shift the equilibrium to the left?",
+      "options": {
+        "A": "Decreasing the concentrations of the reactants and increasing the concentration of the product.",
+        "B": "Increasing the concentrations of the reactants and decreasing the concentration of the product.",
+        "C": "Increasing the concentration of the reactants and products equivalently.",
+        "D": "Decreasing the concentrations of the reactants and products equivalently."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 26,
+      "stem": "Aluminum reacts with oxygen to form aluminum oxide. What is the coefficient of aluminum after balancing the reaction?",
+      "options": {
+        "A": "8",
+        "B": "6",
+        "C": "4",
+        "D": "2"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 27,
+      "stem": "What property of an ionic compound can be investigated by heating it in a crucible?",
+      "options": {
+        "A": "Crystallization point",
+        "B": "Malleability",
+        "C": "Solubility",
+        "D": "Melting point"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 28,
+      "stem": "Silver has two known isotopes, $^{107}$Ag and $^{108}$Ag with their percent abundance of 52% and 48%, respectively. What is the average atomic mass of silver?",
+      "options": {
+        "A": "108.86",
+        "B": "107.48",
+        "C": "108.06",
+        "D": "107.89"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 29,
+      "stem": "Which reaction scheme below illustrates the formation of a cation?",
+      "options": {
+        "A": "$Mg^{2+} + 2e^- \\rightarrow Mg$",
+        "B": "$S + 2e^- \\rightarrow S^{2-}$",
+        "C": "$2Cl^- \\rightarrow Cl_2 + 2e^-$",
+        "D": "$Na \\rightarrow Na^+ + e^-$"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 30,
+      "stem": "Which statement distinguishes equilibrium point from end point in acid-base titration?",
+      "options": {
+        "A": "End point is a point at which the indicator changes color whereas equivalence point is the point where an acid has completely reacted with a base.",
+        "B": "Equivalence point is a point at which the indicator changes color whereas end point is the point where an acid has completely reacted with a base.",
+        "C": "Equivalence point is a point at which reactants start to melt whereas end point is the point where products start to freeze.",
+        "D": "Equivalence point is a point at which reactants start to evaporate whereas end point is the point where a product starts to condense"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 31,
+      "stem": "Which one is the mathematical expression for Faraday's first law of electrolysis?",
+      "options": {
+        "A": "$m = \\frac{MIt}{nF}$",
+        "B": "$m = \\frac{MPV}{RT}$",
+        "C": "$M = \\frac{n}{V(\\text{liter})}$",
+        "D": "$\\frac{m_1}{m_2} = \\frac{E_1}{E_2}$"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 32,
+      "stem": "Which of the following describes the process of manufacturing valuable products in industries?",
+      "options": {
+        "A": "Manufacturing industry uses only inorganic chemicals in the production of valuable products.",
+        "B": "Carry out unwanted reaction of a material that result in the dissolution or consumption of the material.",
+        "C": "Discharging of a solid, liquid or gaseous substance into an environment that causes unwanted changes.",
+        "D": "Designing to produce a desired output from raw materials using energy through different steps."
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 33,
+      "stem": "For the dissociation of $HNO_2$: $HNO_2(aq) \\rightleftharpoons NO_2^-(aq) + H^+(aq)$ \nWhat is the percent ionization of a 0.5 M solution of $HNO_2$? ($K_a$ of $HNO_2$ = $7.1 \\times 10^{-4}$)",
+      "options": {
+        "A": "9.1%",
+        "B": "3.8%",
+        "C": "1.8%",
+        "D": "0.2%"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 34,
+      "stem": "Which of the following reaction shows the action of $H_2SO_4$ as oxidizing agent?",
+      "options": {
+        "A": "$Mg(s) + 2H_2SO_4(aq) \\rightarrow 3MgSO_4(aq) + (NH_2)_2SO_4(aq)$",
+        "B": "$Cu(s) + 2H_2SO_4(aq) \\rightarrow CuSO_4(aq) + SO_2(g) + 2H_2O(l)$",
+        "C": "$2KOH(aq) + H_2SO_4(aq) \\rightarrow K_2SO_4(aq) + 2H_2O(l)$",
+        "D": "$SO_3(g) + H_2O(l) \\rightarrow H_2SO_4(aq)$"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 35,
+      "stem": "A 0.47 M aqueous solution of a weak base has a pOH of 2. What is $K_b$ for the weak base?",
+      "options": {
+        "A": "4.4 \\times 10^{-1}",
+        "B": "1.0 \\times 10^{-2}",
+        "C": "3.14 \\times 10^{-3}",
+        "D": "2.17 \\times 10^{-4}"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 36,
+      "stem": "A student was given a standard Zn(s)|$Zn^{2+}$(aq) half-cell and another half-cell containing copper immersed in 1.00 M $CuSO_4$(aq). When the Zn was connected as the anode at 25°C, the cell potential reading on the voltmeter shows 1.1 V. Which of the following is NOT correct regarding the cell potential measurement?",
+      "options": {
+        "A": "Electrons travel through the external circuit from copper cathode to the zinc anode.",
+        "B": "The zinc electrode was dissolved and the blue color CuSO₄ solution would fade.",
+        "C": "The circuit is completed inside the cell by migration of ions through the salt bridge.",
+        "D": "The mass of copper was increased during the cell potential measurement."
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 37,
+      "stem": "Which of the following polymer structure represent polypropylene?",
+      "options": {
+        "A": "[IMG:https://kehulum.com/queimgs/files/-6916bbc2d9eb05.60245671.webp]",
+        "B": "[IMG:https://kehulum.com/queimgs/files/-6916bbf2a9bcb0.46516354.webp]",
+        "C": "[IMG:https://kehulum.com/queimgs/files/-6916bc113daf48.18478381.webp]",
+        "D": "[IMG:https://kehulum.com/queimgs/files/-6916bc2fe5ae79.98027954.webp]"
+      },
+      "key": null,
+      "images": [
+        "https://kehulum.com/queimgs/files/-6916bbc2d9eb05.60245671.webp",
+        "https://kehulum.com/queimgs/files/-6916bbf2a9bcb0.46516354.webp",
+        "https://kehulum.com/queimgs/files/-6916bc113daf48.18478381.webp",
+        "https://kehulum.com/queimgs/files/-6916bc2fe5ae79.98027954.webp"
+      ],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 38,
+      "stem": "Which one of the following CORRECTLY illustrates the hybridization of orbitals of Be in the molecule BeCl2?",
+      "options": {
+        "A": "[IMG:https://kehulum.com/queimgs/files/-6916bc810e7884.11252135.webp]",
+        "B": "[IMG:https://kehulum.com/queimgs/files/-6916bcafa4c836.13827502.webp]",
+        "C": "[IMG:https://kehulum.com/queimgs/files/-6916bce4dca698.81077229.webp]",
+        "D": "[IMG:https://kehulum.com/queimgs/files/-6916bcfb689bd6.80768256.webp]"
+      },
+      "key": null,
+      "images": [
+        "https://kehulum.com/queimgs/files/-6916bc810e7884.11252135.webp",
+        "https://kehulum.com/queimgs/files/-6916bcafa4c836.13827502.webp",
+        "https://kehulum.com/queimgs/files/-6916bce4dca698.81077229.webp",
+        "https://kehulum.com/queimgs/files/-6916bcfb689bd6.80768256.webp"
+      ],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 39,
+      "stem": "Which of the following properties is the property of an acidic oxide? An acidic oxide reacts with",
+      "options": {
+        "A": "Water to form acids.",
+        "B": "Salts to form acids.",
+        "C": "Basic oxides to form hydroxides and water.",
+        "D": "Bases to form basic hydroxide and water."
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 40,
+      "stem": "What is the name given to an acid that dissociates (ionizes) only to a slight extent in aqueous solution?",
+      "options": {
+        "A": "Strong acid",
+        "B": "Dilute acid",
+        "C": "Concentrated acid",
+        "D": "Weak acid"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 41,
+      "stem": "Solutions can be classified based upon their pH values. What is a solution whose pH value is 13?",
+      "options": {
+        "A": "Acidic solution",
+        "B": "Amphoteric solution",
+        "C": "Basic solution",
+        "D": "Neutral solution"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 42,
+      "stem": "During laboratory class, a student placed clean water in a beaker and added pieces of calcium metal using tongs. After the reaction is completed, he/she tested the solution using red litmus paper. Which of the following will be observed?",
+      "options": {
+        "A": "The litmus paper turns to red.",
+        "B": "The litmus paper turns to blue.",
+        "C": "The litmus paper turns to colorless.",
+        "D": "The litmus paper maintains its color."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 43,
+      "stem": "Which of the following statements CORRECTLY describes the relationship among wavelength, frequency and speed in electromagnetic radiation?",
+      "options": {
+        "A": "As the wavelength decreases, the frequency increases.",
+        "B": "As the wavelength increases, the frequency increases.",
+        "C": "As the frequency increases, the speed of light decreases.",
+        "D": "As the wavelength decreases, the speed of light increases."
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 44,
+      "stem": "Which of the following organic compounds has the highest boiling point?",
+      "options": {
+        "A": "Ethene",
+        "B": "Ethanol",
+        "C": "Ethane",
+        "D": "Ethanal"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 45,
+      "stem": "What is a Lewis base? It is",
+      "options": {
+        "A": "Proton acceptor",
+        "B": "Proton donor",
+        "C": "Electron pair donor",
+        "D": "Electron pair acceptor"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 46,
+      "stem": "Given the following information:\nCH₃COOH (aq) ⇌ CH₃COO⁻ (aq) + H⁺ (aq)\nCH₃COOHCH₃COO⁻H⁺Initial concentration (mol/L)0.200Change-X+X+XEquilibrium concentration0.2 - XXXWhich of the following expressions represents the percent ionization of CH₃COOH?",
+      "options": {
+        "A": "(x/0.2)100%",
+        "B": "((0.2-x)/0.2)100%",
+        "C": "(x/(0.2-x))100%",
+        "D": "((0.2)/x)100%"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 47,
+      "stem": "Scandium (Sc) has the electron configuration [Ar] 4s$^2$3d$^1$. To which group of elements does it belong to?",
+      "options": {
+        "A": "Transition elements",
+        "B": "Representative elements",
+        "C": "Nonmetals",
+        "D": "Inner transition elements"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 48,
+      "stem": "A student carried out an experiment to determine the melting points of NaCl and CuCl$_2$. He/she added 0.2 g of NaCl and CuCl$_2$ into two different test tubes and heated both tubes simultaneously using a Bunsen burner. Which of the following statements is CORRECT regarding the melting point of NaCl and CuCl$_2$?",
+      "options": {
+        "A": "The melting point of NaCl is higher than that of CuCl$_2$.",
+        "B": "The melting point of NaCl is lower than that of CuCl$_2$.",
+        "C": "Both NaCl and CuCl$_2$ will not melt.",
+        "D": "Both NaCl and CuCl$_2$ will melt at the same time."
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 49,
+      "stem": "What is the cause of unusual high boiling points of HF, H$_2$O and NH$_3$?",
+      "options": {
+        "A": "Induced dipole forces",
+        "B": "Dipole-Dipole forces",
+        "C": "Ion-dipole forces",
+        "D": "Hydrogen bonding"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 50,
+      "stem": "Which statement below describes CORRECTLY the assumptions in the kinetic theory of gases?",
+      "options": {
+        "A": "Gas molecules are in random motion with no interactions.",
+        "B": "Gas molecules occupy a finite volume and have indefinite shape.",
+        "C": "The average kinetic energies of gas molecules are independent of the amount of gas.",
+        "D": "The average kinetic energies of gas molecules are independent of temperature."
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 51,
+      "stem": "If the rate of diffusion of a certain unknown gas is half times the rate of diffusion of helium, what will be the molar mass of the unknown gas? (Atomic mass of He= 4.0 g/mole)",
+      "options": {
+        "A": "8.0 g/mole",
+        "B": "2.0 g/mole",
+        "C": "32.0 g/mole",
+        "D": "16.0 g/mole"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 52,
+      "stem": "A student added boiling chips into a beaker of water while carrying out an activity to determine the boiling point of water. Why do you think the boiling chips are necessary?",
+      "options": {
+        "A": "To speed up the rate of evaporation",
+        "B": "To ensure smooth rate of evaporation",
+        "C": "To reach the boiling point with less consumption of heat",
+        "D": "To maintain constant temperature and pressure"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 53,
+      "stem": "What is the oxidation number of manganese in KMnO$_4$?",
+      "options": {
+        "A": "+6",
+        "B": "+5",
+        "C": "+8",
+        "D": "+7"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 54,
+      "stem": "2-methyl-1-butene is one of the isomers of C$_5$H$_{10}$. Which of the following is the CORRECT structural formula of this isomer?",
+      "options": {
+        "A": "CH$_3$-CH$_2$-C(CH$_3$)=CH$_2$",
+        "B": "CH$_3$-CH(CH$_3$)-CH=CH$_2$",
+        "C": "CH$_3$-CH=CH-CH$_2$-CH$_3$",
+        "D": "CH$_3$-C(CH$_3$)=CH-CH$_3$"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 55,
+      "stem": "Which of the following organic compounds is used for the production of 1, 2-ethanediol?",
+      "options": {
+        "A": "Ethane",
+        "B": "Ethene",
+        "C": "Ethanol",
+        "D": "Ethyne"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 56,
+      "stem": "Which of the following is the main constituent of natural gas?",
+      "options": {
+        "A": "Butane",
+        "B": "Ethane",
+        "C": "Methane",
+        "D": "Propane"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 57,
+      "stem": "Consider the following equilibrium reaction at 298 K:\n2NO₂(g) ⇌ N₂O₄(g) + O₂(g)\nP(NO₂) = 0.75 atm, P(N₂O₄) = 2.5 × 10⁻³ atm, P(O₂) = 3.5 × 10⁻⁵ atm\nCalculate the actual equilibrium constant, Kₚ, for this reaction. (Correct value: Kₚ = 1.56 × 10⁻⁷)\nWhich of the following choices matches the value?",
+      "options": {
+        "A": "1.16 × 10⁻⁹",
+        "B": "5.2 × 10⁻¹⁵",
+        "C": "3.9 × 10⁻¹⁴",
+        "D": "2.9 × 10⁻¹⁴"
+      },
+      "key": null,
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 58,
+      "stem": "In order to avoid the decrease in quality of some clothes after washing with water, which of the following chemicals is used for dry cleaning?",
+      "options": {
+        "A": "CH$_2$Cl$_2$",
+        "B": "CH$_4$",
+        "C": "C$_2$Cl$_4$",
+        "D": "C$_2$H$_4$"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 59,
+      "stem": "The molecule of BF$_3$ has both bonding and lone pair of electrons. Based upon these electrons, which one is the CORRECT molecular geometry of the molecule of BF$_3$?",
+      "options": {
+        "A": "Square pyramidal",
+        "B": "Square planar",
+        "C": "Trigonal bipyramidal",
+        "D": "Trigonal planar"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 60,
+      "stem": "Which law governs the fact that the ratio of the amount of hydrogen to oxygen by weight will be the same in a drop of water and a lake of water?",
+      "options": {
+        "A": "Law of conservation of mass",
+        "B": "Law of relative composition",
+        "C": "Law of definite proportion",
+        "D": "Law of multiple proportions"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 61,
+      "stem": "Which statement below CORRECTLY describes the characteristics of chemical equilibrium?",
+      "options": {
+        "A": "A reaction stops if sufficient amount of time is given.",
+        "B": "A reaction stops when it reaches equilibrium.",
+        "C": "A new substance or substances are formed when equilibrium is attained.",
+        "D": "The rates of the forward and reverse reactions are equal."
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 62,
+      "stem": "What is the name given to compounds of carbon and hydrogen containing multiple bonds?",
+      "options": {
+        "A": "Aromatic hydrocarbons",
+        "B": "Aliphatic hydrocarbons",
+        "C": "Unsaturated hydrocarbons",
+        "D": "Saturated hydrocarbons"
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 63,
+      "stem": "The following reaction can be used for the synthesis of CH$_3$CH$_2$CH$_2$CH$_3$ as a desired product:\nCH$_3$CH$_2$CHBrCH$_3$ + CH$_3$S$^{-}$ → CH$_3$CH$_2$CH$_2$CH$_3$ + CH$_3$SH + Br$^{-}$\nWhich of the following is the atom economy for the above reaction? (Atomic masses: H=1; C=12; S=32 and Br=80)",
+      "options": {
+        "A": "48%",
+        "B": "30.43%",
+        "C": "80%",
+        "D": "56%"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 64,
+      "stem": "Which of the following process involves preventing the growth of bacteria, fungi and reducing the oxidation of fats?",
+      "options": {
+        "A": "Tanning",
+        "B": "Haber-Bosch",
+        "C": "Contact",
+        "D": "Food preservation"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 65,
+      "stem": "Which of the following is the overall reaction for electrolysis of molten NaCl?",
+      "options": {
+        "A": "Na$^{+}$(l) + Cl$^{-}$(l) → Na(l) + $\\frac{1}{2}$Cl$_2$(g)",
+        "B": "Na$^{+}$(l) + $\\frac{1}{2}$Cl$_2$(g) → Na$^{+}$(l) + Cl$^{-}$(l)",
+        "C": "H$_2$(g) + $\\frac{1}{2}$O$_2$(g) → H$_2$O(g)",
+        "D": "H$_2$O(g) → H$_2$(g) + $\\frac{1}{2}$O$_2$(g)"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 66,
+      "stem": "Which of the following occur during the electrolysis of dilute H$_2$SO$_4$?",
+      "options": {
+        "A": "The overall reaction is: H$_2$(g) + $\\frac{1}{2}$O$_2$(g) → H$_2$O(g)",
+        "B": "SO$_4^{2-}$ is discharged at the anode.",
+        "C": "A basic solution is formed",
+        "D": "H$^{+}$ is discharged at the negative electrode"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 67,
+      "stem": "Which statement below CORRECTLY distinguishes redox and non-redox reactions?",
+      "options": {
+        "A": "Reduction occurs in redox reactions and oxidation takes place in non-redox reactions.",
+        "B": "Electrons are transferred in redox reactions but not in non-redox reactions.",
+        "C": "Acid-base reactions can be considered as both redox and non-redox reactions.",
+        "D": "Oxidation number remains the same in both redox and non-redox reactions"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 68,
+      "stem": "Given the reaction: C(s) + CO$_2$(g) ⇌ 2CO(g)\nWhat is the equilibrium constant expression for the reaction?",
+      "options": {
+        "A": "[CO]$^{2}$/[CO$_2$]",
+        "B": "[CO]$^{2}$/[C][CO$_2$]",
+        "C": "[C][CO$_2$]/[CO]$^{2}$",
+        "D": "[CO$_2$]$^{2}$/[C]"
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 69,
+      "stem": "Which of the following pair of substances can be considered as examples of the liquid state of matter at room temperature and 1 atm pressure?",
+      "options": {
+        "A": "Water and carbon dioxide",
+        "B": "Carbon and mercury",
+        "C": "Carbon and carbon monoxide",
+        "D": "Water and mercury"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 70,
+      "stem": "Which gas law describes the behavior of gases using the variables: temperature, volume, pressure and number of moles?",
+      "options": {
+        "A": "Boyle's law",
+        "B": "Ideal gas law",
+        "C": "Combined gas law",
+        "D": "Avogadro's law"
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 71,
+      "stem": "Which one of the following CORRECTLY shows the relative charges of an electron, proton and neutron, respectively?",
+      "options": {
+        "A": "0, -1, +1",
+        "B": "0, +1, -1",
+        "C": "-1, 0, +1",
+        "D": "-1, +1, 0"
+      },
+      "key": "D",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 72,
+      "stem": "Which statement below CORRECTLY describes the Bohr's model of an atom?",
+      "options": {
+        "A": "Electrons and neutrons are found in the nucleus.",
+        "B": "Protons and electrons are found in the nucleus.",
+        "C": "Electrons move in circular orbits around the nucleus.",
+        "D": "Protons move in circular orbits around the nucleus."
+      },
+      "key": "C",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 73,
+      "stem": "Which statement below CORRECTLY describes periodicity? Periodicity is",
+      "options": {
+        "A": "a row in the Periodic Table which contains elements with same number of shells.",
+        "B": "a regular repetition of chemical and physical properties in the Periodic Table.",
+        "C": "a column in the Periodic Table which contains elements with similar chemical properties.",
+        "D": "a measure of electronegativity which runs from least electronegative to most electronegative elements."
+      },
+      "key": "B",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 74,
+      "stem": "Which statement below CORRECTLY expresses hydrogen bonding? It is formed by bonding",
+      "options": {
+        "A": "a hydrogen atom to an element such as oxygen.",
+        "B": "a hydrogen atom to an element such as sodium.",
+        "C": "two hydrogen atoms with unequal sharing of electrons.",
+        "D": "two hydrogen atoms with equal sharing of electrons."
+      },
+      "key": "A",
+      "images": [],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 75,
+      "stem": "What is the CORRECT IUPAC nomenclature of the following alkane?\n [IMG:https://kehulum.com/queimgs/files/Chemistry2017EC202425GC-6916cd539c6e08.43378617.webp]",
+      "options": {
+        "A": "4,6-dichloro-2,8-dimethyldecane",
+        "B": "5,7-dichloro-3,9-dimethyldecane",
+        "C": "4,6-dichloro-8-ethyl-2-methylnonane",
+        "D": "4,6-dichloro-2-ethyl-8-methylnonane"
+      },
+      "key": null,
+      "images": [
+        "https://kehulum.com/queimgs/files/Chemistry2017EC202425GC-6916cd539c6e08.43378617.webp"
+      ],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 76,
+      "stem": "What is the IUPAC name of the following carboxylic acid?\n [IMG:https://kehulum.com/queimgs/files/Chemistry2017EC202425GC-6916ccd763c864.68287899.webp]",
+      "options": {
+        "A": "3-chlorobutanoic acid",
+        "B": "5-chloropentanoic acid",
+        "C": "3-chloropentanoic acid",
+        "D": "2-chloroethanedioic acid"
+      },
+      "key": null,
+      "images": [
+        "https://kehulum.com/queimgs/files/Chemistry2017EC202425GC-6916ccd763c864.68287899.webp"
+      ],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 77,
+      "stem": "Consider the structure of an alcohol shown below. What type of an alcohol is it? [IMG:https://kehulum.com/queimgs/files/Chemistry2017EC202425GC-6916cb1e9d7703.05844452.webp]",
+      "options": {
+        "A": "Polyhydric alcohol",
+        "B": "Tertiary alcohol",
+        "C": "Dihydric alcohol",
+        "D": "Primary alcohol"
+      },
+      "key": null,
+      "images": [
+        "https://kehulum.com/queimgs/files/Chemistry2017EC202425GC-6916cb1e9d7703.05844452.webp"
+      ],
+      "verbatim": true,
+      "status": "todo"
+    },
+    {
+      "n": 78,
+      "stem": "Consider the molecular structure of COCl$_2$ shown below. What are the predicted bond angles Cl-C-O and Cl-C-Cl?\n [IMG:https://kehulum.com/queimgs/files/Chemistry2017EC202425GC-6916c82ae685e0.36834454.webp]",
+      "options": {
+        "A": "Cl-C-O",
+        "B": "Cl-C-O and Cl-C-Cl = 120°",
+        "C": "Cl-C-O > 120° and Cl-C-Cl",
+        "D": "Cl-C-O = 120° and Cl-C-Cl > 120°"
+      },
+      "key": null,
+      "images": [
+        "https://kehulum.com/queimgs/files/Chemistry2017EC202425GC-6916c82ae685e0.36834454.webp"
+      ],
+      "verbatim": true,
+      "status": "todo"
+    }
+  ],
+  "missing": [
+    79,
+    80
+  ]
+}

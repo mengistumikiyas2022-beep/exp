@@ -38,8 +38,15 @@ def srt_start(srt, text_prefix):
     return None
 
 
-def playlist_desc(kit_all, current_n):
-    man = json.loads((ROOT / "series/2018_ec_physics_v1.json").read_text())
+def series_meta(sid):
+    """series/<sid>.json (questions) + series/<sid>_playlist.json (playlist title/intro/outro, cover labels)."""
+    man = json.loads((ROOT / f"series/{sid}.json").read_text())
+    pl = json.loads((ROOT / f"series/{sid}_playlist.json").read_text())
+    return man, pl
+
+
+def playlist_desc(kit_all, current_n, sid):
+    man, pl = series_meta(sid)
     lines, last = [], 0
     for q in sorted(man["questions"], key=lambda q: q["n"]):
         k = kit_all.get(q["n"])
@@ -47,9 +54,7 @@ def playlist_desc(kit_all, current_n):
             lines.append(f"Q{q['n']} · {k['topic_title']} — {k['playlist_hook']}")
             last = max(last, q["n"])
     lines.append(f"Q{last + 1} · በቅርቡ")
-    return ("የ2018 ዓ.ም. የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ) ፊዚክስ — ሁሉንም ጥያቄዎች በቅደም ተከተል፣ አንድ በአንድ፣ በአኒሜሽንና በአማርኛ እንፈታለን።\n"
-            "2018 E.C. Ethiopian Grade 12 national exam (matric / EUEE) Physics — every question solved step by step in Amharic.\n\n"
-            "✅ በእያንዳንዱ ቪዲዮ\n• ጥያቄው ልክ ፈተናው ላይ እንደቀረበ\n• ቆም ብላችሁ የምታስቡበት 3… 2… 1…\n"
+    return (pl["intro"] + "\n\n✅ በእያንዳንዱ ቪዲዮ\n• ጥያቄው ልክ ፈተናው ላይ እንደቀረበ\n• ቆም ብላችሁ የምታስቡበት 3… 2… 1…\n"
             "• መልሱና ምክንያቱ በአኒሜሽን — በዓይናችሁ ታያላችሁ\n• ብዙዎች የሚሳሳቱበት ወጥመድና የፈተና ምክር\n\n"
             "📋 ጥያቄዎች\n" + "\n".join(lines) + "\n\n"
             "💾 ይህን playlist “Save” አድርጉት — አዲስ ጥያቄ ሲጨመር እዚሁ ታገኙታላችሁ።\n🔔 Subscribe አድርጉ — ቀጣዩ ጥያቄ እንዳያመልጣችሁ!")
@@ -66,10 +71,13 @@ def main():
     end_from = srt_start(out / f"{name}_youtube_am.srt", "ቀጣይ ክፍል") or max(0, yt - 18)
     trap_at = next((ln.split()[0] for ln in chapters.splitlines() if "trap" in ln.lower()), "1:00")
 
+    sid = kit.get("series", "2018_ec_physics_v1")
+    _, pl = series_meta(sid)
     kit_all = {}
-    for d in (ROOT / "episodes").glob("2018v1_q*/kit.json"):
+    for d in (ROOT / "episodes").glob("*/kit.json"):
         k = json.loads(d.read_text())
-        kit_all[k["n"]] = k
+        if k.get("series", "2018_ec_physics_v1") == sid:
+            kit_all[k["n"]] = k
 
     opts = "\n".join(f"{L}. {t}" for L, t in q["options"].items())
     desc = (kit["desc_hook"] + "\n\n📌 ጥያቄው (exact exam wording)\n" + q["stem"] + "\n" + opts +
@@ -82,8 +90,8 @@ def main():
     blocks = dict(title_main=kit["titles"][0], title_hook=kit["titles"][1], title_en=kit["titles"][2], description=desc,
                   tags=", ".join(kit["tags"]), pinned=kit["pinned"], poll_text=kit["poll_text"], poll_opts="\n".join(kit["poll_opts"]),
                   reply=kit["reply"], shorts_title=kit["shorts_title"], shorts_desc=kit["shorts_desc"], tiktok=kit["tiktok"],
-                  telegram=kit["telegram"], playlist_title="2018 ማትሪክ ፊዚክስ — ጥያቄ በጥያቄ | Grade 12 Physics Entrance Exam 2018 E.C. Solved in Amharic",
-                  playlist_desc=playlist_desc(kit_all, kit["n"]))
+                  telegram=kit["telegram"], playlist_title=pl["title"],
+                  playlist_desc=playlist_desc(kit_all, kit["n"], sid))
     for k, v in blocks.items():
         if BANNED.search(v):
             sys.exit(f"public-copy rule: '{k}' mentions a banned term: {BANNED.search(v).group(0)}")
@@ -103,7 +111,9 @@ def main():
     for k, v in blocks.items():
         t = t.replace("{{" + k + "}}", html.escape(v, quote=False))
     for k, v in dict(QTAG=f"Q{kit['n']}", TOPIC_TITLE=html.escape(kit["topic_title"]), YT_LEN=mmss(yt), TT_LEN=mmss(tt),
-                     EP=name, END_FROM=mmss(end_from), TRAP_AT=trap_at, THUMBS=thumbs).items():
+                     EP=name, END_FROM=mmss(end_from), TRAP_AT=trap_at, THUMBS=thumbs,
+                     CHANNEL=html.escape(pl.get("channel", "ማትሪክ በዓይን")), YEAR=pl["year"], SUBJ_AM=html.escape(pl["subj_am"]),
+                     PL_SHORT=html.escape(pl["title"].split(" | ")[0])).items():
         t = t.replace("{{" + k + "}}", v)
     assert "{{" not in t, re.findall(r"\{\{\w+\}\}", t)
     (out / "upload_kit.html").write_text(t)

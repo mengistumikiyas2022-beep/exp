@@ -95,7 +95,8 @@ class QAScene(VoiceScene):
     PORTRAIT = PORTRAIT
     SUB_SIZE = 34 if PORTRAIT else 30
     BADGE = "EUEE · Physics"          # e.g. "EUEE 2018 E.C. · Physics · Version 1 · Q1"
-    CHANNEL = "ፊዚክስ በዓይን"
+    CHANNEL = "ፊዚክስ በዓይን"                       # 2018 physics episodes; 2017 series set CHANNEL = "ማትሪክ በዓይን"
+    TAGLINE = "Physics you can SEE · EUEE / ESSLCE prep"
 
     def sub_anchor(self):
         return DOWN * 3.15 if PORTRAIT else DOWN * (config.frame_height / 2 - 0.55)
@@ -127,7 +128,7 @@ class QAScene(VoiceScene):
                                  color=C_ACC, stroke_width=5).move_to(ring)
         logo = VGroup(ring, arc, Dot(arc.get_end(), radius=0.07, color=WHITE)).scale(1.3)
         name = am(self.CHANNEL, 64 if PORTRAIT else 70, weight=BOLD)
-        tag = lat("Physics you can SEE · EUEE / ESSLCE prep", 24, color=DIM)
+        tag = lat(self.TAGLINE, 24, color=DIM)
         g = VGroup(logo, VGroup(name, tag).arrange(DOWN, buff=0.18)).arrange(DOWN if PORTRAIT else RIGHT, buff=0.45)
         return g.move_to(L["cx"] * RIGHT)
 
