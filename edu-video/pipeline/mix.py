@@ -47,7 +47,7 @@ def main():
     # pass 2: apply + encode
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", a.video, "-i", a.music,
-                    "-filter_complex", g + f";[mix]{ln},aresample=192000,alimiter=limit=0.8:level=false:attack=1:release=60,aresample=48000[o]",
+                    "-filter_complex", g + f";[mix]{ln},aresample=192000,alimiter=limit=0.7:level=false:attack=1:release=60,aresample=48000[o]",
                     "-map", "0:v", "-map", "[o]", "-c:v", "libx264", "-preset", "slow", "-crf", "18",
                     "-pix_fmt", "yuv420p", "-profile:v", "high", "-movflags", "+faststart",
                     "-c:a", "aac", "-b:a", "192k", a.out], check=True)

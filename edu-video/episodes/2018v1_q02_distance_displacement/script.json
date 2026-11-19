@@ -1,200 +1,212 @@
 {
- "episode": "2018v1_q02_distance_displacement",
- "series": "2018v1",
- "question_no": 2,
- "title_am": "2018 ማትሪክ ፊዚክስ · ጥያቄ 2 — Distance vs displacement",
- "source": "Grade 12 national (university entrance) exam, Physics, 2018 E.C. (2026), Version 1, Question 2 — verbatim from the Temari.et archive (third-party, not an official EAES paper)",
- "question": {
-  "stem": "Two students walk from school to home. Student A takes a short cut in straight line, but student B follows the road which curves around a hill. Which one is true?",
-  "options": {
-   "A": "Student A has greater distance but the same displacement",
-   "B": "Student B has greater distance but the same displacement",
-   "C": "Student A has greater displacement but the same distance.",
-   "D": "Both distance and displacement are the same for both students."
+  "episode": "2018v1_q02_distance_displacement",
+  "series": "2018v1",
+  "question_no": 2,
+  "title_am": "2018 ማትሪክ ፊዚክስ · ጥያቄ 2 — Distance vs displacement",
+  "source": "Grade 12 national (university entrance) exam, Physics, 2018 E.C. (2026), Version 1, Question 2 — verbatim from the Temari.et archive (third-party, not an official EAES paper)",
+  "question": {
+    "stem": "Two students walk from school to home. Student A takes a short cut in straight line, but student B follows the road which curves around a hill. Which one is true?",
+    "options": {
+      "A": "Student A has greater distance but the same displacement",
+      "B": "Student B has greater distance but the same displacement",
+      "C": "Student A has greater displacement but the same distance.",
+      "D": "Both distance and displacement are the same for both students."
+    },
+    "key": "B"
   },
-  "key": "B"
- },
- "voice_ref_cue": "intro",
- "cues": {
-  "hook1": {
-   "sub": "ሁለት ተማሪዎች፣ አንድ ትምህርት ቤት፣ አንድ ቤት… ማን ብዙ ተጓዘ?",
-   "tts": "ሁለት ተማሪዎች፣ ከአንድ ትምህርት ቤት፣ ወደ አንድ ቤት ይሄዳሉ። ማን ብዙ ተጓዘ?"
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1": {
+      "sub": "ሁለት ተማሪዎች፣ አንድ ትምህርት ቤት፣ አንድ ቤት… ማን ብዙ ተጓዘ?",
+      "tts": "ሁለት ተማሪዎች፣ ከአንድ ትምህርት ቤት፣ ወደ አንድ ቤት ይሄዳሉ። ማን ብዙ ተጓዘ?"
+    },
+    "hook2": {
+      "sub": "distance እና displacement — ብዙዎች የሚያምታቱት!",
+      "tts": "ዲስታንስ እና ዲስፕሌስመንት፣ ብዙዎች የሚያምታቱት ጥያቄ ነው!"
+    },
+    "intro": {
+      "sub": "የ2018 ማትሪክ ፊዚክስ — ጥያቄ 2። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ስምንት ማትሪክ፣ ፊዚክስ፣ ጥያቄ ቁጥር ሁለት። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "ሁለት ተማሪዎች ከትምህርት ቤት ወደ ቤት ይሄዳሉ",
+      "tts": "ጥያቄው እንዲህ ይላል። ሁለት ተማሪዎች፣ ከትምህርት ቤት ወደ ቤት ይሄዳሉ።"
+    },
+    "q2": {
+      "sub": "ተማሪ A በቀጥተኛ መስመር አቋራጭ ይሄዳል፤ ተማሪ B ኮረብታውን የሚዞረውን መንገድ ይከተላል",
+      "tts": "ተማሪ ኤ፣ በቀጥተኛ መስመር፣ አቋራጭ ይሄዳል። ተማሪ ቢ ደግሞ፣ ኮረብታውን የሚዞረውን መንገድ ይከተላል።"
+    },
+    "qtrue": {
+      "sub": "የትኛው እውነት ነው?",
+      "tts": "ከሚከተሉት ውስጥ፣ የትኛው እውነት ነው?"
+    },
+    "optA": {
+      "sub": "A፦ የተማሪ A distance ይበልጣል፤ displacement ግን እኩል ነው",
+      "tts": "ኤ፣ የተማሪ ኤ ዲስታንስ ይበልጣል፣ ዲስፕሌስመንቱ ግን እኩል ነው።"
+    },
+    "optB": {
+      "sub": "B፦ የተማሪ B distance ይበልጣል፤ displacement ግን እኩል ነው",
+      "tts": "ቢ፣ የተማሪ ቢ ዲስታንስ ይበልጣል፣ ዲስፕሌስመንቱ ግን እኩል ነው።"
+    },
+    "optC": {
+      "sub": "C፦ የተማሪ A displacement ይበልጣል፤ distance ግን እኩል ነው",
+      "tts": "ሲ፣ የተማሪ ኤ ዲስፕሌስመንት ይበልጣል፣ ዲስታንሱ ግን እኩል ነው።"
+    },
+    "optD": {
+      "sub": "D፦ distance-ም displacement-ም ለሁለቱም እኩል ናቸው",
+      "tts": "ዲ፣ ዲስታንስም፣ ዲስፕሌስመንትም፣ ለሁለቱም እኩል ናቸው።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች መንገዱ ስለተለያየ displacement-ም ይለያያል ብለው ያስባሉ… እውነት ነው?",
+      "tts": "ብዙዎች፣ መንገዱ ስለተለያየ፣ ዲስፕሌስመንቱም ይለያያል ብለው ያስባሉ። እውነት ነው?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "map1": {
+      "sub": "ለምሳሌ፦ ትምህርት ቤቱና ቤቱ በቀጥታ 400 m ይራራቃሉ",
+      "tts": "ለምሳሌ፣ ትምህርት ቤቱ እና ቤቱ፣ በቀጥታ አራት መቶ ሜትር ይራራቃሉ እንበል።"
+    },
+    "map2": {
+      "sub": "መሃል ላይ ኮረብታ አለ፤ መንገዱ ኮረብታውን ዞሮ ይሄዳል",
+      "tts": "መሃል ላይ ኮረብታ አለ። መንገዱ ደግሞ፣ ኮረብታውን ዞሮ ይሄዳል።"
+    },
+    "walkA": {
+      "sub": "ተማሪ A ቀጥ ብሎ ይሄዳል… distance = 400 m",
+      "tts": "ተማሪ ኤ፣ ቀጥ ብሎ ይሄዳል። የሄደው ርቀት፣ ማለትም ዲስታንሱ፣ አራት መቶ ሜትር ነው።"
+    },
+    "walkB": {
+      "sub": "ተማሪ B መንገዱን ተከትሎ ይዞራል… distance ≈ 628 m",
+      "tts": "ተማሪ ቢ ደግሞ፣ መንገዱን ተከትሎ ይዞራል። የሄደው ርቀት፣ ስድስት መቶ ሃያ ስምንት ሜትር ገደማ ነው።"
+    },
+    "distKey": {
+      "sub": "distance = የተጓዙበት መንገድ ሙሉ ርዝመት → የ B ይበልጣል",
+      "tts": "ዲስታንስ፣ የተጓዙበት መንገድ ሙሉ ርዝመት ነው። ስለዚህ፣ የተማሪ ቢ ዲስታንስ ይበልጣል።"
+    },
+    "disp1": {
+      "sub": "displacement ግን ከመነሻ ወደ መድረሻ የሚሄድ ቀጥተኛ ቀስት ነው",
+      "tts": "ዲስፕሌስመንት ግን፣ ከመነሻ ወደ መድረሻ የሚሄድ፣ ቀጥተኛ ቀስት ነው።"
+    },
+    "disp2": {
+      "sub": "ሁለቱም ከአንድ ቦታ ተነስተው አንድ ቦታ ደረሱ → ቀስቱ አንድ ነው፦ 400 m ወደ ቤቱ",
+      "tts": "ሁለቱም፣ ከአንድ ቦታ ተነስተው፣ አንድ ቦታ ደረሱ። ስለዚህ ቀስቱ አንድ ነው። አራት መቶ ሜትር፣ ወደ ቤቱ አቅጣጫ።"
+    },
+    "whatif1": {
+      "sub": "ተማሪ B ቤት ደርሶ፣ ተመልሶ ትምህርት ቤት ቢመለስስ?",
+      "tts": "እስኪ አስቡ። ተማሪ ቢ፣ ቤት ደርሶ፣ ተመልሶ ትምህርት ቤት ቢመለስስ?"
+    },
+    "whatif2": {
+      "sub": "distance = 1256 m… displacement ግን = 0!",
+      "tts": "ዲስታንሱ፣ አንድ ሺህ ሁለት መቶ ሃምሳ ስድስት ሜትር ይሆናል። ዲስፕሌስመንቱ ግን፣ ዜሮ ነው!"
+    },
+    "key": {
+      "sub": "ቁልፍ ሃሳብ፦ distance = የመንገዱ ርዝመት (scalar) · displacement = ከመነሻ ወደ መድረሻ (vector)",
+      "tts": "ቁልፍ ሃሳቡ ይህ ነው። ዲስታንስ የመንገዱ ርዝመት ነው፣ ስኬለር ነው። ዲስፕሌስመንት ከመነሻ ወደ መድረሻ ነው፣ ቬክተር ነው።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+    },
+    "whynot": {
+      "sub": "A ተማሪዎቹን አገላብጧል፤ C እና D ደግሞ distance-ን እኩል ያደርጋሉ — ስህተት!",
+      "tts": "ኤ፣ ተማሪዎቹን አገላብጧል። ሲ እና ዲ ደግሞ፣ ዲስታንሱን እኩል ያደርጋሉ። ሶስቱም ስህተት ናቸው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ 'የት ደረሰ?' → displacement · 'ምን ያህል ሄደ?' → distance",
+      "tts": "የፈተና ምክር። የት ደረሰ ብላችሁ ጠይቁ፣ ዲስፕሌስመንት ነው። ምን ያህል ሄደ ብላችሁ ጠይቁ፣ ዲስታንስ ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 3",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሶስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2018 ማትሪክ ጥያቄ 2፦ A አቋራጭ፣ B የሚዞረውን መንገድ… የትኛው እውነት ነው?",
+      "tts": "ጥያቄ ሁለት። ተማሪ ኤ አቋራጭ፣ ተማሪ ቢ የሚዞረውን መንገድ ይሄዳሉ። የትኛው እውነት ነው?"
+    },
+    "tt_opts": {
+      "sub": "A የ A distance ይበልጣል · B የ B distance ይበልጣል · C የ A displacement ይበልጣል · D ሁሉም እኩል",
+      "tts": "ኤ፣ የኤ ዲስታንስ ይበልጣል። ቢ፣ የቢ ዲስታንስ ይበልጣል። ሲ፣ የኤ ዲስፕሌስመንት ይበልጣል። ዲ፣ ሁሉም እኩል ነው።"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 3 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሶስት ይቀጥላል። ፎሎው አድርጉ!"
+    },
+    "tt_walkA": {
+      "sub": "ተማሪ A ቀጥ ብሎ… distance = 400 m",
+      "tts": "ተማሪ ኤ ቀጥ ብሎ ይሄዳል። አራት መቶ ሜትር።"
+    },
+    "tt_walkB": {
+      "sub": "ተማሪ B ይዞራል… distance ≈ 628 m",
+      "tts": "ተማሪ ቢ ይዞራል። ስድስት መቶ ሃያ ስምንት ሜትር።"
+    },
+    "tt_disp": {
+      "sub": "ግን ሁለቱም ከአንድ ቦታ ወደ አንድ ቦታ → displacement እኩል፦ 400 m",
+      "tts": "ግን ሁለቱም፣ ከአንድ ቦታ ተነስተው አንድ ቦታ ደረሱ። ዲስፕሌስመንቱ እኩል ነው።"
+    }
   },
-  "hook2": {
-   "sub": "distance እና displacement — ብዙዎች የሚያምታቱት!",
-   "tts": "ዲስታንስ እና ዲስፕሌስመንት፣ ብዙዎች የሚያምታቱት ጥያቄ ነው!"
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "hook2",
+      "intro",
+      "q1",
+      "q2",
+      "qtrue",
+      "optA",
+      "optB",
+      "optC",
+      "optD",
+      "pause",
+      "trap",
+      "lab",
+      "map1",
+      "map2",
+      "walkA",
+      "walkB",
+      "distKey",
+      "disp1",
+      "disp2",
+      "whatif1",
+      "whatif2",
+      "key",
+      "answer",
+      "whynot",
+      "tip",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook2",
+      "tt_q",
+      "tt_opts",
+      "tt_pause",
+      "tt_walkA",
+      "tt_walkB",
+      "tt_disp",
+      "answer",
+      "tt_cta"
+    ]
   },
-  "intro": {
-   "sub": "የ2018 ማትሪክ ፊዚክስ — ጥያቄ 2። ጥያቄ በጥያቄ እንቀጥላለን!",
-   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ስምንት ማትሪክ፣ ፊዚክስ፣ ጥያቄ ቁጥር ሁለት። ጥያቄ በጥያቄ እንቀጥላለን።"
-  },
-  "q1": {
-   "sub": "ሁለት ተማሪዎች ከትምህርት ቤት ወደ ቤት ይሄዳሉ",
-   "tts": "ጥያቄው እንዲህ ይላል። ሁለት ተማሪዎች፣ ከትምህርት ቤት ወደ ቤት ይሄዳሉ።"
-  },
-  "q2": {
-   "sub": "ተማሪ A በቀጥተኛ መስመር አቋራጭ ይሄዳል፤ ተማሪ B ኮረብታውን የሚዞረውን መንገድ ይከተላል",
-   "tts": "ተማሪ ኤ፣ በቀጥተኛ መስመር፣ አቋራጭ ይሄዳል። ተማሪ ቢ ደግሞ፣ ኮረብታውን የሚዞረውን መንገድ ይከተላል።"
-  },
-  "qtrue": {
-   "sub": "የትኛው እውነት ነው?",
-   "tts": "ከሚከተሉት ውስጥ፣ የትኛው እውነት ነው?"
-  },
-  "optA": {
-   "sub": "A፦ የተማሪ A distance ይበልጣል፤ displacement ግን እኩል ነው",
-   "tts": "ኤ፣ የተማሪ ኤ ዲስታንስ ይበልጣል፣ ዲስፕሌስመንቱ ግን እኩል ነው።"
-  },
-  "optB": {
-   "sub": "B፦ የተማሪ B distance ይበልጣል፤ displacement ግን እኩል ነው",
-   "tts": "ቢ፣ የተማሪ ቢ ዲስታንስ ይበልጣል፣ ዲስፕሌስመንቱ ግን እኩል ነው።"
-  },
-  "optC": {
-   "sub": "C፦ የተማሪ A displacement ይበልጣል፤ distance ግን እኩል ነው",
-   "tts": "ሲ፣ የተማሪ ኤ ዲስፕሌስመንት ይበልጣል፣ ዲስታንሱ ግን እኩል ነው።"
-  },
-  "optD": {
-   "sub": "D፦ distance-ም displacement-ም ለሁለቱም እኩል ናቸው",
-   "tts": "ዲ፣ ዲስታንስም፣ ዲስፕሌስመንትም፣ ለሁለቱም እኩል ናቸው።"
-  },
-  "pause": {
-   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
-   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
-  },
-  "trap": {
-   "sub": "ብዙዎች መንገዱ ስለተለያየ displacement-ም ይለያያል ብለው ያስባሉ… እውነት ነው?",
-   "tts": "ብዙዎች፣ መንገዱ ስለተለያየ፣ ዲስፕሌስመንቱም ይለያያል ብለው ያስባሉ። እውነት ነው?"
-  },
-  "lab": {
-   "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
-   "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
-  },
-  "map1": {
-   "sub": "ለምሳሌ፦ ትምህርት ቤቱና ቤቱ በቀጥታ 400 m ይራራቃሉ",
-   "tts": "ለምሳሌ፣ ትምህርት ቤቱ እና ቤቱ፣ በቀጥታ አራት መቶ ሜትር ይራራቃሉ እንበል።"
-  },
-  "map2": {
-   "sub": "መሃል ላይ ኮረብታ አለ፤ መንገዱ ኮረብታውን ዞሮ ይሄዳል",
-   "tts": "መሃል ላይ ኮረብታ አለ። መንገዱ ደግሞ፣ ኮረብታውን ዞሮ ይሄዳል።"
-  },
-  "walkA": {
-   "sub": "ተማሪ A ቀጥ ብሎ ይሄዳል… distance = 400 m",
-   "tts": "ተማሪ ኤ፣ ቀጥ ብሎ ይሄዳል። የሄደው ርቀት፣ ማለትም ዲስታንሱ፣ አራት መቶ ሜትር ነው።"
-  },
-  "walkB": {
-   "sub": "ተማሪ B መንገዱን ተከትሎ ይዞራል… distance ≈ 628 m",
-   "tts": "ተማሪ ቢ ደግሞ፣ መንገዱን ተከትሎ ይዞራል። የሄደው ርቀት፣ ስድስት መቶ ሃያ ስምንት ሜትር ገደማ ነው።"
-  },
-  "distKey": {
-   "sub": "distance = የተጓዙበት መንገድ ሙሉ ርዝመት → የ B ይበልጣል",
-   "tts": "ዲስታንስ፣ የተጓዙበት መንገድ ሙሉ ርዝመት ነው። ስለዚህ፣ የተማሪ ቢ ዲስታንስ ይበልጣል።"
-  },
-  "disp1": {
-   "sub": "displacement ግን ከመነሻ ወደ መድረሻ የሚሄድ ቀጥተኛ ቀስት ነው",
-   "tts": "ዲስፕሌስመንት ግን፣ ከመነሻ ወደ መድረሻ የሚሄድ፣ ቀጥተኛ ቀስት ነው።"
-  },
-  "disp2": {
-   "sub": "ሁለቱም ከአንድ ቦታ ተነስተው አንድ ቦታ ደረሱ → ቀስቱ አንድ ነው፦ 400 m ወደ ቤቱ",
-   "tts": "ሁለቱም፣ ከአንድ ቦታ ተነስተው፣ አንድ ቦታ ደረሱ። ስለዚህ ቀስቱ አንድ ነው። አራት መቶ ሜትር፣ ወደ ቤቱ አቅጣጫ።"
-  },
-  "whatif1": {
-   "sub": "ተማሪ B ቤት ደርሶ፣ ተመልሶ ትምህርት ቤት ቢመለስስ?",
-   "tts": "እስኪ አስቡ። ተማሪ ቢ፣ ቤት ደርሶ፣ ተመልሶ ትምህርት ቤት ቢመለስስ?"
-  },
-  "whatif2": {
-   "sub": "distance = 1256 m… displacement ግን = 0!",
-   "tts": "ዲስታንሱ፣ አንድ ሺህ ሁለት መቶ ሃምሳ ስድስት ሜትር ይሆናል። ዲስፕሌስመንቱ ግን፣ ዜሮ ነው!"
-  },
-  "key": {
-   "sub": "ቁልፍ ሃሳብ፦ distance = የመንገዱ ርዝመት (scalar) · displacement = ከመነሻ ወደ መድረሻ (vector)",
-   "tts": "ቁልፍ ሃሳቡ ይህ ነው። ዲስታንስ የመንገዱ ርዝመት ነው፣ ስኬለር ነው። ዲስፕሌስመንት ከመነሻ ወደ መድረሻ ነው፣ ቬክተር ነው።"
-  },
-  "answer": {
-   "sub": "ትክክለኛው መልስ፦ B",
-   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
-  },
-  "whynot": {
-   "sub": "A ተማሪዎቹን አገላብጧል፤ C እና D ደግሞ distance-ን እኩል ያደርጋሉ — ስህተት!",
-   "tts": "ኤ፣ ተማሪዎቹን አገላብጧል። ሲ እና ዲ ደግሞ፣ ዲስታንሱን እኩል ያደርጋሉ። ሶስቱም ስህተት ናቸው።"
-  },
-  "tip": {
-   "sub": "የፈተና ምክር፦ 'የት ደረሰ?' → displacement · 'ምን ያህል ሄደ?' → distance",
-   "tts": "የፈተና ምክር። የት ደረሰ ብላችሁ ጠይቁ፣ ዲስፕሌስመንት ነው። ምን ያህል ሄደ ብላችሁ ጠይቁ፣ ዲስታንስ ነው።"
-  },
-  "next": {
-   "sub": "ቀጣይ ክፍል፦ ጥያቄ 3",
-   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሶስትን እንፈታለን። እንዳያመልጣችሁ!"
-  },
-  "outro": {
-   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
-   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
-  },
-  "tt_q": {
-   "sub": "2018 ማትሪክ ጥያቄ 2፦ A አቋራጭ፣ B የሚዞረውን መንገድ… የትኛው እውነት ነው?",
-   "tts": "ጥያቄ ሁለት። ተማሪ ኤ አቋራጭ፣ ተማሪ ቢ የሚዞረውን መንገድ ይሄዳሉ። የትኛው እውነት ነው?"
-  },
-  "tt_opts": {
-   "sub": "A የ A distance ይበልጣል · B የ B distance ይበልጣል · C የ A displacement ይበልጣል · D ሁሉም እኩል",
-   "tts": "ኤ፣ የኤ ዲስታንስ ይበልጣል። ቢ፣ የቢ ዲስታንስ ይበልጣል። ሲ፣ የኤ ዲስፕሌስመንት ይበልጣል። ዲ፣ ሁሉም እኩል ነው።"
-  },
-  "tt_pause": {
-   "sub": "3… 2… 1…",
-   "tts": "ሶስት፣ ሁለት፣ አንድ።"
-  },
-  "tt_cta": {
-   "sub": "ጥያቄ 3 ይቀጥላል — follow አድርጉ!",
-   "tts": "ጥያቄ ሶስት ይቀጥላል። ፎሎው አድርጉ!"
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 2 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "lab": "ሙከራ፦ ሁለቱ ተማሪዎች (Walking both paths)",
+    "whatif1": "ቢመለስስ? (What if?)",
+    "key": "ቁልፍ ሃሳብ እና መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
   }
- },
- "timelines": {
-  "youtube": [
-   "hook1",
-   "hook2",
-   "intro",
-   "q1",
-   "q2",
-   "qtrue",
-   "optA",
-   "optB",
-   "optC",
-   "optD",
-   "pause",
-   "trap",
-   "lab",
-   "map1",
-   "map2",
-   "walkA",
-   "walkB",
-   "distKey",
-   "disp1",
-   "disp2",
-   "whatif1",
-   "whatif2",
-   "key",
-   "answer",
-   "whynot",
-   "tip",
-   "next",
-   "outro"
-  ],
-  "tiktok": [
-   "hook2",
-   "tt_q",
-   "tt_opts",
-   "tt_pause",
-   "walkA",
-   "walkB",
-   "disp2",
-   "answer",
-   "tt_cta"
-  ]
- },
- "chapters": {
-  "hook1": "መግቢያ (Intro)",
-  "q1": "ጥያቄ 2 (Question)",
-  "trap": "ወጥመዱ (The trap)",
-  "lab": "ሙከራ፦ ሁለቱ ተማሪዎች (Walking both paths)",
-  "whatif1": "ቢመለስስ? (What if?)",
-  "key": "ቁልፍ ሃሳብ እና መልስ (Answer)",
-  "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
- }
 }

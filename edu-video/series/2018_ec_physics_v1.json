@@ -1,145 +1,145 @@
 {
- "series": "EUEE / Grade 12 national exam — Physics — 2018 E.C. (2026) — Version 1",
- "series_id": "2018v1",
- "order": "Question 1, 2, 3, … in paper order; one episode per question",
- "source": {
-  "name": "Temari.et exam archive (third-party, not an official EAES/NEAEA paper)",
-  "url": "https://temari.et/exam-prep/papers/grade-12-physics-2018-version-1",
-  "retrieved": "2026-11-19",
-  "note": "Stems, options and keys copied verbatim (including the paper's original grammar). The archive's own explanations are NOT copied; every solution is worked out independently. Version 1 has 46 questions; only the items below are public on that page — add the rest from the printed booklet before producing those episodes."
- },
- "missing_publicly": [
-  3,
-  4,
-  9,
-  10,
-  11,
-  12,
-  13,
-  14,
-  15,
-  16,
-  17,
-  18,
-  19,
-  20,
-  21,
-  22,
-  23,
-  24,
-  25,
-  26,
-  27,
-  28,
-  29,
-  30,
-  31,
-  32,
-  33,
-  34,
-  35,
-  36,
-  37,
-  38,
-  39,
-  40,
-  41,
-  42,
-  43,
-  44,
-  45,
-  46
- ],
- "questions": [
-  {
-   "n": 1,
-   "stem": "Which of the following is not true about uniform motion?",
-   "options": {
-    "A": "It covers equal interval of distance at equal interval of time in a fixed direction.",
-    "B": "Its speed remains constant throughout its motion along straight line.",
-    "C": "Its acceleration stays uniform throughout its motion on its way at a given time.",
-    "D": "Its graph is a straight line with constant positive slope."
-   },
-   "key": "C",
-   "topic": "uniform motion",
-   "episode": "episodes/2018v1_q01_uniform_motion",
-   "status": "done",
-   "verbatim": true
+  "series": "EUEE / Grade 12 national exam — Physics — 2018 E.C. (2026) — Version 1",
+  "series_id": "2018v1",
+  "order": "Question 1, 2, 3, … in paper order; one episode per question",
+  "source": {
+    "name": "Temari.et exam archive (third-party, not an official EAES/NEAEA paper)",
+    "url": "https://temari.et/exam-prep/papers/grade-12-physics-2018-version-1",
+    "retrieved": "2026-11-19",
+    "note": "Stems, options and keys copied verbatim (including the paper's original grammar). The archive's own explanations are NOT copied; every solution is worked out independently. Version 1 has 46 questions; only the items below are public on that page — add the rest from the printed booklet before producing those episodes."
   },
-  {
-   "n": 2,
-   "stem": "Two students walk from school to home. Student A takes a short cut in straight line, but student B follows the road which curves around a hill. Which one is true?",
-   "options": {
-    "A": "Student A has greater distance but the same displacement",
-    "B": "Student B has greater distance but the same displacement",
-    "C": "Student A has greater displacement but the same distance.",
-    "D": "Both distance and displacement are the same for both students."
-   },
-   "key": "B",
-   "topic": "distance vs displacement",
-   "episode": "episodes/2018v1_q02_distance_displacement",
-   "status": "in production",
-   "verbatim": true
-  },
-  {
-   "n": 5,
-   "stem": "Which statement is wrong about average velocity and instantaneous velocity?",
-   "options": {
-    "A": "Average velocity depends on total displacement, instantaneous velocity does not.",
-    "B": "Average velocity and instantaneous velocity are equal when an object moves in straight line with constant velocity.",
-    "C": "The speed shown on a speedometer at a moment represents instantaneous velocity.",
-    "D": "The average velocity expresses motion of an object at specific moment in time."
-   },
-   "key": "D",
-   "topic": "average vs instantaneous velocity",
-   "episode": "episodes/2018v1_q05",
-   "status": "todo",
-   "verbatim": true
-  },
-  {
-   "n": 6,
-   "stem": "If the force of attraction between two point masses at a distance r is 250N, what will be the new force if the distance between them decreases by quarter for the same masses? (G = 6.67×10⁻¹¹ Nm²/kg²)",
-   "options": {
-    "A": "1600N",
-    "B": "8000N",
-    "C": "4000N",
-    "D": "1200N"
-   },
-   "key": "C",
-   "topic": "Newton's law of gravitation (inverse square)",
-   "episode": "episodes/2018v1_q06",
-   "status": "todo",
-   "verbatim": true
-  },
-  {
-   "n": 7,
-   "stem": "All are dimensionless except",
-   "options": {
-    "A": "Specific gravity",
-    "B": "Young's modulus",
-    "C": "Strain",
-    "D": "Index of refraction"
-   },
-   "key": "B",
-   "topic": "dimensionless quantities / Young's modulus",
-   "episode": "episodes/2018v1_q07",
-   "status": "todo",
-   "verbatim": true
-  },
-  {
-   "n": 8,
-   "stem": "Which of the following is necessarily true?",
-   "options": {
-    "A": "If the velocity of an object is zero, then acceleration is also zero.",
-    "B": "If acceleration of an object is zero then its velocity is also zero.",
-    "C": "Deceleration means that acceleration is necessarily negative.",
-    "D": "The instantaneous acceleration has the same value as the average acceleration if the motion is uniformly accelerated motion."
-   },
-   "key": "D",
-   "topic": "velocity and acceleration",
-   "episode": "episodes/2018v1_q08",
-   "status": "todo",
-   "verbatim": true
-  }
- ]
+  "missing_publicly": [
+    3,
+    4,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which of the following is not true about uniform motion?",
+      "options": {
+        "A": "It covers equal interval of distance at equal interval of time in a fixed direction.",
+        "B": "Its speed remains constant throughout its motion along straight line.",
+        "C": "Its acceleration stays uniform throughout its motion on its way at a given time.",
+        "D": "Its graph is a straight line with constant positive slope."
+      },
+      "key": "C",
+      "topic": "uniform motion",
+      "episode": "episodes/2018v1_q01_uniform_motion",
+      "status": "done",
+      "verbatim": true
+    },
+    {
+      "n": 2,
+      "stem": "Two students walk from school to home. Student A takes a short cut in straight line, but student B follows the road which curves around a hill. Which one is true?",
+      "options": {
+        "A": "Student A has greater distance but the same displacement",
+        "B": "Student B has greater distance but the same displacement",
+        "C": "Student A has greater displacement but the same distance.",
+        "D": "Both distance and displacement are the same for both students."
+      },
+      "key": "B",
+      "topic": "distance vs displacement",
+      "episode": "episodes/2018v1_q02_distance_displacement",
+      "status": "done",
+      "verbatim": true
+    },
+    {
+      "n": 5,
+      "stem": "Which statement is wrong about average velocity and instantaneous velocity?",
+      "options": {
+        "A": "Average velocity depends on total displacement, instantaneous velocity does not.",
+        "B": "Average velocity and instantaneous velocity are equal when an object moves in straight line with constant velocity.",
+        "C": "The speed shown on a speedometer at a moment represents instantaneous velocity.",
+        "D": "The average velocity expresses motion of an object at specific moment in time."
+      },
+      "key": "D",
+      "topic": "average vs instantaneous velocity",
+      "episode": "episodes/2018v1_q05",
+      "status": "todo",
+      "verbatim": true
+    },
+    {
+      "n": 6,
+      "stem": "If the force of attraction between two point masses at a distance r is 250N, what will be the new force if the distance between them decreases by quarter for the same masses? (G = 6.67×10⁻¹¹ Nm²/kg²)",
+      "options": {
+        "A": "1600N",
+        "B": "8000N",
+        "C": "4000N",
+        "D": "1200N"
+      },
+      "key": "C",
+      "topic": "Newton's law of gravitation (inverse square)",
+      "episode": "episodes/2018v1_q06",
+      "status": "todo",
+      "verbatim": true
+    },
+    {
+      "n": 7,
+      "stem": "All are dimensionless except",
+      "options": {
+        "A": "Specific gravity",
+        "B": "Young's modulus",
+        "C": "Strain",
+        "D": "Index of refraction"
+      },
+      "key": "B",
+      "topic": "dimensionless quantities / Young's modulus",
+      "episode": "episodes/2018v1_q07",
+      "status": "todo",
+      "verbatim": true
+    },
+    {
+      "n": 8,
+      "stem": "Which of the following is necessarily true?",
+      "options": {
+        "A": "If the velocity of an object is zero, then acceleration is also zero.",
+        "B": "If acceleration of an object is zero then its velocity is also zero.",
+        "C": "Deceleration means that acceleration is necessarily negative.",
+        "D": "The instantaneous acceleration has the same value as the average acceleration if the motion is uniformly accelerated motion."
+      },
+      "key": "D",
+      "topic": "velocity and acceleration",
+      "episode": "episodes/2018v1_q08",
+      "status": "todo",
+      "verbatim": true
+    }
+  ]
 }

@@ -386,12 +386,12 @@ class TikTok(Q02):
             self.wait(max(0, c.left(0.2)))
         with self.cue("tt_pause") as c:
             self.beat_countdown(c)
-        with self.cue("walkA") as c:
+        with self.cue("tt_walkA") as c:
             self.clear(0.3)
             self.beat_walkA(c, quick=True)
-        with self.cue("walkB") as c:
+        with self.cue("tt_walkB") as c:
             self.beat_walkB(c)
-        with self.cue("disp2") as c:
+        with self.cue("tt_disp") as c:
             self.beat_disp2(c, quick=True)
         with self.cue("answer") as c:
             self.clear(c.t(0.08))

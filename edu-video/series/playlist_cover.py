@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))
 from voicesync import AM_FONT  # noqa: E402
 
 YEAR, SUBJ_AM, SUBJ_EN, TOTAL = "2018", "ፊዚክስ", "PHYSICS", 46
-DONE = {1}
+DONE = {1, 2}
 YEL, BLK, LAT, GRN = "#FFD60A", "#05040A", "Noto Sans", "#22C55E"
 
 

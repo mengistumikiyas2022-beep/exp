@@ -28,5 +28,150 @@
   "file": "hook2.wav",
   "dur": 6.78,
   "hash": "5161489a98"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 12.08,
+  "hash": "38c36c948c"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 7.74,
+  "hash": "5d6ca9749b"
+ },
+ "q2": {
+  "file": "q2.wav",
+  "dur": 10.83,
+  "hash": "eca0a889ea"
+ },
+ "qtrue": {
+  "file": "qtrue.wav",
+  "dur": 4.18,
+  "hash": "4446c9541b"
+ },
+ "optA": {
+  "file": "optA.wav",
+  "dur": 6.79,
+  "hash": "5e6f556f4c"
+ },
+ "optB": {
+  "file": "optB.wav",
+  "dur": 6.86,
+  "hash": "2f041f654d"
+ },
+ "optC": {
+  "file": "optC.wav",
+  "dur": 6.88,
+  "hash": "7a68416599"
+ },
+ "optD": {
+  "file": "optD.wav",
+  "dur": 6.02,
+  "hash": "c24cdab416"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.04,
+  "hash": "34df67ff43"
+ },
+ "map1": {
+  "file": "map1.wav",
+  "dur": 7.96,
+  "hash": "d4cc7f279a"
+ },
+ "map2": {
+  "file": "map2.wav",
+  "dur": 6.58,
+  "hash": "c3b68c66b8"
+ },
+ "walkA": {
+  "file": "walkA.wav",
+  "dur": 8.39,
+  "hash": "2b2e62819d"
+ },
+ "walkB": {
+  "file": "walkB.wav",
+  "dur": 10.35,
+  "hash": "926624c1a9"
+ },
+ "distKey": {
+  "file": "distKey.wav",
+  "dur": 9.24,
+  "hash": "627b2ac545"
+ },
+ "disp1": {
+  "file": "disp1.wav",
+  "dur": 7.3,
+  "hash": "d10c951cee"
+ },
+ "disp2": {
+  "file": "disp2.wav",
+  "dur": 11.35,
+  "hash": "9bf9d532ba"
+ },
+ "whatif1": {
+  "file": "whatif1.wav",
+  "dur": 6.91,
+  "hash": "575be35f0d"
+ },
+ "whatif2": {
+  "file": "whatif2.wav",
+  "dur": 9.5,
+  "hash": "2dc6da342a"
+ },
+ "key": {
+  "file": "key.wav",
+  "dur": 12.78,
+  "hash": "ccde0d2cf0"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 3.63,
+  "hash": "b980430482"
+ },
+ "whynot": {
+  "file": "whynot.wav",
+  "dur": 9.98,
+  "hash": "74452910d2"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 11.0,
+  "hash": "46816a2408"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.46,
+  "hash": "3e26738ac0"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 9.31,
+  "hash": "484a9a9f69"
+ },
+ "tt_opts": {
+  "file": "tt_opts.wav",
+  "dur": 11.39,
+  "hash": "5731cb680c"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.02,
+  "hash": "a4b395cc70"
+ },
+ "tt_walkA": {
+  "file": "tt_walkA.wav",
+  "dur": 4.45,
+  "hash": "7bf44a121c"
+ },
+ "tt_walkB": {
+  "file": "tt_walkB.wav",
+  "dur": 5.05,
+  "hash": "27e39d89c6"
+ },
+ "tt_disp": {
+  "file": "tt_disp.wav",
+  "dur": 8.38,
+  "hash": "1b330edaf4"
  }
 }

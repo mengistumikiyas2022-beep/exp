@@ -220,7 +220,7 @@ class QAScene(VoiceScene):
     def beat_countdown(self, c):
         ring = Circle(radius=0.7, color=C_ACCENT, stroke_width=8, fill_color=BG, fill_opacity=0.9)
         if PORTRAIT:
-            ring.scale(0.7).move_to(RIGHT * 2.35 + UP * 4.7)
+            ring.scale(0.9).move_to(L["cx"] * RIGHT + UP * (self.qcard.get_bottom()[1] - 2.0 if hasattr(self, "qcard") else -2.0))
         else:
             ring.scale(0.85).move_to(RIGHT * (config.frame_width / 2 - 0.8) + UP * (config.frame_height / 2 - 0.8))
         ring.set_z_index(20)
@@ -264,7 +264,7 @@ class QAScene(VoiceScene):
         self.sfx("sparkle", -6)
         self.sfx("ding", -10, 0.1)
         tag = self.badge("ANSWER  " + key, color=C_ACC, size=22)
-        tag.move_to(row[0].get_corner(UR) + LEFT * (tag.width / 2 + 0.85)).set_z_index(15)
+        tag.move_to(row[0].get_corner(UR) + LEFT * (tag.width / 2 + 0.85) + UP * (tag.height * 0.5 - 0.03)).set_z_index(15)
         self.play(row[0].animate.set_stroke(C_ACC, width=7).set_fill("#2A2610", opacity=1),
                   *[self.opts[j].animate.set_opacity(0.45) for j in range(len(letters)) if j != k],
                   FadeIn(tag, shift=LEFT * 0.2), run_time=c.t(0.18))
