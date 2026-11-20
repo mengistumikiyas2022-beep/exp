@@ -1,0 +1,49 @@
+# Production loop — 2017 matric series
+
+Internal working note. Never publish anything from this file.
+
+## Each iteration
+1. **Status.** `tail -5 $SCRATCH/queue.log` and `pgrep -af "q.sh|build_queue"`. If the container restarted, re-queue any episode
+   that has `episodes/<EP>/` but no `out/<EP>/*_tiktok_9x16.mp4` (`setsid nohup tools/q.sh episodes/<EP> >> $SCRATCH/queue.log 2>&1 < /dev/null &`).
+2. **Finish what built.** For each newly finished episode: `tools/finish_episode.sh <SID> <EP> <n> $SCRATCH/sheets`
+   (gates: ASR clean, no sync drift, TikTok ≤ 59.5 s). LOOK at both contact sheets and thumb A. Then publish
+   `out/<EP>/upload_kit.html` (files img/thumb_A_trap.png, thumb_B_versus.png, thumb_C_grid.png, shorts_cover.png),
+   SendUserFile the two MP4s, the srt, thumb A, the Shorts cover and the playlist cover, commit + push.
+   After every 10 episodes: `python tools/make_playlists_kit.py` and republish the playlists artifact.
+3. **Keep the queue fed.** At most 2 episodes waiting to build. If fewer, spawn authoring agents (general-purpose, background)
+   for the next subjects in the rotation, each with `series/2017_AGENT_BRIEF.md` + the "Quality bar" below + the current
+   best reference episode. Agents draft-render only; the orchestrator queues the build when the agent reports.
+4. **One upgrade.** Take the top item of the backlog (or something the last contact sheets showed), implement it in the
+   shared kit / tools / skill, test it with a draft render, log it below. Upgrades to `pipeline/*` must not break
+   already-authored episodes (run a draft of one older episode if in doubt).
+5. Schedule the next wake-up (agent/build notifications wake the loop earlier).
+
+## Rotation and next question
+physics → chemistry → biology → maths_natural → maths_social → english → sat → economics → geography → history, then n+1.
+Next n per subject = smallest question without `"status": "done"` and without an `episodes/2017_<subj>_q<NN>_*` folder.
+
+## Quality bar (raise it every iteration)
+- **Hook in 2 s** with a visual question, not text. The trap is shown, not told.
+- **Show the mechanism**: a real diagram that moves (waves oscillating, electrons flowing, curves drawn, maps), live readouts,
+  one colour per idea, the counterfactual "what if" world.
+- **Playfulness**: little surprises (a wrong answer that visibly breaks, a "pop" when the idea clicks, a quick recap card),
+  but never clutter. One new thing moves at a time.
+- **Speech**: short cues (≤ 12 s), natural Amharic; respell any term the ASR mishears (see `pipeline/lexicon.md` once it exists).
+- **Explanation**: why the tempting answer is tempting, why each wrong option fails, a one-line exam rule to remember.
+- **Public-copy rule**: nothing public mentions sources/websites, the Ministry/EAES/NEAEA, AI/TTS, or how videos are made.
+
+## Upgrade backlog (top = next)
+1. Shared pronunciation lexicon (`pipeline/lexicon.md` + automatic respelling in tts_amharic.py) built from ASR mishears.
+2. Shared "recap" beat in qa_kit: 3-line animated summary card before the outro (YouTube) — boosts retention.
+3. Mascot reactions: the brand dial logo blinks/nods on correct reveal and shakes on the trap (playfulness, consistent identity).
+4. Subtle animated background (slow drifting grid/particles at 4 % opacity) behind every scene.
+5. Thumbnail stroke artifacts: sharp spikes under some Ge'ez/Latin glyphs with thick background strokes (use round joints).
+6. TikTok: question card stems wrap badly when they contain blanks ("KEY: LOCK; ____ : Computer") — keep blank+word together.
+7. Auto-trim helper: when a TikTok cut is over 59.5 s, list cue durations and suggest which `tt_*` cue to shorten.
+8. LaTeX options in `build_question` natively (maths episodes currently override locally).
+
+## Upgrade log
+- 2026-11-20 · `tools/finish_episode.sh`: one-command finish with hard quality gates (ASR, sync drift, TikTok length),
+  contact sheets, status/cover update and kit image staging.
+- 2026-11-20 · `qa_kit.lat()` renders Latin text without ligatures and `find_word()` indexes ligature-free text directly,
+  so highlights never drift on words like "finds"/"fleeing".
