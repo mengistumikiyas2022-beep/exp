@@ -47,6 +47,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-20 · `QAScene.readout(label, tracker, unit)`: live number display bound to a ValueTracker whose digits keep
+  their z-index on every update (DecimalNumber drops them to 0 and they hid behind boxes in Physics Q3).
 - 2026-11-20 · `tools/check_queued.sh`: dry-runs both cuts of every authored-but-unbuilt episode. Run it after ANY change to
   `pipeline/*` — the why-wrong `cover=` change broke Economics Q2's local row_chip override (fixed: kit now calls the
   old signature when cover is unused; Economics Q2 re-queued).

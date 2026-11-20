@@ -45,7 +45,7 @@ Grade 12 (matric / EUEE) students. The pipeline lives in `/home/user/exp/edu-vid
   text with `$inline maths$` (maths never breaks, `hl` phrases coloured and in `.hl`), `self.at(c, "word")` = seconds
   into the cue where the narrator says that word (for `c.until(...)`), `self.beat_recap(c, lines)`, and after the answer reveal `self.beat_why_wrong(c, {"A": "short reason", ...})`
   (one chip per wrong option, one spoken phrase each) or `self.row_chip(i, content)` for custom chips; pass `cover=0.6` when the options are full sentences.
-  To remove things mid-scene use `self.drop(a, b, ...)` (fades out and removes leftover wrapper groups too).
+  Live numbers: `self.readout("F_B", tracker, "N")` (digits stay in front of boxes). To remove things mid-scene use `self.drop(a, b, ...)` (fades out and removes leftover wrapper groups too).
   These beats advance on each spoken pause: in their cue's `tts`, separate items with `።`/`፣` and use no extra commas
   inside an item, or they step forward too early.
 - `thumbnails.py`: copy the reference and change the `exam_band` to year 2017 and your subject (Amharic · English), keeping the red `Q1` tag. Provide:

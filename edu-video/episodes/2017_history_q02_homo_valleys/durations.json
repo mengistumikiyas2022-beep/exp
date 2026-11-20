@@ -93,5 +93,25 @@
   "file": "answer.wav",
   "dur": 6.47,
   "hash": "50748a22e9"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 10.58,
+  "hash": "5c033dfcac"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 10.35,
+  "hash": "8721217e4b"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 7.96,
+  "hash": "8db169c0d9"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 13.5,
+  "hash": "df8bb94b22"
  }
 }

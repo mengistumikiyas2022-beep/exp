@@ -178,6 +178,27 @@ class QAScene(VoiceScene):
         for m in mobs:
             self.remove(m)
 
+    def readout(self, label, tracker, unit="", decimals=1, color=INK, size=None, z=20):
+        """Live number display '<label> = 12.3 unit' bound to a ValueTracker. The digits keep z-index `z` on every
+        update (DecimalNumber.set_value rebuilds its glyphs at z 0, which hides them behind boxes otherwise)."""
+        size = size or (L["body"] - 6)
+        lab = MathTex(label + "=", font_size=size, color=color) if label else VGroup()
+        num = DecimalNumber(tracker.get_value(), num_decimal_places=decimals, font_size=size, color=color)
+        uni = lat(unit, size * 0.8, color=color) if unit else VGroup()
+        g = VGroup(lab, num, uni).arrange(RIGHT, buff=0.12)
+
+        def upd(m):
+            m.set_value(tracker.get_value())
+            m.next_to(lab, RIGHT, buff=0.12) if label else None
+            m.set_z_index(z)
+            for sub in m.get_family():
+                sub.set_z_index(z)
+        num.add_updater(upd)
+        if unit:
+            uni.add_updater(lambda m: m.next_to(num, RIGHT, buff=0.12))
+        g.set_z_index(z)
+        return g
+
     def drop(self, *mobs, rt=0.4):
         """Fade out and truly remove `mobs`, including any wrapper group left on stage by LaggedStart /
         AnimationGroup / VGroup(...) that only holds these mobjects (otherwise they reappear later)."""
