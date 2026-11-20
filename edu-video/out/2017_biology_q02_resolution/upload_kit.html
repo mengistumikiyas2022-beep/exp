@@ -1,0 +1,402 @@
+<title>Q2 Upload Kit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;800&family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: a step-by-step upload checklist. Narrow sticky step rail on desktop, single column on phones.
+   Every copy block = label + live character meter against the platform limit + one Copy button. */
+:root {
+  --bg: #F6F4FB; --surface: #FFFFFF; --ink: #1A1530; --muted: #6A6382; --line: #E3DEF0;
+  --brand: #6D28D9; --brand-soft: #EFE8FD; --hi: #FFD60A; --ok: #15803D; --warn: #B45309; --bad: #DC2626;
+  --code-bg: #FBFAFE;
+  --f-display: "Space Grotesk", "Noto Sans Ethiopic", system-ui, sans-serif;
+  --f-body: "Inter", "Noto Sans Ethiopic", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #100D1C; --surface: #1A1630; --ink: #EEEAFB; --muted: #A49CC0; --line: #2E2848;
+  --brand: #B794F6; --brand-soft: #2A2050; --hi: #FFD60A; --ok: #4ADE80; --warn: #FBBF24; --bad: #F87171;
+  --code-bg: #141126; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #100D1C; --surface: #1A1630; --ink: #EEEAFB; --muted: #A49CC0; --line: #2E2848;
+  --brand: #B794F6; --brand-soft: #2A2050; --hi: #FFD60A; --ok: #4ADE80; --warn: #FBBF24; --bad: #F87171;
+  --code-bg: #141126; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.6 var(--f-body); }
+.wrap { max-width: 1120px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.top { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: end; justify-content: space-between; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+.eyebrow { font: 600 12px/1 var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 700 clamp(26px, 4vw, 38px)/1.15 var(--f-display); margin: 8px 0 6px; text-wrap: balance; }
+h1 .tag { background: var(--hi); color: #1A1530; padding: 0 .3em; border-radius: 6px; }
+.lede { color: var(--muted); max-width: 62ch; margin: 0; }
+.stats { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 600 12px/1 var(--f-body); padding: 7px 10px; border-radius: 999px; background: var(--brand-soft); color: var(--brand); white-space: nowrap; }
+.chip.ok { color: var(--ok); }
+
+.grid { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 32px; margin-top: 28px; }
+nav.rail { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 16px); align-self: start; display: grid; gap: 2px; }
+nav.rail a { display: flex; gap: 10px; align-items: baseline; padding: 7px 10px; border-radius: 8px; color: var(--muted); text-decoration: none; font-weight: 600; font-size: 14px; }
+nav.rail a:hover, nav.rail a:focus-visible { background: var(--brand-soft); color: var(--brand); outline: none; }
+nav.rail b { font: 500 12px var(--f-mono); color: var(--brand); }
+main { display: grid; gap: 44px; min-width: 0; }
+@media (max-width: 820px) { .grid { grid-template-columns: minmax(0, 1fr); } nav.rail { display: none; } }
+
+section > h2 { font: 700 22px/1.2 var(--f-display); margin: 0 0 4px; display: flex; gap: 12px; align-items: baseline; }
+section > h2 .n { font: 500 13px var(--f-mono); color: var(--brand); }
+section > p.why { color: var(--muted); margin: 0 0 16px; max-width: 70ch; }
+
+.block { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.block + .block { margin-top: 14px; }
+.bh { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 10px 12px 10px 16px; border-bottom: 1px solid var(--line); }
+.bh .label { font-weight: 700; font-size: 14px; flex: 1 1 200px; min-width: 0; }
+.bh .label small { display: block; font-weight: 400; color: var(--muted); font-size: 12.5px; }
+.meter { font: 500 12px var(--f-mono); color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.meter.over { color: var(--bad); }
+.meter.ok { color: var(--ok); }
+button.copy { font: 600 13px var(--f-body); border: 0; border-radius: 8px; padding: 8px 14px; background: var(--brand); color: var(--surface); cursor: pointer; min-width: 84px; }
+button.copy:hover { filter: brightness(1.08); }
+button.copy:focus-visible { outline: 3px solid var(--hi); outline-offset: 2px; }
+button.copy.done { background: var(--ok); }
+pre.txt { margin: 0; padding: 14px 16px; background: var(--code-bg); font: 14.5px/1.65 "Noto Sans Ethiopic", var(--f-body); white-space: pre-wrap; word-break: break-word; overflow-x: auto; }
+.badge { font: 700 11px/1 var(--f-body); letter-spacing: .06em; text-transform: uppercase; padding: 5px 7px; border-radius: 6px; background: var(--hi); color: #1A1530; }
+
+.thumbs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 900px) { .thumbs { grid-template-columns: minmax(0, 1fr); } }
+figure { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+figure img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+figcaption { padding: 12px 14px 14px; display: grid; gap: 4px; font-size: 13.5px; color: var(--muted); }
+figcaption strong { color: var(--ink); font-size: 14.5px; display: flex; gap: 8px; align-items: center; }
+figcaption code { font: 500 12px var(--f-mono); color: var(--brand); word-break: break-all; }
+.mobile-row { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 18px; margin-top: 14px; align-items: start; }
+@media (max-width: 600px) { .mobile-row { grid-template-columns: minmax(0, 1fr); } }
+.cover img { aspect-ratio: 9 / 16; }
+.phone-test { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.phone-test h3 { margin: 0 0 8px; font: 700 15px var(--f-display); }
+.mini { display: flex; flex-wrap: wrap; gap: 10px; }
+.mini img { width: 168px; max-width: 100%; border-radius: 8px; aspect-ratio: 16/9; }
+.rules { margin: 10px 0 0; padding-left: 18px; color: var(--muted); font-size: 13.5px; }
+.rules li + li { margin-top: 4px; }
+
+.check { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.check label { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; padding: 11px 16px; border-bottom: 1px solid var(--line); cursor: pointer; }
+.check label:last-child { border-bottom: 0; }
+.check input { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--brand); }
+.check span b { font-weight: 700; }
+.check span em { font-style: normal; color: var(--muted); display: block; font-size: 13px; }
+.check input:checked + span { color: var(--muted); }
+.check input:checked + span b { text-decoration: line-through; }
+
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.two .block + .block { margin-top: 0; }
+@media (max-width: 760px) { .two { grid-template-columns: minmax(0, 1fr); } }
+.note { font-size: 13px; color: var(--muted); margin-top: 10px; }
+.note a, .src a { color: var(--brand); }
+.src { font-size: 13px; color: var(--muted); }
+.src ul { margin: 6px 0 0; padding-left: 18px; }
+@media (prefers-reduced-motion: no-preference) { button.copy { transition: background .15s; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <div class="eyebrow">ማትሪክ በዓይን · YouTube upload kit</div>
+      <h1>2018 ማትሪክ ፊዚክስ · <span class="tag">Q2</span> Resolution vs Magnification</h1>
+      <p class="lede">Everything to paste into YouTube Studio, the Shorts upload, TikTok and Telegram, in the order you fill it in. Each box has a Copy button and a live length check against the platform limit.</p>
+    </div>
+    <div class="stats">
+      <span class="chip">YouTube 16:9 · 3:03</span>
+      <span class="chip">Shorts / TikTok 9:16 · 0:48</span>
+      <span class="chip ok">−14.5 LUFS · captions ready</span>
+    </div>
+  </header>
+
+  <div class="grid">
+    <nav class="rail" aria-label="Upload steps">
+      <a href="#thumbs"><b>01</b> Thumbnails</a>
+      <a href="#title"><b>02</b> Title</a>
+      <a href="#desc"><b>03</b> Description</a>
+      <a href="#tags"><b>04</b> Tags</a>
+      <a href="#settings"><b>05</b> Studio settings</a>
+      <a href="#after"><b>06</b> After publishing</a>
+      <a href="#shorts"><b>07</b> Shorts &amp; TikTok</a>
+      <a href="#promo"><b>08</b> Telegram &amp; playlist</a>
+    </nav>
+
+    <main>
+      <!-- 01 -->
+      <section id="thumbs">
+        <h2><span class="n">01</span>Thumbnails</h2>
+        <p class="why">Upload all three with <b>Test &amp; Compare</b> (Studio → Thumbnail → Test &amp; compare). YouTube runs them against each other and keeps the one with the most watch time, not just clicks, so you don't have to guess. If you only want one, use A.</p>
+        <div class="thumbs">
+          <figure>
+            <img src="img/thumb_A_trap.png" alt="Thumbnail A: exam banner &#x27;2017 ማትሪክ | ENTRANCE EXAM · BIOLOGY | Q2&#x27;, &#x27;1 ወይስ 2?&#x27;, &#x27;ሁለት ነጥቦች፣ አንድ ይመስላሉ!&#x27;, a paper with two dots and an arrow to a microscope eyepiece with one blurry blob">
+            <figcaption><strong><span class="badge">Use first</span> A · 1 ወይስ 2?</strong>
+              Two pen dots on paper and an eyepiece showing one blurry blob. The answer is not shown.
+              <code>2017_biology_q02_resolution_thumb_A_trap.png</code></figcaption>
+          </figure>
+          <figure>
+            <img src="img/thumb_B_versus.png" alt="Thumbnail B: exam banner, &#x27;MAGNIFICATION vs RESOLUTION&#x27; and an eyepiece with one blurry blob and a question mark">
+            <figcaption><strong>B · MAGNIFICATION vs RESOLUTION</strong>
+              The two search keywords big, in their own colours, beside the blurry eyepiece and a question mark.
+              <code>2017_biology_q02_resolution_thumb_B_versus.png</code></figcaption>
+          </figure>
+          <figure>
+            <img src="img/thumb_C_grid.png" alt="Thumbnail C: exam banner, &#x27;ለምን ተለያዩ?&#x27;, a small eyepiece with two dots and A B C D tiles with a question mark">
+            <figcaption><strong>C · ለምን ተለያዩ?</strong>
+              Exam-paper feel: four answer tiles with a question mark, none highlighted.
+              <code>2017_biology_q02_resolution_thumb_C_grid.png</code></figcaption>
+          </figure>
+        </div>
+        <div class="mobile-row">
+          <figure class="cover">
+            <img src="img/shorts_cover.png" alt="Shorts and TikTok cover in 9:16 with the same trap design">
+            <figcaption><strong>Shorts / TikTok cover</strong><code>2017_biology_q02_resolution_shorts_cover_9x16.png</code></figcaption>
+          </figure>
+          <div class="phone-test">
+            <h3>Phone-size test</h3>
+            <div class="mini">
+              <img src="img/thumb_A_trap.png" alt="Thumbnail A at phone feed size">
+              <img src="img/thumb_B_versus.png" alt="Thumbnail B at phone feed size">
+              <img src="img/thumb_C_grid.png" alt="Thumbnail C at phone feed size">
+            </div>
+            <ul class="rules">
+              <li>This is roughly the size most of your audience sees in the feed. The big words and the circled card still read at this size.</li>
+              <li>Bright violet, blue and pink backgrounds. A dark thumbnail disappears in YouTube dark mode.</li>
+              <li>Four words or fewer in big type, with a heavy black outline.</li>
+              <li>The answer is never on the thumbnail. The question mark is the reason to click.</li>
+              <li>The bottom-right corner is left empty because YouTube puts the video length there.</li>
+              <li>A full-width yellow exam banner sits at the top of every episode: <b>“2017 ማትሪክ”</b> in the biggest type, then “ENTRANCE EXAM · ባዮሎጂ” and the red Q-number. Students scanning the feed for the matric exam spot it first.</li>
+              <li>The cover keeps its content in the top two-thirds, because TikTok's caption and buttons cover the bottom.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 -->
+      <section id="title">
+        <h2><span class="n">02</span>Title</h2>
+        <p class="why">The search words people actually type go first: “2017 ማትሪክ ባዮሎጂ”. The hook comes next, and the English keywords last for students who search in English. Keep it under about 70 characters so it isn't cut off in search results.</p>
+        <div class="block" data-limit="100" data-soft="70">
+          <div class="bh"><div class="label">Title · main <small>Recommended</small></div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+          <pre class="txt">2017 ማትሪክ ባዮሎጂ ጥያቄ 2 | Resolution ወይስ Magnification? | Grade 12</pre>
+        </div>
+        <div class="block" data-limit="100" data-soft="70">
+          <div class="bh"><div class="label">Title · hook-first <small>Try it if the main title's click rate is low after the first week</small></div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+          <pre class="txt">ሁለት ነጥቦች ለምን ተለያዩ? 2017 ማትሪክ ባዮሎጂ Q2 በአማርኛ</pre>
+        </div>
+        <div class="block" data-limit="100" data-soft="70">
+          <div class="bh"><div class="label">Title · English search <small>For students who search in English</small></div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+          <pre class="txt">Grade 12 Biology Entrance Exam 2017 E.C. Q2 | Resolution in Amharic</pre>
+        </div>
+      </section>
+
+      <!-- 03 -->
+      <section id="desc">
+        <h2><span class="n">03</span>Description</h2>
+        <p class="why">The first two lines show before “…more” and act as the search snippet, so they carry the keywords and the hook. The timestamps turn into chapters automatically. YouTube shows the first three hashtags above the title.</p>
+        <div class="block" data-limit="5000">
+          <div class="bh"><div class="label">Description · YouTube <small>Replace [PLAYLIST LINK] after you create the playlist (step 08)</small></div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+<pre class="txt">የ2017 ማትሪክ ባዮሎጂ ጥያቄ 2 — ሁለት ተቀራራቢ የእስክሪብቶ ነጥቦች በmicroscope ለምን ተለያይተው ታዩ? magnification ያሳድጋል፣ resolution ይለያል — ልዩነቱን በአኒሜሽን፣ በአማርኛ እዩ።
+Grade 12 National Exam (EUEE) 2017 E.C. · Biology · Question 2 — microscope resolution vs magnification, staining and mounting, solved step by step in Amharic.
+
+📌 ጥያቄው (exact exam wording)
+A grade 12 student marked two dots close to each other using a pen on a piece of paper and observed them under a microscope. The two dots appeared well separated under the microscope. This was due to
+A. resolution
+B. magnification
+C. staining
+D. mounting
+
+⏸️ መልሱን ከማየታችሁ በፊት ቪዲዮውን አቁሙና ገምቱ — መልሳችሁን comment ላይ ጻፉ 👇
+
+⏱️ Chapters
+0:00 መግቢያ (Intro)
+0:23 ጥያቄ 2 (Question)
+0:58 ወጥመዱ (The trap)
+1:14 Blur: ነጥብ ለምን ክብ ይሆናል?
+1:33 Magnification vs resolution
+2:03 የመኪና መብራቶች (Headlights)
+2:13 መልስ (Answer)
+2:35 የፈተና ምክር እና ቀጣይ (Tip &amp; next)
+
+🧠 በዚህ ቪዲዮ የምትማሩት
+• ማንኛውም lens ነጥብን ለምን እንደ ብዥ ያለ ክብ (blur) እንደሚያሳይ
+• magnification ምስሉን ብቻ ያሳድጋል — blur-ሩም አብሮ ያድጋል
+• resolution (resolving power)፦ ሁለት ተቀራራቢ ነጥቦችን ለይቶ የማሳየት ችሎታ
+• staining (ቀለም/contrast) እና mounting (slide ማዘጋጀት) ለምን መልስ እንዳልሆኑ
+
+▶️ ቀጣይ ክፍል፦ ጥያቄ 3
+🔔 Subscribe አድርጉና ደወሉን ተጫኑ — ሙሉውን የ2018 ፈተና ጥያቄ በጥያቄ እንፈታለን፤ አንዱም እንዳያመልጣችሁ!
+📚 ሙሉ ተከታታይ፦ [PLAYLIST LINK]
+
+#ማትሪክ #EntranceExam #Biology #Grade12 #Ethiopia #ባዮሎጂ #Microscope #EUEE</pre>
+        </div>
+      </section>
+
+      <!-- 04 -->
+      <section id="tags">
+        <h2><span class="n">04</span>Tags</h2>
+        <p class="why">YouTube says tags play only a small part in ranking. They mainly catch misspellings and other ways of writing the same search. Paste the whole line into the Tags box (Show more → Tags).</p>
+        <div class="block" data-limit="500">
+          <div class="bh"><div class="label">Tags <small>Comma-separated; YouTube counts commas toward the 500 limit</small></div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+          <pre class="txt">2017 ማትሪክ, ማትሪክ ባዮሎጂ, 2017 entrance exam, 2017 entrance exam biology, grade 12 biology, grade 12 entrance exam, ethiopian entrance exam, ethiopian national exam, matric exam ethiopia, EUEE, resolution vs magnification, microscope resolution, resolving power, magnification, light microscope, biology in amharic, ባዮሎጂ በአማርኛ, የ12ኛ ክፍል ፈተና, entrance exam answers, matric biology</pre>
+        </div>
+      </section>
+
+      <!-- 05 -->
+      <section id="settings">
+        <h2><span class="n">05</span>Studio settings</h2>
+        <p class="why">Tick the boxes as you go. Your ticks are saved in this browser only.</p>
+        <div class="check" id="checklist">
+          <label><input type="checkbox" id="c1"><span><b>Upload</b> <code>2017_biology_q02_resolution_youtube_16x9.mp4</code><em>1920×1080 · 30 fps · H.264 + AAC</em></span></label>
+          <label><input type="checkbox" id="c2"><span><b>Thumbnail → Test &amp; compare</b> with A, B and C<em>A/B/C images are in step 01</em></span></label>
+          <label><input type="checkbox" id="c3"><span><b>Playlist</b>: 2017 ማትሪክ ባዮሎጂ — ጥያቄ በጥያቄ<em>Create it once (text in step 08). Every later question goes in the same playlist.</em></span></label>
+          <label><input type="checkbox" id="c4"><span><b>Audience</b>: No, it's not made for kids<em>Grade 12 students. “Made for kids” turns off comments and the notification bell.</em></span></label>
+          <label><input type="checkbox" id="c5"><span><b>Show more → Video language</b>: Amharic · <b>Title &amp; description language</b>: Amharic</span></label>
+          <label><input type="checkbox" id="c6"><span><b>Subtitles</b> → Upload file → With timing → <code>2017_biology_q02_resolution_youtube_am.srt</code> (Amharic)<em>The captions are searchable text, and many students watch with the sound off</em></span></label>
+          <label><input type="checkbox" id="c7"><span><b>Category</b>: Education</span></label>
+          <label><input type="checkbox" id="c9"><span><b>Automatic chapters</b>: leave on. Your own timestamps in the description take priority.</span></label>
+          <label><input type="checkbox" id="c10"><span><b>End screen</b> (2:46 → 3:03, the “ቀጣይ ክፍል” and subscribe part): Subscribe button + Playlist / Best for viewer<em>When Q2 is out, change the video element to Q2</em></span></label>
+          <label><input type="checkbox" id="c11"><span><b>Card</b> at 0:58 (“the trap”): link to the playlist<em>Card teaser text: ሁሉም የ2017 ባዮሎጂ ጥያቄዎች</em></span></label>
+          <label><input type="checkbox" id="c12"><span><b>Schedule</b>: early evening, Ethiopian time (about 6–8 PM EAT), when students are home from school<em>This is a starting point. After about 5 uploads, check Analytics → Audience → “When your viewers are on YouTube” and move the time.</em></span></label>
+        </div>
+      </section>
+
+      <!-- 06 -->
+      <section id="after">
+        <h2><span class="n">06</span>After publishing · the first hour</h2>
+        <p class="why">Early comments and replies are the activity the recommendation system can see first. Pin a question students can answer in one letter, and reply to the first comments yourself.</p>
+        <div class="block" data-limit="10000">
+          <div class="bh"><div class="label">Pinned comment</div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+<pre class="txt">🧠 ቪዲዮውን ከማየታችሁ በፊት የመረጣችሁት የትኛው ነበር? A፣ B፣ C ወይስ D? 👇
+ትክክል የመለሳችሁ ❤️ ስጡ። የተሳሳታችሁም አትጨነቁ — ፈተናው ላይ አትሳሳቱም!
+ቀጣዩ፦ ጥያቄ 3 🔔</pre>
+        </div>
+        <div class="two" style="margin-top:14px">
+          <div class="block" data-limit="500">
+            <div class="bh"><div class="label">Community post · poll text <small>Post it a day before the video goes live</small></div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+<pre class="txt">📝 2017 ማትሪክ ባዮሎጂ · ጥያቄ 2
+Two pen dots close together appeared well separated under a microscope. This was due to…
+ብዙዎች እዚህ ጋ ይሳሳታሉ። እናንተስ? ምረጡና መልሱን በቪዲዮው እዩ 👇</pre>
+          </div>
+          <div class="block" data-limit="260">
+            <div class="bh"><div class="label">Poll options <small>Paste one line per option; each must be 65 characters or fewer</small></div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+<pre class="txt">A · resolution
+B · magnification
+C · staining
+D · mounting</pre>
+          </div>
+        </div>
+        <div class="block" data-limit="500" style="margin-top:14px">
+          <div class="bh"><div class="label">Reply to a wrong answer <small>Keep it encouraging, and don't give the answer away in replies</small></div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+          <pre class="txt">ጥሩ ሙከራ ነው! 💪 ፍንጭ፦ ምስሉን ማሳደግ ብቻ ብዥታውንም ያሳድጋል። ሁለቱ ነጥቦች መሃል ክፍተት እንዲታይ የሚያደርገው የትኛው ነው? ቪዲዮው ላይ ያሉትን የመኪና መብራቶች እንደገና እዩ 😉</pre>
+        </div>
+      </section>
+
+      <!-- 07 -->
+      <section id="shorts">
+        <h2><span class="n">07</span>Shorts &amp; TikTok</h2>
+        <p class="why">Upload the same <code>…_tiktok_9x16.mp4</code> to both. On YouTube Shorts, set <b>Related video</b> to the full Q2 video, so viewers who want the full explanation go straight to the long video. Put the question in the first line and never the answer.</p>
+        <div class="two">
+          <div class="block" data-limit="100">
+            <div class="bh"><div class="label">Shorts · title</div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+            <pre class="txt">1 ወይስ 2? 🔬 2017 ማትሪክ ባዮሎጂ ጥያቄ 2 #Shorts</pre>
+          </div>
+          <div class="block" data-limit="5000">
+            <div class="bh"><div class="label">Shorts · description</div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+<pre class="txt">2017 ማትሪክ ባዮሎጂ ጥያቄ 2 — ሁለት ተቀራራቢ ነጥቦች በmicroscope ለምን ተለያይተው ታዩ? A፣ B፣ C ወይስ D? 👇
+ሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።
+#ማትሪክ #EntranceExam #Biology #Grade12 #Ethiopia #Shorts</pre>
+          </div>
+        </div>
+        <div class="block" data-limit="2200" style="margin-top:14px">
+          <div class="bh"><div class="label">TikTok · caption <small>Set the cover to <code>2017_biology_q02_resolution_shorts_cover_9x16.png</code> (Edit cover → Upload)</small></div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+<pre class="txt">1 ወይስ 2? 🔬 የ2017 ማትሪክ ባዮሎጂ ጥያቄ 2 — magnification ወይስ resolution? A፣ B፣ C ወይስ D? comment ላይ ጻፉ 👇 ጥያቄ 3 ይቀጥላል — follow አድርጉ!
+#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #biology #ባዮሎጂ #habesha #studytok</pre>
+        </div>
+      </section>
+
+      <!-- 08 -->
+      <section id="promo">
+        <h2><span class="n">08</span>Telegram &amp; playlist</h2>
+        <p class="why">Ethiopian students share exam material mostly through Telegram channels and groups. A short post with the link brings in the first wave of viewers, who then give YouTube its early signal.</p>
+        <div class="block" data-limit="4096">
+          <div class="bh"><div class="label">Telegram post <small>Paste the video link where it says [LINK]</small></div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+<pre class="txt">📚 የ2017 ማትሪክ ባዮሎጂ — ጥያቄ 2 ተፈታ!
+
+“A grade 12 student marked two dots close to each other using a pen on a piece of paper and observed them under a microscope. The two dots appeared well separated under the microscope. This was due to”
+magnification ወይስ resolution? 🔬 ብዥ ያለው ነጥብ እንዴት ሁለት እንደሚሆን በአኒሜሽን፣ በአማርኛ እዩ 👇
+▶️ [LINK]
+
+🔔 ሁሉንም የ2017 ባዮሎጂ ጥያቄዎች አንድ በአንድ እንፈታለን — ቻናሉን subscribe አድርጉ፣ ለጓደኞቻችሁም አጋሩ!</pre>
+        </div>
+        <div class="two" style="margin-top:14px">
+          <div class="block" data-limit="150">
+            <div class="bh"><div class="label">Playlist · title</div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+            <pre class="txt">2017 ማትሪክ ባዮሎጂ — ጥያቄ በጥያቄ | Grade 12 Biology Entrance Exam 2017 E.C. Solved in Amharic</pre>
+          </div>
+          <div class="block" data-limit="5000">
+            <div class="bh"><div class="label">Playlist · description</div><span class="meter"></span><button class="copy" type="button">Copy</button></div>
+            <pre class="txt">የ2017 ዓ.ም. የ12ኛ ክፍል ብሔራዊ መግቢያ ፈተና (ማትሪክ) ባዮሎጂ — የተፈጥሮ ሳይንስ (Natural Science) — ሁሉንም ጥያቄዎች በቅደም ተከተል፣ አንድ በአንድ፣ በአኒሜሽንና በአማርኛ እንፈታለን።
+2017 E.C. (2025 G.C.) Ethiopian Grade 12 national exam (matric / EUEE / ESSLCE) Biology — every question solved step by step in Amharic.
+
+✅ በእያንዳንዱ ቪዲዮ
+• ጥያቄው ልክ ፈተናው ላይ እንደቀረበ
+• ቆም ብላችሁ የምታስቡበት 3… 2… 1…
+• መልሱና ምክንያቱ በአኒሜሽን — በዓይናችሁ ታያላችሁ
+• ብዙዎች የሚሳሳቱበት ወጥመድና የፈተና ምክር
+
+📋 ጥያቄዎች
+Q1 · Gene Bank in Ethiopia — ዘሮቹ የት ይጠበቃሉ? gene bank
+Q2 · Resolution vs Magnification — 1 ወይስ 2? resolution vs magnification
+Q3 · በቅርቡ
+
+💾 ይህን playlist “Save” አድርጉት — አዲስ ጥያቄ ሲጨመር እዚሁ ታገኙታላችሁ።
+🔔 Subscribe አድርጉ — ቀጣዩ ጥያቄ እንዳያመልጣችሁ!</pre>
+          </div>
+        </div>
+        <div class="src" style="margin-top:22px">
+          <b>Where these choices come from.</b> Thumbnail and description guidance is drawn from current creator guides. YouTube's own Test &amp; Compare, which judges by watch time, settles it for your audience.
+          <ul>
+            <li><a href="https://thumbnailtest.com/guides/best-practices-youtube-thumbnail/" target="_blank" rel="noopener">thumbnailtest.com — thumbnail best practices</a></li>
+            <li><a href="https://www.toptal.com/creator/post/thumbnail-for-youtube-guide" target="_blank" rel="noopener">Toptal — thumbnail guide</a></li>
+            <li><a href="https://subscribr.ai/p/optimize-youtube-thumbnails-ctr" target="_blank" rel="noopener">Subscribr — thumbnails and CTR</a></li>
+            <li><a href="https://touhfa.art/blog/seo/youtube-description-guide/" target="_blank" rel="noopener">Touhfa — description length and structure</a></li>
+            <li><a href="https://influencermarketinghub.com/youtube-character-limits/" target="_blank" rel="noopener">Influencer Marketing Hub — YouTube character limits</a></li>
+            <li><a href="https://shega.co/news/apps-to-prepare-for-grade-12-examination-in-ethiopia" target="_blank" rel="noopener">Shega — how Ethiopian students prepare for the Grade 12 exam</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<script>
+(function () {
+  const len = s => Array.from(s).length;
+  document.querySelectorAll('.block').forEach(b => {
+    const pre = b.querySelector('pre.txt'), m = b.querySelector('.meter'), btn = b.querySelector('button.copy');
+    const lim = +b.dataset.limit || 0, soft = +b.dataset.soft || 0, text = pre.textContent.trim();
+    if (m && lim) {
+      const n = len(text);
+      m.textContent = n + ' / ' + lim + (soft ? ' · search shows ~' + soft : '');
+      m.classList.add(n > lim ? 'over' : 'ok');
+    }
+    btn.addEventListener('click', () => {
+      const done = () => { btn.textContent = 'Copied'; btn.classList.add('done'); setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('done'); }, 1600); };
+      const select = () => { const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = 'Press Ctrl+C'; };
+      try { navigator.clipboard.writeText(text).then(done, select); } catch (e) { select(); }
+    });
+  });
+  const KEY = '2017_biology_q02_resolution-upload-checklist';
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+  document.querySelectorAll('#checklist input').forEach(i => {
+    i.checked = !!saved[i.id];
+    i.addEventListener('change', () => { saved[i.id] = i.checked; try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {} });
+  });
+})();
+</script>
