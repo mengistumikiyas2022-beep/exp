@@ -1,0 +1,168 @@
+{
+  "episode": "2017_chemistry_q03_nylon_fibre",
+  "series": "2017_chemistry",
+  "question_no": 3,
+  "title_am": "2017 ማትሪክ ኬሚስትሪ · ጥያቄ 3 — Polymers: Nylon fibre (ropes, clothes, combs, stockings)",
+  "source": "Grade 12 national (university entrance) exam, Chemistry, 2017 E.C., Question 3 — verbatim from the series manifest series/2017_chemistry.json (third-party archive; internal only)",
+  "question": {
+    "n": 3,
+    "stem": "Which of the following polymer is used to make ropes, clothes, hair combs and stockings?",
+    "options": {
+      "A": "Bakelite",
+      "B": "Teflon",
+      "C": "Nylon",
+      "D": "Perspex"
+    },
+    "key": "C"
+  },
+  "voice_ref_cue": "intro",
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "beads",
+      "amide",
+      "ladder",
+      "fibre",
+      "stretch",
+      "cards1",
+      "cards2",
+      "lineup",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_chain",
+      "tt_fibre",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 3 እና ወጥመዱ (Question & trap)",
+    "beads": "Polymer፦ ዶቃዎች ሰንሰለት ሲሰሩ (Monomers → chain)",
+    "ladder": "Nylon፦ hydrogen-bond መሰላል እና fibre",
+    "cards1": "4ቱ polymers፦ property → use",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  },
+  "cues": {
+    "hook": {
+      "sub": "ገመድ፣ ልብስ፣ ማበጠሪያ፣ ካልሲ — ሁሉም ከአንድ polymer! የትኛው?",
+      "tts": "ገመድ፣ ልብስ፣ ማበጠሪያ፣ ካልሲ። ሁሉም ከአንድ ፖሊመር ይሰራሉ። የትኛው ይሆን?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ኬሚስትሪ — ጥያቄ 3። Polymers!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ኬሚስትሪ፣ ጥያቄ ቁጥር ሶስት።"
+    },
+    "q1": {
+      "sub": "ገመድ፣ ልብስ፣ የፀጉር ማበጠሪያና ካልሲ ለመስራት የሚያገለግለው polymer የትኛው ነው?",
+      "tts": "ገመድ፣ ልብስ፣ የፀጉር ማበጠሪያና ካልሲ ለመስራት፣ የሚያገለግለው ፖሊመር የትኛው ነው?"
+    },
+    "opts": {
+      "sub": "A Bakelite · B Teflon · C Nylon · D Perspex",
+      "tts": "ኤ፣ ቤክላይት። ቢ፣ ቴፍሎን። ሲ፣ ናይለን። ዲ፣ ፐርስፔክስ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች፦ ማበጠሪያ ጠንካራ plastic ነው → Bakelite! ግን ገመድና ካልሲስ?",
+      "tts": "ብዙዎች፣ ማበጠሪያ ጠንካራ ፕላስቲክ ስለሆነ፣ ቤክላይትን ይመርጣሉ። ግን ገመድና ካልሲስ?"
+    },
+    "beads": {
+      "sub": "polymer ምንድን ነው? ትናንሽ monomers እንደ ዶቃ ተያይዘው ረጅም ሰንሰለት ይሰራሉ",
+      "tts": "ፖሊመር ምንድን ነው? ትናንሽ ሞለኪውሎች፣ ሞኖመሮች፣ እንደ ዶቃ ይያያዛሉ። ረጅም ሰንሰለት ይሰራሉ።"
+    },
+    "amide": {
+      "sub": "Nylon፦ diamine + diacid → amide link (–CO–NH–) + H₂O",
+      "tts": "ናይለን ደግሞ ከሁለት ዓይነት ሞኖመሮች ይሰራል። ሲያያዙ፣ አማይድ ሊንክ ይፈጠራል፣ ውሃም ይወጣል።"
+    },
+    "ladder": {
+      "sub": "ጎን ለጎን ያሉ ሰንሰለቶች በ hydrogen bonds ይያያዛሉ (C=O ··· H–N) — እንደ መሰላል!",
+      "tts": "ጎን ለጎን ያሉት ሰንሰለቶች፣ በሃይድሮጅን ቦንድ ይያያዛሉ። ልክ እንደ መሰላል ደረጃ!"
+    },
+    "fibre": {
+      "sub": "ሰንሰለቶቹ ተሰልፈው ጠንካራ fibre ይሆናሉ → ተፈትለው thread (ክር) ይሆናሉ",
+      "tts": "ሰንሰለቶቹ ተሰልፈው፣ ጠንካራ ፋይበር ይሆናሉ። ፋይበሮቹ ተፈትለው፣ ክር ይሆናሉ።"
+    },
+    "stretch": {
+      "sub": "ክሩን እንጎትተው፦ ይለጠጣል፣ አይበጠስም — ስንለቀው ተመልሶ ይመጣል!",
+      "tts": "ክሩን እንጎትተው። ይለጠጣል፣ ግን አይበጠስም። ስንለቀው ደግሞ፣ ተመልሶ ይመጣል!"
+    },
+    "cards1": {
+      "sub": "Bakelite፦ ጠንካራ፣ ሙቀት ይቋቋማል → switch · Teflon፦ አያጣብቅም → መጥበሻ",
+      "tts": "ቤክላይት፣ ጠንካራና ሙቀት የሚቋቋም ነው፤ ለስዊችና ለመጥበሻ እጀታ። ቴፍሎን ደግሞ አያጣብቅም፤ ለመጥበሻ።"
+    },
+    "cards2": {
+      "sub": "Perspex፦ እንደ መስታወት ግልጽ → መስኮት፣ lens · Nylon፦ ጠንካራ fibre → ገመድ፣ ልብስ፣ ካልሲ",
+      "tts": "ፐርስፔክስ፣ እንደ መስታወት ግልጽ ነው፤ ለመስኮትና ለሌንስ። ናይለን ግን ጠንካራ ፋይበር ነው፤ ለገመድና ለካልሲ!"
+    },
+    "lineup": {
+      "sub": "እስኪ ካልሲ ከየትኛው ትሰራላችሁ? Bakelite ይሰነጠቃል · Perspex ይሰበራል · Nylon ይለጠጣል!",
+      "tts": "እስኪ ካልሲ ከየትኛው ትሰራላችሁ? ቤክላይቱ ይሰነጠቃል። ፐርስፔክሱ ይሰበራል። ናይለኑ ግን ይለጠጣል!"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ C · Nylon",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ፣ ናይለን ነው።"
+    },
+    "why": {
+      "sub": "A Bakelite ጠንካራ ነው፣ አይለጠጥም · B Teflon የማያጣብቅ ሽፋን ነው · D Perspex ግልጽ ነው",
+      "tts": "ኤ ቤክላይት ጠንካራ ነው አይለጠጥም። ቢ ቴፍሎን የማያጣብቅ ሽፋን ነው። ዲ ፐርስፔክስ ግልጽ ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ ገመድ፣ ልብስ፣ ካልሲ → fibre → Nylon (polyamide)",
+      "tts": "የፈተና ምክር። ገመድ፣ ልብስ ወይም ካልሲ ካያችሁ፣ ፋይበር አስቡ፤ ናይለን!"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ monomers → chain · hydrogen bonds → fibre · Nylon → ገመድ፣ ካልሲ",
+      "tts": "ሞኖመሮች ሰንሰለት ይሰራሉ። ሃይድሮጅን ቦንዶች ፋይበሩን ያጠነክራሉ። ናይለን ለገመድና ለካልሲ።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 4",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አራትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 3፦ ገመድ፣ ልብስ፣ ማበጠሪያና ካልሲ የሚሰሩበት polymer የትኛው ነው?",
+      "tts": "ጥያቄ ሶስት። ገመድና ካልሲ የሚሰሩበት ፖሊመር የትኛው ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_chain": {
+      "sub": "Nylon = ረጅም ሰንሰለቶች + hydrogen bonds → እንደ መሰላል",
+      "tts": "ናይለን ረጅም ሰንሰለት ነው። ሰንሰለቶቹ፣ በሃይድሮጅን ቦንድ እንደ መሰላል ይያያዛሉ።"
+    },
+    "tt_fibre": {
+      "sub": "ጠንካራ፣ የሚለጠጥ fibre → ገመድ፣ ልብስ፣ ካልሲ!",
+      "tts": "ስለዚህ ይለጠጣል እንጂ አይበጠስም። ገመድ፣ ልብስና ካልሲ ይሆናል!"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ fibre / ክር → Nylon!",
+      "tts": "አስታውሱ። ክርና ፋይበር ካያችሁ፣ ናይለን!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 4 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ አራት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  }
+}
