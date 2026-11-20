@@ -39,10 +39,12 @@ Next n per subject = smallest question without `"status": "done"` and without an
 4. Subtle animated background (slow drifting grid/particles at 4 % opacity) behind every scene.
 6. TikTok: question card stems wrap badly when they contain blanks ("KEY: LOCK; ____ : Computer") — keep blank+word together.
 7. Auto-trim helper: when a TikTok cut is over 59.5 s, list cue durations and suggest which `tt_*` cue to shorten.
-8. LaTeX options and `[IMG:]` stems in `build_question` natively (maths episodes currently override locally).
+8. LaTeX options and `[IMG:]` stems in `build_question` natively, plus a 2×2 grid option layout that beat_answer and
+   the ✗ chips understand (maths episodes override locally; TikTok option text ends up small).
 9. "Wrong reason" chip beside each ✗ as a shared beat (several episodes hand-roll it).
 10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
-12. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
+12. Shared `readout()` / `gear()` helpers for maths "machine" explanations.
+13. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
 - 2026-11-20 · Round stroke joints for every VMobject (patched once in `voicesync.py`): thick text outlines on thumbnails

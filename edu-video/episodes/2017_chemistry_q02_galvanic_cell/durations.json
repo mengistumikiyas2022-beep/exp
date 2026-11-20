@@ -18,5 +18,40 @@
   "file": "hook1.wav",
   "dur": 6.37,
   "hash": "21d67ba37f"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 9.05,
+  "hash": "39a051dbd0"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 9.21,
+  "hash": "5c046c116e"
+ },
+ "q2": {
+  "file": "q2.wav",
+  "dur": 10.32,
+  "hash": "8d61167689"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 12.54,
+  "hash": "0a0bea8b63"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 8.2,
+  "hash": "c1c8d26c39"
+ },
+ "flow": {
+  "file": "flow.wav",
+  "dur": 8.79,
+  "hash": "2f2cfa7557"
+ },
+ "anode": {
+  "file": "anode.wav",
+  "dur": 9.51,
+  "hash": "616f644e0e"
  }
 }
