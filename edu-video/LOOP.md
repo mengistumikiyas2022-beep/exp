@@ -40,13 +40,14 @@ Next n per subject = smallest question without `"status": "done"` and without an
 7. Auto-trim helper: when a TikTok cut is over 59.5 s, list cue durations and suggest which `tt_*` cue to shorten.
 8. LaTeX options and `[IMG:]` stems in `build_question` natively, plus a 2×2 grid option layout that beat_answer and
    the ✗ chips understand (maths episodes override locally; TikTok option text ends up small).
-9. "Wrong reason" chip beside each ✗ as a shared beat (several episodes hand-roll it).
 10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
 12. Portrait ANSWER tag can still hang over a long next option (when it can't sit inside its row).
 13. Shared `readout()` / `gear()` helpers for maths "machine" explanations.
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-20 · `QAScene.row_chip(i, content)` + `beat_why_wrong(c, {"A": reason, ...})`: a short "why it's wrong" chip
+  lands inside each wrong row, one per spoken phrase, never over the option text (tested 16:9 + 9:16 on SAT Q1).
 - 2026-11-20 · `qa_kit.tex_line()/texwrap()` (LaTeX text wrap with highlight phrases) and `QAScene.at(c, word)` moved
   into the shared kit (5 episodes had copies); brief points authors at them.
 - 2026-11-20 · `QAScene.beat_recap(c, lines)`: animated 3-line recap card, each line ticked with a popping check on its

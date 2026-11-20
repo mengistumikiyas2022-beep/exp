@@ -359,6 +359,40 @@ class QAScene(VoiceScene):
                 t = near
         return max(0.0, t - early)
 
+    def row_chip(self, i, content, color=C_BAD, size=None):
+        """Small 'why' chip inside option row i, right-aligned before the ✓/✗ mark, never over the option text.
+        content: a string (Amharic with Latin terms) or a list of mobjects laid out left→right."""
+        row = self.opts[i]
+        size = size or (22 if PORTRAIT else 24)
+        parts = [am(content, size, color=INK)] if isinstance(content, str) else list(content)
+        g = VGroup(*parts).arrange(RIGHT, buff=0.2)
+        box = RoundedRectangle(corner_radius=0.12, width=g.width + 0.35, height=min(row[0].height - 0.12, g.height + 0.22),
+                               stroke_color=color, stroke_width=2.5, fill_color=BG, fill_opacity=0.95)
+        chip = VGroup(box, g.move_to(box))
+        left_lim = VGroup(*row[1:]).get_right()[0] + 0.3
+        right_lim = row[0].get_right()[0] - (0.75 if PORTRAIT else 0.85)
+        if chip.width > right_lim - left_lim:
+            chip.scale_to_fit_width(max(0.5, right_lim - left_lim))
+        if chip.height > row[0].height - 0.08:
+            chip.scale_to_fit_height(row[0].height - 0.08)
+        return chip.move_to([right_lim - chip.width / 2, row[0].get_y(), 0]).set_z_index(12)
+
+    def beat_why_wrong(self, c, reasons, color=C_BAD):
+        """After beat_answer: one chip per wrong option, each landing on the next spoken phrase of cue c.
+        reasons: {"A": "short reason", ...} (or lists of mobjects). Rows are brought back to full opacity first."""
+        letters = list(self.opts_letters) if hasattr(self, "opts_letters") else ["A", "B", "C", "D"][:len(self.opts)]
+        chips = VGroup()
+        items = [(letters.index(k), v) for k, v in reasons.items() if k in letters]
+        for n, (i, v) in enumerate(items):
+            c.until(c.onset(n, 0.1 + 0.75 * n / max(len(items), 1)) - 0.05)
+            chip = self.row_chip(i, v, color)
+            chips.add(chip)
+            self.sfx("pop", -14)
+            self.play(self.opts[i].animate.set_opacity(1), FadeIn(chip, shift=LEFT * 0.2),
+                      run_time=min(0.5, max(0.2, c.left(0.3))))
+        self.why_chips = chips
+        return chips
+
     def beat_recap(self, c, lines, head="ማጠቃለያ", color=C_GOOD):
         """Animated recap card before the outro: up to 3 short lines, each ticked off with a popping check as the
         narrator reaches it (one spoken phrase per line, separated by ፣/።). Returns the card group."""

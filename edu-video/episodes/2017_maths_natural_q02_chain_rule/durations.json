@@ -53,5 +53,70 @@
   "file": "trap.wav",
   "dur": 10.58,
   "hash": "54af395373"
+ },
+ "machines": {
+  "file": "machines.wav",
+  "dur": 11.35,
+  "hash": "1203cbf99c"
+ },
+ "nudge": {
+  "file": "nudge.wav",
+  "dur": 10.48,
+  "hash": "cf07405c8c"
+ },
+ "outer": {
+  "file": "outer.wav",
+  "dur": 10.23,
+  "hash": "5650f988e1"
+ },
+ "chain": {
+  "file": "chain.wav",
+  "dur": 10.02,
+  "hash": "d7572c72ef"
+ },
+ "graph": {
+  "file": "graph.wav",
+  "dur": 10.57,
+  "hash": "3e8303bf38"
+ },
+ "graphB": {
+  "file": "graphB.wav",
+  "dur": 8.06,
+  "hash": "fcc1fb1482"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 3.63,
+  "hash": "521df55c7b"
+ },
+ "whynot": {
+  "file": "whynot.wav",
+  "dur": 8.68,
+  "hash": "887a619f14"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 7.52,
+  "hash": "c97657da20"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 8.12,
+  "hash": "7b57d70d63"
+ },
+ "tt_chain": {
+  "file": "tt_chain.wav",
+  "dur": 10.67,
+  "hash": "974956f4c9"
+ },
+ "tt_graph": {
+  "file": "tt_graph.wav",
+  "dur": 5.08,
+  "hash": "1064121c5d"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 4.89,
+  "hash": "b580ed98ed"
  }
 }
