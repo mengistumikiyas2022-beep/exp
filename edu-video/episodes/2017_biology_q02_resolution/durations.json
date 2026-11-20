@@ -63,5 +63,65 @@
   "file": "blur.wav",
   "dur": 9.5,
   "hash": "8f7abd42f9"
+ },
+ "merge": {
+  "file": "merge.wav",
+  "dur": 9.19,
+  "hash": "64cadc6c4d"
+ },
+ "zoom": {
+  "file": "zoom.wav",
+  "dur": 10.58,
+  "hash": "55b96cb1f5"
+ },
+ "resol": {
+  "file": "resol.wav",
+  "dur": 8.4,
+  "hash": "89e120c040"
+ },
+ "define": {
+  "file": "define.wav",
+  "dur": 10.14,
+  "hash": "284032bb80"
+ },
+ "cars": {
+  "file": "cars.wav",
+  "dur": 9.49,
+  "hash": "e3f23b70e9"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 4.75,
+  "hash": "4ebeecf09c"
+ },
+ "whyB": {
+  "file": "whyB.wav",
+  "dur": 6.56,
+  "hash": "ec725934dc"
+ },
+ "whyCD": {
+  "file": "whyCD.wav",
+  "dur": 10.82,
+  "hash": "e54c7548e3"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.96,
+  "hash": "b0afb69db1"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 8.09,
+  "hash": "ea50ae6361"
+ },
+ "tt_lab": {
+  "file": "tt_lab.wav",
+  "dur": 9.51,
+  "hash": "b208caeb34"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 5.74,
+  "hash": "92898aae48"
  }
 }

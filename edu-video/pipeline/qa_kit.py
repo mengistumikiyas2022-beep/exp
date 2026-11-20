@@ -33,6 +33,45 @@ else:          # YouTube 16:9
     L = dict(cx=0.0, max_w=12.6, title=66, body=38, opt=29, top=3.55, sub_top=-2.95)
 
 
+# LaTeX text with inline maths ------------------------------------------------------------------------------------
+def tex_line(s, size, color=INK, bold=True, hl=(), hl_color=C_ACC):
+    """One line of sans-serif LaTeX text with $inline maths$. Phrases in `hl` are coloured and collected in `.hl`."""
+    import re
+    pre = r"\sffamily\bfseries\boldmath " if bold else r"\sffamily "
+    keys = [h.replace(" ", "~") for h in hl]
+    parts = [p for p in (re.split("(" + "|".join(map(re.escape, keys)) + ")", s) if keys else [s]) if p]
+    m = Tex(*[pre + p for p in parts], font_size=size, color=color)
+    for i, p in enumerate(parts):
+        if p in keys:
+            m[i].set_color(hl_color)
+    m.hl = VGroup(*[m[i] for i, p in enumerate(parts) if p in keys])
+    return m
+
+
+def texwrap(text, width, size, color=INK, bold=True, hl=(), hl_color=C_ACC, line_buff=0.13):
+    """Greedy word wrap for text with $inline maths$ (maths spans never break). Lines are tex_line()s; `.hl` holds
+    the highlighted phrases across all lines (a highlighted phrase never breaks either)."""
+    import re
+    for h in hl:
+        text = text.replace(h, h.replace(" ", "~"))
+    toks = []
+    for part in re.split(r"(\$.+?\$)", text):
+        toks += [part] if part.startswith("$") else part.split()
+    lines, cur = [], ""
+    for t in toks:
+        glue = "" if (cur == "" or t[0] in ",.;:?") else " "
+        trial = cur + glue + t
+        if cur and tex_line(trial, size, bold=bold).width > width:
+            lines.append(cur)
+            cur = t
+        else:
+            cur = trial
+    lines.append(cur)
+    g = VGroup(*[tex_line(ln, size, color, bold, hl, hl_color) for ln in lines]).arrange(DOWN, aligned_edge=LEFT, buff=line_buff)
+    g.hl = VGroup(*[ln.hl for ln in g])
+    return g
+
+
 def fit(m, w=None):
     w = w or L["max_w"]
     if m.width > w:
@@ -307,6 +346,18 @@ class QAScene(VoiceScene):
             self.play(FadeIn(b, shift=UP * 0.2), run_time=min(0.6, c.left(0.5)))
         self.wait(max(0, min(0.3, c.left(0.2))))
         return g
+
+    def at(self, c, marker, early=0.08):
+        """Seconds into cue `c` where the narrator reaches `marker` (a substring of the cue's tts text), snapped to
+        the nearest real phrase onset when one is within 0.8 s. Use with c.until(self.at(c, "word"))."""
+        tts = self.script["cues"][c.id]["tts"]
+        i = max(0, tts.find(marker))
+        t = c.dur * i / max(1, len(tts))
+        if c.onsets:
+            near = min(c.onsets, key=lambda o: abs(o - t))
+            if abs(near - t) < 0.8:
+                t = near
+        return max(0.0, t - early)
 
     def beat_recap(self, c, lines, head="ማጠቃለያ", color=C_GOOD):
         """Animated recap card before the outro: up to 3 short lines, each ticked off with a popping check as the
