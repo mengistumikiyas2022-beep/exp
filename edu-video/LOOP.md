@@ -42,7 +42,9 @@ Next n per subject = smallest question without `"status": "done"` and without an
 7. Auto-trim helper: when a TikTok cut is over 59.5 s, list cue durations and suggest which `tt_*` cue to shorten.
 8. LaTeX options and `[IMG:]` stems in `build_question` natively (maths episodes currently override locally).
 9. "Wrong reason" chip beside each ✗ as a shared beat (several episodes hand-roll it).
-10. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
+10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
+11. `tools/reuse_audio.py <EP> cue…`: copy identical-text cues + their durations entries safely (agents hand-copy today).
+12. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
 - 2026-11-20 · `beat_answer`: the ANSWER tag now sits inside the correct row when there is room, instead of straddling

@@ -1,0 +1,164 @@
+{
+  "episode": "2017_biology_q02_resolution",
+  "series": "2017_biology",
+  "question_no": 2,
+  "title_am": "2017 ማትሪክ ባዮሎጂ · ጥያቄ 2 — Resolution or magnification?",
+  "source": "EUEE 2017 E.C. Biology (natural science), Question 2 — verbatim from the series manifest series/2017_biology.json (third-party archive; internal only, never cite publicly)",
+  "question": {
+    "n": 2,
+    "stem": "A grade 12 student marked two dots close to each other using a pen on a piece of paper and observed them under a microscope. The two dots appeared well separated under the microscope. This was due to",
+    "options": {
+      "A": "resolution",
+      "B": "magnification",
+      "C": "staining",
+      "D": "mounting"
+    },
+    "key": "A"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1": {
+      "sub": "ሁለት ነጥቦች ለዓይን አንድ ይመስላሉ፤ በmicroscope ግን ይለያያሉ። magnification ነው ወይስ resolution?",
+      "tts": "ሁለት ነጥቦች፣ ለዓይን አንድ ይመስላሉ። በማይክሮስኮፕ ግን ይለያያሉ። ማግኒፊኬሽን ነው፣ ወይስ ሪዞሉሽን?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ባዮሎጂ — ጥያቄ 2። ጥያቄ በጥያቄ እንፈታለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ባዮሎጂ፣ ጥያቄ ቁጥር ሁለት። ጥያቄ በጥያቄ እንፈታለን።"
+    },
+    "q1": {
+      "sub": "አንድ ተማሪ በወረቀት ላይ ሁለት ተቀራራቢ ነጥቦችን በእስክሪብቶ አደረገ",
+      "tts": "ጥያቄው እንዲህ ይላል። አንድ ተማሪ፣ በወረቀት ላይ፣ ሁለት ተቀራራቢ ነጥቦችን፣ በእስክሪብቶ አደረገ።"
+    },
+    "q2": {
+      "sub": "በmicroscope ሲያያቸው ነጥቦቹ በደንብ ተለያይተው ታዩ። ይህ የሆነው በምን ምክንያት ነው?",
+      "tts": "በማይክሮስኮፕ ሲያያቸው፣ ነጥቦቹ በደንብ ተለያይተው ታዩ። ይህ የሆነው፣ በምን ምክንያት ነው?"
+    },
+    "opts": {
+      "sub": "A · resolution   B · magnification   C · staining   D · mounting",
+      "tts": "ኤ፣ ሪዞሉሽን። ቢ፣ ማግኒፊኬሽን። ሲ፣ ስቴይኒንግ። ዲ፣ ማውንቲንግ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች B ይመርጣሉ፦ microscope ያጎላል አይደል? ግን ማጉላት ብቻ ነጥቦቹን ይለያል?",
+      "tts": "ብዙዎች ቢን ይመርጣሉ። ማይክሮስኮፕ ያጎላል አይደል? ግን ማጉላት ብቻ፣ ነጥቦቹን ይለያል?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "blur": {
+      "sub": "ማንኛውም lens ነጥብን እንደ ሹል ነጥብ አያሳይም — ትንሽ ብዥ ያለ ክብ (blur) ሆኖ ይታያል",
+      "tts": "ማንኛውም ሌንስ፣ አንድን ነጥብ፣ እንደ ሹል ነጥብ አያሳይም። ትንሽ ብዥ ያለ ክብ ሆኖ ይታያል።"
+    },
+    "merge": {
+      "sub": "ሁለቱ ነጥቦች ሲቀራረቡ ብዥታዎቹ ይደራረባሉ → አንድ ነጠብጣብ ብቻ ይመስላሉ",
+      "tts": "ሁለቱ ነጥቦች ሲቀራረቡ፣ ብዥታዎቹ ይደራረባሉ። ስለዚህ፣ አንድ ነጠብጣብ ብቻ ይመስላሉ።"
+    },
+    "zoom": {
+      "sub": "magnification እንጨምር፦ ምስሉ ያድጋል፣ blur-ሩም አብሮ ያድጋል። አሁንም አንድ ነጠብጣብ!",
+      "tts": "አሁን ማግኒፊኬሽን እንጨምር። ምስሉ ያድጋል፣ ብዥታውም አብሮ ያድጋል። አሁንም፣ አንድ ነጠብጣብ ነው!"
+    },
+    "resol": {
+      "sub": "resolution ሲጨምር ግን blur-ሩ ያንሳል → በመሃል ክፍተት ይታያል፦ ሁለት ነጥቦች!",
+      "tts": "ሪዞሉሽን ሲጨምር ግን፣ ብዥታው ያንሳል። በመሃል ክፍተት ይታያል። ሁለት ነጥቦች!"
+    },
+    "define": {
+      "sub": "Resolution (resolving power)፦ ሁለት ተቀራራቢ ነጥቦችን ለይቶ የማሳየት ችሎታ",
+      "tts": "ሪዞሉሽን፣ ወይም ሪዞልቪንግ ፓወር ማለት፣ ሁለት ተቀራራቢ ነጥቦችን፣ ለይቶ የማሳየት ችሎታ ነው።"
+    },
+    "cars": {
+      "sub": "ልክ እንደ መኪና መብራቶች፦ ከሩቅ አንድ መብራት ይመስላሉ፣ ሲቀርቡ ግን ሁለት ይሆናሉ",
+      "tts": "ልክ እንደ መኪና መብራቶች ነው። ከሩቅ፣ አንድ መብራት ይመስላሉ። ሲቀርቡ ግን፣ ሁለት ይሆናሉ!"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A — resolution",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ፣ ሪዞሉሽን ነው።"
+    },
+    "whyB": {
+      "sub": "B፦ magnification ምስሉን ያሳድጋል እንጂ blur-ሩን አያጠፋም",
+      "tts": "ቢ፣ ማግኒፊኬሽን ምስሉን ያሳድጋል እንጂ፣ ብዥታውን አያጠፋም።"
+    },
+    "whyCD": {
+      "sub": "C፦ staining ቀለምና contrast ይጨምራል · D፦ mounting ናሙናውን slide ላይ ማዘጋጀት ነው",
+      "tts": "ሲ፣ ስቴይኒንግ ቀለምና ንፅፅር ይጨምራል። ዲ፣ ማውንቲንግ ደግሞ፣ ናሙናውን በስላይድ ላይ ማዘጋጀት ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ magnification → ያሳድጋል (BIGGER) · resolution → ይለያል (SEPARATE)",
+      "tts": "የፈተና ምክር። ማግኒፊኬሽን፣ ያሳድጋል። ሪዞሉሽን፣ ይለያል። ተለያይተው ታዩ ከተባለ፣ ሪዞሉሽን!"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 3",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሶስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 2፦ ሁለት ተቀራራቢ ነጥቦች በmicroscope ተለያይተው ታዩ — ለምን?",
+      "tts": "ጥያቄ ሁለት። ሁለት ተቀራራቢ ነጥቦች፣ በማይክሮስኮፕ ተለያይተው ታዩ። ለምን?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_lab": {
+      "sub": "ማጉላት ብቻ → blur-ሩም ያድጋል · resolution ሲጨምር → blur-ሩ ያንሳል፦ ሁለት ነጥቦች!",
+      "tts": "ማጉላት ብቻ፣ ብዥታውንም ያሳድጋል። ሪዞሉሽን ሲጨምር ግን፣ ብዥታው ያንሳል። ሁለት ነጥቦች!"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ magnification → BIGGER · resolution → SEPARATE!",
+      "tts": "አስታውሱ፤ ማግኒፊኬሽን ያሳድጋል፣ ሪዞሉሽን ይለያል!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 3 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሶስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "intro",
+      "q1",
+      "q2",
+      "opts",
+      "pause",
+      "trap",
+      "lab",
+      "blur",
+      "merge",
+      "zoom",
+      "resol",
+      "define",
+      "cars",
+      "answer",
+      "whyB",
+      "whyCD",
+      "tip",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook1",
+      "tt_q",
+      "tt_pause",
+      "tt_lab",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 2 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "blur": "Blur: ነጥብ ለምን ክብ ይሆናል?",
+    "zoom": "Magnification vs resolution",
+    "cars": "የመኪና መብራቶች (Headlights)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  }
+}
