@@ -42,11 +42,14 @@ Next n per subject = smallest question without `"status": "done"` and without an
    the ✗ chips understand (maths episodes override locally; TikTok option text ends up small).
 10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
 12. ANSWER tag still hangs over a long neighbouring option during the reveal itself (before any chips).
+13a. Shared icon set (rope, shirt, stocking, switch, pan, window…) + 2×2 "property → use" card grid.
 13. Shared Ethiopia map helper (`EthMap`, lat/lon → scene `ll()`): the outline is copied in 3 episodes.
 13b. Shared `readout()` (DecimalNumber digits drop to z-index 0 on every set_value and hide behind boxes; re-set it) / `gear()` helpers for maths "machine" explanations.
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-20 · qa_kit honours a portrait `-r 540,960` for TikTok drafts (was always 1080×1920): ~4× fewer pixels per
+  agent draft render. Final builds still pass `-r 1080,1920` explicitly.
 - 2026-11-20 · `QAScene.readout(label, tracker, unit)`: live number display bound to a ValueTracker whose digits keep
   their z-index on every update (DecimalNumber drops them to 0 and they hid behind boxes in Physics Q3).
 - 2026-11-20 · `tools/check_queued.sh`: dry-runs both cuts of every authored-but-unbuilt episode. Run it after ANY change to

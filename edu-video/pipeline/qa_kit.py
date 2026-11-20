@@ -16,7 +16,8 @@ from manim import *  # noqa: F401,F403
 
 PORTRAIT = os.environ.get("ASPECT") == "9:16"
 if PORTRAIT:
-    config.pixel_width, config.pixel_height = 1080, 1920
+    if config.pixel_height <= config.pixel_width:   # respect a portrait -r (e.g. drafts at 540,960); else full HD
+        config.pixel_width, config.pixel_height = 1080, 1920
     config.frame_height, config.frame_width = 14.222, 8.0
 
 from voicesync import (AM_FONT, BG, C_ACC, C_ACCENT, C_BAD, C_GOOD, C_VEL, C_VX, C_VY,  # noqa: E402,F401

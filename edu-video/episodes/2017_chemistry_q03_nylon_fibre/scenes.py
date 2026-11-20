@@ -347,8 +347,7 @@ class Q03(QAScene):
                      mtx(r"\mathrm{H_2O}", C_HB, 36)).move_to(joint)
         h2o[1].move_to(h2o[0])
         self.sfx("pop", -8)
-        self.add(h2o.set_opacity(0))
-        h2o.set_opacity(1)
+        self.add(h2o)
         dA = jx - lg.width / 2 - 0.06 - A[0].get_right()[0]
         dB = jx + lg.width / 2 + 0.06 - B[0].get_left()[0]
         self.play(FadeOut(VGroup(A[3], B[2]), scale=0.4), A[:3].animate.shift(RIGHT * dA),

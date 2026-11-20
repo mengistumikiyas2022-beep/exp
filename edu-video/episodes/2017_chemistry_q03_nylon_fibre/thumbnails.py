@@ -186,6 +186,7 @@ class ThumbVersus(Scene):
         row.set_x(-0.6).set_y((q.get_bottom()[1] - config.frame_height / 2) / 2 + 0.1)
         r[0].align_to(l[0], DOWN)
         r[1].set_y(l[1].get_y())
+        row.shift(DOWN * 0.25)
         self.add(row, q, band)
 
 
