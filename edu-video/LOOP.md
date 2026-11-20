@@ -6,7 +6,8 @@ Internal working note. Never publish anything from this file.
 1. **Status.** `tail -5 $SCRATCH/queue.log` and `pgrep -af "q.sh|build_queue"`. If the container restarted, re-queue any episode
    that has `episodes/<EP>/` but no `out/<EP>/*_tiktok_9x16.mp4` (`setsid nohup tools/q.sh episodes/<EP> >> $SCRATCH/queue.log 2>&1 < /dev/null &`).
 2. **Finish what built.** For each newly finished episode: `tools/finish_episode.sh <SID> <EP> <n> $SCRATCH/sheets`
-   (gates: ASR clean, no sync drift, TikTok ≤ 59.5 s). LOOK at both contact sheets and thumb A. Then publish
+   (gates: ASR clean, no sync drift, TikTok ≤ 59.5 s). On an ASR flag: add `"seed": 11` (then 13, 17…) to the flagged cue
+   in script.json, or respell its `tts`, and re-queue the episode with tools/q.sh (only that cue is re-voiced). LOOK at both contact sheets and thumb A. Then publish
    `out/<EP>/upload_kit.html` (files img/thumb_A_trap.png, thumb_B_versus.png, thumb_C_grid.png, shorts_cover.png),
    SendUserFile the two MP4s, the srt, thumb A, the Shorts cover and the playlist cover, commit + push.
    After every 10 episodes: `python tools/make_playlists_kit.py` and republish the playlists artifact.
@@ -45,6 +46,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-20 · Per-cue `"seed"` in script.json cues (tts_amharic.py): re-voices one ASR-flagged cue with a new sample
+  while every other cue stays cached (a global NARRATOR_SEED change would re-voice the whole episode). Used on SAT Q2 `whynot`.
 - 2026-11-20 · `QAScene.drop(*mobs)`: fade out and truly remove mobjects plus any wrapper group left on stage by
   LaggedStart/VGroup, so leftovers never reappear in later scenes (Geography Q2's bug).
 - 2026-11-20 · `row_chip(..., cover=0.6)` / `beat_why_wrong(..., cover=0.6)`: readable chips on full-sentence options

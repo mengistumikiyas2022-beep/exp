@@ -89,12 +89,13 @@ def main():
     for cid, cue in cues.items():
         if only and cid not in only:
             continue
-        h = hashlib.sha1((cue["tts"] + VOICE + str(SEED) + str(a.steps)).encode()).hexdigest()[:10]
+        seed = int(cue.get("seed", SEED))   # per-cue "seed" re-samples one flagged cue without touching the others
+        h = hashlib.sha1((cue["tts"] + VOICE + str(seed) + str(a.steps)).encode()).hexdigest()[:10]
         path = out / f"{cid}.wav"
         if path.exists() and durations.get(cid, {}).get("hash") == h and not a.force:
             continue
         t = time.time()
-        torch.manual_seed(SEED)
+        torch.manual_seed(seed)
         wav = model.generate(text=cue["tts"], language="Amharic",
                              voice_clone_prompt=prompt, generation_config=cfg)[0]
         wav = trim_silence(np.asarray(wav, dtype=np.float32), SR)
