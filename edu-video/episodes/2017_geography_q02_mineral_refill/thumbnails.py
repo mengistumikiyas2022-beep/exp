@@ -180,9 +180,9 @@ class ThumbTrap(Scene):
         h1 = amb("የቱ ነው", 130)
         h2 = amb("የማይመለሰው?", 130, YEL)
         head = VGroup(h1, h2).arrange(DOWN, aligned_edge=LEFT, buff=0.1).to_edge(LEFT, buff=0.5)
-        if head.width > 6.0:
-            head.scale_to_fit_width(6.0)
-        head.set_y(top - 0.5 - head.height / 2)
+        if head.width > 5.6:   # keep clear of the trap circle on the right
+            head.scale_to_fit_width(5.6)
+        head.to_edge(LEFT, buff=0.5).set_y(top - 0.5 - head.height / 2)
         sub = bold("RENEWABLE?", 60, WHITE, stroke=9).next_to(head, DOWN, buff=0.4, aligned_edge=LEFT)
         tiles = icon_tiles(1.75).arrange_in_grid(2, 2, buff=0.25)
         tiles.scale_to_fit_height(top + config.frame_height / 2 - 1.5).to_edge(RIGHT, buff=0.9)
