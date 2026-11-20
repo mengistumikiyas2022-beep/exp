@@ -23,10 +23,10 @@ Grade 12 (matric / EUEE) students. The pipeline lives in `/home/user/exp/edu-vid
   - Subtitles (`sub`) are Amharic with technical terms in English/Latin.
   - For English-subject or SAT questions, the English words being tested stay in English in `sub`. In `tts`, read them in Ge'ez transliteration.
   - Story arc: hook (the trap, as a question) → brand → read the question and options → 3-2-1 pause → the tempting wrong answer → animated explanation → reveal → why the others fail → exam tip → "next: Question 2" → outro.
-- Reusing audio: the cues `pause`, `lab`, `outro` and `tt_pause` may be reused byte-for-byte from the reference episode when your `tts` text is IDENTICAL.
-  - Copy the wav from `episodes/2018v1_q02_distance_displacement/audio/` into your `audio/`.
-  - Copy its `durations.json` entry (file, dur, hash) into your own `durations.json`.
-  - This saves about 6 minutes of CPU each. Only do it if the text is identical.
+- Reusing audio: after writing `script.json`, run `python tools/reuse_audio.py episodes/<EP>`. It copies every cue whose
+  `tts` text is identical to an already-voiced cue in any episode (wav + its durations.json entry, cache hash intact).
+  Reuse saves about 2 minutes of CPU per cue, so keep stock lines (pause, lab, outro, tt_pause, next, tt_cta) word-for-word
+  identical to earlier episodes. Never hand-edit durations.json.
 - `scenes.py`: subclass `QAScene` (`class Q01(QAScene)`).
   - Set `BADGE = "EUEE 2017 E.C. · <Subject> · Q1"`, `CHANNEL = "ማትሪክ በዓይን"` and `TAGLINE = "Matric Q&A you can SEE · EUEE prep"`.
   - Define `class YouTube(Q01)` and `class TikTok(Q01)`, a `VERDICT` dict, and at the bottom `from thumbnails import ThumbTrap as Thumbnail`.

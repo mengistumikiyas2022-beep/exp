@@ -63,5 +63,70 @@
   "file": "optC.wav",
   "dur": 8.13,
   "hash": "c43eac4cc7"
+ },
+ "optD": {
+  "file": "optD.wav",
+  "dur": 9.83,
+  "hash": "176b4ccc39"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 11.94,
+  "hash": "a41c6789bf"
+ },
+ "trans": {
+  "file": "trans.wav",
+  "dur": 11.05,
+  "hash": "6cba4e3440"
+ },
+ "transP": {
+  "file": "transP.wav",
+  "dur": 9.89,
+  "hash": "02a3ad31d5"
+ },
+ "stadium": {
+  "file": "stadium.wav",
+  "dur": 11.48,
+  "hash": "4cebe2c0a7"
+ },
+ "long": {
+  "file": "long.wav",
+  "dur": 12.53,
+  "hash": "fa3c080bcc"
+ },
+ "longP": {
+  "file": "longP.wav",
+  "dur": 9.9,
+  "hash": "bd35236a42"
+ },
+ "comp": {
+  "file": "comp.wav",
+  "dur": 11.75,
+  "hash": "52f95ac2fb"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 3.63,
+  "hash": "bf001689ed"
+ },
+ "whynot": {
+  "file": "whynot.wav",
+  "dur": 12.62,
+  "hash": "0c1bae2d4b"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 11.43,
+  "hash": "112b7a4b9d"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 8.11,
+  "hash": "be6fe36d1f"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 6.74,
+  "hash": "3fa3681793"
  }
 }
