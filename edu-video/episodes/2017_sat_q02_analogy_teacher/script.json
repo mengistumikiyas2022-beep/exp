@@ -1,0 +1,174 @@
+{
+  "episode": "2017_sat_q02_analogy_teacher",
+  "series": "2017_sat",
+  "question_no": 2,
+  "title_am": "2017 ማትሪክ SAT · ጥያቄ 2 — PHYSICIAN : HOSPITAL analogy",
+  "source": "Grade 12 national (university entrance) exam, Scholastic Aptitude Test, 2017 E.C., Question 2 — verbatim from the series manifest (third-party archive; internal only)",
+  "question": {
+    "n": 2,
+    "stem": "PHYSICIAN: HOSPITAL; ________ : School",
+    "options": {
+      "A": "Supervisor",
+      "B": "Teacher",
+      "C": "Administrator",
+      "D": "Student"
+    },
+    "key": "B"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1": {
+      "sub": "PHYSICIAN ለ HOSPITAL ከሆነ… ለ School ማነው? Student? Teacher?",
+      "tts": "ፊዚሺያን ለሆስፒታል ከሆነ፣ ለስኩል ማነው? ስቱደንት? ወይስ ቲቸር?"
+    },
+    "hook2": {
+      "sub": "ሁለቱም ትምህርት ቤት ውስጥ ይገኛሉ — ወጥመዱ እዚህ ነው!",
+      "tts": "ሁለቱም፣ ትምህርት ቤት ውስጥ ይገኛሉ። ወጥመዱ፣ እዚህ ነው!"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ SAT — ጥያቄ 2። ጥያቄ በጥያቄ እንፈታለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኤስ ኤ ቲ፣ ጥያቄ ቁጥር ሁለት። ጥያቄ በጥያቄ እንፈታለን።"
+    },
+    "q1": {
+      "sub": "PHYSICIAN ለ HOSPITAL እንደሆነ፣ ባዶው ቦታ ለ School ነው — የትኛው ይሞላዋል?",
+      "tts": "ጥያቄው እንዲህ ይላል። ፊዚሺያን ለሆስፒታል እንደሆነው፣ ባዶው ቦታ ለስኩል ነው። ባዶውን ቦታ፣ የትኛው ይሞላዋል?"
+    },
+    "opts": {
+      "sub": "A Supervisor · B Teacher · C Administrator · D Student",
+      "tts": "ኤ፣ ሱፐርቫይዘር። ቢ፣ ቲቸር። ሲ፣ አድሚኒስትሬተር። ዲ፣ ስቱደንት።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች D ይመርጣሉ፦ Student ትምህርት ቤት ውስጥ ነው አይደል? ግን ‘እዚያ መገኘት’ ብቻ በቂ ነው?",
+      "tts": "ብዙዎች ዲን ይመርጣሉ። ተማሪ፣ ትምህርት ቤት ውስጥ ነው አይደል? ግን መገኘት ብቻ፣ በቂ ነው?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "hosp": {
+      "sub": "HOSPITAL ውስጥ ሁለት አይነት ሰዎች አሉ፦ ታካሚው (patient) እና ሐኪሙ (physician)",
+      "tts": "ሆስፒታል ውስጥ፣ ሁለት አይነት ሰዎች አሉ። ታካሚው፣ እና ሐኪሙ።"
+    },
+    "roles": {
+      "sub": "ሐኪሙ እዚያ ይሠራል፣ ያገለግላል። ታካሚው ደግሞ አገልግሎቱን ይቀበላል",
+      "tts": "ሐኪሙ እዚያ ይሠራል፣ ያገለግላል። ታካሚው ደግሞ፣ አገልግሎቱን ይቀበላል።"
+    },
+    "bridge": {
+      "sub": "የድልድዩ ዓረፍተ ነገር፦ “A PHYSICIAN is the professional who WORKS in a HOSPITAL”",
+      "tts": "ስለዚህ ድልድዩ ይህ ነው። ፊዚሺያን፣ በሆስፒታል የሚሠራ ባለሙያ ነው።"
+    },
+    "school": {
+      "sub": "ያንኑ ድልድይ ወደ School እንውሰድ፦ እዚህ የሚሠራው ባለሙያ ማነው?",
+      "tts": "ያንኑ ድልድይ፣ ወደ ስኩል እንውሰደው። እዚህ፣ የሚሠራው ባለሙያ ማነው?"
+    },
+    "testD": {
+      "sub": "Student? ተማሪው ትምህርቱን ይቀበላል እንጂ አያስተምርም — ሚዛኑ አይስተካከልም",
+      "tts": "ስቱደንት? ተማሪው ትምህርቱን ይቀበላል እንጂ፣ አያስተምርም። ሚዛኑ አይስተካከልም።"
+    },
+    "swap": {
+      "sub": "ቦታ እናቀያይራቸው… Student የሚገጥመው ከ patient ጋር ነው፣ ከ physician ጋር አይደለም!",
+      "tts": "ቦታ እናቀያይራቸው። ተማሪው የሚገጥመው ከታካሚው ጋር ነው፣ ከሐኪሙ ጋር አይደለም!"
+    },
+    "testAC": {
+      "sub": "Supervisor እና Administrator? በባንክም በሆስፒታልም አሉ — ደግሞም ያስተዳድራሉ እንጂ አያስተምሩም",
+      "tts": "ሱፐርቫይዘርና አድሚኒስትሬተርስ? በባንክም፣ በሆስፒታልም አሉ። ደግሞም፣ ያስተዳድራሉ እንጂ አያስተምሩም።"
+    },
+    "testB": {
+      "sub": "Teacher ግን በትምህርት ቤት የሚሠራ ባለሙያ ነው — ሚዛኑ ተስተካከለ!",
+      "tts": "ቲቸር ግን፣ በትምህርት ቤት የሚሠራ ባለሙያ ነው። ሚዛኑ ተስተካከለ!"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B · Teacher",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ፣ ቲቸር ነው።"
+    },
+    "whynot": {
+      "sub": "A ይቆጣጠራል · C ያስተዳድራል · D የ patient ጥንድ ነው",
+      "tts": "ሱፐርቫይዘር ይቆጣጠራል። አድሚኒስትሬተር ያስተዳድራል። ስቱደንት ደግሞ የታካሚው ጥንድ ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ ድልድዩ ቦታን ሳይሆን ሚናን ይግለጽ — እዚያ የሚሠራው ማነው?",
+      "tts": "የፈተና ምክር። ድልድዩ፣ ቦታን ሳይሆን፣ ሚናን ይግለጽ። እዚያ የሚሠራው ማነው?"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ መገኘት ብቻ አይበቃም · PHYSICIAN በሆስፒታል ይሠራል · TEACHER በትምህርት ቤት ይሠራል",
+      "tts": "መገኘት ብቻ አይበቃም። ሐኪም በሆስፒታል ይሠራል። መምህር በትምህርት ቤት ይሠራል።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 3",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሶስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ SAT ጥያቄ 2፦ PHYSICIAN : HOSPITAL ፤ ____ : School",
+      "tts": "ጥያቄ ሁለት። ፊዚሺያን ለሆስፒታል ከሆነ፣ ለስኩል ማነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_bridge": {
+      "sub": "ድልድዩ፦ PHYSICIAN በ HOSPITAL ውስጥ የሚሠራ ባለሙያ ነው። patient ግን አገልግሎት ይቀበላል",
+      "tts": "ድልድዩ ይህ ነው። ሐኪሙ፣ በሆስፒታል ውስጥ የሚሠራ ባለሙያ ነው። ታካሚው ግን፣ አገልግሎት ይቀበላል።"
+    },
+    "tt_test": {
+      "sub": "Student = patient ✗ · Supervisor፣ Administrator ያስተዳድራሉ ✗ · Teacher ይሠራል ✓",
+      "tts": "ስቱደንት የታካሚው ጥንድ ነው። ሱፐርቫይዘርና አድሚኒስትሬተር ያስተዳድራሉ። ቲቸር ግን እዚያ ይሠራል!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 3 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሶስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "hook2",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "lab",
+      "hosp",
+      "roles",
+      "bridge",
+      "school",
+      "testD",
+      "swap",
+      "testAC",
+      "testB",
+      "answer",
+      "whynot",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook2",
+      "tt_q",
+      "opts",
+      "tt_pause",
+      "tt_bridge",
+      "tt_test",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 2 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "hosp": "ሆስፒታሉ ውስጥ፦ ማን ምን ይሠራል? (Roles)",
+    "school": "ምርጫዎቹን መፈተሽ (Testing the options)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  }
+}

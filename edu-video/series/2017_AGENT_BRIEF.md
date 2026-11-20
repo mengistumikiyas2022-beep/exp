@@ -45,6 +45,8 @@ Grade 12 (matric / EUEE) students. The pipeline lives in `/home/user/exp/edu-vid
   text with `$inline maths$` (maths never breaks, `hl` phrases coloured and in `.hl`), `self.at(c, "word")` = seconds
   into the cue where the narrator says that word (for `c.until(...)`), `self.beat_recap(c, lines)`, and after the answer reveal `self.beat_why_wrong(c, {"A": "short reason", ...})`
   (one chip per wrong option, one spoken phrase each) or `self.row_chip(i, content)` for custom chips.
+  These beats advance on each spoken pause: in their cue's `tts`, separate items with `።`/`፣` and use no extra commas
+  inside an item, or they step forward too early.
 - `thumbnails.py`: copy the reference and change the `exam_band` to year 2017 and your subject (Amharic · English), keeping the red `Q1` tag. Provide:
   - `ThumbTrap`, `ThumbVersus` and `ThumbGrid` at 1280×720
   - `ShortsCover` at 9:16
