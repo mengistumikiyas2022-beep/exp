@@ -42,8 +42,10 @@ Next n per subject = smallest question without `"status": "done"` and without an
    the ✗ chips understand (maths episodes override locally; TikTok option text ends up small).
 9. "Wrong reason" chip beside each ✗ as a shared beat (several episodes hand-roll it).
 10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
-12. Shared `readout()` / `gear()` helpers for maths "machine" explanations.
-13. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
+12. Move the copied helpers into qa_kit: LaTeX word-wrap (`texwrap`/`tex_line`) and `at(c, marker)` (time when the
+    narrator reaches a word). Portrait ANSWER tag can still hang over a long next option.
+13. Shared `readout()` / `gear()` helpers for maths "machine" explanations.
+14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
 - 2026-11-20 · `QAScene.beat_recap(c, lines)`: animated 3-line recap card, each line ticked with a popping check on its

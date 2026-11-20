@@ -1,0 +1,163 @@
+{
+  "episode": "2017_maths_social_q02_factor_theorem",
+  "series": "2017_maths_social",
+  "question_no": 2,
+  "title_am": "2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) · ጥያቄ 2 — Factor Theorem vs Remainder Theorem",
+  "source": "Grade 12 national (university entrance) exam, Mathematics (Social Science), 2017 E.C. (2025), Question 2 — verbatim from the series manifest series/2017_maths_social.json (third-party archive; internal only). Option B is truncated in the manifest (an HTML '<' ate the rest) and is restored here as the Location Theorem statement; see question.md. No key published; answer worked out independently.",
+  "question": {
+    "n": 2,
+    "stem": "Let $f(x)$ be a polynomial of degree at least 1, $g(x)$ be a non-zero polynomial and $c \\in \\mathbb{R}$. Which of the following states the Factor Theorem?",
+    "options": {
+      "A": "$f(c) = 0$ if and only if $x - c$ is a factor of $f(x)$.",
+      "B": "For distinct real numbers $a$ and $b$, if $f(a)f(b) < 0$, then there is a $c$ between $a$ and $b$ such that $f(c) = 0$.",
+      "C": "There exist polynomials $q(x)$ and $r(x)$ such that $f(x) = g(x)q(x) + r(x)$.",
+      "D": "If $f(x)$ is divided by $x - c$, then the remainder is $f(c)$."
+    },
+    "key": "A"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1": {
+      "sub": "ሁለት መንታ የሚመስሉ theorems — አንዱ ብቻ Factor Theorem ነው። የትኛው?",
+      "tts": "ሁለት መንታ የሚመስሉ ቲዮረሞች። አንዱ ብቻ ፋክተር ቲዮረም ነው። የትኛው?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) — ጥያቄ 2። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ሒሳብ፣ የማህበራዊ ሳይንስ፣ ጥያቄ ቁጥር ሁለት። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "ከሚከተሉት ውስጥ Factor Theorem-ን የሚገልጸው የትኛው ነው?",
+      "tts": "ጥያቄው እንዲህ ይላል። ከሚከተሉት ውስጥ፣ ፋክተር ቲዮረምን የሚገልጸው የትኛው ነው?"
+    },
+    "optAB": {
+      "sub": "A  f(c) = 0 ⇔ (x − c) factor ነው · B  f(a)f(b) < 0 ከሆነ በመካከል root አለ",
+      "tts": "ኤ፣ ኤፍ ኦፍ ሲ ዜሮ የሚሆነው፣ ኤክስ ሲቀነስ ሲ ፋክተር ሲሆን ብቻ ነው። ቢ፣ ምልክቱ ከተቀየረ፣ በመካከል ሥር አለ።"
+    },
+    "optCD": {
+      "sub": "C  f(x) = g(x)q(x) + r(x) · D  በ (x − c) ሲካፈል remainder-ኡ f(c) ነው",
+      "tts": "ሲ፣ ኤፍ እኩል ጂ ጊዜ ኪው፣ ሲደመር አር። ዲ፣ በኤክስ ሲቀነስ ሲ ሲካፈል፣ ቀሪው ኤፍ ኦፍ ሲ ነው።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች D-ን ይመርጣሉ፦ (x − c) እና f(c) እዚያም አሉ! ግን የየትኛው theorem ነው?",
+      "tts": "ብዙዎች ዲን ይመርጣሉ። ኤክስ ሲቀነስ ሲ፣ እና ኤፍ ኦፍ ሲ፣ እዚያም አሉ። ግን የየትኛው ቲዮረም ነው?"
+    },
+    "graph": {
+      "sub": "ምሳሌ፦ f(x) = x³ − 2x² + x − 2 · graph-ኡ x = 2 ላይ ይቆርጣል → f(2) = 0 (root)",
+      "tts": "ይህንን ፖሊኖሚያል እንውሰድ። ግራፉ፣ የኤክስ ዘንግን ሁለት ላይ ይቆርጣል። ኤፍ ኦፍ ሁለት፣ ዜሮ ነው።"
+    },
+    "synth": {
+      "sub": "synthetic division በ (x − 2)፦ አውርድ → አባዛ → ደምር…",
+      "tts": "በሲንተቲክ ዲቪዥን፣ በኤክስ ሲቀነስ ሁለት እናካፍል። አውርድ፣ አባዛ፣ ደምር።"
+    },
+    "rem0": {
+      "sub": "remainder = 0 → (x − 2) factor ነው!",
+      "tts": "ቀሪው ዜሮ ሆነ! ስለዚህ፣ ኤክስ ሲቀነስ ሁለት፣ ፋክተር ነው።"
+    },
+    "peel": {
+      "sub": "f(x) = (x − 2)(x² + 1) — factor-ኡ ከ graph-ኡ ተላጦ ይወጣል",
+      "tts": "ፖሊኖሚያሉ ይፈታታል። ኤክስ ሲቀነስ ሁለት፣ ጊዜ ኤክስ ስኩዌር ሲደመር አንድ።"
+    },
+    "iff": {
+      "sub": "በተገላቢጦሽ፦ f(x) = (x − c)·q(x) → f(c) = 0·q(c) = 0 · ⇔ ይህ ነው Factor Theorem",
+      "tts": "በተገላቢጦሽም፣ ፋክተር ከሆነ፣ ኤፍ ኦፍ ሲ ዜሮ ነው። ይህ ነው ፋክተር ቲዮረም።"
+    },
+    "contrast": {
+      "sub": "አሁን በ (x − 1) እናካፍል (1 root አይደለም)፦ remainder = −2",
+      "tts": "አሁን በኤክስ ሲቀነስ አንድ እናካፍል። ቀሪው፣ አሉታዊ ሁለት ሆነ።"
+    },
+    "contrast2": {
+      "sub": "f(1) = −2 = remainder → ቀሪው f(c) ነው፤ ይህ Remainder Theorem ነው (ምርጫ D)",
+      "tts": "ኤፍ ኦፍ አንድም፣ አሉታዊ ሁለት ነው። ቀሪው ኤፍ ኦፍ ሲ ነው፤ ይህ ሪማይንደር ቲዮረም ነው፣ ምርጫ ዲ።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A · f(c) = 0 ⇔ (x − c) factor ነው",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+    },
+    "whynot": {
+      "sub": "D = Remainder Theorem · B = Location Theorem · C = Division Algorithm — Factor Theorem አይደሉም",
+      "tts": "ዲ፣ ሪማይንደር ቲዮረም ነው። ቢ፣ ሎኬሽን ቲዮረም። ሲ፣ ዲቪዥን አልጎሪዝም። ፋክተር ቲዮረም አይደሉም።"
+    },
+    "tip": {
+      "sub": "አስታውሱ፦ Remainder → f(c) ዋጋው ነው · Factor → f(c) = 0",
+      "tts": "አስታውሱ። ሪማይንደር፣ ዋጋው ነው። ፋክተር፣ ዜሮ ነው።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ f(c) = 0 ⇔ factor · remainder = f(c) · ምልክት ከተቀየረ root አለ",
+      "tts": "ኤፍ ኦፍ ሲ ዜሮ ከሆነ ፋክተር ነው። ቀሪው ሁልጊዜ ኤፍ ኦፍ ሲ ነው። ምልክቱ ከተቀየረ ሥር አለ።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 3",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሶስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ሒሳብ ጥያቄ 2፦ Factor Theorem-ን የሚገልጸው የትኛው ነው?",
+      "tts": "ጥያቄ ሁለት። ፋክተር ቲዮረምን የሚገልጸው የትኛው ነው? አራቱንም አንብቡ።"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_synth": {
+      "sub": "f(2) = 0 → በ (x − 2) ስናካፍል remainder = 0 → factor ነው!",
+      "tts": "ኤፍ ኦፍ ሁለት ዜሮ ነው። በኤክስ ሲቀነስ ሁለት ስናካፍል፣ ቀሪው ዜሮ። ስለዚህ፣ ፋክተር ነው።"
+    },
+    "tt_rem": {
+      "sub": "c = 1፦ remainder = −2 = f(1) → ይህ Remainder Theorem ነው (D)",
+      "tts": "በአንድ ስናካፍል ግን፣ ቀሪው ኤፍ ኦፍ አንድ ነው። ይህ ሪማይንደር ቲዮረም ነው፣ ምርጫ ዲ።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 3 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሶስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "intro",
+      "q1",
+      "optAB",
+      "optCD",
+      "pause",
+      "trap",
+      "graph",
+      "synth",
+      "rem0",
+      "peel",
+      "iff",
+      "contrast",
+      "contrast2",
+      "answer",
+      "whynot",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook1",
+      "tt_q",
+      "tt_pause",
+      "tt_synth",
+      "tt_rem",
+      "answer",
+      "tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 2 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "graph": "graph፣ root እና synthetic division",
+    "contrast": "Remainder Theorem (ምርጫ D)",
+    "answer": "መልስ፣ ምክር እና ማጠቃለያ (Answer & recap)"
+  }
+}
