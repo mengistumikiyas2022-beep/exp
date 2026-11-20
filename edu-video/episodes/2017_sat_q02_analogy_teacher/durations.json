@@ -68,5 +68,70 @@
   "file": "roles.wav",
   "dur": 7.68,
   "hash": "faf914070b"
+ },
+ "bridge": {
+  "file": "bridge.wav",
+  "dur": 7.31,
+  "hash": "49e4c64f5f"
+ },
+ "school": {
+  "file": "school.wav",
+  "dur": 7.35,
+  "hash": "beccf56e86"
+ },
+ "testD": {
+  "file": "testD.wav",
+  "dur": 9.04,
+  "hash": "9c019c7388"
+ },
+ "swap": {
+  "file": "swap.wav",
+  "dur": 8.78,
+  "hash": "def6542933"
+ },
+ "testAC": {
+  "file": "testAC.wav",
+  "dur": 11.6,
+  "hash": "07b1c825a3"
+ },
+ "testB": {
+  "file": "testB.wav",
+  "dur": 7.03,
+  "hash": "518cb185de"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 4.29,
+  "hash": "f95356d7df"
+ },
+ "whynot": {
+  "file": "whynot.wav",
+  "dur": 10.19,
+  "hash": "16ad153468"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 8.01,
+  "hash": "ae4888833a"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 8.71,
+  "hash": "5d048d6746"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 6.0,
+  "hash": "b66979867b"
+ },
+ "tt_bridge": {
+  "file": "tt_bridge.wav",
+  "dur": 10.38,
+  "hash": "16f1e4156e"
+ },
+ "tt_test": {
+  "file": "tt_test.wav",
+  "dur": 11.14,
+  "hash": "49bd7fd7f1"
  }
 }

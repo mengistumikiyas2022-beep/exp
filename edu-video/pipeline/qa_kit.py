@@ -178,6 +178,25 @@ class QAScene(VoiceScene):
         for m in mobs:
             self.remove(m)
 
+    def drop(self, *mobs, rt=0.4):
+        """Fade out and truly remove `mobs`, including any wrapper group left on stage by LaggedStart /
+        AnimationGroup / VGroup(...) that only holds these mobjects (otherwise they reappear later)."""
+        mobs = [m for m in mobs if m is not None]
+        if not mobs:
+            return
+        gone = set()
+        for m in mobs:
+            gone.update(id(x) for x in m.get_family())
+        for m in mobs:
+            m.suspend_updating()
+        if rt > 0:
+            self.play(*[FadeOut(m) for m in mobs], run_time=rt)
+        self.remove(*mobs)
+        for top in list(self.mobjects):   # wrappers whose whole content was dropped
+            fam = top.get_family()[1:]
+            if fam and all(id(x) in gone or not x.has_points() for x in fam) and any(id(x) in gone for x in fam):
+                self.remove(top)
+
     def frozen(self, mob, *anims, **kw):
         mob.suspend_updating()
         self.play(*anims, **kw)

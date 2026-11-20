@@ -42,11 +42,11 @@ Next n per subject = smallest question without `"status": "done"` and without an
 10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
 12. ANSWER tag still hangs over a long neighbouring option during the reveal itself (before any chips).
 13. Shared `readout()` / `gear()` helpers for maths "machine" explanations.
-15. `QAScene.clear()` should also drop wrapper groups left on stage by LaggedStart/AnimationGroup (leftover arrows
-    reappear in later scenes; Geography Q2 fixes it locally with swap()).
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-20 · `QAScene.drop(*mobs)`: fade out and truly remove mobjects plus any wrapper group left on stage by
+  LaggedStart/VGroup, so leftovers never reappear in later scenes (Geography Q2's bug).
 - 2026-11-20 · `row_chip(..., cover=0.6)` / `beat_why_wrong(..., cover=0.6)`: readable chips on full-sentence options
   (rows stay dimmed under them); beat_why_wrong fades an ANSWER tag that hangs outside its row first (tested 16:9 + 9:16).
 - 2026-11-20 · `wrap()`: lone punctuation (`:` `=` `—` `→`) is glued to its neighbours so lines never end/start with it,
