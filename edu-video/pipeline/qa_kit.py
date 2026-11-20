@@ -273,7 +273,11 @@ class QAScene(VoiceScene):
         self.sfx("sparkle", -6)
         self.sfx("ding", -10, 0.1)
         tag = self.badge("ANSWER  " + key, color=C_ACC, size=22)
-        if k == 0:   # first row: the stem sits right above it, so hang the tag from the row's bottom edge instead
+        content_right = VGroup(*row[1:]).get_right()[0] if len(row) > 1 else row[0].get_left()[0]
+        inside_x = row[0].get_right()[0] - 0.85 - tag.width / 2
+        if inside_x - tag.width / 2 > content_right + 0.2:   # room inside the row: sit there, overlapping nothing
+            tag.move_to([inside_x, row[0].get_y(), 0]).set_z_index(15)
+        elif k == 0:   # first row: the stem sits right above it, so hang the tag from the row's bottom edge instead
             tag.move_to(row[0].get_corner(DR) + LEFT * (tag.width / 2 + 0.85) + DOWN * (tag.height * 0.5 - 0.03)).set_z_index(15)
         else:
             tag.move_to(row[0].get_corner(UR) + LEFT * (tag.width / 2 + 0.85) + UP * (tag.height * 0.5 - 0.03)).set_z_index(15)
