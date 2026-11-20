@@ -68,5 +68,60 @@
   "file": "synth.wav",
   "dur": 7.99,
   "hash": "69803e3b2d"
+ },
+ "rem0": {
+  "file": "rem0.wav",
+  "dur": 6.08,
+  "hash": "5ac6672eb8"
+ },
+ "peel": {
+  "file": "peel.wav",
+  "dur": 8.16,
+  "hash": "73c3686240"
+ },
+ "iff": {
+  "file": "iff.wav",
+  "dur": 8.0,
+  "hash": "59d2888b36"
+ },
+ "contrast": {
+  "file": "contrast.wav",
+  "dur": 6.73,
+  "hash": "cb8915306b"
+ },
+ "contrast2": {
+  "file": "contrast2.wav",
+  "dur": 10.02,
+  "hash": "e88ffdc0ea"
+ },
+ "whynot": {
+  "file": "whynot.wav",
+  "dur": 10.2,
+  "hash": "63922b2d65"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 5.42,
+  "hash": "f0cda38217"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 9.53,
+  "hash": "9bc468caea"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 7.95,
+  "hash": "c5675dbdc4"
+ },
+ "tt_synth": {
+  "file": "tt_synth.wav",
+  "dur": 9.33,
+  "hash": "3574989ed5"
+ },
+ "tt_rem": {
+  "file": "tt_rem.wav",
+  "dur": 9.1,
+  "hash": "65bd338cf6"
  }
 }

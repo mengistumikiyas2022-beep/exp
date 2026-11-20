@@ -36,7 +36,6 @@ Next n per subject = smallest question without `"status": "done"` and without an
 1. Shared pronunciation lexicon (`pipeline/lexicon.md` + automatic respelling in tts_amharic.py) built from ASR mishears.
 3. Mascot reactions: the brand dial logo blinks/nods on correct reveal and shakes on the trap (playfulness, consistent identity).
 4. Subtle animated background (slow drifting grid/particles at 4 % opacity) behind every scene.
-6. `build_question(..., break_at=";")` preferred stem break (SAT Q2 overrides it locally). TikTok: question card stems wrap badly when they contain blanks ("KEY: LOCK; ____ : Computer") — keep blank+word together.
 7. Auto-trim helper: when a TikTok cut is over 59.5 s, list cue durations and suggest which `tt_*` cue to shorten.
 8. LaTeX options and `[IMG:]` stems in `build_question` natively, plus a 2×2 grid option layout that beat_answer and
    the ✗ chips understand (maths episodes override locally; TikTok option text ends up small).
@@ -46,6 +45,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-20 · `wrap()`: lone punctuation (`:` `=` `—` `→`) is glued to its neighbours so lines never end/start with it,
+  and `break_at=";"` (used by build_question) splits analogy stems at the semicolon. Fixes the Q1 "____ :" / "Computer" break.
 - 2026-11-20 · `QAScene.row_chip(i, content)` + `beat_why_wrong(c, {"A": reason, ...})`: a short "why it's wrong" chip
   lands inside each wrong row, one per spoken phrase, never over the option text (tested 16:9 + 9:16 on SAT Q1).
 - 2026-11-20 · `qa_kit.tex_line()/texwrap()` (LaTeX text wrap with highlight phrases) and `QAScene.at(c, word)` moved

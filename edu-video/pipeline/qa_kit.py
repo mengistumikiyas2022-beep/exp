@@ -85,9 +85,33 @@ def lat(text, size=30, color=INK, weight=NORMAL, **kw):
     return Text(text, font=LAT_FONT, font_size=size, color=color, weight=weight, **kw)
 
 
-def wrap(text, width, size, maker=lat, color=INK, line_buff=0.12, **kw):
-    """Greedy word wrap measured with real glyph widths; returns a left-aligned VGroup of lines."""
-    words, lines, cur = text.split(), [], ""
+def _units(text):
+    """Words, with lone punctuation (':' '=' '—' '→' '::') glued to both neighbours so a line never ends or starts
+    with it ("______ : Computer" stays together)."""
+    words = text.split()
+    out = []
+    i = 0
+    while i < len(words):
+        w = words[i]
+        if len(w) <= 2 and not any(ch.isalnum() for ch in w) and out and i + 1 < len(words):
+            out[-1] = out[-1] + " " + w + " " + words[i + 1]
+            i += 2
+            continue
+        out.append(w)
+        i += 1
+    return out
+
+
+def wrap(text, width, size, maker=lat, color=INK, line_buff=0.12, break_at=None, **kw):
+    """Greedy word wrap measured with real glyph widths; returns a left-aligned VGroup of lines.
+    break_at: e.g. ";" — if the text needs more than one line, break after that character first (each part is then
+    wrapped on its own), so analogies like "PHYSICIAN: HOSPITAL; ____ : School" split at the semicolon."""
+    if break_at and break_at + " " in text and maker(text, size, **kw).width > width:
+        head, tail = text.split(break_at + " ", 1)
+        a = wrap(head + break_at, width, size, maker, color, line_buff, None, **kw)
+        b = wrap(tail, width, size, maker, color, line_buff, break_at, **kw)
+        return VGroup(*a, *b).arrange(DOWN, aligned_edge=LEFT, buff=line_buff)
+    words, lines, cur = _units(text), [], ""
     for w in words:
         trial = (cur + " " + w).strip()
         if cur and maker(trial, size, **kw).width > width:
@@ -201,7 +225,7 @@ class QAScene(VoiceScene):
         W = L["max_w"]
         f_body, f_opt = round(L["body"] * k), round(L["opt"] * k)
         badge = self.badge(self.BADGE)
-        stem = wrap(q["stem"], W, f_body, weight=BOLD)
+        stem = wrap(q["stem"], W, f_body, weight=BOLD, break_at=";")
         self.q_hl = VGroup()
         for line in stem:  # colour the key word(s) ("not") on whichever line they fall
             for h in highlight:
