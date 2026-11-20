@@ -28,5 +28,70 @@
   "file": "hook.wav",
   "dur": 9.51,
   "hash": "cd8c619f1a"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 12.09,
+  "hash": "76a264e82c"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 8.83,
+  "hash": "8dd24e482a"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 3.97,
+  "hash": "663d1589cb"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 11.24,
+  "hash": "bc9ceb2de5"
+ },
+ "meters": {
+  "file": "meters.wav",
+  "dur": 11.82,
+  "hash": "16894993d5"
+ },
+ "water": {
+  "file": "water.wav",
+  "dur": 9.1,
+  "hash": "a813a8d1f5"
+ },
+ "air": {
+  "file": "air.wav",
+  "dur": 9.92,
+  "hash": "2125671aeb"
+ },
+ "soil": {
+  "file": "soil.wav",
+  "dur": 12.83,
+  "hash": "e3a12c6d3e"
+ },
+ "minerals": {
+  "file": "minerals.wav",
+  "dur": 9.22,
+  "hash": "dfd1193e63"
+ },
+ "ethiopia": {
+  "file": "ethiopia.wav",
+  "dur": 11.42,
+  "hash": "caa1288d53"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 4.75,
+  "hash": "fa807a4159"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 7.95,
+  "hash": "819ed1b2fc"
+ },
+ "honest": {
+  "file": "honest.wav",
+  "dur": 10.14,
+  "hash": "245ffd50f0"
  }
 }
