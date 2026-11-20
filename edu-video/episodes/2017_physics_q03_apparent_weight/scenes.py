@@ -45,7 +45,7 @@ def _markup_sub(raw):   # F_B → F<sub>B</sub> on screen (the .srt keeps the pl
 _vs.markup_sub = _markup_sub
 
 if PORTRAIT:
-    G = dict(ox=1.05, oy=0.55, panel_y=4.45)
+    G = dict(ox=1.05, oy=0.35, panel_y=4.45)
 else:
     G = dict(ox=-1.45, oy=0.12, panel_y=2.75)
 
@@ -189,7 +189,7 @@ class Rig:
             set_readout(m[1], self.R(), m[0].get_left() + RIGHT * 0.2)
             m[2].move_to(m[0])
             mk = self.mask.get_value() * (1.0 if self.p.get_value() > -0.02 else 0.0)
-            m[1].set_opacity(1 - mk)
+            m[1].set_opacity(1 - mk).set_z_index(9)   # set_value rebuilds the digits at z 0 (behind the box)
             m[2].set_opacity(mk)
         disp.add_updater(upd_disp)
         self.disp = disp
@@ -275,7 +275,7 @@ class Q03(QAScene):
         full = DashedLine(ax.c2p(1, 0), ax.c2p(1, 10.6), color=DIM, stroke_width=2, dash_length=0.06)
         fl = am("ሙሉ በሙሉ", 20, color=DIM).next_to(full, UP, buff=0.05)
         wl = DashedLine(ax.c2p(0, 10), ax.c2p(1.35, 10), color=C_W, stroke_width=3, dash_length=0.1)
-        wt = mtx(r"W = 10\,\mathrm{N}", C_W, 30).next_to(wl, UP, buff=0.08).align_to(wl, RIGHT)
+        wt = mtx(r"W = 10\,\mathrm{N}", C_W, 30).next_to(wl, UP, buff=0.08).align_to(wl, LEFT).shift(RIGHT * 0.3)
         dot = Dot(ax.c2p(0, 10), radius=0.08, color=C_RD).set_z_index(5)
         dot.add_updater(lambda m: m.move_to(ax.c2p(min(1.35, max(0, rig.p.get_value())), rig.R())))
         self.gr = VGroup(ax, xl, yl, full, fl, wl, wt)
@@ -288,7 +288,7 @@ class Q03(QAScene):
         rig.mask.set_value(1)
         if PORTRAIT:
             title = VGroup(am("ውሃ ውስጥ ሲገባ", 46, weight=BOLD), am("ሚዛኑ ስንት ያሳያል?", 46, weight=BOLD, color=C_RD)
-                           ).arrange(DOWN, buff=0.15).move_to([L["cx"], 4.5, 0])
+                           ).arrange(DOWN, buff=0.15).move_to([L["cx"], 4.8, 0])
         else:
             title = VGroup(am("ውሃ ውስጥ ሲገባ", 52, weight=BOLD), am("ሚዛኑ ስንት ያሳያል?", 52, weight=BOLD, color=C_RD)
                            ).arrange(DOWN, buff=0.18, aligned_edge=LEFT).move_to([3.2, 2.2, 0])
@@ -303,7 +303,7 @@ class Q03(QAScene):
             qm.move_to(rig.P(-0.2, 1.4))
             chips_at = None
         else:
-            qm.move_to([5.6, 2.2, 0])
+            qm.next_to(title, RIGHT, buff=0.3)
             chips_at = [3.2, -0.4, 0]
         self.play(FadeIn(qm, scale=0.4), Flash(rig.disp[0], color=C_RD, line_length=0.3), run_time=c.t(0.12))
         grp = VGroup(title, qm)
@@ -363,7 +363,7 @@ class Q03(QAScene):
         rig = self.rig = self.rig_in(c.t(0.06))
         pan = self.panel(rig)
         ax = self.graph(rig)
-        head = am("ሙከራ", 40, weight=BOLD, color=C_ACCENT).move_to([-4.6, 3.55, 0])
+        head = am("ሙከራ", 40, weight=BOLD, color=C_ACCENT).move_to([-0.3, 3.55, 0])
         self.play(FadeIn(head, shift=DOWN * 0.2), run_time=c.t(0.05))
         c.until(self.at(c, "በአየር"))
         self.sfx("pop", -12)
@@ -374,8 +374,8 @@ class Q03(QAScene):
         wlab = mtx(r"W = 10\,\mathrm{N}", C_W, 34).next_to(warr, RIGHT, buff=0.1).set_z_index(9)
         bg = BackgroundRectangle(wlab, fill_color=BG, fill_opacity=0.8, buff=0.06).set_z_index(8)
         self.sfx("ding", -10)
-        self.play(GrowArrow(warr), FadeIn(bg), FadeIn(wlab), run_time=c.t(0.12))
-        self.frozen(pan, FadeIn(pan[1], shift=UP * 0.2), Create(self.gr[0]), FadeIn(self.gr[1:3]), run_time=c.t(0.12))
+        self.play(GrowArrow(warr), FadeIn(bg), FadeIn(wlab), run_time=c.t(0.08))
+        self.frozen(pan, FadeIn(pan[1], shift=UP * 0.2), Create(self.gr[0]), FadeIn(self.gr[1:3]), run_time=c.t(0.08))
         self.play(Create(self.gr[5]), FadeIn(self.gr[6]), FadeIn(self.gr[3:5]), run_time=c.left(0.5))
         self.add(self.gdot)
         self.drop(warr, wlab, bg, head, rt=max(0.2, c.left(0.6)))
@@ -410,7 +410,7 @@ class Q03(QAScene):
 
     def beat_buoy(self, c):
         rig, ax = self.rig, self.gr[0]
-        br = BraceBetweenPoints(ax.c2p(1.35, 10), ax.c2p(1.35, 6), RIGHT, color=C_FB)
+        br = BraceBetweenPoints(ax.c2p(1.12, 10), ax.c2p(1.12, 6.15), RIGHT, color=C_FB)
         q = lat("?", 36, color=C_FB, weight=BOLD).next_to(br, RIGHT, buff=0.1)
         self.play(FadeOut(self.same), GrowFromCenter(br), FadeIn(q), run_time=c.t(0.12))
         c.until(self.at(c, "ውሃው"))
@@ -491,7 +491,7 @@ class Q03(QAScene):
         self.play(Wiggle(bubble, scale_value=1.15), run_time=0.7)
         c.until(self.at(c, "የፈሰሰው"))
         lab = VGroup(am("የፈሰሰው ውሃ ክብደት", 32, color=C_FB, weight=BOLD), mtx(r"= F_B", C_FB, 48)).arrange(RIGHT, buff=0.2)
-        lab.move_to([4.0, -0.9, 0])
+        lab.move_to([4.2, -0.3, 0])
         arr = Arrow(lab.get_bottom() + LEFT * 0.5, puddle[1].get_top() + UP * 0.05, buff=0.1, color=C_FB, stroke_width=6)
         self.play(FadeIn(lab, shift=UP * 0.2), GrowArrow(arr), Indicate(puddle, color=C_FB), run_time=c.t(0.14))
         self.wait(max(1 / 30, c.left(0.5)))
@@ -602,7 +602,7 @@ class YouTube(Q03):
             self.play(Write(self.q_stem), run_time=c.t(0.35))
             c.until(self.at(c, "አፓረንት"))
             self.play(Indicate(self.q_hl, color=C_RD, scale_factor=1.15), run_time=max(0.3, c.left(0.6)))
-        with self.cue("opts") as c:
+        with self.cue("opts", subtitle=False) as c:   # the options are on screen; a 2-line caption would cover row D
             self.beat_opts(c)
         with self.cue("pause") as c:
             self.beat_countdown(c)
