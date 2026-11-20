@@ -22,7 +22,9 @@ Grade 12 (matric / EUEE) students. The pipeline lives in `/home/user/exp/edu-vid
   - Narration (`tts`) is Amharic. Technical terms are transliterated into Ge'ez script; numbers and units are spelled out in words; use `፣` and `።`.
   - Subtitles (`sub`) are Amharic with technical terms in English/Latin.
   - For English-subject or SAT questions, the English words being tested stay in English in `sub`. In `tts`, read them in Ge'ez transliteration.
-  - Story arc: hook (the trap, as a question) → brand → read the question and options → 3-2-1 pause → the tempting wrong answer → animated explanation → reveal → why the others fail → exam tip → "next: Question 2" → outro.
+  - Story arc: hook (the trap, as a question) → brand → read the question and options → 3-2-1 pause → the tempting wrong answer → animated explanation → reveal → why the others fail → exam tip → **recap** → "next: Question N+1" → outro.
+  - Recap (YouTube only): a `recap` cue of three short spoken phrases separated by `፣`/`።`, animated with
+    `self.beat_recap(c, [line1, line2, line3])` (each line ≤ ~40 characters, Amharic with Latin terms).
 - Reusing audio: after writing `script.json`, run `python tools/reuse_audio.py episodes/<EP>`. It copies every cue whose
   `tts` text is identical to an already-voiced cue in any episode (wav + its durations.json entry, cache hash intact).
   Reuse saves about 2 minutes of CPU per cue, so keep stock lines (pause, lab, outro, tt_pause, next, tt_cta) word-for-word

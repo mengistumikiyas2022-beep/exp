@@ -53,5 +53,70 @@
   "file": "anode.wav",
   "dur": 9.51,
   "hash": "616f644e0e"
+ },
+ "cathode": {
+  "file": "cathode.wav",
+  "dur": 10.18,
+  "hash": "521abe20d4"
+ },
+ "bridge": {
+  "file": "bridge.wav",
+  "dur": 6.39,
+  "hash": "b74716540b"
+ },
+ "mnemonic": {
+  "file": "mnemonic.wav",
+  "dur": 8.24,
+  "hash": "56c92d5226"
+ },
+ "formula": {
+  "file": "formula.wav",
+  "dur": 4.51,
+  "hash": "3534126211"
+ },
+ "ladder": {
+  "file": "ladder.wav",
+  "dur": 10.66,
+  "hash": "747193faba"
+ },
+ "solve": {
+  "file": "solve.wav",
+  "dur": 9.49,
+  "hash": "0d0a9e2dc7"
+ },
+ "whatif": {
+  "file": "whatif.wav",
+  "dur": 11.27,
+  "hash": "1b6eb5fdf8"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 3.5,
+  "hash": "723f4b5352"
+ },
+ "whynot": {
+  "file": "whynot.wav",
+  "dur": 9.56,
+  "hash": "edb6e01b18"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 7.98,
+  "hash": "d98791bf7d"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 5.07,
+  "hash": "f921aa6f0e"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 7.27,
+  "hash": "f608e25587"
+ },
+ "tt_flow": {
+  "file": "tt_flow.wav",
+  "dur": 11.19,
+  "hash": "e4141908ef"
  }
 }

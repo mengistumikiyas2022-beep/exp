@@ -308,6 +308,29 @@ class QAScene(VoiceScene):
         self.wait(max(0, min(0.3, c.left(0.2))))
         return g
 
+    def beat_recap(self, c, lines, head="ማጠቃለያ", color=C_GOOD):
+        """Animated recap card before the outro: up to 3 short lines, each ticked off with a popping check as the
+        narrator reaches it (one spoken phrase per line, separated by ፣/።). Returns the card group."""
+        rows = VGroup(*[VGroup(check_mark(r=0.2), am(t, L["body"] - 4, color=INK)).arrange(RIGHT, buff=0.3)
+                        for t in lines[:3]]).arrange(DOWN, aligned_edge=LEFT, buff=0.34)
+        g = self.card(head, [rows], color)
+        box, content = g
+        for r in rows:
+            r[0].set_opacity(0)
+            r[1].set_opacity(0)
+        self.sfx("whoosh", -12)
+        self.play(FadeIn(box, scale=0.9), Write(content[0]), run_time=c.t(0.12))
+        n = len(rows)
+        for i, r in enumerate(rows):
+            c.until(c.onset(i, 0.15 + 0.7 * i / max(n, 1)) - 0.05)
+            self.sfx("pop", -12)
+            self.play(r[0].animate.set_opacity(1).scale(1.0), FadeIn(r[1].set_opacity(1), shift=RIGHT * 0.3),
+                      Flash(r[0], color=color, line_length=0.18, num_lines=10, flash_radius=0.3),
+                      run_time=min(0.55, max(0.2, c.left(0.4))))
+        self.play(LaggedStart(*[Indicate(r[0], color=C_ACC, scale_factor=1.25) for r in rows], lag_ratio=0.25),
+                  run_time=max(0.3, min(1.0, c.left(0.6))))
+        return g   # exiting the cue waits out the rest of the voice
+
     def beat_next(self, c, qno, topic):
         """Series continuity: what the next episode solves."""
         nxt = lat(f"Question {qno}", 60, weight=BOLD, color=C_ACCENT)

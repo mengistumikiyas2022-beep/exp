@@ -34,7 +34,6 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 ## Upgrade backlog (top = next)
 1. Shared pronunciation lexicon (`pipeline/lexicon.md` + automatic respelling in tts_amharic.py) built from ASR mishears.
-2. Shared "recap" beat in qa_kit: 3-line animated summary card before the outro (YouTube) — boosts retention.
 3. Mascot reactions: the brand dial logo blinks/nods on correct reveal and shakes on the trap (playfulness, consistent identity).
 4. Subtle animated background (slow drifting grid/particles at 4 % opacity) behind every scene.
 6. TikTok: question card stems wrap badly when they contain blanks ("KEY: LOCK; ____ : Computer") — keep blank+word together.
@@ -47,6 +46,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 13. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-20 · `QAScene.beat_recap(c, lines)`: animated 3-line recap card, each line ticked with a popping check on its
+  spoken phrase. YouTube cuts should use it in a `recap` cue right after the exam tip (tested 16:9 + 9:16).
 - 2026-11-20 · Round stroke joints for every VMobject (patched once in `voicesync.py`): thick text outlines on thumbnails
   no longer grow miter spikes. Re-rendered and republished the Physics Q2 and Maths (Natural) Q1 thumbnails.
 - 2026-11-20 · `tools/reuse_audio.py`: copies identical-text cues (wav + hashed durations entry) from any voiced episode;
