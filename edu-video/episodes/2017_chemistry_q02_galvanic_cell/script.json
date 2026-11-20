@@ -1,0 +1,159 @@
+{
+  "episode": "2017_chemistry_q02_galvanic_cell",
+  "series": "2017_chemistry",
+  "question_no": 2,
+  "title_am": "2017 ማትሪክ ኬሚስትሪ · ጥያቄ 2 — Galvanic cell · E°",
+  "source": "Grade 12 national (university entrance) exam, Chemistry, 2017 E.C., Question 2 — verbatim from a third-party online archive (see series/2017_chemistry.json; internal only). Figure redrawn in Manim from figure.webp.",
+  "question": {
+    "n": 2,
+    "stem": "Consider the following galvanic cell:\n [IMG:https://kehulum.com/queimgs/files/Chemistry2017EC202425GC-6900a3f61d9be3.86023441.webp] \n﻿When the Zn strip was connected to metal 'B' at 25°C, the voltmeter shows 0.51 V. Which of the following is the standard reduction potential of metal 'B'? ($E^\\circ_{\\mathrm{Zn}^{2+}/\\mathrm{Zn}} = -0.76$ V)",
+    "options": {
+      "A": "$E^\\circ_{\\mathrm{B}^{2+}/\\mathrm{B}} = 1.27$ V",
+      "B": "$E^\\circ_{\\mathrm{B}^{2+}/\\mathrm{B}} = 0.25$ V",
+      "C": "$E^\\circ_{\\mathrm{B}^{2+}/\\mathrm{B}} = -1.27$ V",
+      "D": "$E^\\circ_{\\mathrm{B}^{2+}/\\mathrm{B}} = -0.25$ V"
+    },
+    "key": "D"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1": {
+      "sub": "0.51 V! የ metal B E° ስንት ነው?",
+      "tts": "ዜሮ ነጥብ ሃምሳ አንድ ቮልት! የሜታል ቢ ፖቴንሻል ስንት ነው?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ኬሚስትሪ — ጥያቄ 2። Galvanic cell!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ኬሚስትሪ፣ ጥያቄ ቁጥር ሁለት።"
+    },
+    "q1": {
+      "sub": "Zn strip ከ metal B ጋር ሲገናኝ voltmeter 0.51 V ያሳያል",
+      "tts": "የዚንክ ዘንግ ከሜታል ቢ ጋር ሲገናኝ፣ ቮልትሜትሩ ዜሮ ነጥብ ሃምሳ አንድ ቮልት ያሳያል።"
+    },
+    "q2": {
+      "sub": "E°(Zn²⁺/Zn) = −0.76 V ከሆነ፣ የ metal B standard reduction potential ስንት ነው?",
+      "tts": "ዚንክ ኔጌቲቭ ዜሮ ነጥብ ሰባ ስድስት ቮልት ከሆነ፣ የቢ ስታንዳርድ ሪዳክሽን ፖቴንሻል ስንት ነው?"
+    },
+    "opts": {
+      "sub": "A 1.27 V · B 0.25 V · C −1.27 V · D −0.25 V",
+      "tts": "ኤ፣ አንድ ነጥብ ሃያ ሰባት። ቢ፣ ዜሮ ነጥብ ሃያ አምስት። ሲ፣ ኔጌቲቭ አንድ ነጥብ ሃያ ሰባት። ዲ፣ ኔጌቲቭ ዜሮ ነጥብ ሃያ አምስት።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች፦ 0.51 + 0.76 = 1.27 → A! እውነት ነው?",
+      "tts": "ብዙዎች፣ ሁለቱን ቁጥሮች ደምረው፣ አንድ ነጥብ ሃያ ሰባት፣ ኤ ይላሉ። እውነት ነው?"
+    },
+    "flow": {
+      "sub": "ቀስቶቹን እዩ፦ e⁻ ከ Zn ወጥተው፣ በሽቦው ወደ metal B ይሄዳሉ",
+      "tts": "ፍላጻዎቹን ተመልከቱ። ኤሌክትሮኖች ከዚንክ ወጥተው፣ በሽቦው ወደ ሜታል ቢ ይሄዳሉ።"
+    },
+    "anode": {
+      "sub": "Zn → Zn²⁺ + 2e⁻ · e⁻ መስጠት = oxidation → Zn anode ነው፤ ዘንጉ ይሳሳል",
+      "tts": "ዚንክ ኤሌክትሮን ይሰጣል፤ ይህ ኦክሲዴሽን ነው። ስለዚህ ዚንክ አኖድ ነው፣ ዘንጉም ይሳሳል።"
+    },
+    "cathode": {
+      "sub": "B²⁺ + 2e⁻ → B · e⁻ መቀበል = reduction → B cathode ነው፤ ዘንጉ ይወፍራል",
+      "tts": "በቢ ዘንግ ላይ፣ አዮኖቹ ኤሌክትሮን ይቀበላሉ። ይህ ሪዳክሽን ነው፤ ቢ ካቶድ ነው፣ ዘንጉም ይወፍራል።"
+    },
+    "bridge": {
+      "sub": "Salt bridge፦ ions ይጓዛሉ (cations → cathode · anions → anode) → circuit ይዘጋል",
+      "tts": "ሶልት ብሪጁ ደግሞ፣ አዮኖችን በማጓጓዝ ሰርኪዩቱን ይዘጋል።"
+    },
+    "mnemonic": {
+      "sub": "ለማስታወስ፦ AN OX · RED CAT — Anode = Oxidation · Reduction = Cathode",
+      "tts": "ለማስታወስ ቀላል ነው። አን ኦክስ፣ ሬድ ካት። አኖድ ኦክሲዴሽን፣ ሪዳክሽን ካቶድ።"
+    },
+    "formula": {
+      "sub": "ቀመሩ፦ E°cell = E°cathode − E°anode (ሁለቱም reduction potentials)",
+      "tts": "ቀመሩ ይህ ነው። ኢ ሴል፣ ካቶድ ሲቀነስ አኖድ።"
+    },
+    "ladder": {
+      "sub": "E° መሰላል፦ Zn (anode) −0.76 V ላይ · B (cathode) ከሱ 0.51 V ከፍ ይላል",
+      "tts": "በመሰላሉ ላይ፣ ዚንክ ኔጌቲቭ ዜሮ ነጥብ ሰባ ስድስት ላይ ነው። ቢ ከሱ፣ ዜሮ ነጥብ ሃምሳ አንድ ከፍ ይላል።"
+    },
+    "solve": {
+      "sub": "E°B = 0.51 + (−0.76) = 0.51 − 0.76 = −0.25 V",
+      "tts": "ኢ ቢ፣ ዜሮ ነጥብ ሃምሳ አንድ ሲቀነስ ዜሮ ነጥብ ሰባ ስድስት፤ ኔጌቲቭ ዜሮ ነጥብ ሃያ አምስት!"
+    },
+    "whatif": {
+      "sub": "A (1.27 V) ቢሆን → voltmeter 2.03 V ያሳይ ነበር · C (−1.27 V) ቢሆን → e⁻ ወደ ኋላ ይፈሱ ነበር",
+      "tts": "ኤ ቢሆን፣ ቮልትሜትሩ ሁለት ነጥብ ዜሮ ሶስት ያሳይ ነበር። ሲ ቢሆን ደግሞ፣ ኤሌክትሮኖቹ ወደ ኋላ ይፈሱ ነበር።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ D · E°(B²⁺/B) = −0.25 V",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ ዲ ነው!"
+    },
+    "whynot": {
+      "sub": "A ቁጥሮቹን ደመረ · B የ − ምልክቱን ረሳ · C anode እና cathode አገላበጠ",
+      "tts": "ኤ ቁጥሮቹን ደምሯል። ቢ፣ የኔጌቲቭ ምልክቱን ረስቷል። ሲ ደግሞ፣ አኖድና ካቶድን አገላብጧል።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ e⁻ ቀስቱን ተከተሉ → cathode · E°cell = E°cathode − E°anode",
+      "tts": "የፈተና ምክር። ፍላጻውን ተከተሉ፣ ካቶዱን ፈልጉ። ከዚያ፣ ካቶድ ሲቀነስ አኖድ።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 3",
+      "tts": "ቀጣዩ፣ ጥያቄ ቁጥር ሶስት ነው። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "E°(Zn²⁺/Zn) = −0.76 V · voltmeter 0.51 V → E°(B) የትኛው ነው?",
+      "tts": "ዚንክ ኔጌቲቭ ዜሮ ነጥብ ሰባ ስድስት ነው። የቢ ፖቴንሻል የትኛው ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_flow": {
+      "sub": "e⁻: Zn → B · AN OX · RED CAT → Zn anode · B cathode · E°cell = E°cathode − E°anode",
+      "tts": "ኤሌክትሮኖች ከዚንክ ወደ ቢ ይፈሳሉ። አን ኦክስ፣ ሬድ ካት፤ ዚንክ አኖድ፣ ቢ ካቶድ። ኢ ሴል፣ ካቶድ ሲቀነስ አኖድ።"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "intro",
+      "q1",
+      "q2",
+      "opts",
+      "pause",
+      "trap",
+      "flow",
+      "anode",
+      "cathode",
+      "bridge",
+      "mnemonic",
+      "formula",
+      "ladder",
+      "solve",
+      "whatif",
+      "answer",
+      "whynot",
+      "tip",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook1",
+      "tt_q",
+      "tt_pause",
+      "tt_flow",
+      "solve",
+      "answer",
+      "next"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 2 (Question)",
+    "flow": "ሙከራ፦ ሴሉ ሲሰራ (The cell in action)",
+    "formula": "E°cell ቀመርና መሰላሉ (Formula)",
+    "whatif": "ቢሆንስ? እና መልሱ (What if · Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  }
+}

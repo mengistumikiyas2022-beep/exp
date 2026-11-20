@@ -1,0 +1,171 @@
+{
+  "episode": "2017_physics_q02_wave_types",
+  "series": "2017_physics",
+  "question_no": 2,
+  "title_am": "2017 ማትሪክ ፊዚክስ · ጥያቄ 2 — Transverse or longitudinal: parallel or perpendicular?",
+  "source": "Grade 12 national (university entrance) exam, Physics, 2017 E.C., Question 2 — verbatim from the series manifest series/2017_physics.json (third-party archive; internal only)",
+  "question": {
+    "n": 2,
+    "stem": "Which one of the following statements is correct about transverse and longitudinal waves?",
+    "options": {
+      "A": "The directions of wave motion and vibration of the particles are parallel for transverse waves and perpendicular for longitudinal waves.",
+      "B": "Waves on a string are longitudinal whereas sound waves are transverse.",
+      "C": "The directions of wave motion and vibration of particles are parallel for longitudinal waves but perpendicular for transverse waves.",
+      "D": "A longitudinal wave comprises a series of crests and troughs, whereas a transverse wave comprises a series of compressions and rarefactions."
+    },
+    "key": "C"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1": {
+      "sub": "wave ወደ ቀኝ ይጓዛል — ቢጫው particle ግን ወዴት ይሄዳል?",
+      "tts": "ሞገዱ ወደ ቀኝ ይጓዛል። ቢጫው ቅንጣት ግን፣ ወዴት ይሄዳል?"
+    },
+    "hook2": {
+      "sub": "transverse ወይስ longitudinal? parallel ወይስ perpendicular? ብዙዎች እዚህ ይምታታባቸዋል!",
+      "tts": "ትራንስቨርስ ወይስ ሎንጂቱዲናል? ፓራለል ወይስ ፐርፔንዲኩላር? ብዙዎች እዚህ ይምታታባቸዋል!"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ፊዚክስ — ጥያቄ 2። ጥያቄ በጥያቄ እንፈታለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ፊዚክስ፣ ጥያቄ ቁጥር ሁለት። ጥያቄ በጥያቄ እንፈታለን።"
+    },
+    "q1": {
+      "sub": "ስለ transverse እና longitudinal waves ትክክለኛው አረፍተ ነገር የትኛው ነው?",
+      "tts": "ጥያቄው እንዲህ ይላል። ስለ ትራንስቨርስ እና ሎንጂቱዲናል ሞገዶች፣ ትክክለኛው አረፍተ ነገር የትኛው ነው?"
+    },
+    "optA": {
+      "sub": "A፦ transverse → parallel፤ longitudinal → perpendicular",
+      "tts": "ኤ፣ ለትራንስቨርስ ፓራለል፣ ለሎንጂቱዲናል ደግሞ ፐርፔንዲኩላር ነው ይላል።"
+    },
+    "optB": {
+      "sub": "B፦ string ላይ ያለው wave → longitudinal፤ sound → transverse",
+      "tts": "ቢ፣ የገመድ ሞገድ ሎንጂቱዲናል፣ ድምፅ ደግሞ ትራንስቨርስ ነው ይላል።"
+    },
+    "optC": {
+      "sub": "C፦ longitudinal → parallel፤ transverse → perpendicular",
+      "tts": "ሲ፣ ለሎንጂቱዲናል ፓራለል፣ ለትራንስቨርስ ደግሞ ፐርፔንዲኩላር ነው ይላል።"
+    },
+    "optD": {
+      "sub": "D፦ crests/troughs ለ longitudinal፣ compressions ለ transverse",
+      "tts": "ዲ፣ ሎንጂቱዲናል ክረስትና ትሮፍ፣ ትራንስቨርስ ደግሞ ኮምፕረሽንና ሬረፋክሽን አለው ይላል።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "A እና C፦ parallel እና perpendicular ቦታ ብቻ ተቀያይሯል!",
+      "tts": "ኤ እና ሲ፣ አንድ አይነት ቃላት ናቸው። ፓራለል እና ፐርፔንዲኩላር ብቻ፣ ቦታ ተቀያይረዋል። ብዙዎች እዚህ ይሸወዳሉ።"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "trans": {
+      "sub": "ገመድ ላይ ያለ wave ወደ ቀኝ ይጓዛል፤ ከፍታዎቹ crest፣ ዝቅታዎቹ trough ይባላሉ",
+      "tts": "ይህ በገመድ ላይ ያለ ሞገድ ነው። ሞገዱ ወደ ቀኝ ይጓዛል። ከፍታዎቹ ክረስት፣ ዝቅታዎቹ ደግሞ ትሮፍ ይባላሉ።"
+    },
+    "transP": {
+      "sub": "ቢጫውን particle ተከተሉት፦ ላይና ታች ብቻ — vibration ⊥ wave → transverse",
+      "tts": "ቢጫውን ቅንጣት ተከተሉት። ላይና ታች ብቻ ይመላለሳል። ይህ ፐርፔንዲኩላር ነው፣ ትራንስቨርስ።"
+    },
+    "stadium": {
+      "sub": "ስታዲየም ውስጥ Mexican wave፦ ሰዉ ቆሞ ይቀመጣል፣ ወንበሩን አይለቅም — wave ግን ይጓዛል!",
+      "tts": "ስታዲየም ውስጥ፣ ሜክሲካን ዌቭ አይታችኋል? ሰዉ ቆሞ ይቀመጣል እንጂ፣ ወንበሩን አይለቅም። ሞገዱ ግን ይጓዛል!"
+    },
+    "long": {
+      "sub": "አሁን slinky ከጎን እንግፋ፦ wave አሁንም ወደ ቀኝ፣ coils ግን ወደፊትና ወደኋላ",
+      "tts": "አሁን ደግሞ፣ ስሊንኪን ከጎን እንግፋው። ሞገዱ አሁንም ወደ ቀኝ ይጓዛል። ቀለበቶቹ ግን፣ ወደፊትና ወደኋላ ይርገበገባሉ።"
+    },
+    "longP": {
+      "sub": "ቢጫውን coil ተከተሉት፦ ወደፊትና ወደኋላ — vibration ∥ wave → longitudinal",
+      "tts": "ቢጫውን ቀለበት ተከተሉት። ወደፊትና ወደኋላ ብቻ ይመላለሳል። ይህ ፓራለል ነው፣ ሎንጂቱዲናል።"
+    },
+    "comp": {
+      "sub": "የተጠጋጉት compressions፣ የተራራቁት rarefactions — sound በአየር ውስጥ እንዲህ ይጓዛል",
+      "tts": "የተጠጋጉት ቦታዎች ኮምፕረሽን፣ የተራራቁት ደግሞ ሬረፋክሽን ይባላሉ። ድምፅም በአየር ውስጥ፣ እንዲህ ይጓዛል።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ C",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ ነው።"
+    },
+    "whynot": {
+      "sub": "A ተገልብጧል · B string → transverse · D crests → transverse",
+      "tts": "ኤ፣ ተገልብጧል። ቢ፣ የገመድ ሞገድ ትራንስቨርስ፣ ድምፅ ደግሞ ሎንጂቱዲናል ነው። ዲ፣ ክረስትና ትሮፍ የትራንስቨርስ ናቸው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ ⊥ የተገለበጠ T ነው → T = Transverse · Longitudinal = along (∥)",
+      "tts": "የፈተና ምክር። የፐርፔንዲኩላር ምልክት፣ የተገለበጠ ቲ ነው፤ ቲ ለትራንስቨርስ። ሎንጂቱዲናል ደግሞ፣ ፓራለል።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 3",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሶስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 2፦ vibration ለየትኛው wave parallel፣ ለየትኛው perpendicular ነው?",
+      "tts": "ጥያቄ ሁለት። ንዝረቱ ለየትኛው ሞገድ ፓራለል፣ ለየትኛው ፐርፔንዲኩላር ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ ⊥ የተገለበጠ T ነው → T = Transverse!",
+      "tts": "አስታውሱ፤ ፐርፔንዲኩላር የተገለበጠ ቲ ነው። ቲ ለትራንስቨርስ!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 3 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሶስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "hook2",
+      "intro",
+      "q1",
+      "optA",
+      "optB",
+      "optC",
+      "optD",
+      "pause",
+      "trap",
+      "lab",
+      "trans",
+      "transP",
+      "stadium",
+      "long",
+      "longP",
+      "comp",
+      "answer",
+      "whynot",
+      "tip",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook1",
+      "tt_q",
+      "tt_pause",
+      "transP",
+      "longP",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 2 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "trans": "Transverse wave (ገመድ)",
+    "stadium": "Mexican wave (ስታዲየም)",
+    "long": "Longitudinal wave (slinky)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  }
+}

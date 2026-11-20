@@ -41,8 +41,12 @@ Next n per subject = smallest question without `"status": "done"` and without an
 6. TikTok: question card stems wrap badly when they contain blanks ("KEY: LOCK; ____ : Computer") — keep blank+word together.
 7. Auto-trim helper: when a TikTok cut is over 59.5 s, list cue durations and suggest which `tt_*` cue to shorten.
 8. LaTeX options in `build_question` natively (maths episodes currently override locally).
+9. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
+10. Answer tag (`ANSWER X`) overlaps the row above it in some layouts.
 
 ## Upgrade log
+- 2026-11-20 · Draft length estimate in `voicesync.py` 0.085 → 0.155 s/char (median of 244 real cues), so drafts now
+  predict the real cut length and TikTok overruns show up before the hour-long voice build.
 - 2026-11-20 · `tools/finish_episode.sh`: one-command finish with hard quality gates (ASR, sync drift, TikTok length),
   contact sheets, status/cover update and kit image staging.
 - 2026-11-20 · `qa_kit.lat()` renders Latin text without ligatures and `find_word()` indexes ligature-free text directly,

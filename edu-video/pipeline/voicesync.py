@@ -146,7 +146,7 @@ class VoiceScene(Scene):
             c = Cue(self, cid, dur, speech_onsets(wav))
             self.add_sound(str(wav))
         else:  # draft mode before TTS exists: estimate from text length, silent
-            dur = 0.085 * len(self.script["cues"][cid]["tts"]) + 0.4
+            dur = 0.155 * len(self.script["cues"][cid]["tts"]) + 0.4  # measured median over 244 OmniVoice cues
             c = Cue(self, cid, dur, [])
             print(f"[voicesync] {cid}: no audio yet, using estimated {dur:.1f}s")
         if subtitle:
