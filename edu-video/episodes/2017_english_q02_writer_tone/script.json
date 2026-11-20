@@ -1,0 +1,167 @@
+{
+  "episode": "2017_english_q02_writer_tone",
+  "series": "2017_english",
+  "question_no": 2,
+  "title_am": "2017 ማትሪክ እንግሊዝኛ · ጥያቄ 2 — Reading: the writer's tone",
+  "source": "Grade 12 national exam, English, 2017 E.C. (June/July 2025), booklet 214, Question 2 (Reading Passage I, homelessness) — verbatim from a third-party archive (internal only; see series manifest). Passage text in passage.txt.",
+  "question": {
+    "n": 2,
+    "stem": "Which of the following best describes this passage writer's tone?",
+    "options": {
+      "A": "Appreciation",
+      "B": "Praise",
+      "C": "Appeasement",
+      "D": "Criticism"
+    },
+    "key": "D"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "ጸሐፊው ቤት አልባዎችን ያደንቃል? ወይስ ይተቻል? አንድ ዓረፍተ ነገር ሊያሳስታችሁ ይችላል!",
+      "tts": "ጸሐፊው፣ ቤት አልባዎችን ያደንቃል? ወይስ ይተቻል? አንድ ዓረፍተ ነገር፣ ሊያሳስታችሁ ይችላል።"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ እንግሊዝኛ — ጥያቄ 2። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ እንግሊዝኛ፣ ጥያቄ ቁጥር ሁለት። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "ያው የ homeless ምንባብ። ጥያቄው፦ የጸሐፊው tone በየትኛው ይገለጻል?",
+      "tts": "ያው፣ የቤት አልባዎቹ ምንባብ ነው። ጥያቄው፣ የጸሐፊው ቶን፣ ወይም ቃና፣ በየትኛው ይገለጻል?"
+    },
+    "opts": {
+      "sub": "A · Appreciation   B · Praise   C · Appeasement   D · Criticism",
+      "tts": "ኤ፣ አፕሪሺዬሽን። ቢ፣ ፕሬይዝ። ሲ፣ አፒዝመንት። ዲ፣ ክሪቲሲዝም።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች A ወይም B ይመርጣሉ፦ ጸሐፊው 'deserve every effort' ብሏል። ግን ይህ የሙሉ ምንባቡ tone ነው?",
+      "tts": "ብዙዎች፣ ኤ ወይም ቢን ይመርጣሉ። ጸሐፊው፣ እርዳታ ይገባቸዋል ብሏል። ግን፣ ይህ የሙሉ ምንባቡ ቃና ነው?"
+    },
+    "words1": {
+      "sub": "Appreciation = ማድነቅ፣ ዋጋ መስጠት · Praise = በግልጽ ማሞገስ። ሁለቱም positive ናቸው",
+      "tts": "አፕሪሺዬሽን፣ ማድነቅ ነው። ፕሬይዝ፣ በግልጽ ማሞገስ ነው። ሁለቱም፣ አዎንታዊ ናቸው።"
+    },
+    "words2": {
+      "sub": "Appeasement = ለማረጋጋት እሺ ብሎ መሸነፍ · Criticism = ስህተትን ማውጣት፣ መተቸት",
+      "tts": "አፒዝመንት፣ ለማረጋጋት፣ እሺ ብሎ መሸነፍ ነው። ክሪቲሲዝም፣ ስህተትን አውጥቶ መተቸት ነው።"
+    },
+    "meter": {
+      "sub": "ዘዴው፦ tone meter። እያንዳንዱ ስሜት ያለው ቃል መርፌውን ያንቀሳቅሳል",
+      "tts": "ዘዴው፣ የቃና መለኪያ ነው። እያንዳንዱ ስሜት ያለው ቃል፣ መርፌውን ያንቀሳቅሳል።"
+    },
+    "ev1": {
+      "sub": "¶1፦ 'haggard character' · 'a danger to public safety' → መርፌው ወደ ግራ",
+      "tts": "አንቀጽ አንድ። ሃገርድ ካራክተር። ኤ ዴንጀር ቱ ፐብሊክ ሴፍቲ፣ ለህዝብ ደህንነት አደጋ። መርፌው፣ ወደ ግራ!"
+    },
+    "ev2": {
+      "sub": "¶2–3፦ ተጠያቂዎቹ 'the homeless themselves' ናቸው · 'chosen the life styles they lead'",
+      "tts": "አንቀጽ ሁለትና ሶስት። ተጠያቂዎቹ፣ ቤት አልባዎቹ ራሳቸው ናቸው። ህይወታቸውን፣ መርጠውታል።"
+    },
+    "ev3": {
+      "sub": "¶4–5 ይለሰልሳል፦ 'deserve every effort' · 'responsible citizens' → ትንሽ ወደ ቀኝ",
+      "tts": "አንቀጽ አራትና አምስት ግን ይለሰልሳል። ዲዘርቭ ኤቭሪ ኤፈርት። ሪስፖንሲብል ሲቲዝንስ።"
+    },
+    "ev4": {
+      "sub": "ግን፦ 'But they are not the real problem.' — ይህ concession ነው፤ ለማለዘብ የገባ ክፍል",
+      "tts": "ቀጥሎ ግን፣ ባት ዘይ አር ኖት ዘ ሪል ፕሮብለም ይላል። ይህ፣ ለማለዘብ የገባ ክፍል ነው።"
+    },
+    "ev5": {
+      "sub": "¶6፦ 'simply laziness' · 'use the system' · 'no responsibility at all' → ቀይ ዞን!",
+      "tts": "አንቀጽ ስድስት። ሲምፕሊ ሌዚነስ። ዩዝ ዘ ሲስተም። ኖ ሪስፖንሲቢሊቲ አት ኦል። ቀይ ዞን!"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ D — Criticism",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ዲ፣ ክሪቲሲዝም ነው።"
+    },
+    "whyAB": {
+      "sub": "A እና B positive ናቸው — ጸሐፊው ግን ዋናውን ቡድን ይተቻል",
+      "tts": "ኤና ቢ፣ አዎንታዊ ናቸው። ጸሐፊው ግን፣ ዋናውን ቡድን ይተቻል።"
+    },
+    "whyC": {
+      "sub": "C፦ Appeasement = ለማረጋጋት መሸነፍ። ጸሐፊው ግን ጥፋቱን በቀጥታ ይናገራል — 'That group is the homeless themselves.'",
+      "tts": "ሲ፣ አፒዝመንት፣ ለማረጋጋት መሸነፍ ነው። ጸሐፊው ግን፣ ጥፋቱን በቀጥታ ይናገራል።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ tone = የሙሉ ምንባቡ ስሜት። አንድ ዓረፍተ ነገር ሳይሆን፣ ብዙዎቹ ቃላት ወዳሉበት ሂዱ",
+      "tts": "የፈተና ምክር። ቶን ሲጠየቅ፣ አንድ ዓረፍተ ነገር ብቻ አትዩ። ብዙዎቹ ቃላት ወዳሉበት ሂዱ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ ቃላት መርፌውን ያንቀሳቅሳሉ · concession ቃና አይደለም · ይህ ጸሐፊ ይተቻል",
+      "tts": "ቃላት፣ መርፌውን ያንቀሳቅሳሉ። ለማለዘብ የገባ ክፍል፣ ቃና አይደለም። ይህ ጸሐፊ፣ ይተቻል።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 3 — 'I would rather report otherwise'",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሶስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 2፦ የጸሐፊው tone? Appreciation · Praise · Appeasement · Criticism",
+      "tts": "ጥያቄ ሁለት። የዚህ ምንባብ ጸሐፊ ቃና ምንድን ነው? አፕሪሺዬሽን፣ ፕሬይዝ፣ አፒዝመንት፣ ወይስ ክሪቲሲዝም?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_meter": {
+      "sub": "'danger to public safety' ← · 'deserve every effort' ለአፍታ → · 'laziness' · 'no responsibility' ← ቀይ ዞን!",
+      "tts": "ዴንጀር ቱ ፐብሊክ ሴፍቲ፣ ወደ ግራ። ዲዘርቭ ኤቭሪ ኤፈርት፣ ለአፍታ ወደ ቀኝ። ሌዚነስ፣ ኖ ሪስፖንሲቢሊቲ፣ ቀይ ዞን!"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ tone = የሙሉ ምንባቡ ስሜት — ብዙዎቹ ቃላት ወዳሉበት ሂዱ!",
+      "tts": "አስታውሱ፤ ቶን የሙሉ ምንባቡ ስሜት ነው። ብዙዎቹ ቃላት ወዳሉበት ሂዱ!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 3 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሶስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "words1",
+      "words2",
+      "meter",
+      "ev1",
+      "ev2",
+      "ev3",
+      "ev4",
+      "ev5",
+      "answer",
+      "whyAB",
+      "whyC",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_meter",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 2 እና ወጥመዱ (Question & trap)",
+    "words1": "አራቱ ቃላት (The four words)",
+    "meter": "Tone meter፦ ማስረጃ ሰብስቡ",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}
