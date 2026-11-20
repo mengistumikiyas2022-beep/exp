@@ -41,6 +41,8 @@ def fit(m, w=None):
 
 
 def lat(text, size=30, color=INK, weight=NORMAL, **kw):
+    # ligatures off: Pango otherwise merges fi/fl/ff into one glyph and find_word() highlights drift
+    kw.setdefault("disable_ligatures", True)
     return Text(text, font=LAT_FONT, font_size=size, color=color, weight=weight, **kw)
 
 
@@ -71,6 +73,8 @@ def find_word(line, word):
         before = src[i - 1] if i > 0 else " "
         after = src[i + len(word)] if i + len(word) < len(src) else " "
         if not before.isalpha() and not after.isalpha():
+            if len(line.submobjects) == len(src):   # ligature-free Text: one submobject per character, spaces included
+                return line[i:i + len(word)]
             k = len(src[:i].replace(" ", ""))
             return line[k:k + len(word.replace(" ", ""))]
         i = src.find(word, i + 1)
