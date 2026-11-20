@@ -40,7 +40,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 8. LaTeX options and `[IMG:]` stems in `build_question` natively, plus a 2×2 grid option layout that beat_answer and
    the ✗ chips understand (maths episodes override locally; TikTok option text ends up small).
 10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
-12. Portrait ANSWER tag can still hang over a long next option (when it can't sit inside its row).
+12. ANSWER tag can still hang over a long neighbouring option (both aspects) when it can't sit inside its row;
+    `row_chip(cover=0.6)` option so chips may overlay the dimmed text of full-sentence options (Economics Q2 overrides).
 13. Shared `readout()` / `gear()` helpers for maths "machine" explanations.
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 

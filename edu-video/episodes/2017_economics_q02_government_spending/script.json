@@ -1,0 +1,176 @@
+{
+  "episode": "2017_economics_q02_government_spending",
+  "series": "2017_economics",
+  "question_no": 2,
+  "title_am": "2017 ማትሪክ ኢኮኖሚክስ · ጥያቄ 2 — Government spending and the AD–AS model",
+  "source": "Grade 12 national (university entrance) exam, Economics, 2017 E.C., Question 2 — verbatim from the series manifest (third-party archive; internal only, never cite publicly). No key in the source: answer determined independently (A).",
+  "question": {
+    "n": 2,
+    "stem": "What is the effect of an exogenous increase in government spending?",
+    "options": {
+      "A": "Aggregate demand shifts to the right increasing both output and price level.",
+      "B": "Aggregate demand shifts to the left increasing both output and price level",
+      "C": "Aggregate demand shifts to the left decreasing output and increasing price level.",
+      "D": "Aggregate demand shifts to the right increasing output but decreasing price level."
+    },
+    "key": "A"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook1": {
+      "sub": "መንግስት መንገድ ሲሠራ ዋጋ (price level) ይጨምራል ወይስ ይቀንሳል?",
+      "tts": "መንግስት መንገድ ሲሠራ፣ ዋጋ ይጨምራል ወይስ ይቀንሳል?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ኢኮኖሚክስ — ጥያቄ 2",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኢኮኖሚክስ፣ ጥያቄ ቁጥር ሁለት።"
+    },
+    "q1": {
+      "sub": "exogenous የሆነ የመንግስት ወጪ (government spending) ጭማሪ ምን ውጤት ያስከትላል?",
+      "tts": "ኤክሶጂነስ የሆነ፣ የመንግስት ወጪ ጭማሪ፣ ምን ውጤት ያስከትላል?"
+    },
+    "opts": {
+      "sub": "A ቀኝ: Y↑ P↑ · B ግራ: Y↑ P↑ · C ግራ: Y↓ P↑ · D ቀኝ: Y↑ P↓",
+      "tts": "ኤ፣ ወደ ቀኝ፤ ሁለቱም ይጨምራሉ። ቢ፣ ወደ ግራ፤ ሁለቱም ይጨምራሉ። ሲ፣ ወደ ግራ፤ ዋጋ ይጨምራል። ዲ፣ ወደ ቀኝ፤ ዋጋ ይቀንሳል።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች D ይመርጣሉ፦ ብዙ ምርት ሲኖር ዋጋ ይረክሳል አይደል? ግን እውነት ነው?",
+      "tts": "ብዙዎች ዲን ይመርጣሉ። ብዙ ምርት ሲኖር፣ ዋጋ ይረክሳል ብለው ያስባሉ። ግን እውነት ነው?"
+    },
+    "exo": {
+      "sub": "exogenous = ከሞዴሉ ውጪ የተወሰነ፦ ለምሳሌ መንግስት መንገድ ለመሥራት ይወስናል",
+      "tts": "ኤክሶጂነስ ማለት፣ ከሞዴሉ ውጪ የተወሰነ ማለት ነው። ለምሳሌ፣ መንግስት መንገድ ለመሥራት ሲወስን።"
+    },
+    "endo": {
+      "sub": "price level (P) እና output (Y) ግን በሞዴሉ ውስጥ ይወሰናሉ",
+      "tts": "ዋጋና ምርት ግን፣ በሞዴሉ ውስጥ ይወሰናሉ።"
+    },
+    "ad_def": {
+      "sub": "aggregate demand = የሀገሪቱ ጠቅላላ ወጪ፦ AD = C + I + G + (X − M)",
+      "tts": "አግሪጌት ዲማንድ፣ የሀገሪቱ ጠቅላላ ወጪ ነው። የቤተሰብ ፍጆታ፣ ኢንቨስትመንት፣ የመንግስት ወጪ፣ እና ኔት ኤክስፖርት።"
+    },
+    "g_grow": {
+      "sub": "G (የመንግስት ወጪ) ሲያድግ → ጠቅላላ ወጪው (AD) አብሮ ያድጋል",
+      "tts": "ጂ፣ ማለትም የመንግስት ወጪ ሲያድግ፣ ጠቅላላ ወጪው አብሮ ያድጋል።"
+    },
+    "graph": {
+      "sub": "AD ወደ ታች · AS ወደ ላይ ያዘነብላል · የሚገናኙበት ነጥብ = equilibrium",
+      "tts": "ዲማንድ ወደ ታች፣ ሰፕላይ ወደ ላይ ያዘነብላል። የሚገናኙበት ነጥብ፣ ኢኩሊብሪየም ነው።"
+    },
+    "shift": {
+      "sub": "G ሲጨምር በእያንዳንዱ price level ብዙ ይገዛል → AD ወደ ቀኝ (shift right)",
+      "tts": "ጂ ሲጨምር፣ በእያንዳንዱ ዋጋ ብዙ ይገዛል። ስለዚህ፣ ዲማንድ ወደ ቀኝ ይሄዳል።"
+    },
+    "slide": {
+      "sub": "equilibrium በ AS ላይ ወደ ላይ ይንሸራተታል፦ Y ይጨምራል · P ይጨምራል!",
+      "tts": "ነጥቡ፣ በሰፕላይ ከርቩ ላይ፣ ወደ ላይ ይንሸራተታል። ምርትም ዋጋም ይጨምራሉ!"
+    },
+    "why_up": {
+      "sub": "ለምን P ይጨምራል? ብዙ ለማምረት ወጪ ይጨምራል → ድርጅቶች ከፍ ያለ ዋጋ ይጠይቃሉ",
+      "tts": "ለምን? ብዙ ለማምረት፣ ድርጅቶች ከፍ ያለ ዋጋ ይጠይቃሉ።"
+    },
+    "whatif_left": {
+      "sub": "AD ወደ ግራ ቢሄድስ? Y ይቀንሳል · P ይቀንሳል → B እና C አይሆኑም",
+      "tts": "ግን፣ ዲማንድ ወደ ግራ ቢሄድስ? ምርትም ዋጋም ይቀንሳሉ። ስለዚህ፣ ቢ እና ሲ አይሆኑም።"
+    },
+    "whatif_d": {
+      "sub": "D እንዲሆን AS ራሱ ወደ ቀኝ መሄድ አለበት — G ግን AS-ን አያንቀሳቅስም",
+      "tts": "ዲ እንዲሆን፣ ሰፕላይ ራሱ ወደ ቀኝ መሄድ አለበት። ጂ ግን፣ ሰፕላይን አያንቀሳቅስም።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+    },
+    "whynot": {
+      "sub": "B፦ ወደ ግራ ሲሄድ ሁለቱም ይቀንሳሉ · C፦ የ AS ለውጥ ምልክት ነው · D፦ AS ሳይንቀሳቀስ አይሆንም",
+      "tts": "ቢ ወደ ግራ ሲሄድ ሁለቱም ይቀንሳሉ። ሲ የሰፕላይ ለውጥ ምልክት ነው። ዲ ሰፕላይ ሳይንቀሳቀስ አይሆንም።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ AD ብቻ ሲንቀሳቀስ P እና Y አብረው ይሄዳሉ · በተቃራኒ ከሄዱ AS ተንቀሳቅሷል",
+      "tts": "የፈተና ምክር። ዲማንድ ብቻ ሲንቀሳቀስ፣ ዋጋና ምርት አብረው ይሄዳሉ። በተቃራኒ ከሄዱ፣ ሰፕላይ ተንቀሳቅሷል።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ G የ AD አካል ነው · AD ወደ ቀኝ ይሄዳል · Y እና P ሁለቱም ይጨምራሉ",
+      "tts": "ጂ የዲማንድ አካል ነው። ዲማንድ ወደ ቀኝ ይሄዳል። ምርትና ዋጋ ሁለቱም ይጨምራሉ።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 3 — aggregate supply-ን ምን ይቀይረዋል?",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሶስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 2፦ የመንግስት ወጪ (G) ሲጨምር ምን ይሆናል?",
+      "tts": "ጥያቄ ሁለት። የመንግስት ወጪ ሲጨምር፣ ምን ይሆናል?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_shift": {
+      "sub": "G ሲያድግ AD ወደ ቀኝ ይሄዳል → Y ይጨምራል · P ይጨምራል!",
+      "tts": "ጂ ሲያድግ፣ ዲማንድ ወደ ቀኝ ይሄዳል። ምርትም ዋጋም ይጨምራሉ!"
+    },
+    "tt_trap": {
+      "sub": "P እንዲቀንስ AS መንቀሳቀስ አለበት → D ✗ · ወደ ግራ ሁለቱም ይቀንሳሉ → B C ✗",
+      "tts": "ዋጋ እንዲቀንስ፣ ሰፕላይ መንቀሳቀስ አለበት። ወደ ግራ ደግሞ፣ ሁለቱም ይቀንሳሉ።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 3 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሶስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "exo",
+      "endo",
+      "ad_def",
+      "g_grow",
+      "graph",
+      "shift",
+      "slide",
+      "why_up",
+      "whatif_left",
+      "whatif_d",
+      "answer",
+      "whynot",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook1",
+      "tt_q",
+      "opts",
+      "tt_pause",
+      "tt_shift",
+      "tt_trap",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 2 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "exo": "exogenous ማለት ምን ማለት ነው?",
+    "ad_def": "G በ AD ቀመር ውስጥ (AD = C + I + G + NX)",
+    "graph": "AD–AS ግራፍ፦ AD ወደ ቀኝ (The shift)",
+    "whatif_left": "ሌሎቹ ዓለማት (What if?)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  }
+}
