@@ -40,12 +40,13 @@ Next n per subject = smallest question without `"status": "done"` and without an
 8. LaTeX options and `[IMG:]` stems in `build_question` natively, plus a 2×2 grid option layout that beat_answer and
    the ✗ chips understand (maths episodes override locally; TikTok option text ends up small).
 10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
-12. ANSWER tag can still hang over a long neighbouring option (both aspects) when it can't sit inside its row;
-    `row_chip(cover=0.6)` option so chips may overlay the dimmed text of full-sentence options (Economics Q2 overrides).
+12. ANSWER tag still hangs over a long neighbouring option during the reveal itself (before any chips).
 13. Shared `readout()` / `gear()` helpers for maths "machine" explanations.
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-20 · `row_chip(..., cover=0.6)` / `beat_why_wrong(..., cover=0.6)`: readable chips on full-sentence options
+  (rows stay dimmed under them); beat_why_wrong fades an ANSWER tag that hangs outside its row first (tested 16:9 + 9:16).
 - 2026-11-20 · `wrap()`: lone punctuation (`:` `=` `—` `→`) is glued to its neighbours so lines never end/start with it,
   and `break_at=";"` (used by build_question) splits analogy stems at the semicolon. Fixes the Q1 "____ :" / "Computer" break.
 - 2026-11-20 · `QAScene.row_chip(i, content)` + `beat_why_wrong(c, {"A": reason, ...})`: a short "why it's wrong" chip

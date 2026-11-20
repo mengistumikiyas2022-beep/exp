@@ -349,6 +349,7 @@ class QAScene(VoiceScene):
                   FadeIn(tag, shift=LEFT * 0.2), run_time=c.t(0.18))
         self.play(Flash(row[1], color=C_ACC, line_length=0.35, num_lines=14), run_time=c.left(0.6))
         self.answer_grp = VGroup(marks, tag)
+        self.answer_tag, self.answer_k = tag, k
 
     # ------------------------------------------------------------------ cards
     def card(self, head, body, color=C_ACC, fill="#1A1A12"):
@@ -383,9 +384,11 @@ class QAScene(VoiceScene):
                 t = near
         return max(0.0, t - early)
 
-    def row_chip(self, i, content, color=C_BAD, size=None):
+    def row_chip(self, i, content, color=C_BAD, size=None, cover=0.0):
         """Small 'why' chip inside option row i, right-aligned before the ✓/✗ mark, never over the option text.
-        content: a string (Amharic with Latin terms) or a list of mobjects laid out left→right."""
+        content: a string (Amharic with Latin terms) or a list of mobjects laid out left→right.
+        cover: when the option is a full sentence there is no free space; allow the chip to lie over up to this
+        fraction of the row (right side) — the wrong row's text is dimmed anyway (e.g. cover=0.6)."""
         row = self.opts[i]
         size = size or (22 if PORTRAIT else 24)
         parts = [am(content, size, color=INK)] if isinstance(content, str) else list(content)
@@ -395,24 +398,32 @@ class QAScene(VoiceScene):
         chip = VGroup(box, g.move_to(box))
         left_lim = VGroup(*row[1:]).get_right()[0] + 0.3
         right_lim = row[0].get_right()[0] - (0.75 if PORTRAIT else 0.85)
+        if cover > 0:
+            left_lim = min(left_lim, right_lim - cover * row[0].width)
         if chip.width > right_lim - left_lim:
             chip.scale_to_fit_width(max(0.5, right_lim - left_lim))
         if chip.height > row[0].height - 0.08:
             chip.scale_to_fit_height(row[0].height - 0.08)
         return chip.move_to([right_lim - chip.width / 2, row[0].get_y(), 0]).set_z_index(12)
 
-    def beat_why_wrong(self, c, reasons, color=C_BAD):
+    def beat_why_wrong(self, c, reasons, color=C_BAD, cover=0.0):
         """After beat_answer: one chip per wrong option, each landing on the next spoken phrase of cue c.
         reasons: {"A": "short reason", ...} (or lists of mobjects). Rows are brought back to full opacity first."""
         letters = list(self.opts_letters) if hasattr(self, "opts_letters") else ["A", "B", "C", "D"][:len(self.opts)]
         chips = VGroup()
         items = [(letters.index(k), v) for k, v in reasons.items() if k in letters]
+        tag = getattr(self, "answer_tag", None)   # an ANSWER tag hanging over a neighbour row would collide with chips
+        if tag is not None and tag in self.get_top_level_mobjects() + list(self.mobjects):
+            box = self.opts[self.answer_k][0]
+            inside = tag.get_top()[1] <= box.get_top()[1] + 0.01 and tag.get_bottom()[1] >= box.get_bottom()[1] - 0.01
+            if not inside:
+                self.play(FadeOut(tag), run_time=0.2)
         for n, (i, v) in enumerate(items):
             c.until(c.onset(n, 0.1 + 0.75 * n / max(len(items), 1)) - 0.05)
-            chip = self.row_chip(i, v, color)
+            chip = self.row_chip(i, v, color, cover=cover)
             chips.add(chip)
             self.sfx("pop", -14)
-            self.play(self.opts[i].animate.set_opacity(1), FadeIn(chip, shift=LEFT * 0.2),
+            self.play(self.opts[i].animate.set_opacity(1 if cover == 0 else 0.6), FadeIn(chip, shift=LEFT * 0.2),
                       run_time=min(0.5, max(0.2, c.left(0.3))))
         self.why_chips = chips
         return chips
