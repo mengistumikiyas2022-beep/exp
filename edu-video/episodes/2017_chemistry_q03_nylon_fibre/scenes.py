@@ -181,7 +181,7 @@ class Q03(QAScene):
         else:
             order = pts
         start = order[0] + LEFT * 1.4
-        end = order[-1] + RIGHT * 1.4
+        end = order[-1] + (LEFT if PORTRAIT else RIGHT) * 1.4
         path = VMobject(stroke_color=C_NY, stroke_width=6).set_points_smoothly(
             [start] + [p + (UP if k % 2 else DOWN) * 0.25 for k, p in enumerate(order)] + [end])
         path.set_z_index(-1)
@@ -189,7 +189,8 @@ class Q03(QAScene):
         self.sfx("whoosh", -12)
         self.play(FadeIn(title, shift=DOWN * 0.2), Create(path), run_time=max(0.5, min(1.4, c.left(0.4))))
         c.until(self.at(c, "የትኛው"))
-        qm = lat("?", 110 if PORTRAIT else 120, color=C_NY, weight=BOLD)
+        qm = lat("?", 150 if PORTRAIT else 120, color=C_ACC, weight=BOLD).set_stroke(BG, 8, background=True)
+        qm.set_z_index(5)
         if PORTRAIT:
             qm.move_to(cells.get_center())
         else:
@@ -371,7 +372,7 @@ class Q03(QAScene):
     # ------------------------------------------------------------------ hydrogen-bond ladder
     def ladder(self, n=None, s=None, gap=None, center=None):
         n = n or (8 if PORTRAIT else 13)
-        s = s or (0.66 if PORTRAIT else 0.78)
+        s = s or (0.76 if PORTRAIT else 0.78)
         gap = gap or (1.35 if PORTRAIT else 1.5)
         center = center if center is not None else np.array([L["cx"], 0.0, 0])
         chains = VGroup(*[nylon_chain(n, s, 0.18, phase=k).move_to(center + UP * gap * (1 - k)) for k in range(3)])
@@ -684,7 +685,8 @@ class Q03(QAScene):
         fib = lat("fibre", 50, color=C_NY, weight=BOLD)
         a2 = Arrow(LEFT * 0.5, RIGHT * 0.5, buff=0, color=DIM, stroke_width=5)
         ny = lat("Nylon", 60, color=C_NY, weight=BOLD)
-        row = VGroup(ics, a1, fib, a2, ny).arrange(RIGHT, buff=0.3)
+        row = VGroup(ics, VGroup(a1, fib, a2, ny).arrange(RIGHT, buff=0.3))
+        row.arrange(DOWN, buff=0.4) if PORTRAIT else row.arrange(RIGHT, buff=0.3)
         sub = VGroup(am("polyamide", 32, color=DIM), mtx(r"(\,-\mathrm{CO\!-\!NH}-\,)", C_AM, 42)).arrange(RIGHT, buff=0.2)
         content = VGroup(head, row, sub).arrange(DOWN, buff=0.45)
         fit(content, L["max_w"] - 0.8)
