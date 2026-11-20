@@ -93,5 +93,30 @@
   "file": "honest.wav",
   "dur": 10.14,
   "hash": "245ffd50f0"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 12.81,
+  "hash": "1a42a17548"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 8.52,
+  "hash": "080b6489e9"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 9.28,
+  "hash": "1d4bc44dd8"
+ },
+ "tt_clock": {
+  "file": "tt_clock.wav",
+  "dur": 10.49,
+  "hash": "daa71e3c80"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 7.54,
+  "hash": "9d8e1e1353"
  }
 }

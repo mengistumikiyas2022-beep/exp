@@ -1,0 +1,158 @@
+{
+  "episode": "2017_history_q02_homo_valleys",
+  "series": "2017_history",
+  "question_no": 2,
+  "title_am": "2017 ማትሪክ ታሪክ · ጥያቄ 2 — Genus Homo: Awash እና Omo",
+  "source": "Grade 12 national (university entrance) exam, History (Social Science), 2017 E.C., Question 2 — verbatim from the series manifest (third-party archive; internal only). No key supplied; answer determined independently (B, textbook phrasing; see question.md answer check).",
+  "question": {
+    "n": 2,
+    "stem": "In which of the following pairs of archeological sites in Ethiopia did scientists make major discoveries of the Genus Homo?",
+    "options": {
+      "A": "The Afar region and the Omo valley",
+      "B": "The Awash and Omo valleys",
+      "C": "Aksum and the Awash valley",
+      "D": "Aksum and Melka Kunture"
+    },
+    "key": "B"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "የጥንት የሰው ዘር (Genus Homo) ቅሪተ አካል — በAksum ነው ወይስ በወንዞች ሸለቆ?",
+      "tts": "የጥንት የሰው ዘር ቅሪተ አካል፣ በአክሱም ነው የተገኘው፣ ወይስ በወንዞች ሸለቆ?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ታሪክ — ጥያቄ 2። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ታሪክ፣ ጥያቄ ቁጥር ሁለት። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "በኢትዮጵያ የGenus Homo ዋና ግኝቶች የተገኙት በየትኞቹ ጥንድ archeological sites ነው?",
+      "tts": "ጥያቄው እንዲህ ይላል። በኢትዮጵያ፣ የጂነስ ሆሞ ዋና ግኝቶች የተገኙት፣ በየትኞቹ ጥንድ የአርኪዮሎጂ ቦታዎች ነው?"
+    },
+    "opts": {
+      "sub": "A Afar region እና Omo valley · B Awash እና Omo valleys · C Aksum እና Awash · D Aksum እና Melka Kunture",
+      "tts": "ኤ፣ የአፋር ክልልና የኦሞ ሸለቆ። ቢ፣ የአዋሽና የኦሞ ሸለቆዎች። ሲ፣ አክሱምና የአዋሽ ሸለቆ። ዲ፣ አክሱምና መልካ ቁንጡሬ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች 'Lucy በAfar ተገኘች' ብለው A ይመርጣሉ… ግን Lucy Genus Homo ናት?",
+      "tts": "ብዙዎች፣ ሉሲ በአፋር ስለተገኘች፣ ኤን ይመርጣሉ። ግን ሉሲ፣ ጂነስ ሆሞ ናት?"
+    },
+    "homo": {
+      "sub": "Genus Homo = እኛን (Homo sapiens) የሚያካትት የሰው ዘር · Lucy ግን Australopithecus ናት",
+      "tts": "ጂነስ ሆሞ ማለት፣ እኛን ሆሞ ሳፒየንስን የሚያካትት፣ የሰው ዘር ነው። ሉሲ ግን፣ አውስትራሎፒቴከስ ናት።"
+    },
+    "awash": {
+      "sub": "Awash ወንዝ ከመሃል ደጋ ተነስቶ ወደ Afar ቆላ ይፈሳል",
+      "tts": "አዋሽ ወንዝ፣ ከመሃል ደጋ ተነስቶ፣ ወደ አፋር ቆላ ይፈሳል።"
+    },
+    "herto": {
+      "sub": "Middle Awash · Herto፦ ≈160,000 ዓመት ያስቆጠረ የHomo sapiens የራስ ቅል",
+      "tts": "በመካከለኛው አዋሽ፣ በሄርቶ፣ አንድ መቶ ስልሳ ሺህ ዓመት ያስቆጠረ፣ የሆሞ ሳፒየንስ የራስ ቅል ተገኘ።"
+    },
+    "omo": {
+      "sub": "Omo ወንዝ ደግሞ ወደ ደቡብ፣ ወደ Lake Turkana ይፈሳል",
+      "tts": "ኦሞ ወንዝ ደግሞ፣ ወደ ደቡብ፣ ወደ ቱርካና ሐይቅ ይፈሳል።"
+    },
+    "kibish": {
+      "sub": "Omo Kibish፦ ≈195,000 ዓመት ያስቆጠረ Homo sapiens — ከታወቁት እጅግ ጥንታዊዎቹ አንዱ!",
+      "tts": "በኦሞ ኪቢሽ ደግሞ፣ አንድ መቶ ዘጠና አምስት ሺህ ዓመት ያስቆጠረ፣ የሆሞ ሳፒየንስ ቅሪተ አካል ተገኘ።"
+    },
+    "aksum": {
+      "sub": "Aksum ግን ≈2,000 ዓመት — ከእነዚህ ቅሪቶች ጋር ሲነጻጸር ልክ እንደ ትናንት!",
+      "tts": "አክሱም ግን፣ የሁለት ሺህ ዓመት መንግሥት ነው። ከእነዚህ ቅሪቶች ጋር ሲነጻጸር፣ ልክ እንደ ትናንት ነው!"
+    },
+    "afar": {
+      "sub": "ልብ በሉ፦ Herto በAfar region ውስጥ ነው — ስለዚህ A ሙሉ በሙሉ ስህተት አይደለም",
+      "tts": "ልብ በሉ፣ ሄርቶ፣ በአፋር ክልል ውስጥ ነው። ስለዚህ ኤ፣ ሙሉ በሙሉ ስህተት አይደለም።"
+    },
+    "pair": {
+      "sub": "ግን Afar ሰፊ region ነው · ጥንድ sites የሚባሉት Awash እና Omo valleys ናቸው (መጽሐፉም እንዲሁ ይላል)",
+      "tts": "ግን አፋር፣ ሰፊ ክልል ነው። ጥንዶቹ ቦታዎች፣ የአዋሽና የኦሞ ሸለቆዎች ናቸው፤ መጽሐፉም እንዲሁ ይላል።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B — The Awash and Omo valleys",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ፣ የአዋሽና የኦሞ ሸለቆዎች ነው።"
+    },
+    "why": {
+      "sub": "A Afar = ሰፊ region · C Aksum = 2,000 ዓመት ብቻ · D Melka Kunture ቢኖርም Aksum አይሆንም",
+      "tts": "አፋር ሰፊ ክልል ነው። አክሱም የሁለት ሺህ ዓመት ከተማ ነው። መልካ ቁንጡሬ ቢኖርም አክሱም አይሆንም።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ Homo fossils → Awash እና Omo ሸለቆዎች · Aksum → የመንግሥት ታሪክ (≈2,000 ዓመት)",
+      "tts": "የፈተና ምክር። የሰው ዘር ቅሪት ሲባል፣ አዋሽና ኦሞን አስታውሱ። አክሱም ግን፣ የመንግሥት ታሪክ ነው።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ Awash → Herto · Omo → Kibish · Aksum → በጣም ቅርብ ዘመን",
+      "tts": "አዋሽ ሸለቆ ሄርቶ ነው። ኦሞ ሸለቆ ኪቢሽ ነው። አክሱም በጣም ቅርብ ዘመን ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 3",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሶስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ታሪክ ጥያቄ 2፦ Genus Homo በየትኞቹ ጥንድ sites ተገኘ?",
+      "tts": "ጥያቄ ሁለት። ጂነስ ሆሞ፣ በየትኞቹ ጥንድ ቦታዎች ተገኘ? አፋርና ኦሞ፣ አዋሽና ኦሞ፣ አክሱምና አዋሽ፣ ወይስ አክሱምና መልካ ቁንጡሬ?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_map": {
+      "sub": "Omo Kibish ≈195,000 ዓመት · Herto (Awash) ≈160,000 ዓመት · Aksum ግን ≈2,000 ዓመት ብቻ!",
+      "tts": "ኦሞ ኪቢሽ፣ አንድ መቶ ዘጠና አምስት ሺህ ዓመት። ሄርቶ በአዋሽ፣ አንድ መቶ ስልሳ ሺህ ዓመት። አክሱም ግን፣ ሁለት ሺህ ዓመት ብቻ!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 3 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሶስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "homo",
+      "awash",
+      "herto",
+      "omo",
+      "kibish",
+      "aksum",
+      "afar",
+      "pair",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_map",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 2 እና ወጥመዱ (Question & trap)",
+    "homo": "Genus Homo ማን ነው? (Who is Homo?)",
+    "awash": "ካርታ፦ Awash እና Omo ሸለቆዎች (Map)",
+    "aksum": "Aksum እና Afar (Timeline & region)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}
