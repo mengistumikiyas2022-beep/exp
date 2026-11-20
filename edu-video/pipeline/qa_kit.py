@@ -439,7 +439,8 @@ class QAScene(VoiceScene):
                 self.play(FadeOut(tag), run_time=0.2)
         for n, (i, v) in enumerate(items):
             c.until(c.onset(n, 0.1 + 0.75 * n / max(len(items), 1)) - 0.05)
-            chip = self.row_chip(i, v, color, cover=cover)
+            # episodes may override row_chip with the older (i, content, color) signature
+            chip = self.row_chip(i, v, color, cover=cover) if cover else self.row_chip(i, v, color)
             chips.add(chip)
             self.sfx("pop", -14)
             self.play(self.opts[i].animate.set_opacity(1 if cover == 0 else 0.6), FadeIn(chip, shift=LEFT * 0.2),

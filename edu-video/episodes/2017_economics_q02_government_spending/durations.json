@@ -123,5 +123,15 @@
   "file": "tt_q.wav",
   "dur": 5.29,
   "hash": "212d47fc2c"
+ },
+ "tt_shift": {
+  "file": "tt_shift.wav",
+  "dur": 6.41,
+  "hash": "e5346c6262"
+ },
+ "tt_trap": {
+  "file": "tt_trap.wav",
+  "dur": 8.4,
+  "hash": "d735da28df"
  }
 }

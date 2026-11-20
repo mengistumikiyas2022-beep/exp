@@ -16,7 +16,8 @@ Internal working note. Never publish anything from this file.
    best reference episode. Agents draft-render only; the orchestrator queues the build when the agent reports.
 4. **One upgrade.** Take the top item of the backlog (or something the last contact sheets showed), implement it in the
    shared kit / tools / skill, test it with a draft render, log it below. Upgrades to `pipeline/*` must not break
-   already-authored episodes (run a draft of one older episode if in doubt).
+   already-authored episodes: run `tools/check_queued.sh` after every pipeline change, and keep shared method
+   signatures backward compatible (episodes override them locally).
 5. Schedule the next wake-up (agent/build notifications wake the loop earlier).
 
 ## Rotation and next question
@@ -45,6 +46,9 @@ Next n per subject = smallest question without `"status": "done"` and without an
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-20 · `tools/check_queued.sh`: dry-runs both cuts of every authored-but-unbuilt episode. Run it after ANY change to
+  `pipeline/*` — the why-wrong `cover=` change broke Economics Q2's local row_chip override (fixed: kit now calls the
+  old signature when cover is unused; Economics Q2 re-queued).
 - 2026-11-20 · `tools/tt_budget.py <EP>`: TikTok narration budget from real or estimated cue lengths; when over,
   names the cues to shorten (tt_* first). Agents run it before reporting; finish gate failures point to it.
 - 2026-11-20 · Per-cue `"seed"` in script.json cues (tts_amharic.py): re-voices one ASR-flagged cue with a new sample
