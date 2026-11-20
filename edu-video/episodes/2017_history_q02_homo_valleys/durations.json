@@ -28,5 +28,70 @@
   "file": "hook.wav",
   "dur": 8.31,
   "hash": "ead7603d2c"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 11.63,
+  "hash": "799c382822"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 12.02,
+  "hash": "7b0727cc33"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 12.24,
+  "hash": "ccd0332926"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 7.57,
+  "hash": "52efc9599d"
+ },
+ "homo": {
+  "file": "homo.wav",
+  "dur": 10.6,
+  "hash": "19b6952a5a"
+ },
+ "awash": {
+  "file": "awash.wav",
+  "dur": 5.96,
+  "hash": "f43620488e"
+ },
+ "herto": {
+  "file": "herto.wav",
+  "dur": 10.57,
+  "hash": "d7277289df"
+ },
+ "omo": {
+  "file": "omo.wav",
+  "dur": 5.77,
+  "hash": "abdf0577d9"
+ },
+ "kibish": {
+  "file": "kibish.wav",
+  "dur": 10.57,
+  "hash": "f38d7a616f"
+ },
+ "aksum": {
+  "file": "aksum.wav",
+  "dur": 10.82,
+  "hash": "a05cf6f932"
+ },
+ "afar": {
+  "file": "afar.wav",
+  "dur": 8.45,
+  "hash": "8fb24326ee"
+ },
+ "pair": {
+  "file": "pair.wav",
+  "dur": 10.64,
+  "hash": "b9a1efbded"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 6.47,
+  "hash": "50748a22e9"
  }
 }
