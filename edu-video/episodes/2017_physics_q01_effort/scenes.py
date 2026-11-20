@@ -537,26 +537,7 @@ class TikTok(Q01):
             self.beat_push(c, quick=True)
         with self.cue("workin") as c:
             self.beat_workin(c)
-        with self.cue("tt_others") as c:
-            lv = self.lv
-            self.play(FadeOut(self.win), FadeOut(self.ruler_E), FadeOut(self.rdE), FadeOut(self.rdL), run_time=c.t(0.05))
-            ld = lv.load_arrow()
-            ldn = lat("load", M["font"] + 10, color=C_LOAD, weight=BOLD).next_to(lv.rock_lbl, UP, buff=0.08)
-            self.add(ld)
-            self.play(GrowArrow(ld), lv.rock_lbl.animate.set_color(C_LOAD), FadeIn(ldn, scale=1.4), run_time=c.t(0.12))
-            c.until(c.onset(1, 0.35) - 0.1)
-            fr = Arc(radius=0.36, start_angle=-0.4 * PI, angle=1.3 * PI, arc_center=lv.P, color=C_FRIC, stroke_width=7)
-            fr.add_tip(tip_length=0.18).set_z_index(9)
-            frn = lat("friction", M["font"] + 6, color=C_FRIC, weight=BOLD).next_to(lv.fulcrum, DOWN, buff=0.15)
-            waves = self.heat_waves()
-            self.play(Create(fr), FadeIn(frn), FadeIn(waves, shift=UP * 0.2), run_time=c.t(0.15))
-            c.until(c.onset(2, 0.62) - 0.1)
-            n_arr = lv.normal_arrow()
-            nn = lat("normal  ⊥", M["font"] + 6, color=C_NORM, weight=BOLD)
-            self.add(n_arr)
-            self.play(FadeOut(waves), GrowArrow(n_arr), run_time=c.t(0.12))
-            nn.next_to(n_arr.get_end(), RIGHT, buff=0.15)
-            self.play(FadeIn(nn), run_time=c.left(0.5))
+        # (tt_others dropped from the TikTok cut to keep it under 60 s; the YouTube cut covers the other options)
         with self.cue("answer") as c:
             self.clear(c.t(0.08))
             self.beat_answer(c, "C", VERDICT)
