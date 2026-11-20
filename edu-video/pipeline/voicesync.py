@@ -24,6 +24,17 @@ import numpy as np
 import soundfile as sf
 from manim import *  # noqa: F401,F403
 
+# Round stroke joints everywhere: thick black outlines on text (thumbnails, captions) otherwise grow long miter spikes
+# at sharp glyph corners ("W", "A", "V"). Applies to every VMobject built after this import.
+_vm_init = VMobject.__init__
+
+
+def _vm_init_round(self, *a, joint_type=None, **kw):
+    _vm_init(self, *a, joint_type=LineJointType.ROUND if joint_type is None else joint_type, **kw)
+
+
+VMobject.__init__ = _vm_init_round
+
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 

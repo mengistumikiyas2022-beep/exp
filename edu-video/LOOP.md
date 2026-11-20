@@ -37,7 +37,6 @@ Next n per subject = smallest question without `"status": "done"` and without an
 2. Shared "recap" beat in qa_kit: 3-line animated summary card before the outro (YouTube) — boosts retention.
 3. Mascot reactions: the brand dial logo blinks/nods on correct reveal and shakes on the trap (playfulness, consistent identity).
 4. Subtle animated background (slow drifting grid/particles at 4 % opacity) behind every scene.
-5. Thumbnail stroke artifacts: sharp spikes under some Ge'ez/Latin glyphs with thick background strokes (use round joints).
 6. TikTok: question card stems wrap badly when they contain blanks ("KEY: LOCK; ____ : Computer") — keep blank+word together.
 7. Auto-trim helper: when a TikTok cut is over 59.5 s, list cue durations and suggest which `tt_*` cue to shorten.
 8. LaTeX options and `[IMG:]` stems in `build_question` natively (maths episodes currently override locally).
@@ -46,6 +45,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 12. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-20 · Round stroke joints for every VMobject (patched once in `voicesync.py`): thick text outlines on thumbnails
+  no longer grow miter spikes. Re-rendered and republished the Physics Q2 and Maths (Natural) Q1 thumbnails.
 - 2026-11-20 · `tools/reuse_audio.py`: copies identical-text cues (wav + hashed durations entry) from any voiced episode;
   the agent brief now uses it instead of hand-copying.
 - 2026-11-20 · `beat_answer`: the ANSWER tag now sits inside the correct row when there is room, instead of straddling

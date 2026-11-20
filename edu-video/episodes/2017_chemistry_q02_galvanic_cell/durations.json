@@ -13,5 +13,10 @@
   "file": "tt_pause.wav",
   "dur": 2.1,
   "hash": "67b1fb623d"
+ },
+ "hook1": {
+  "file": "hook1.wav",
+  "dur": 6.37,
+  "hash": "21d67ba37f"
  }
 }
