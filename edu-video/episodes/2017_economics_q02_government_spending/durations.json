@@ -38,5 +38,90 @@
   "file": "hook1.wav",
   "dur": 5.69,
   "hash": "bfb0413c45"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 6.86,
+  "hash": "1a5a1d8c0e"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 6.85,
+  "hash": "52b45fdd94"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 11.75,
+  "hash": "8942849715"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.09,
+  "hash": "70068006ff"
+ },
+ "exo": {
+  "file": "exo.wav",
+  "dur": 10.29,
+  "hash": "d26fec68e1"
+ },
+ "endo": {
+  "file": "endo.wav",
+  "dur": 4.44,
+  "hash": "31ebf8e054"
+ },
+ "g_grow": {
+  "file": "g_grow.wav",
+  "dur": 6.87,
+  "hash": "2f3ee4955a"
+ },
+ "graph": {
+  "file": "graph.wav",
+  "dur": 9.06,
+  "hash": "4212ec7cc7"
+ },
+ "shift": {
+  "file": "shift.wav",
+  "dur": 7.97,
+  "hash": "087e0a1073"
+ },
+ "slide": {
+  "file": "slide.wav",
+  "dur": 7.95,
+  "hash": "13c591256d"
+ },
+ "why_up": {
+  "file": "why_up.wav",
+  "dur": 5.77,
+  "hash": "f82761aae2"
+ },
+ "whatif_left": {
+  "file": "whatif_left.wav",
+  "dur": 8.68,
+  "hash": "262e1ed421"
+ },
+ "whatif_d": {
+  "file": "whatif_d.wav",
+  "dur": 8.66,
+  "hash": "6dd7d7cd50"
+ },
+ "whynot": {
+  "file": "whynot.wav",
+  "dur": 10.78,
+  "hash": "98e21e0919"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 11.36,
+  "hash": "2bda841b48"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 8.37,
+  "hash": "747352c3f8"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 5.29,
+  "hash": "212d47fc2c"
  }
 }

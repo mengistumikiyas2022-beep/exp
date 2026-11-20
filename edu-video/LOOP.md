@@ -37,7 +37,6 @@ Next n per subject = smallest question without `"status": "done"` and without an
 1. Shared pronunciation lexicon (`pipeline/lexicon.md` + automatic respelling in tts_amharic.py) built from ASR mishears.
 3. Mascot reactions: the brand dial logo blinks/nods on correct reveal and shakes on the trap (playfulness, consistent identity).
 4. Subtle animated background (slow drifting grid/particles at 4 % opacity) behind every scene.
-7. Auto-trim helper: when a TikTok cut is over 59.5 s, list cue durations and suggest which `tt_*` cue to shorten.
 8. LaTeX options and `[IMG:]` stems in `build_question` natively, plus a 2×2 grid option layout that beat_answer and
    the ✗ chips understand (maths episodes override locally; TikTok option text ends up small).
 10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
@@ -46,6 +45,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-20 · `tools/tt_budget.py <EP>`: TikTok narration budget from real or estimated cue lengths; when over,
+  names the cues to shorten (tt_* first). Agents run it before reporting; finish gate failures point to it.
 - 2026-11-20 · Per-cue `"seed"` in script.json cues (tts_amharic.py): re-voices one ASR-flagged cue with a new sample
   while every other cue stays cached (a global NARRATOR_SEED change would re-voice the whole episode). Used on SAT Q2 `whynot`.
 - 2026-11-20 · `QAScene.drop(*mobs)`: fade out and truly remove mobjects plus any wrapper group left on stage by

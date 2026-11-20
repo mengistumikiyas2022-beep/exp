@@ -10,7 +10,7 @@ fail(){ echo "GATE FAIL: $*"; exit 1; }
 grep -q "flagged: none" $LOG || fail "ASR flagged cues"
 [ $(grep -c "sync drift (animation longer than voice): none" $LOG) -ge 2 ] || fail "sync drift"
 TT=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $O/${EP}_tiktok_9x16.mp4)
-python3 -c "import sys; sys.exit(0 if float('$TT') <= 59.5 else 1)" || fail "TikTok ${TT}s > 59.5s"
+python3 -c "import sys; sys.exit(0 if float('$TT') <= 59.5 else 1)" || fail "TikTok ${TT}s > 59.5s (python tools/tt_budget.py episodes/$EP names the cues to shorten)"
 ffmpeg -loglevel error -y -i $O/${EP}_youtube_16x9.mp4 -vf "fps=1/5,scale=320:-1,tile=6x7" -frames:v 1 $SHEETS/${EP}_yt.png
 ffmpeg -loglevel error -y -i $O/${EP}_tiktok_9x16.mp4 -vf "fps=1/3,scale=180:-1,tile=9x2" -frames:v 1 $SHEETS/${EP}_tt.png
 python3 - "$SID" "$N" <<'PY'
