@@ -73,5 +73,10 @@
   "file": "gallery.wav",
   "dur": 8.5,
   "hash": "389a873daf"
+ },
+ "lion": {
+  "file": "lion.wav",
+  "dur": 5.91,
+  "hash": "9356fe3be5"
  }
 }

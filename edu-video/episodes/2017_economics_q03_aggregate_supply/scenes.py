@@ -36,7 +36,7 @@ X0, P0 = 5.3125, 5.25
 if PORTRAIT:
     M = dict(ax_c=np.array([-0.45, 3.0, 0]), ax_w=5.0, ax_h=2.6, read=np.array([-0.3, 4.98, 0]), font=24,
              fac=np.array([-2.4, 0.25, 0]), fs=0.62, meter=np.array([-0.7, 0.25, 0]), gauge=np.array([1.4, 0.1, 0]),
-             ms=0.72, lev=np.array([-3.05, -1.2, 0]), lvs=0.62, cmp=np.array([-0.3, -2.2, 0]), cmp_w=6.3, cmp_f=22)
+             ms=0.72, lev=np.array([-3.05, -1.2, 0]), lvs=0.62, cmp=np.array([-0.3, -2.0, 0]), cmp_w=6.3, cmp_f=19)
 else:
     M = dict(ax_c=np.array([3.65, -0.4, 0]), ax_w=5.6, ax_h=4.0, read=np.array([3.65, 2.3, 0]), font=28,
              fac=np.array([-4.75, 1.3, 0]), fs=1.0, meter=np.array([-2.75, 1.3, 0]), gauge=np.array([-0.95, 1.05, 0]),
@@ -429,7 +429,10 @@ class Q03(QAScene):
         fit(panel_c, M["cmp_w"] - 0.4)
         panel = SurroundingRectangle(panel_c, buff=0.16, corner_radius=0.14, stroke_color=DIM, stroke_width=2,
                                      fill_color=C_PANEL, fill_opacity=0.96)
-        g = VGroup(panel, panel_c).move_to(M["cmp"]).set_z_index(10)
+        g = VGroup(panel, panel_c)
+        if PORTRAIT:
+            g.scale(0.8)
+        g.move_to(M["cmp"]).set_z_index(10)
         g.r1, g.r2, g.stamp = r1, r2, stamp
         return g
 
