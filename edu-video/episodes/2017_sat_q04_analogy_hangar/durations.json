@@ -38,5 +38,70 @@
   "file": "hook2.wav",
   "dur": 6.25,
   "hash": "756649fee5"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 9.25,
+  "hash": "7d9fec14c2"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 9.19,
+  "hash": "c1d52c6a33"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 4.27,
+  "hash": "1c0764bfb2"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 8.89,
+  "hash": "fcfe4a07db"
+ },
+ "garage": {
+  "file": "garage.wav",
+  "dur": 8.11,
+  "hash": "cbd18d5649"
+ },
+ "bridge": {
+  "file": "bridge.wav",
+  "dur": 10.17,
+  "hash": "79e71ae78e"
+ },
+ "map": {
+  "file": "map.wav",
+  "dur": 10.16,
+  "hash": "b63e6d414a"
+ },
+ "dispatch": {
+  "file": "dispatch.wav",
+  "dur": 6.4,
+  "hash": "bdc2a2cc6f"
+ },
+ "tryD": {
+  "file": "tryD.wav",
+  "dur": 8.04,
+  "hash": "b9803f0207"
+ },
+ "tryA": {
+  "file": "tryA.wav",
+  "dur": 8.9,
+  "hash": "c464d62304"
+ },
+ "tryC": {
+  "file": "tryC.wav",
+  "dur": 7.39,
+  "hash": "c1b9acfa06"
+ },
+ "tryB": {
+  "file": "tryB.wav",
+  "dur": 7.52,
+  "hash": "2c198b3763"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 4.72,
+  "hash": "fe1b9d8fd9"
  }
 }
