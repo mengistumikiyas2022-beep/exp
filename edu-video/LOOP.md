@@ -54,6 +54,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: promote History Q4's `GeoMap`/`china_map(w, center)` (lon/lat window map in its thumbnails.py) to a shared map helper.
 
 ## Upgrade log
+- 2026-11-21 · `tools/stock_lines.py`: lists every voiced stock line (pause, outro, next, tt_cta, answer …) with how many
+  episodes share it, so authors copy the exact wording and `reuse_audio` skips the TTS (≈2 CPU-min saved per cue).
 - 2026-11-21 · `beat_answer`: when the option text runs under the ANSWER tag, the tag now rides on the row's top border
   (smaller, opaque plate) instead of covering the answer's own last words ("Hwang Ho Vall…", "…positive x-axis").
   First seen live in Economics Q4's TikTok; verify on its contact sheet.

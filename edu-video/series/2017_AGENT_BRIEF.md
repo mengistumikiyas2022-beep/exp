@@ -33,7 +33,8 @@ Grade 12 (matric / EUEE) students. The pipeline lives in `/home/user/exp/edu-vid
 - Reusing audio: after writing `script.json`, run `python tools/reuse_audio.py episodes/<EP>`. It copies every cue whose
   `tts` text is identical to an already-voiced cue in any episode (wav + its durations.json entry, cache hash intact).
   Reuse saves about 2 minutes of CPU per cue, so keep stock lines (pause, lab, outro, tt_pause, next, tt_cta) word-for-word
-  identical to earlier episodes. Never hand-edit durations.json.
+  identical to earlier episodes. `python tools/stock_lines.py` lists every voiced stock line with how many episodes share it:
+  copy the most-shared wording (for `next`/`tt_cta` pick the line for YOUR next question number). Never hand-edit durations.json.
 - `scenes.py`: subclass `QAScene` (`class Q01(QAScene)`).
   - Set `BADGE = "EUEE 2017 E.C. · <Subject> · Q1"`, `CHANNEL = "ማትሪክ በዓይን"` and `TAGLINE = "Matric Q&A you can SEE · EUEE prep"`.
   - Define `class YouTube(Q01)` and `class TikTok(Q01)`, a `VERDICT` dict, and at the bottom `from thumbnails import ThumbTrap as Thumbnail`.
