@@ -63,5 +63,35 @@
   "file": "eia_ban.wav",
   "dur": 8.99,
   "hash": "b6b208ce4e"
+ },
+ "house": {
+  "file": "house.wav",
+  "dur": 10.08,
+  "hash": "0349e9d008"
+ },
+ "knock_b": {
+  "file": "knock_b.wav",
+  "dur": 9.66,
+  "hash": "93e87d87f5"
+ },
+ "knock_c": {
+  "file": "knock_c.wav",
+  "dur": 8.82,
+  "hash": "fc67446f54"
+ },
+ "knock_d": {
+  "file": "knock_d.wav",
+  "dur": 10.56,
+  "hash": "19f5ee7185"
+ },
+ "join": {
+  "file": "join.wav",
+  "dur": 9.51,
+  "hash": "484cfd11c4"
+ },
+ "rebuild": {
+  "file": "rebuild.wav",
+  "dur": 9.72,
+  "hash": "207559b5c8"
  }
 }
