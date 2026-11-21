@@ -11,6 +11,7 @@ Import this module FIRST in an episode's scenes.py: it sets the 9:16 frame when
 ASPECT=9:16, before any mobject is built.
 """
 import os
+import re
 
 from manim import *  # noqa: F401,F403
 
@@ -35,9 +36,18 @@ else:          # YouTube 16:9
 
 
 # LaTeX text with inline maths ------------------------------------------------------------------------------------
+_CHEM = re.compile(r"\$([A-Z](?=[A-Za-z0-9_{}()^+\-]*[a-z0-9_])[A-Za-z0-9_{}()^+\-]*)\$")   # needs a lowercase, digit or _ (so $A$, $B$ stay maths)   # $HNO_3$, $V_2O_5$, $SO_4^{2-}$: formula-only maths spans
+
+
+def upright_chem(s):
+    """Typeset formula-only $…$ spans upright ($HNO_3$ → \\mathrm{HNO_3}): chemistry is written in roman, not italic."""
+    return _CHEM.sub(lambda m: "$\\mathrm{" + m.group(1) + "}$", s)
+
+
 def tex_line(s, size, color=INK, bold=True, hl=(), hl_color=C_ACC):
     """One line of sans-serif LaTeX text with $inline maths$. Phrases in `hl` are coloured and collected in `.hl`."""
     import re
+    s = upright_chem(s)
     pre = r"\sffamily\bfseries\boldmath " if bold else r"\sffamily "
     keys = [h.replace(" ", "~") for h in hl]
     for h, k in zip(hl, keys):   # tex_line may be called directly with spaced phrases (texwrap pre-converts them)

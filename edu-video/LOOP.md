@@ -45,12 +45,13 @@ Next n per subject = smallest question without `"status": "done"` and without an
 10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
 13a. Shared icon set (rope, shirt, stocking, switch, pan, window…) + 2×2 "property → use" card grid.
 11d. `readout()`: Indicate on a live readout crashes when the digit count changes mid-play (pulse the label instead).
-11e. Upright-formula option for tex_line (chemical formulas render italic).
 13. Shared Ethiopia map helper (`EthMap`, lat/lon → scene `ll()`): the outline is copied in 3 episodes.
 13b. Shared `readout()` (DecimalNumber digits drop to z-index 0 on every set_value and hide behind boxes; re-set it) / `gear()` helpers for maths "machine" explanations.
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-21 · `tex_line`/`texwrap`/`build_question`: formula-only maths spans ($HNO_3$, $V_2O_5$, $Pt$, $CuO$) are set
+  upright (\mathrm) as chemistry is written; maths variables ($A$, $f(x)$, $x^2$) stay italic.
 - 2026-11-21 · `build_question`: stems with a matrix are split into one block per sentence (the matrix no longer squeezes
   the text into one tiny line), and any short bare-maths answer (−11, 7π, 1/4 …) is drawn ~45 % larger.
 - 2026-11-21 · Peak guard margin: mix.py now re-trims at > -1.2 dBFS (to about -1.5), because a re-measurement can

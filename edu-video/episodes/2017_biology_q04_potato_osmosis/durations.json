@@ -58,5 +58,45 @@
   "file": "beakers.wav",
   "dur": 8.2,
   "hash": "d6b6f59b57"
+ },
+ "zoom": {
+  "file": "zoom.wav",
+  "dur": 9.56,
+  "hash": "9cd6e8abb9"
+ },
+ "hyper": {
+  "file": "hyper.wav",
+  "dur": 8.4,
+  "hash": "4af01c7f07"
+ },
+ "plasmo": {
+  "file": "plasmo.wav",
+  "dur": 10.01,
+  "hash": "a869096ca8"
+ },
+ "hypo": {
+  "file": "hypo.wav",
+  "dur": 9.5,
+  "hash": "1736893b64"
+ },
+ "turgid": {
+  "file": "turgid.wav",
+  "dur": 10.16,
+  "hash": "93ddf56dc6"
+ },
+ "rbc": {
+  "file": "rbc.wav",
+  "dur": 9.25,
+  "hash": "732d0a6a14"
+ },
+ "haemo": {
+  "file": "haemo.wav",
+  "dur": 6.61,
+  "hash": "5460ca0a88"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 9.06,
+  "hash": "d1d6c3990e"
  }
 }
