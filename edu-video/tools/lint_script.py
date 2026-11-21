@@ -42,6 +42,9 @@ def main():
         n = c["tts"].count("።")
         if n > 3 and "opt" not in cid:   # option read-outs are naturally one sentence per option
             warns.append(f"{cid}: {n} sentences in one cue — split it")
+        if len(re.findall(r"[^\s።፣?!]{1,4}[?]", c["tts"])) >= 2:
+            warns.append(f"{cid}: several one-word questions (e.g. 'ኬቭ? ዴን?') — the voice tends to repeat/garble them;"
+                         " join them into one sentence")
     used = {cid for ids in s["timelines"].values() for cid in ids}
     for cid in sorted(used - set(cues)):
         errors.append(f"timeline uses '{cid}' but it is not in cues")

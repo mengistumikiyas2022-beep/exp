@@ -83,5 +83,60 @@
   "file": "tryA.wav",
   "dur": 7.73,
   "hash": "75629ad944"
+ },
+ "tryC": {
+  "file": "tryC.wav",
+  "dur": 8.57,
+  "hash": "50233582af"
+ },
+ "tryB": {
+  "file": "tryB.wav",
+  "dur": 8.01,
+  "hash": "2f73cfd503"
+ },
+ "caveno": {
+  "file": "caveno.wav",
+  "dur": 8.02,
+  "hash": "21ae072d7c"
+ },
+ "tryD": {
+  "file": "tryD.wav",
+  "dur": 8.89,
+  "hash": "fe4a412b73"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 4.1,
+  "hash": "cebe2f72ad"
+ },
+ "whynot": {
+  "file": "whynot.wav",
+  "dur": 6.83,
+  "hash": "4cd44078ef"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 7.78,
+  "hash": "57f9c19c1c"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 8.24,
+  "hash": "be50408ab4"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 5.48,
+  "hash": "37f9d4e169"
+ },
+ "tt_bridge": {
+  "file": "tt_bridge.wav",
+  "dur": 8.26,
+  "hash": "300c33bbaa"
+ },
+ "tt_test": {
+  "file": "tt_test.wav",
+  "dur": 8.46,
+  "hash": "b9f6beb39b"
  }
 }
