@@ -44,6 +44,7 @@ Grade 12 (matric / EUEE) students. The pipeline lives in `/home/user/exp/edu-vid
     - an analogy diagram, and so on
   - One colour per idea. Live readouts where something changes.
   - Portrait (`ASPECT=9:16`) layout must stay inside the safe box defined in `qa_kit.L`.
+- `build_question` now typesets `$…$` maths in stems and options itself — don't override it for maths.
 - Shared helpers in `qa_kit` (use them, don't copy them): `tex_line()` / `texwrap(text, width, size, hl=(...))` for
   text with `$inline maths$` (maths never breaks, `hl` phrases coloured and in `.hl`), `self.at(c, "word")` = seconds
   into the cue where the narrator says that word (for `c.until(...)`), `self.beat_recap(c, lines)`, and after the answer reveal `self.beat_why_wrong(c, {"A": "short reason", ...})`

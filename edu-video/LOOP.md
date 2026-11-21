@@ -40,18 +40,20 @@ Next n per subject = smallest question without `"status": "done"` and without an
 1. Shared pronunciation lexicon (`pipeline/lexicon.md` + automatic respelling in tts_amharic.py) built from ASR mishears.
 3. Mascot reactions: the brand dial logo blinks/nods on correct reveal and shakes on the trap (playfulness, consistent identity).
 4. Subtle animated background (slow drifting grid/particles at 4 % opacity) behind every scene.
-8. LaTeX options and `[IMG:]` stems in `build_question` natively, plus a 2×2 grid option layout that beat_answer and
+8. `[IMG:]` stems in `build_question` natively, plus a 2×2 grid option layout that beat_answer and
    the ✗ chips understand (maths episodes override locally; TikTok option text ends up small).
 10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
 13a. Shared icon set (rope, shirt, stocking, switch, pan, window…) + 2×2 "property → use" card grid.
 11d. `readout()`: Indicate on a live readout crashes when the digit count changes mid-play (pulse the label instead).
-11e. `build_question` should handle `$…$` in stems (Text-based wrap shows raw markup; Chemistry Q4 overrides) and
-    an upright-formula option for tex_line (chemical formulas render italic).
+11e. Upright-formula option for tex_line (chemical formulas render italic).
 13. Shared Ethiopia map helper (`EthMap`, lat/lon → scene `ll()`): the outline is copied in 3 episodes.
 13b. Shared `readout()` (DecimalNumber digits drop to z-index 0 on every set_value and hide behind boxes; re-set it) / `gear()` helpers for maths "machine" explanations.
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-21 · `build_question` typesets `$…$` stems and options natively (texwrap; highlight phrases still coloured);
+  texwrap never strands trailing punctuation and shrinks an unbreakable maths span instead of overflowing its row.
+  Maths/chemistry episodes no longer need a local `_build_question` override.
 - 2026-11-21 · `build_queue.sh` runs `tools/reuse_audio.py` right before TTS, so stock lines voiced by the episode just
   ahead in the queue (e.g. a new round's "question N+1" next/tt_cta) are reused instead of re-synthesised.
 - 2026-11-21 · `clear()` / `drop()` skip the FadeOut for objects with no points (an always_redraw arrow switched off)

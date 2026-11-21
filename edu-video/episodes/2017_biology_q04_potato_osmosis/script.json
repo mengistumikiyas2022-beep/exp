@@ -1,0 +1,169 @@
+{
+  "episode": "2017_biology_q04_potato_osmosis",
+  "series": "2017_biology",
+  "question_no": 4,
+  "title_am": "2017 ማትሪክ ባዮሎጂ · ጥያቄ 4 — Osmosis: potato slice in hypertonic vs hypotonic solution (flaccid / turgid)",
+  "source": "Grade 12 national (university entrance) exam, Biology, 2017 E.C., Question 4 — verbatim from the series manifest series/2017_biology.json (third-party archive; internal only)",
+  "question": {
+    "n": 4,
+    "stem": "A biology teacher grouped his students into two groups and ordered group I to place a slice of potato in hypertonic solution and group II in hypotonic solution. What will happen to the potato slice in group I and group II?",
+    "options": {
+      "A": "turgid while for group II it will be flaccid.",
+      "B": "haemolyzed while for group II it will be flaccid.",
+      "C": "flaccid while for group II it will be turgid.",
+      "D": "turgid while for group II there will be no change."
+    },
+    "key": "C"
+  },
+  "voice_ref_cue": "intro",
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "beakers",
+      "zoom",
+      "hyper",
+      "plasmo",
+      "hypo",
+      "turgid",
+      "rbc",
+      "haemo",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_hyper",
+      "tt_hypo",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 4 እና ወጥመዱ (Question & trap)",
+    "beakers": "Hypertonic vs hypotonic · osmosis",
+    "hyper": "ቡድን I፦ plasmolysis → flaccid",
+    "hypo": "ቡድን II፦ turgid ድንች",
+    "rbc": "Red blood cell፦ haemolysis",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  },
+  "cues": {
+    "hook": {
+      "sub": "የድንች ቁራጭ በጨዋማ ውሃ ውስጥ — ይጠነክራል (turgid) ወይስ ይልፈሰፈሳል (flaccid)?",
+      "tts": "የድንች ቁራጭ፣ በጨዋማ ውሃ ውስጥ ቢቀመጥ፣ ይጠነክራል ወይስ ይልፈሰፈሳል?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ባዮሎጂ — ጥያቄ 4። Osmosis በድንች!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ባዮሎጂ፣ ጥያቄ ቁጥር አራት።"
+    },
+    "q1": {
+      "sub": "ቡድን I ድንቹን በ hypertonic solution፣ ቡድን II በ hypotonic solution ያስቀምጣሉ — ምን ይሆናል?",
+      "tts": "ቡድን አንድ፣ ድንቹን በሃይፐርቶኒክ፣ ቡድን ሁለት ደግሞ በሃይፖቶኒክ መፍትሄ ያስቀምጣሉ። ድንቹ ምን ይሆናል?"
+    },
+    "opts": {
+      "sub": "A turgid / flaccid · B haemolyzed / flaccid · C flaccid / turgid · D turgid / no change",
+      "tts": "ኤ፣ ተርጂድና ፍላሲድ። ቢ፣ ሂሞላይዝድና ፍላሲድ። ሲ፣ ፍላሲድና ተርጂድ። ዲ፣ ተርጂድና ምንም ለውጥ የለም።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች A ይመርጣሉ — 'hyper' ማለት 'ብዙ' ስለሆነ ሴሉ የሚያብጥ ይመስላቸዋል። ግን ብዙ የሆነው ጨው (solute) ነው!",
+      "tts": "ብዙዎች ኤን ይመርጣሉ። ሃይፐር ማለት ብዙ ስለሆነ፣ ሴሉ የሚያብጥ ይመስላቸዋል። ግን ብዙ የሆነው፣ ጨው ነው!"
+    },
+    "beakers": {
+      "sub": "ቡድን I፦ hypertonic — ውጪው ብዙ solute (ጨው) · ቡድን II፦ hypotonic — solute በጣም ትንሽ",
+      "tts": "በግራ፣ ሃይፐርቶኒክ፣ ብዙ ጨው አለበት። በቀኝ፣ ሃይፖቶኒክ፣ ጨው በጣም ትንሽ ነው።"
+    },
+    "zoom": {
+      "sub": "ወደ ድንቹ ሴሎች እናጉላ (cell wall · membrane · vacuole)። Osmosis፦ ውሃ ብዙ solute ወዳለበት ይሄዳል",
+      "tts": "ወደ ድንቹ ሴሎች እናጉላ። ውሃ ሁሌም፣ ብዙ ጨው ወዳለበት ቦታ ይሄዳል። ይህ ኦስሞሲስ ይባላል።"
+    },
+    "hyper": {
+      "sub": "ቡድን I፦ ውጪው የበለጠ ጨዋማ → ውሃ ከሴሉ ይወጣል → vacuole ይኮማተራል",
+      "tts": "በቡድን አንድ፣ ውጪው የበለጠ ጨዋማ ነው። ውሃ ከሴሉ ይወጣል፣ ቫኩዎሉ ይኮማተራል።"
+    },
+    "plasmo": {
+      "sub": "membrane ከ cell wall ይላቀቃል = plasmolysis → ድንቹ ይልፈሰፈሳል = FLACCID",
+      "tts": "ሜምብሬኑ ከሴል ዎሉ ይላቀቃል። ይህ ፕላዝሞሊሲስ ይባላል። ድንቹ ይልፈሰፈሳል፣ ፍላሲድ ይሆናል።"
+    },
+    "hypo": {
+      "sub": "ቡድን II፦ የሴሉ ውስጥ የበለጠ ጨዋማ → ውሃ ወደ ሴሉ ይገባል → vacuole ያብጣል",
+      "tts": "በቡድን ሁለት ደግሞ፣ የሴሉ ውስጥ የበለጠ ጨዋማ ነው። ውሃ ወደ ሴሉ ይገባል፣ ቫኩዎሉ ያብጣል።"
+    },
+    "turgid": {
+      "sub": "ያበጠው ሴል cell wall ን ይገፋል — wall ግን አይፈነዳም → ድንቹ ይጠነክራል = TURGID",
+      "tts": "ያበጠው ሴል፣ ሴል ዎሉን አጥብቆ ይገፋል። ዎሉ ግን አይፈነዳም። ድንቹ ይጠነክራል፣ ተርጂድ ይሆናል።"
+    },
+    "rbc": {
+      "sub": "cell wall የሌለው red blood cell በ hypotonic ውሃ ውስጥ → ያብጣል → ይፈነዳል!",
+      "tts": "ሴል ዎል የሌለው ቀይ የደም ሴል ግን፣ በሃይፖቶኒክ ውሃ ውስጥ ያብጣል። ከዚያም ይፈነዳል!"
+    },
+    "haemo": {
+      "sub": "ይህ haemolysis ይባላል — የ animal cell ቃል ነው። ድንች cell wall ስላለው አይፈነዳም",
+      "tts": "ይህ ሂሞሊሲስ ይባላል። ድንች ግን፣ ሴል ዎል ስላለው አይፈነዳም።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ C · flaccid / turgid",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ ነው።"
+    },
+    "why": {
+      "sub": "A ተገላቢጦሽ ነው · B haemolysis የ animal cell ነው · D በ hypotonic ውስጥም ለውጥ አለ",
+      "tts": "ኤ ተገላቢጦሽ ነው። ቢ ሂሞሊሲስ የእንስሳ ሴል ነው። ዲ በሃይፖቶኒክ ውስጥም ለውጥ አለ።"
+    },
+    "tip": {
+      "sub": "አስታውሱ፦ HYPER-tonic → ውሃ ይወጣል (ሴሉ ይቀጥናል) · HYPO-tonic → ውሃ ይገባል (ሴሉ እንደ hippo ይወፍራል!)",
+      "tts": "የማስታወሻ ዘዴ። ሃይፐር፣ ውሃ ይወጣል፣ ሴሉ ይቀጥናል። ሃይፖ፣ ውሃ ይገባል፣ ሴሉ እንደ ጉማሬ ይወፍራል!"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ hypertonic → flaccid · hypotonic → turgid · haemolysis → animal cell ብቻ",
+      "tts": "ሃይፐርቶኒክ ፍላሲድ ያደርጋል። ሃይፖቶኒክ ተርጂድ ያደርጋል። ሂሞሊሲስ የእንስሳ ሴል ብቻ ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 5",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አምስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 4፦ የድንች ቁራጭ በ hypertonic (ቡድን I) እና በ hypotonic (ቡድን II) — ምን ይሆናል?",
+      "tts": "ጥያቄ አራት። የድንች ቁራጭ፣ በሃይፐርቶኒክና በሃይፖቶኒክ መፍትሄ ውስጥ፣ ምን ይሆናል?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_hyper": {
+      "sub": "ውሃ ብዙ solute ወዳለበት ይሄዳል · hypertonic፦ ውሃ ይወጣል → plasmolysis → FLACCID",
+      "tts": "ውሃ ብዙ ጨው ወዳለበት ይሄዳል። በሃይፐርቶኒክ፣ ውሃ ይወጣል። ድንቹ ፍላሲድ ይሆናል።"
+    },
+    "tt_hypo": {
+      "sub": "hypotonic፦ ውሃ ይገባል → vacuole ያብጣል → cell wall ይይዘዋል → TURGID",
+      "tts": "በሃይፖቶኒክ ደግሞ፣ ውሃ ወደ ሴሉ ይገባል። ሴል ዎሉ ስለሚይዘው፣ ድንቹ ተርጂድ ይሆናል።"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ HYPER → ውሃ ይወጣል · HYPO → ውሃ ይገባል (hippo!)",
+      "tts": "አስታውሱ። ሃይፐር፣ ውሃ ይወጣል። ሃይፖ፣ ውሃ ይገባል።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 5 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ አምስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  }
+}

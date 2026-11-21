@@ -67,13 +67,15 @@ def texwrap(text, width, size, color=INK, bold=True, hl=(), hl_color=C_ACC, line
     for t in toks:
         glue = "" if (cur == "" or t[0] in ",.;:?") else " "
         trial = cur + glue + t
-        if cur and tex_line(trial, size, bold=bold).width > width:
+        if cur and t[0] not in ",.;:?" and tex_line(trial, size, bold=bold).width > width:   # never strand punctuation
             lines.append(cur)
             cur = t
         else:
             cur = trial
     lines.append(cur)
     g = VGroup(*[tex_line(ln, size, color, bold, hl, hl_color) for ln in lines]).arrange(DOWN, aligned_edge=LEFT, buff=line_buff)
+    if g.width > width:   # one unbreakable maths span wider than the box: shrink rather than overflow
+        g.scale_to_fit_width(width)
     g.hl = VGroup(*[ln.hl for ln in g])
     return g
 
@@ -305,18 +307,24 @@ class QAScene(VoiceScene):
         W = L["max_w"]
         f_body, f_opt = round(L["body"] * k), round(L["opt"] * k)
         badge = self.badge(self.BADGE)
-        stem = wrap(q["stem"], W, f_body, weight=BOLD, break_at=";")
-        self.q_hl = VGroup()
-        for line in stem:  # colour the key word(s) ("not") on whichever line they fall
-            for h in highlight:
-                g = find_word(line, h)
-                if g is not None:
-                    g.set_color(C_BAD)
-                    self.q_hl.add(g)
+        if "$" in q["stem"]:   # inline maths: LaTeX wrap (Text-based wrap would show the raw $…$ markup)
+            stem = texwrap(q["stem"], W, f_body * 1.25, bold=True, hl=tuple(h for h in highlight if "$" not in h),
+                           hl_color=C_BAD)
+            self.q_hl = VGroup(*[g for g in stem.hl if len(g)])
+        else:
+            stem = wrap(q["stem"], W, f_body, weight=BOLD, break_at=";")
+            self.q_hl = VGroup()
+            for line in stem:  # colour the key word(s) ("not") on whichever line they fall
+                for h in highlight:
+                    g = find_word(line, h)
+                    if g is not None:
+                        g.set_color(C_BAD)
+                        self.q_hl.add(g)
         rows = VGroup()
         for letter, text in q["options"].items():
             lt = lat(letter, f_opt + 6, color=C_ACCENT, weight=BOLD)
-            body = wrap(text, W - (1.55 if PORTRAIT else 2.3), f_opt)
+            bw = W - (1.55 if PORTRAIT else 2.3)
+            body = texwrap(text, bw, f_opt * 1.25, bold=False) if "$" in text else wrap(text, bw, f_opt)
             h = max(body.height + 0.36, 0.78)
             box = RoundedRectangle(corner_radius=0.14, width=W, height=h, stroke_color=DIM, stroke_width=2.5,
                                    fill_color=C_CARD, fill_opacity=1)
