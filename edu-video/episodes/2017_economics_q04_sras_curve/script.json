@@ -1,0 +1,133 @@
+{
+  "episode": "2017_economics_q04_sras_curve",
+  "series": "2017_economics",
+  "question_no": 4,
+  "title_am": "2017 ማትሪክ ኢኮኖሚክስ · ጥያቄ 4 — The short-run aggregate supply (SRAS) curve",
+  "source": "Grade 12 national (university entrance) exam, Economics, 2017 E.C., Question 4 — verbatim from the series manifest (third-party archive; internal only, never cite publicly). No key in the source: answer determined independently (C).",
+  "question": {
+    "n": 4,
+    "stem": "Among the following statements, which one is correct about the short-run aggregate supply curve?",
+    "options": {
+      "A": "It shows the quantity demanded at different price levels, ceteris paribus.",
+      "B": "It reveals that as price level rises, firms decrease the quantity supplied of goods.",
+      "C": "It shows the quantity supplied of output at various price levels, ceteris paribus.",
+      "D": "It reveals that as price level drops, firms increase the quantity supplied of goods."
+    },
+    "key": "C"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "የዋጋ ደረጃ (price level) ሲጨምር ፋብሪካዎች ብዙ ያመርታሉ ወይስ ትንሽ?",
+      "tts": "የዋጋ ደረጃ ሲጨምር፣ ፋብሪካዎች ብዙ ያመርታሉ ወይስ ትንሽ?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ኢኮኖሚክስ — ጥያቄ 4",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኢኮኖሚክስ፣ ጥያቄ ቁጥር አራት።"
+    },
+    "q1": {
+      "sub": "ስለ short-run aggregate supply (SRAS) curve ትክክለኛው አባባል የትኛው ነው?",
+      "tts": "የአጭር ጊዜ አግሪጌት ሰፕላይ ከርቭን በተመለከተ፣ ትክክለኛው አባባል የትኛው ነው?"
+    },
+    "optAB": {
+      "sub": "A፦ በየ price level የሚፈለገውን መጠን (quantity demanded) ያሳያል · B፦ price level ↑ → ምርት ↓",
+      "tts": "ኤ፣ በተለያየ የዋጋ ደረጃ የሚፈለገውን መጠን ያሳያል። ቢ፣ የዋጋ ደረጃ ሲጨምር፣ ድርጅቶች ምርታቸውን ይቀንሳሉ።"
+    },
+    "optCD": {
+      "sub": "C፦ በየ price level የሚቀርበውን ምርት (quantity supplied) ያሳያል · D፦ price level ↓ → ምርት ↑",
+      "tts": "ሲ፣ በተለያየ የዋጋ ደረጃ የሚቀርበውን ምርት ያሳያል። ዲ፣ የዋጋ ደረጃ ሲወርድ፣ ድርጅቶች ምርታቸውን ይጨምራሉ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "A እና C መንታ ይመስላሉ — የሚለያቸው አንድ ቃል (demanded / supplied) · B እና D፦ P እና Y ተቃራኒ ይሄዳሉ ይላሉ",
+      "tts": "ኤና ሲ መንታ ይመስላሉ፤ የሚለያቸው አንድ ቃል ብቻ ነው። ቢና ዲ ደግሞ፣ ዋጋና ምርት ተቃራኒ ይሄዳሉ ይላሉ።"
+    },
+    "factory": {
+      "sub": "አንድ ፋብሪካ እንይ፦ ደሞዝ (wages)፣ technology እና የጥሬ ዕቃ ዋጋ (input prices) ተቆልፈዋል 🔒",
+      "tts": "አንድ ፋብሪካ እንይ። ደሞዝ፣ ቴክኖሎጂና የጥሬ ዕቃ ዋጋ፣ በቁልፍ ተቆልፈዋል።"
+    },
+    "lock": {
+      "sub": "ይህ ነው ceteris paribus፦ ሌሎች ነገሮች ሳይቀየሩ የሚቀየረው price level (P) ብቻ ነው",
+      "tts": "ይህ ነው ሴቴሪስ ፓሪበስ። ሌሎች ነገሮች ሳይቀየሩ፣ የሚቀየረው የዋጋ ደረጃው ብቻ ነው።"
+    },
+    "rise": {
+      "sub": "P ↑ ፣ ወጪው (cost per unit) ግን ተቆልፏል → በአንድ ምርት የሚገኘው ትርፍ (profit per unit) ↑",
+      "tts": "የዋጋ ደረጃው ሲጨምር፣ ወጪው ግን ተቆልፏል። ስለዚህ፣ በአንድ ምርት የሚገኘው ትርፍ ያድጋል።"
+    },
+    "more": {
+      "sub": "ብዙ ሰራተኛ፣ ብዙ ሳጥን → output (Y) ↑ · ነጥቡን (Y, P) በግራፉ ላይ እናስቀምጥ",
+      "tts": "ፋብሪካው ሰራተኛ ይጨምራል፣ ብዙ ሳጥኖችም ያመርታል። ይህንን ነጥብ በግራፉ ላይ እናስቀምጥ።"
+    },
+    "curve": {
+      "sub": "ደጋግመን ስንጨምር ነጥቦቹ ወደ ላይ የሚወጣ መስመር ይሰራሉ = short-run aggregate supply (SRAS)",
+      "tts": "ደጋግመን ስንጨምር፣ ነጥቦቹ ወደ ላይ የሚወጣ መስመር ይሰራሉ። ይህ ነው የአጭር ጊዜ አግሪጌት ሰፕላይ ከርቭ።"
+    },
+    "trapBD": {
+      "sub": "B እና D ን እንሞክር፦ P ↑ → Y ↓ · P ↓ → Y ↑ → ነጥቦቹ ቁልቁል ይወርዳሉ",
+      "tts": "አሁን ቢና ዲ የሚሉትን እንሞክር። ዋጋ ሲጨምር ምርት ቢቀንስ፣ ነጥቦቹ ቁልቁል ይወርዳሉ።"
+    },
+    "adshape": {
+      "sub": "ይህ ቁልቁል መስመር የ aggregate demand (AD) ቅርጽ ነው · A ም «quantity demanded» ይላል → AD",
+      "tts": "ይህ ቁልቁል መስመር፣ የዲማንድ ከርቭ ቅርጽ ነው። ኤም የሚፈለገውን መጠን ይላል፤ ያም ዲማንድ ነው።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ C",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ ነው።"
+    },
+    "why": {
+      "sub": "A፦ quantity demanded = AD · B፦ P ↑ → Y ↓ = AD ቅርጽ · D፦ P ↓ → Y ↑ = AD ቅርጽ",
+      "tts": "ኤ የዲማንድ ትርጉም ነው። ቢ የዲማንድ አቅጣጫ ነው። ዲም የዲማንድ አቅጣጫ ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ SRAS ላይ P እና Y አብረው ይሄዳሉ ↗ · AD ላይ ተቃራኒ ይሄዳሉ ↘",
+      "tts": "የፈተና ምክር። ሰፕላይ ላይ ዋጋና ምርት አብረው ይሄዳሉ። ዲማንድ ላይ ተቃራኒ ይሄዳሉ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ SRAS = quantity supplied · P ↑ → Y ↑ · ceteris paribus",
+      "tts": "ሰፕላይ የሚቀርበውን ምርት ያሳያል። ዋጋ ሲጨምር ምርት ይጨምራል። ሌሎች ነገሮች ተቆልፈው ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 5",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አምስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 4፦ short-run aggregate supply curve — የትኛው ትክክል ነው?",
+      "tts": "ጥያቄ አራት። ስለ አጭር ጊዜ ሰፕላይ ከርቭ፣ የትኛው ትክክል ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_build": {
+      "sub": "ወጪው ተቆልፎ (ceteris paribus) P ↑ → ብዙ ምርት (Y ↑) → ነጥቦቹ ወደ ላይ የሚወጣ መስመር ይሰራሉ",
+      "tts": "ወጪው ተቆልፎ ዋጋ ሲጨምር፣ ፋብሪካው ብዙ ያመርታል። ነጥቦቹም ወደ ላይ የሚወጣ መስመር ይሰራሉ።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 5 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ አምስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": ["hook", "intro", "q1", "optAB", "optCD", "pause", "trap", "factory", "lock", "rise", "more", "curve",
+                "trapBD", "adshape", "answer", "why", "tip", "recap", "next", "outro"],
+    "tiktok": ["hook", "tt_q", "tt_pause", "tt_build", "trapBD", "adshape", "answer", "tt_cta"]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 4 (Question)",
+    "trap": "ወጥመዱ፦ demanded / supplied",
+    "factory": "ፋብሪካው እና ceteris paribus 🔒",
+    "rise": "P ↑ → profit per unit ↑ → Y ↑",
+    "curve": "ነጥብ በነጥብ፦ የ SRAS ከርቭ",
+    "trapBD": "B እና D፦ ቁልቁል መስመር = AD",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}
