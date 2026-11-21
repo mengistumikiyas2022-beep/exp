@@ -145,6 +145,24 @@ def find_word(line, word):
     return None
 
 
+def find_all(line, word):
+    """Every word-boundary match of `word` in a wrapped line (find_word returns only the first)."""
+    src = getattr(line, "src", line.text)
+    out, i = VGroup(), src.find(word)
+    ligfree = len(line.submobjects) == len(src)
+    while i >= 0:
+        before = src[i - 1] if i > 0 else " "
+        after = src[i + len(word)] if i + len(word) < len(src) else " "
+        if not before.isalpha() and not after.isalpha():
+            if ligfree:
+                out.add(line[i:i + len(word)])
+            else:
+                k = len(src[:i].replace(" ", ""))
+                out.add(line[k:k + len(word.replace(" ", ""))])
+        i = src.find(word, i + 1)
+    return out
+
+
 def check_mark(color=C_GOOD, r=0.26):
     disc = Circle(radius=r, fill_color=color, fill_opacity=1, stroke_color=WHITE, stroke_width=3)
     tick = VMobject(stroke_color=WHITE, stroke_width=7).set_points_as_corners(
@@ -200,7 +218,8 @@ class QAScene(VoiceScene):
 
         def upd(m):
             m.set_value(tracker.get_value())
-            m.next_to(lab, RIGHT, buff=0.12) if label else None
+            if label:
+                m.next_to(lab, RIGHT, buff=0.12)
             m.set_z_index(z)
             for sub in m.get_family():
                 sub.set_z_index(z)

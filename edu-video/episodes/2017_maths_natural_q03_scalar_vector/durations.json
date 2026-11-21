@@ -28,5 +28,100 @@
   "file": "tt_cta.wav",
   "dur": 4.0,
   "hash": "b0dea3166e"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 7.5,
+  "hash": "6c809e75c3"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 8.62,
+  "hash": "1bf8d252da"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 8.11,
+  "hash": "810d834cdc"
+ },
+ "optAB": {
+  "file": "optAB.wav",
+  "dur": 9.35,
+  "hash": "f5a322b746"
+ },
+ "optCD": {
+  "file": "optCD.wav",
+  "dur": 8.31,
+  "hash": "7db9d569a7"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 12.05,
+  "hash": "a2906a49ac"
+ },
+ "scalar": {
+  "file": "scalar.wav",
+  "dur": 10.45,
+  "hash": "12950066af"
+ },
+ "walk": {
+  "file": "walk.wav",
+  "dur": 10.52,
+  "hash": "573bf76c61"
+ },
+ "add": {
+  "file": "add.wav",
+  "dur": 10.17,
+  "hash": "a5a3d3fa6a"
+ },
+ "panel": {
+  "file": "panel.wav",
+  "dur": 11.64,
+  "hash": "df96bc2b48"
+ },
+ "needle": {
+  "file": "needle.wav",
+  "dur": 11.75,
+  "hash": "da6b95ad61"
+ },
+ "sort1": {
+  "file": "sort1.wav",
+  "dur": 10.84,
+  "hash": "dd60fdc1ba"
+ },
+ "sort2": {
+  "file": "sort2.wav",
+  "dur": 6.64,
+  "hash": "079d7f8a84"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 10.17,
+  "hash": "b527b6cb28"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 10.41,
+  "hash": "92d089cfce"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 9.26,
+  "hash": "4c31722a56"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 6.15,
+  "hash": "68171329c2"
+ },
+ "tt_demo": {
+  "file": "tt_demo.wav",
+  "dur": 10.6,
+  "hash": "2c5e09091e"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 5.72,
+  "hash": "ab7cc88a2a"
  }
 }
