@@ -1,0 +1,178 @@
+{
+  "episode": "2017_english_q04_personal_experience",
+  "series": "2017_english",
+  "question_no": 4,
+  "title_am": "2017 ማትሪክ እንግሊዝኛ · ጥያቄ 4 — የጸሐፊው የግል ልምድ ዓላማ (purpose of personal experience)",
+  "source": "Grade 12 national exam, English, 2017 E.C. (June/July 2025), booklet 214, Question 4 (Reading Passage I, homelessness) — verbatim from a third-party archive (internal only; see series manifest). Passage text in passage.txt.",
+  "question": {
+    "n": 4,
+    "stem": "What purpose does the writer's reference to personal experience in paragraph 3 serve?",
+    "options": {
+      "A": "It served as evidence for political involvement.",
+      "B": "It clarified the actual cause of homelessness.",
+      "C": "It served as evidence of social disintegration.",
+      "D": "It showed the ugly lifestyle of the homeless."
+    },
+    "key": null
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "ጸሐፊው የራሱን ልምድ የጠቀሰው ለመግለጽ (describe) ነው ወይስ ለማረጋገጥ (prove)?",
+      "tts": "ጸሐፊው የራሱን ልምድ የጠቀሰው፣ ለመግለጽ ነው፣ ወይስ ለማረጋገጥ?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ እንግሊዝኛ — ጥያቄ 4",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ እንግሊዝኛ፣ ጥያቄ ቁጥር አራት።"
+    },
+    "q1": {
+      "sub": "ያው የ homeless ምንባብ። ¶3 ላይ ጸሐፊው personal experience መጥቀሱ ምን purpose አለው?",
+      "tts": "ያው የቤት አልባዎቹ ምንባብ። በአንቀጽ ሶስት፣ ጸሐፊው የግል ልምዱን የጠቀሰው፣ ለምን ዓላማ ነው?"
+    },
+    "optAB": {
+      "sub": "A · It served as evidence for political involvement.  ·  B · It clarified the actual cause of homelessness.",
+      "tts": "ኤ፣ ለፖለቲካ ተሳትፎ ማስረጃ ሆኗል። ቢ፣ የቤት አልባነትን ትክክለኛ ምክንያት አብራርቷል።"
+    },
+    "optCD": {
+      "sub": "C · It served as evidence of social disintegration.  ·  D · It showed the ugly lifestyle of the homeless.",
+      "tts": "ሲ፣ ለማህበራዊ መፍረስ ማስረጃ ሆኗል። ዲ፣ የቤት አልባዎቹን አስቀያሚ አኗኗር አሳይቷል።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች D ይመርጣሉ — ¶3 homeless-ን ይተቻልና። ጥያቄው ግን 'ምን ይላል?' ሳይሆን 'ለምን መጣ?' (purpose) ነው!",
+      "tts": "ብዙዎች ዲን ይመርጣሉ፤ አንቀጹ ቤት አልባዎቹን ይተቻልና። ጥያቄው ግን፣ ልምዱ ለምን እንደመጣ ነው።"
+    },
+    "claim": {
+      "sub": "CLAIM (¶2)፦ 'That group is the homeless themselves.' — ዋናው ተጠያቂ ራሳቸው ናቸው",
+      "tts": "በአንቀጽ ሁለት፣ ጸሐፊው ዋናው ተጠያቂ፣ ቤት አልባዎቹ ራሳቸው ናቸው ይላል።"
+    },
+    "howcan": {
+      "sub": "¶3 በጥያቄ ይጀምራል፦ 'How can I say this?' — በምን አረጋግጣለሁ?",
+      "tts": "አንቀጽ ሶስት በጥያቄ ይጀምራል። ሃው ካን አይ ሴይ ዚስ። በምን አረጋግጣለሁ፣ ማለቱ ነው።"
+    },
+    "pillar": {
+      "sub": "መልሱ፦ የራሱ ልምድ! 'two years' · 'the Salvation Army' · 'a soup kitchen'",
+      "tts": "መልሱ፣ የራሱ ልምድ ነው። ለሁለት ዓመት፣ በምግብ ማከፋፈያ ቤት ሰርቷል።"
+    },
+    "meter": {
+      "sub": "'served food, listened, counseled' — credibility ↑ የዓይን ምስክር ነው",
+      "tts": "ምግብ አቅርቧል፣ አዳምጧል፣ መክሯል። ስለዚህ፣ የሚናገረው እንደ ዓይን ምስክር ነው።"
+    },
+    "seen": {
+      "sub": "'I have seen their response…' → 'many of them seem to have chosen the life styles they lead.' → CLAIM ✓",
+      "tts": "ከዚያም፣ ብዙዎቹ ይህን ህይወት መርጠውታል ይላል። ማስረጃው፣ ዋናውን ሀሳብ ይደግፋል።"
+    },
+    "testA": {
+      "sub": "ለ EVIDENCE ምሰሶው ስም እንስጠው። A · 'political involvement'? ¶3 ላይ politics የለም",
+      "tts": "ለዚህ ማስረጃ ስም እንስጠው። ኤ፣ ፖለቲካዊ ተሳትፎ። በአንቀጽ ሶስት ግን፣ ፖለቲካ የለም።"
+    },
+    "testC": {
+      "sub": "C · 'social disintegration' = 'the breakdown of society' (¶2) — ሌሎች የሚወቅሱት ነው፤ ጸሐፊው አይቀበለውም",
+      "tts": "ሲ፣ ማህበራዊ መፍረስ። ይህ ሌሎች የሚወቅሱት ነው፤ ጸሐፊው አይቀበለውም።"
+    },
+    "testD": {
+      "sub": "D · 'ugly lifestyle'? ¶3 አኗኗራቸውን describe አያደርግም — ልምዱ ያለው ለ prove ነው",
+      "tts": "ዲ ያታልላል። ግን አንቀጹ አኗኗራቸውን አይገልጽም። ልምዱ የመጣው ለማረጋገጥ ነው።"
+    },
+    "snapB": {
+      "sub": "B · 'the actual cause of homelessness' — በትክክል ይገጥማል!",
+      "tts": "ቢ ግን በትክክል ይገጥማል። ልምዱ፣ የቤት አልባነትን ትክክለኛ ምክንያት ያብራራል።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+    },
+    "why": {
+      "sub": "A politics የለም · C ጸሐፊው አይቀበለውም · D describe ሳይሆን prove",
+      "tts": "ኤ ፖለቲካ የለበትም። ሲ ጸሐፊው አይቀበለውም። ዲ ዓላማው መግለጽ አይደለም።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ purpose ጥያቄ ሲመጣ — 'ይህ ክፍል የትኛውን CLAIM ይደግፋል?' ብላችሁ ጠይቁ",
+      "tts": "የፈተና ምክር። የዓላማ ጥያቄ ሲመጣ፣ ይህ ክፍል የትኛውን ሀሳብ ይደግፋል ብላችሁ ጠይቁ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ CLAIM = ራሳቸው ናቸው · personal experience = evidence · purpose = the actual cause",
+      "tts": "ዋናው ሀሳብ ተጠያቂዎቹ ራሳቸው ናቸው። የግል ልምዱ ማስረጃ ነው። ዓላማው ምክንያቱን ማብራራት ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 5",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አምስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 4፦ ¶3 ላይ personal experience ምን purpose አለው? A፣ B፣ C ወይስ D?",
+      "tts": "ጥያቄ አራት። ጸሐፊው የግል ልምዱን የጠቀሰው፣ ለምን ዓላማ ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_build": {
+      "sub": "CLAIM፦ 'ራሳቸው ናቸው' · EVIDENCE፦ two years · soup kitchen · counseled",
+      "tts": "ዋናው ሀሳብ፣ ተጠያቂዎቹ ራሳቸው ናቸው። ማስረጃው፣ የሁለት ዓመት የራሱ ልምድ ነው።"
+    },
+    "tt_test": {
+      "sub": "politics? የለም · social disintegration? አይቀበልም · ugly lifestyle? describe አይደለም · actual cause ✓",
+      "tts": "ፖለቲካ የለም፣ ማህበራዊ መፍረስ አይደለም፣ አኗኗርም አይደለም። ትክክለኛው ምክንያት ግን ይገጥማል!"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ ይህ ክፍል የትኛውን CLAIM ይደግፋል?",
+      "tts": "አስታውሱ። ይህ ክፍል የትኛውን ሀሳብ ይደግፋል ብላችሁ ጠይቁ!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 5 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ አምስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "optAB",
+      "optCD",
+      "pause",
+      "trap",
+      "claim",
+      "howcan",
+      "pillar",
+      "meter",
+      "seen",
+      "testA",
+      "testC",
+      "testD",
+      "snapB",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_build",
+      "tt_test",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 4 እና ወጥመዱ (Question & trap)",
+    "claim": "ዋናው ሀሳብ (The claim)",
+    "howcan": "የግል ልምዱ እንደ ማስረጃ (Experience as evidence)",
+    "testA": "ምርጫዎቹን መፈተሽ (Testing the options)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}
