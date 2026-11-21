@@ -6,7 +6,7 @@ export HF_HUB_DISABLE_XET=1
 for EP in "$@"; do
   NAME=$(basename "$EP"); mkdir -p "out/$NAME"; LOG="out/$NAME/build.log"
   echo "=== $NAME  $(date +%T)"
-  { python tools/reuse_audio.py "$EP"; python pipeline/tts_amharic.py "$EP" && python pipeline/qa_asr.py "$EP" && pipeline/build.sh "$EP"; } > "$LOG" 2>&1 \
+  { python tools/reuse_audio.py "$EP"; nice -n -5 python pipeline/tts_amharic.py "$EP" && nice -n -5 python pipeline/qa_asr.py "$EP" && pipeline/build.sh "$EP"; } > "$LOG" 2>&1 \
     && echo "    ok   $(date +%T)  $(grep -E 'sync drift|mean CER|\[mix\]' "$LOG" | tr '\n' ' ' | cut -c1-400)" \
     || echo "    FAIL $(date +%T)  see $LOG"
 done

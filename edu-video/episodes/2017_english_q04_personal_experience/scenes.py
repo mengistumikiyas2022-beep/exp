@@ -68,8 +68,8 @@ BRICKS = [("two years · the Salvation Army · a soup kitchen", "2 years"),
 CAP = "→ “many of them seem to have chosen the life styles they lead.”"
 
 if PORTRAIT:
-    G = dict(px=-0.9, pw=3.75, base=-2.05, plinth=0.62, bh=1.0, caph=1.0, claim_w=6.2, claim_size=24,
-             mx=2.3, mh=3.4, my=0.35, bsize=19, capsize=18, hook_claim_y=3.4)
+    G = dict(px=-0.9, pw=3.75, base=-2.05, plinth=0.62, bh=1.15, caph=1.1, claim_w=6.2, claim_size=24,
+             mx=2.3, mh=3.9, my=0.6, bsize=19, capsize=18, hook_claim_y=3.4)
 else:
     G = dict(px=0.7, pw=4.7, base=-2.45, plinth=0.6, bh=0.84, caph=0.82, claim_w=6.2, claim_size=24,
              mx=5.75, mh=3.5, my=-0.05, bsize=21, capsize=19, hook_claim_y=1.9)
@@ -170,6 +170,7 @@ def brick(text, w, h, size, color=C_EVI, fill="#0E2233"):
     if t.height > h - 0.16:
         t.scale_to_fit_height(h - 0.16)
     g = VGroup(box, t.move_to(box))
+    t.set_z_index(2)
     g.box, g.txt = box, t
     return g
 
@@ -478,7 +479,7 @@ class Q04(QAScene):
             hs.add(marker(g, C_EVI))
         self.play(*[GrowFromEdge(h, LEFT) for h in hs], *[g.animate.set_color(C_EVI) for g in gl], run_time=0.5)
         b1 = B.bricks[0]
-        ghost = VGroup(*[g.copy() for g in gl])
+        ghost = VGroup(*[g.copy() for g in gl]).set_z_index(2)
         self.add(ghost)
         self.play(FadeOut(panel), FadeOut(hs), FadeOut(self.ask), run_time=0.4)
         self.remove(panel, hs, self.ask)
@@ -531,7 +532,7 @@ class Q04(QAScene):
         B.settle(0.35)
         self.sfx("thud", -6)
         self.play(B.claim.animate.shift(DOWN * 0.06), rate_func=there_and_back, run_time=0.25)
-        lock = check_mark(C_CLAIM, r=0.24).move_to(B.claim.box.get_corner(UR) + DL * 0.22).set_z_index(9)
+        lock = check_mark(C_CLAIM, r=0.24).move_to(B.claim.box.get_corner(UR) + UR * 0.05).set_z_index(9)
         pil = VGroup(*B.bricks, B.cap)
         lab = lat("EVIDENCE", 24, color=C_EVI, weight=BOLD).rotate(PI / 2)
         lab.next_to(VGroup(*B.bricks), LEFT, buff=0.15)
@@ -615,19 +616,18 @@ class Q04(QAScene):
         q2 = quote_chip("¶2", "The public also blames … “the breakdown of society”.", C_SOC, 4.0, 18,
                         hl="“the breakdown of society”.", hl_color=C_SOC)
         q2.move_to([-4.8, -1.2, 0])
-        eq = MathTex("=", font_size=40, color=C_SOC).next_to(q2, UP, buff=0.08).set_x(q2.get_x() + 1.3)
-        self.play(FadeIn(q2, shift=UP * 0.2), FadeIn(eq), run_time=0.45)
+        self.play(FadeIn(q2, shift=UP * 0.2), run_time=0.45)
         c.until(self.at(c, "ሌሎች"))
         oth = pill("others' scapegoat", C_SOC, 18).next_to(q2, DOWN, buff=0.08)
         if oth.get_bottom()[1] < L["sub_top"] + 0.05:
-            VGroup(q2, eq).shift(UP * (L["sub_top"] + 0.05 - oth.get_bottom()[1]))
+            q2.shift(UP * (L["sub_top"] + 0.05 - oth.get_bottom()[1]))
             oth.next_to(q2, DOWN, buff=0.08)
         self.sfx("pop", -12)
         self.play(FadeIn(oth, scale=0.6), run_time=0.35)
         c.until(self.at(c, "ጸሐፊው"))
         xC = self.try_tag(tC, False)
         self.xs.add(xC)
-        self.side = VGroup(q2, eq, oth)
+        self.side = VGroup(q2, oth)
         self.wait(max(1 / 30, c.left(0.6)))
 
     def beat_testD(self, c):
@@ -721,7 +721,7 @@ class Q04(QAScene):
         self.play(FadeIn(B.cap, shift=DOWN * 0.5), B.cred.animate.set_value(95), run_time=0.4)
         B.settle(0.3)
         self.sfx("thud", -6)
-        lock = check_mark(C_CLAIM, r=0.22).move_to(B.claim.box.get_corner(UR) + DL * 0.2).set_z_index(9)
+        lock = check_mark(C_CLAIM, r=0.22).move_to(B.claim.box.get_corner(UR) + UR * 0.02).set_z_index(9)
         self.play(FadeIn(lock, scale=0.4), Flash(B.claim.box.get_bottom(), color=C_CLAIM, line_length=0.25, num_lines=12),
                   run_time=max(0.3, min(0.5, c.left(0.6))))
         self.wait(max(1 / 30, c.left(0.6)))

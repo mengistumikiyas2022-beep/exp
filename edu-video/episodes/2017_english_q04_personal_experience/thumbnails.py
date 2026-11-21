@@ -154,8 +154,8 @@ class ThumbTrap(Scene):
         head = VGroup(h1, h2).arrange(DOWN, aligned_edge=LEFT, buff=0.05).to_edge(LEFT, buff=0.55)
         head.set_y(top - 0.45 - head.height / 2)
         sub = bold("PERSONAL EXPERIENCE · ¶3", 34, "#7DD3FC", stroke=8).next_to(head, DOWN, buff=0.35, aligned_edge=LEFT)
-        b = builder(0.95).to_edge(RIGHT, buff=0.9)
-        b.set_y((top - config.frame_height / 2) / 2 - 0.1)
+        b = builder(0.85).to_edge(RIGHT, buff=1.5)
+        b.set_y((top - config.frame_height / 2) / 2 + 0.25)
         self.add(b, head, sub, band)
 
 
@@ -170,7 +170,7 @@ class ThumbVersus(Scene):
         right = bold("PROVE?", 110, YEL, stroke=12)
         row = VGroup(left, vs, right).arrange(RIGHT, buff=0.4).scale_to_fit_width(11.6).set_x(0)
         row.set_y(top - 0.55 - row.height / 2)
-        icons = VGroup(camera_icon(0.95), bold("≠", 110, WHITE, stroke=12), column_icon(0.85)).arrange(RIGHT, buff=0.7)
+        icons = VGroup(camera_icon(1.25), bold("≠", 130, WHITE, stroke=12), column_icon(1.1)).arrange(RIGHT, buff=0.8)
         icons.set_y((row.get_bottom()[1] - config.frame_height / 2) / 2 - 0.05).set_x(-1.0)
         self.add(icons, row, band)
 
@@ -184,6 +184,7 @@ class ThumbGrid(Scene):
         h1 = bold("WHAT", 104, WHITE, stroke=12)
         h2 = bold("PURPOSE?", 112, YEL, stroke=12)
         head = VGroup(h1, h2).arrange(DOWN, aligned_edge=LEFT, buff=0.1).to_edge(LEFT, buff=0.55)
+        head.scale_to_fit_width(min(head.width, 5.9)).to_edge(LEFT, buff=0.55)
         head.set_y(top - 0.45 - head.height / 2)
         topic = bold("READING · PASSAGE I · ¶3", 34, "#38BDF8", stroke=8).next_to(head, DOWN, buff=0.35, aligned_edge=LEFT)
         tiles = VGroup()

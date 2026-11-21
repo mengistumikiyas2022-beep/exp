@@ -50,6 +50,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-21 · `build_queue.sh` runs TTS and the ASR check at nice -5 (agents' drafts run at nice 15): a heavy draft render
+  had stretched one Maths Q4 cue from ~100 s to 1,404 s; the build now keeps priority over drafts.
 - 2026-11-21 · `tex_line`/`texwrap`/`build_question`: formula-only maths spans ($HNO_3$, $V_2O_5$, $Pt$, $CuO$) are set
   upright (\mathrm) as chemistry is written; maths variables ($A$, $f(x)$, $x^2$) stay italic.
 - 2026-11-21 · `build_question`: stems with a matrix are split into one block per sentence (the matrix no longer squeezes
