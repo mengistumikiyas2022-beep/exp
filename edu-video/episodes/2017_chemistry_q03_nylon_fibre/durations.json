@@ -33,5 +33,10 @@
   "file": "opts.wav",
   "dur": 5.3,
   "hash": "b97c143f6f"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.4,
+  "hash": "b2bd6cfc72"
  }
 }
