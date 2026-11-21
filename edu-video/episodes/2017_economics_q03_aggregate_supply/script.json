@@ -1,0 +1,160 @@
+{
+  "episode": "2017_economics_q03_aggregate_supply",
+  "series": "2017_economics",
+  "question_no": 3,
+  "title_am": "2017 ማትሪክ ኢኮኖሚክስ · ጥያቄ 3 — Factors affecting aggregate supply",
+  "source": "Grade 12 national (university entrance) exam, Economics, 2017 E.C., Question 3 — verbatim from the series manifest (third-party archive; internal only, never cite publicly). No key in the source: answer determined independently (D).",
+  "question": {
+    "n": 3,
+    "stem": "Which one of the following is correct about factors affecting aggregate supply?",
+    "options": {
+      "A": "Higher price of imported raw materials leads to firms to produce more.",
+      "B": "Lower demand for commodities in the market initiates firms to produce more.",
+      "C": "Subsidizing domestic industry in technology leads to decrease production.",
+      "D": "Qualified high managerial ability leads to firms to produce more production."
+    },
+    "key": "D"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "ፋብሪካው ብዙ እንዲያመርት የትኛውን ማንሻ (lever) ትስባላችሁ?",
+      "tts": "ፋብሪካው ብዙ እንዲያመርት፣ የትኛውን ማንሻ ትስባላችሁ?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ኢኮኖሚክስ — ጥያቄ 3",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኢኮኖሚክስ፣ ጥያቄ ቁጥር ሶስት።"
+    },
+    "q1": {
+      "sub": "aggregate supply-ን ስለሚቀይሩ ነገሮች ትክክለኛው የትኛው ነው?",
+      "tts": "አግሪጌት ሰፕላይን ስለሚቀይሩ ነገሮች፣ ትክክለኛው የትኛው ነው?"
+    },
+    "optAB": {
+      "sub": "A፦ የውጭ ጥሬ ዕቃ ዋጋ ↑ → ብዙ ያመርታሉ · B፦ የገበያ ፍላጎት ↓ → ብዙ ያመርታሉ",
+      "tts": "ኤ፣ የውጭ ጥሬ ዕቃ ሲወደድ ብዙ ያመርታሉ። ቢ፣ የገበያ ፍላጎት ሲቀንስ ብዙ ያመርታሉ።"
+    },
+    "optCD": {
+      "sub": "C፦ ለቴክኖሎጂ ድጎማ (subsidy) → ምርት ↓ · D፦ ብቁ ማኔጅመንት → ብዙ ምርት",
+      "tts": "ሲ፣ ለቴክኖሎጂ ድጎማ ሲሰጥ ምርት ይቀንሳል። ዲ፣ ብቁ ማኔጀሮች ብዙ ያስመርታሉ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች A ይመርጣሉ፦ «ዋጋ ↑ → ብዙ ይመረታል» (law of supply) · ግን የማን ዋጋ ነው?",
+      "tts": "ብዙዎች ኤን ይመርጣሉ። ዋጋ ሲጨምር ብዙ ይመረታል የሚለውን ያስታውሳሉ። ግን፣ የማን ዋጋ ነው?"
+    },
+    "factory": {
+      "sub": "ፋብሪካውን እዩ፦ cost per unit (የአንድ ምርት ወጪ) እና productivity (ምርታማነት)",
+      "tts": "ፋብሪካውን እዩ። ምን ያህል እንደሚያመርት የሚወስኑት፣ የአንድ ምርት ወጪ፣ እና ምርታማነት ናቸው።"
+    },
+    "graph": {
+      "sub": "የሁሉም ፋብሪካዎች ድምር = aggregate supply (AS) · ከ AD ጋር ሲገናኝ output (Y) ይወሰናል",
+      "tts": "የሁሉም ፋብሪካዎች ድምር፣ አግሪጌት ሰፕላይ ነው። ከዲማንድ ጋር ሲገናኝ፣ ጠቅላላ ምርቱ ይወሰናል።"
+    },
+    "levA": {
+      "sub": "ማንሻ A፦ ጥሬ ዕቃ ሲወደድ cost ↑ → AS ወደ ግራ → Y ↓ · A ግን «ብዙ ያመርታሉ» ይላል!",
+      "tts": "ማንሻ ኤ። ጥሬ ዕቃ ሲወደድ ወጪ ይጨምራል፣ ሰፕላይም ወደ ግራ ይሄዳል። ምርት ይቀንሳል፤ ኤ ግን ይጨምራል ይላል!"
+    },
+    "levC": {
+      "sub": "ማንሻ C፦ ድጎማ (subsidy) cost ↓ → AS ወደ ቀኝ → Y ↑ · C ግን «ይቀንሳል» ይላል!",
+      "tts": "ማንሻ ሲ። ድጎማ ሲሰጥ ወጪ ይቀንሳል፣ ሰፕላይም ወደ ቀኝ ይሄዳል። ምርት ይጨምራል፤ ሲ ግን ይቀንሳል ይላል!"
+    },
+    "levB": {
+      "sub": "ማንሻ B፦ ፍላጎት ↓ የ demand ጉዳይ ነው → AD ወደ ግራ → Y ↓ · B ግን «ይጨምራል» ይላል!",
+      "tts": "ማንሻ ቢ። ፍላጎት ሲቀንስ የሚንቀሳቀሰው ዲማንድ ነው። ዲማንድ ወደ ግራ፣ ምርት ይቀንሳል፤ ቢ ግን ይጨምራል ይላል!"
+    },
+    "levD": {
+      "sub": "ማንሻ D፦ ብቁ managers → productivity ↑ → AS ወደ ቀኝ → Y ↑ · D የሚለውም ይኸው ነው!",
+      "tts": "ማንሻ ዲ። ብቁ ማኔጀሮች ምርታማነትን ያሳድጋሉ። ሰፕላይ ወደ ቀኝ፣ ምርት ይጨምራል፤ ዲ የሚለውም ይኸው ነው!"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ D",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ዲ ነው።"
+    },
+    "why": {
+      "sub": "A፦ cost ↑ → Y ↓ · B፦ የ demand ጉዳይ ነው · C፦ subsidy ምርትን ያሳድጋል",
+      "tts": "ኤ ወጪ ይጨምራል። ቢ የዲማንድ ጉዳይ ነው። ሲ ድጎማ ምርትን ያሳድጋል።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ cost ↑ → AS ← · cost ↓ ወይም productivity ↑ → AS →",
+      "tts": "የፈተና ምክር። ወጪ ሲጨምር፣ ሰፕላይ ወደ ግራ። ወጪ ሲቀንስ ወይም ምርታማነት ሲጨምር፣ ወደ ቀኝ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ cost ↑ → AS ← · productivity ↑ → AS → · demand → AD",
+      "tts": "ወጪ ሲጨምር ሰፕላይ ወደ ግራ። ምርታማነት ሲጨምር ወደ ቀኝ። ፍላጎት ዲማንድን ያንቀሳቅሳል።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 4",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አራትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 3፦ aggregate supply — የትኛው ትክክል ነው?",
+      "tts": "ጥያቄ ሶስት። ስለ አግሪጌት ሰፕላይ፣ ትክክለኛው የትኛው ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_cost": {
+      "sub": "ጥሬ ዕቃ ሲወደድ AS ← (Y ↓) · ድጎማ ሲሰጥ AS → (Y ↑) · A እና C ተቃራኒ ናቸው!",
+      "tts": "ጥሬ ዕቃ ሲወደድ፣ ሰፕላይ ወደ ግራ፣ ምርት ይቀንሳል። ድጎማ ሲሰጥ ወደ ቀኝ። ኤና ሲ ተቃራኒ ናቸው!"
+    },
+    "tt_mgr": {
+      "sub": "ፍላጎት ↓ → AD ← (Y ↓) · ብቁ managers → productivity ↑ → AS → (Y ↑)",
+      "tts": "ፍላጎት ሲቀንስ፣ ዲማንድ ወደ ግራ፣ ምርት ይቀንሳል። ብቁ ማኔጀሮች ግን፣ ሰፕላይን ወደ ቀኝ ይገፋሉ።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 4 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ አራት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "optAB",
+      "optCD",
+      "pause",
+      "trap",
+      "factory",
+      "graph",
+      "levA",
+      "levC",
+      "levB",
+      "levD",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_cost",
+      "tt_mgr",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 3 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "factory": "ፋብሪካው፦ cost እና productivity",
+    "graph": "AD–AS ግራፍ",
+    "levA": "ማንሻዎቹ፦ A እና C (cost)",
+    "levB": "ማንሻዎቹ፦ B (demand) እና D (managers)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  }
+}
