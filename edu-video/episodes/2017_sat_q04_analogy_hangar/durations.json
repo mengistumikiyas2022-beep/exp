@@ -103,5 +103,35 @@
   "file": "answer.wav",
   "dur": 4.72,
   "hash": "fe1b9d8fd9"
+ },
+ "whynot": {
+  "file": "whynot.wav",
+  "dur": 6.85,
+  "hash": "ffe40131d2"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.23,
+  "hash": "a771a1e1ed"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 8.51,
+  "hash": "4965bf1d4f"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 6.17,
+  "hash": "3842c2d994"
+ },
+ "tt_bridge": {
+  "file": "tt_bridge.wav",
+  "dur": 8.65,
+  "hash": "045ddd7a83"
+ },
+ "tt_test": {
+  "file": "tt_test.wav",
+  "dur": 9.3,
+  "hash": "4589e97922"
  }
 }
