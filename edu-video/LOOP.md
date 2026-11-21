@@ -50,6 +50,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-21 · `clear()` / `drop()` skip the FadeOut for objects with no points (an always_redraw arrow switched off)
+  instead of crashing with "has no points"; they are just removed.
 - 2026-11-21 · Peak guard: `mix.py` re-trims the audio (video copied) when AAC encoding pushes the true peak over
   -1 dBFS, and `finish_episode.sh` now fails on any cut above -1 dBFS (Economics Q3 TikTok was -0.5 → fixed to -1.4).
 - 2026-11-21 · `tools/make_catalog.py` → out/catalog/index.html (published as the "Matric Episode Catalogue" artifact):

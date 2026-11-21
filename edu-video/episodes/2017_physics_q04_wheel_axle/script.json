@@ -1,0 +1,174 @@
+{
+  "episode": "2017_physics_q04_wheel_axle",
+  "series": "2017_physics",
+  "question_no": 4,
+  "title_am": "2017 ማትሪክ ፊዚክስ · ጥያቄ 4 — Wheel and axle efficiency: MA ÷ VR = 3 ÷ 5 = 60%",
+  "source": "Grade 12 national (university entrance) exam, Physics, 2017 E.C., Question 4 — verbatim from the series manifest series/2017_physics.json (third-party archive; internal only)",
+  "question": {
+    "n": 4,
+    "stem": "A wheel and axle of radii 40 cm and 8 cm, respectively, is used to lift a bucket of 6 kg of water from a well by applying an effort of 20 N on the wheel. The percentage efficiency of this simple machine is",
+    "options": {
+      "A": "60%",
+      "B": "66.7%",
+      "C": "30%",
+      "D": "80%"
+    },
+    "key": "A"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "20 N → 60 N ባልዲ ይነሳል። ማሽኑ ስንት % efficient ነው?",
+      "tts": "በሃያ ኒውተን፣ ስልሳ ኒውተን ባልዲ ይነሳል። ማሽኑ ስንት ፐርሰንት ኤፊሸንት ነው?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ፊዚክስ — ጥያቄ 4",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ፊዚክስ፣ ጥያቄ ቁጥር አራት።"
+    },
+    "q1": {
+      "sub": "Wheel and axle፦ R = 40 cm፣ r = 8 cm",
+      "tts": "ጥያቄው እንዲህ ይላል። ዊል ኤንድ አክስሉ፣ አርባ እና ስምንት ሴንቲሜትር ራዲየስ አለው።"
+    },
+    "q2": {
+      "sub": "6 kg ውሃ በ 20 N effort ይነሳል። efficiency ስንት % ነው?",
+      "tts": "ስድስት ኪሎ ውሃ፣ በሃያ ኒውተን ኢፎርት ይነሳል። ኤፊሸንሲው ስንት ፐርሰንት ነው?"
+    },
+    "opts": {
+      "sub": "A · 60%   B · 66.7%   C · 30%   D · 80%",
+      "tts": "ኤ፣ ስልሳ ፐርሰንት። ቢ፣ ስልሳ ስድስት ነጥብ ሰባት ፐርሰንት። ሲ፣ ሰላሳ ፐርሰንት። ዲ፣ ሰማንያ ፐርሰንት።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች 6 ÷ 20 = 0.3 → 30% ይላሉ። ግን 6 kg mass ነው፣ force አይደለም!",
+      "tts": "ብዙዎች፣ ስድስትን ለሃያ አካፍለው፣ ሰላሳ ፐርሰንት ይላሉ። ግን ስድስት ኪሎ ኃይል አይደለም።"
+    },
+    "load": {
+      "sub": "Load = mg = 6 kg × 10 N/kg = 60 N  (g = 10 N/kg)",
+      "tts": "መጀመሪያ ሎዱን በኒውተን እንቀይር። ስድስት ኪሎ በአስር ሲባዛ፣ ስልሳ ኒውተን።"
+    },
+    "turn": {
+      "sub": "wheel እና axle አብረው ይዞራሉ። አንድ ዙር፦ እጁ 2π·40 cm፣ ባልዲው ግን 2π·8 cm ብቻ",
+      "tts": "ዊሉና አክስሉ አብረው ይዞራሉ። በአንድ ዙር፣ እጁ ትልቁን ክብ ይዞራል። ባልዲው ግን፣ የትንሹን ዙሪያ ብቻ ይነሳል።"
+    },
+    "vr": {
+      "sub": "ገመዶቹን እንዘርጋቸው፦ 5 : 1 → VR = R ÷ r = 40 ÷ 8 = 5",
+      "tts": "ገመዶቹን ብንዘረጋቸው፣ ረጅሙ አምስት እጥፍ ነው። ቬሎሲቲ ሬሾ፣ አርባ ለስምንት፣ አምስት።"
+    },
+    "ideal": {
+      "sub": "ማሽኑ ideal ቢሆን፦ 60 N ÷ 5 = 12 N ብቻ በቂ ነበር",
+      "tts": "ፍጹም ማሽን ቢሆን፣ ስልሳ ለአምስት፣ አስራ ሁለት ኒውተን ብቻ በቂ ነበር።"
+    },
+    "real": {
+      "sub": "እውነተኛው effort ግን 20 N ነው — ቀሪውን 8 N friction ይበላዋል",
+      "tts": "እውነተኛው ኢፎርት ግን ሃያ ነው። ቀሪውን ስምንት ኒውተን፣ ፍሪክሽን ይበላዋል።"
+    },
+    "ma": {
+      "sub": "MA = load ÷ effort = 60 ÷ 20 = 3",
+      "tts": "ሜካኒካል አድቫንቴጅ፣ ሎድ ለኢፎርት ነው። ስልሳ ለሃያ፣ ሶስት።"
+    },
+    "eff": {
+      "sub": "efficiency = MA ÷ VR × 100% = 3 ÷ 5 = 60%",
+      "tts": "ኤፊሸንሲ፣ ሜካኒካል አድቫንቴጅ ለቬሎሲቲ ሬሾ ነው። ሶስት ለአምስት፣ ስልሳ ፐርሰንት።"
+    },
+    "work": {
+      "sub": "በ work ስናየው፦ W_in = 20 N × 5 = 100 · W_out = 60 N × 1 = 60 → 60%",
+      "tts": "በስራም እንየው። የገባው ስራ ሃያ ጊዜ አምስት፣ መቶ። የወጣው ስልሳ ጊዜ አንድ፣ ስልሳ።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+    },
+    "why": {
+      "sub": "B 40 ÷ 60 (cm ÷ N) · C 6 kg ≠ 6 N · D ከትክክለኛ ስሌት አይመጣም",
+      "tts": "ቢ ራዲየስን በኃይል ያካፍላል። ሲ ኪሎን እንደ ኒውተን ወስዷል። ዲ ከትክክለኛ ስሌት አይመጣም።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ kg → N (× g)። ከዚያ efficiency = MA ÷ VR",
+      "tts": "የፈተና ምክር። ኪሎን ወደ ኒውተን ቀይሩ። ከዚያ፣ ሜካኒካል አድቫንቴጅን ለቬሎሲቲ ሬሾ አካፍሉ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ load = 60 N · VR = 5፣ MA = 3 · efficiency = 60%",
+      "tts": "ሎዱ ስልሳ ኒውተን። ቬሎሲቲ ሬሾ አምስት ሲሆን ሜካኒካል አድቫንቴጅ ሶስት። ኤፊሸንሲው ስልሳ ፐርሰንት።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 5",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አምስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 4፦ R = 40 cm፣ r = 8 cm፣ 6 kg ውሃ፣ effort 20 N። efficiency?",
+      "tts": "ጥያቄ አራት። ራዲየሶቹ አርባ እና ስምንት ናቸው። ስድስት ኪሎ ውሃ በሃያ ኒውተን ይነሳል።"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_vr": {
+      "sub": "አንድ ዙር፦ እጁ ከባልዲው 5 እጥፍ ይጓዛል → VR = 40 ÷ 8 = 5",
+      "tts": "በአንድ ዙር፣ እጁ ከባልዲው አምስት እጥፍ ይጓዛል። ቬሎሲቲ ሬሾ አምስት ነው።"
+    },
+    "tt_ma": {
+      "sub": "Load = 6 × 10 = 60 N → MA = 60 ÷ 20 = 3 → 3 ÷ 5 = 60%",
+      "tts": "ሎዱ ስድስት ጊዜ አስር፣ ስልሳ ኒውተን ነው። ሜካኒካል አድቫንቴጅ ሶስት። ሶስት ለአምስት፣ ስልሳ ፐርሰንት።"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ kg → N፣ efficiency = MA ÷ VR",
+      "tts": "አስታውሱ። ኤፊሸንሲ፣ ሜካኒካል አድቫንቴጅ ለቬሎሲቲ ሬሾ ነው።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 5 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ አምስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "q2",
+      "opts",
+      "pause",
+      "trap",
+      "load",
+      "turn",
+      "vr",
+      "ideal",
+      "real",
+      "ma",
+      "eff",
+      "work",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_vr",
+      "tt_ma",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 4 እና ወጥመዱ (Question & trap)",
+    "load": "Load፦ kg → N",
+    "turn": "አንድ ዙር፦ Velocity ratio (VR = 5)",
+    "ideal": "Ideal vs real effort፦ MA = 3",
+    "eff": "Efficiency = 60% (MA ÷ VR እና work)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}

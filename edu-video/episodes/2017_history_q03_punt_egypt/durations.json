@@ -28,5 +28,50 @@
   "file": "hook.wav",
   "dur": 7.31,
   "hash": "75c8f7e6b4"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 11.63,
+  "hash": "d016579291"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 12.19,
+  "hash": "93422e8843"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 6.07,
+  "hash": "b5421bbcdc"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.09,
+  "hash": "bc4d8ff2dc"
+ },
+ "map": {
+  "file": "map.wav",
+  "dur": 8.81,
+  "hash": "e888e2fc80"
+ },
+ "voyage": {
+  "file": "voyage.wav",
+  "dur": 6.98,
+  "hash": "9d874fd82a"
+ },
+ "queen": {
+  "file": "queen.wav",
+  "dur": 8.52,
+  "hash": "1c5b604eda"
+ },
+ "cargo": {
+  "file": "cargo.wav",
+  "dur": 7.34,
+  "hash": "e16aa3d5dd"
+ },
+ "scribe": {
+  "file": "scribe.wav",
+  "dur": 8.09,
+  "hash": "7de8af858f"
  }
 }

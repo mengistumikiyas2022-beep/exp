@@ -207,6 +207,10 @@ class QAScene(VoiceScene):
         mobs = [m for m in self.mobjects if m not in keep and m is not self._sub]
         for m in mobs:
             m.suspend_updating()
+        # always_redraw objects that are currently empty (e.g. an arrow switched off) can't FadeOut: just remove them
+        empty = [m for m in mobs if not any(x.has_points() for x in m.get_family())]
+        mobs = [m for m in mobs if m not in empty]
+        self.remove(*empty)
         if mobs:
             self.play(*[FadeOut(m) for m in mobs], run_time=rt)
         for m in mobs:
@@ -245,8 +249,9 @@ class QAScene(VoiceScene):
             gone.update(id(x) for x in m.get_family())
         for m in mobs:
             m.suspend_updating()
-        if rt > 0:
-            self.play(*[FadeOut(m) for m in mobs], run_time=rt)
+        visible = [m for m in mobs if any(x.has_points() for x in m.get_family())]
+        if rt > 0 and visible:
+            self.play(*[FadeOut(m) for m in visible], run_time=rt)
         self.remove(*mobs)
         for top in list(self.mobjects):   # wrappers whose whole content was dropped
             fam = top.get_family()[1:]
