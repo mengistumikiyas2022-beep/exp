@@ -162,13 +162,13 @@ class Q03(QAScene):
         if PORTRAIT:
             title = VGroup(am("ሙቀት አቅጣጫ አለው?", 46, weight=BOLD, color=C_MAG),
                            am("ጉዞስ — ወዴት?", 46, weight=BOLD, color=C_VEC)).arrange(DOWN, buff=0.15).move_to([L["cx"], 4.5, 0])
-            th = thermometer(T, 3.4).move_to([-2.5, 1.0, 0])
-            o, ln = np.array([0.0, -0.9, 0]), 2.6
+            th = thermometer(T, 3.6).move_to([-2.5, 1.5, 0])
+            o, ln = np.array([-0.1, -1.3, 0]), 2.8
         else:
             title = VGroup(am("ሙቀት አቅጣጫ አለው?", 52, weight=BOLD, color=C_MAG),
                            am("ጉዞስ — ወዴት?", 52, weight=BOLD, color=C_VEC)).arrange(RIGHT, buff=0.6).move_to([0, 3.2, 0])
             th = thermometer(T, 3.6).move_to([-4.6, -0.3, 0])
-            o, ln = np.array([0.2, -1.6, 0]), 3.4
+            o, ln = np.array([-0.6, -1.7, 0]), 4.4
         fit(title)
         tnum = self.readout("", T, "°C", decimals=0, color=C_MAG, size=48)
         tnum.add_updater(lambda m: m.next_to(th[0][0], RIGHT, buff=0.45))
@@ -182,7 +182,7 @@ class Q03(QAScene):
         start = Dot(o, radius=0.11, color=WHITE)
         ang = ValueTracker(0.0)
         arr = always_redraw(lambda: varrow(o, o + ln * np.array([np.cos(ang.get_value()), np.sin(ang.get_value()), 0])))
-        lab = mtx(r"5\,\mathrm{m}", C_MAG, 44)
+        lab = mtx(r"5\,\mathrm{m}", C_MAG, 52)
         lab.add_updater(lambda m: m.move_to(o + 0.55 * ln * np.array([np.cos(ang.get_value()), np.sin(ang.get_value()), 0])
                                             + np.array([-np.sin(ang.get_value()), np.cos(ang.get_value()), 0]) * 0.4))
         self.add(start)
@@ -190,6 +190,7 @@ class Q03(QAScene):
         a0 = varrow(o, o + ln * RIGHT)
         self.play(GrowArrow(a0), FadeIn(title[1], shift=DOWN * 0.2), run_time=0.6)
         self.remove(a0)
+        lab.update()
         self.add(arr, lab)
         c.until(self.at(c, "ወዴት"))
         q2 = lat("?", 70, color=C_VEC, weight=BOLD).move_to(o + np.array([ln * 0.85, ln * 0.85, 0]))
@@ -252,10 +253,7 @@ class Q03(QAScene):
         tag = VGroup(RoundedRectangle(corner_radius=0.12, width=t.width + 0.35, height=t.height + 0.25, stroke_color=C_DIR,
                                       stroke_width=2.5, fill_color=BG, fill_opacity=0.95), t)
         t.move_to(tag[0])
-        if PORTRAIT:
-            tag.next_to(self.q_badge, DOWN, buff=0.08)
-        else:
-            tag.next_to(self.q_badge, RIGHT, buff=0.3)
+        tag.next_to(self.opts[0][0], UP, buff=0.06).align_to(self.opts[0][0], RIGHT)
         tag.set_z_index(12)
         self.play(FadeIn(tag, shift=LEFT * 0.2), run_time=0.4)
         self.play(*[Wiggle(b) for b in boxes], run_time=max(0.4, c.left(0.6)))
@@ -267,11 +265,11 @@ class Q03(QAScene):
         title = VGroup(lat("Scalar", 48, color=C_MAG, weight=BOLD), am("= አንድ ቁጥር ብቻ", 42, weight=BOLD)
                        ).arrange(RIGHT, buff=0.3).move_to([0, 3.3, 0])
         th = thermometer(T, 3.6).move_to([-5.6, 0.0, 0])
-        nl1 = NumberLine(x_range=[0, 40, 5], length=8.0, color=DIM, include_numbers=True, numbers_to_include=range(0, 41, 10),
-                         font_size=26).move_to([1.2, 1.0, 0])
+        nl1 = NumberLine(x_range=[0, 40, 5], length=7.0, color=DIM, include_numbers=True, numbers_to_include=range(0, 41, 10),
+                         font_size=26).move_to([0.6, 0.9, 0])
         u1 = lat("°C", 26, color=DIM).next_to(nl1, RIGHT, buff=0.25)
-        nl2 = NumberLine(x_range=[0, 10, 1], length=8.0, color=DIM, include_numbers=True, numbers_to_include=range(0, 11, 2),
-                         font_size=26).move_to([1.2, -1.3, 0])
+        nl2 = NumberLine(x_range=[0, 10, 1], length=7.0, color=DIM, include_numbers=True, numbers_to_include=range(0, 11, 2),
+                         font_size=26).move_to([0.6, -1.4, 0])
         u2 = lat("kg", 26, color=DIM).next_to(nl2, RIGHT, buff=0.25)
         m1 = always_redraw(lambda: Triangle(fill_color=C_MAG, fill_opacity=1, stroke_width=0).scale(0.16).rotate(PI)
                            .next_to(nl1.n2p(T.get_value()), UP, buff=0.05))
@@ -282,7 +280,7 @@ class Q03(QAScene):
         r2 = self.readout("", M, "kg", decimals=0, color=C_MAG, size=44)
         r2.add_updater(lambda m: m.next_to(nl2.n2p(M.get_value()), UP, buff=0.4))
         block = VGroup(Square(0.8, fill_color="#64748B", fill_opacity=1, stroke_color=GLASS, stroke_width=3),
-                       lat("3 kg", 22, color=WHITE, weight=BOLD)).move_to([-5.6, -2.3, 0])
+                       lat("3 kg", 22, color=WHITE, weight=BOLD)).move_to([-3.9, -1.25, 0])
         self.play(FadeIn(title, shift=DOWN * 0.2), FadeIn(th), Create(nl1), FadeIn(u1), run_time=c.t(0.12))
         c.until(self.at(c, "ሃያ"))
         r1.update()
@@ -296,14 +294,15 @@ class Q03(QAScene):
         self.play(Create(nl2), FadeIn(u2), FadeIn(block, shift=DOWN * 0.3), run_time=0.5)
         self.play(M.animate.set_value(3), run_time=0.8, rate_func=smooth)
         c.until(self.at(c, "ሙቀት"))
-        cp = compass(0.75).next_to(th, RIGHT, buff=0.35).shift(UP * 1.2)
+        cp = compass(0.72).move_to([5.9, 2.3, 0])
+        ask = am("25 °C → N ?", 30, color=C_DIR, weight=BOLD).next_to(cp, LEFT, buff=0.3)
         self.sfx("pop", -10)
-        self.play(FadeIn(cp, scale=0.6), run_time=0.35)
+        self.play(FadeIn(cp, scale=0.6), FadeIn(ask, shift=LEFT * 0.2), Indicate(th[0], color=C_DIR), run_time=0.45)
         self.play(Rotate(cp.needle, 3.3 * TAU, about_point=cp[0].get_center()), run_time=max(0.8, c.left(0.55)),
                   rate_func=rush_from)
-        stamp = am("ትርጉም የለውም!", 34, color=C_BAD, weight=BOLD).next_to(cp, RIGHT, buff=0.25)
+        stamp = am("ትርጉም የለውም!", 34, color=C_BAD, weight=BOLD).next_to(cp, LEFT, buff=0.25)
         self.sfx("ding", -10)
-        self.play(FadeIn(stamp, scale=1.4), cp.animate.set_opacity(0.35), run_time=max(0.3, c.left(0.6)))
+        self.play(FadeOut(ask), FadeIn(stamp, scale=1.4), cp.animate.set_opacity(0.35), run_time=max(0.3, c.left(0.6)))
         self.wait(max(1 / 30, c.left(0.5)))
 
     # ------------------------------------------------------------------ vector: same 5 m, different place
@@ -555,7 +554,7 @@ class Q03(QAScene):
         self.play(T.animate.set_value(25), run_time=max(0.8, self.at(c, "ቁጥር") - c.elapsed), rate_func=smooth)
         self.sfx("pop", -12)
         self.play(FadeIn(stag, shift=UP * 0.2), run_time=0.35)
-        G, grid = self.walk_grid([-2.9, -2.15], 0.6)
+        G, grid = self.walk_grid([-3.0, -2.2], 0.68)
         c.until(self.at(c, "አምስት"))
         self.play(FadeIn(grid), run_time=0.4)
         c.until(self.at(c, "ምስራቅ"))

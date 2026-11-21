@@ -41,6 +41,7 @@ Next n per subject = smallest question without `"status": "done"` and without an
 8. LaTeX options and `[IMG:]` stems in `build_question` natively, plus a 2×2 grid option layout that beat_answer and
    the ✗ chips understand (maths episodes override locally; TikTok option text ends up small).
 10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
+11c. `find_all(line, word)` (every match, not just the first) and `readout()` with an empty label.
 12. ANSWER tag still hangs over a long neighbouring option during the reveal itself (before any chips).
 13a. Shared icon set (rope, shirt, stocking, switch, pan, window…) + 2×2 "property → use" card grid.
 13. Shared Ethiopia map helper (`EthMap`, lat/lon → scene `ll()`): the outline is copied in 3 episodes.
