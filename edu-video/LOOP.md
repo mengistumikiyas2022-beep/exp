@@ -42,13 +42,14 @@ Next n per subject = smallest question without `"status": "done"` and without an
 8. LaTeX options and `[IMG:]` stems in `build_question` natively, plus a 2×2 grid option layout that beat_answer and
    the ✗ chips understand (maths episodes override locally; TikTok option text ends up small).
 10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
-12. ANSWER tag still hangs over a long neighbouring option during the reveal itself (before any chips).
 13a. Shared icon set (rope, shirt, stocking, switch, pan, window…) + 2×2 "property → use" card grid.
 13. Shared Ethiopia map helper (`EthMap`, lat/lon → scene `ll()`): the outline is copied in 3 episodes.
 13b. Shared `readout()` (DecimalNumber digits drop to z-index 0 on every set_value and hide behind boxes; re-set it) / `gear()` helpers for maths "machine" explanations.
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-21 · `beat_answer`: the ANSWER tag ALWAYS sits inside the answer's own row (scaled to the row, on an opaque
+  plate over the end of its own text when needed) — it can no longer hang over a neighbouring option in either aspect.
 - 2026-11-21 · `tex_line`: the space after a highlighted phrase is kept (TeX swallowed it: "productsis"), and spaced
   phrases are highlighted when tex_line is called directly (only texwrap handled them before).
 - 2026-11-21 · `qa_kit.find_all(line, word)` (every match, ligature-aware) and `readout()` with an empty label.

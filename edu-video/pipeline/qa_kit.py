@@ -413,12 +413,15 @@ class QAScene(VoiceScene):
         tag = self.badge("ANSWER  " + key, color=C_ACC, size=22)
         content_right = VGroup(*row[1:]).get_right()[0] if len(row) > 1 else row[0].get_left()[0]
         inside_x = row[0].get_right()[0] - 0.85 - tag.width / 2
-        if inside_x - tag.width / 2 > content_right + 0.2:   # room inside the row: sit there, overlapping nothing
-            tag.move_to([inside_x, row[0].get_y(), 0]).set_z_index(15)
-        elif k == 0:   # first row: the stem sits right above it, so hang the tag from the row's bottom edge instead
-            tag.move_to(row[0].get_corner(DR) + LEFT * (tag.width / 2 + 0.85) + DOWN * (tag.height * 0.5 - 0.03)).set_z_index(15)
-        else:
-            tag.move_to(row[0].get_corner(UR) + LEFT * (tag.width / 2 + 0.85) + UP * (tag.height * 0.5 - 0.03)).set_z_index(15)
+        if tag.height > row[0].height - 0.1:
+            tag.scale_to_fit_height(row[0].height - 0.1)
+            inside_x = row[0].get_right()[0] - 0.85 - tag.width / 2
+        # Always inside the answer's own row (right side, before the ✓): if the option text runs that far, the tag
+        # covers the end of the answer's own text — never a neighbouring row. Opaque plate keeps it readable.
+        tag.move_to([inside_x, row[0].get_y(), 0]).set_z_index(15)
+        if inside_x - tag.width / 2 <= content_right + 0.2:
+            plate = BackgroundRectangle(tag, color="#2A2610", fill_opacity=1, buff=0.06).set_z_index(14)
+            tag = VGroup(plate, tag)
         self.play(row[0].animate.set_stroke(C_ACC, width=7).set_fill("#2A2610", opacity=1),
                   *[self.opts[j].animate.set_opacity(0.45) for j in range(len(letters)) if j != k],
                   FadeIn(tag, shift=LEFT * 0.2), run_time=c.t(0.18))
