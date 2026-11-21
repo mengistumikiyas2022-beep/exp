@@ -68,5 +68,75 @@
   "file": "median.wav",
   "dur": 10.1,
   "hash": "b846e25a4d"
+ },
+ "bars": {
+  "file": "bars.wav",
+  "dur": 11.43,
+  "hash": "ff87af1a04"
+ },
+ "stack": {
+  "file": "stack.wav",
+  "dur": 6.14,
+  "hash": "46da816b25"
+ },
+ "split": {
+  "file": "split.wav",
+  "dur": 11.19,
+  "hash": "5368096254"
+ },
+ "coef": {
+  "file": "coef.wav",
+  "dur": 7.52,
+  "hash": "4b844661d1"
+ },
+ "simplify": {
+  "file": "simplify.wav",
+  "dur": 10.47,
+  "hash": "596168b777"
+ },
+ "flip": {
+  "file": "flip.wav",
+  "dur": 10.97,
+  "hash": "08a1cd4db5"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 9.3,
+  "hash": "83e7994724"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.07,
+  "hash": "080f769940"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 9.15,
+  "hash": "ab638f3df3"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 7.3,
+  "hash": "62e8923f19"
+ },
+ "tt_median": {
+  "file": "tt_median.wav",
+  "dur": 7.75,
+  "hash": "1e49a48506"
+ },
+ "tt_bars": {
+  "file": "tt_bars.wav",
+  "dur": 7.42,
+  "hash": "d36254ba22"
+ },
+ "tt_coef": {
+  "file": "tt_coef.wav",
+  "dur": 7.96,
+  "hash": "6c6a489aac"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 4.39,
+  "hash": "700fdf1391"
  }
 }
