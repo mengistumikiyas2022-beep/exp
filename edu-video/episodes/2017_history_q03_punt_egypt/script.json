@@ -1,0 +1,168 @@
+{
+ "episode": "2017_history_q03_punt_egypt",
+ "series": "2017_history",
+ "question_no": 3,
+ "title_am": "2017 ማትሪክ ታሪክ · ጥያቄ 3 — Punt እና የግብፅ ምንጮች",
+ "source": "Grade 12 national (university entrance) exam, History (Social Science), 2017 E.C., Question 3 — verbatim from the series manifest (third-party archive; internal only). No key supplied; answer determined independently (D, Punt; see question.md answer check).",
+ "question": {
+  "n": 3,
+  "stem": "Which of the following early states in the Horn of Africa is found in the Egyptian sources?",
+  "options": {
+   "A": "Adulis",
+   "B": "Damat",
+   "C": "Zagwe",
+   "D": "Punt"
+  },
+  "key": "D"
+ },
+ "voice_ref_cue": "intro",
+ "cues": {
+  "hook": {
+   "sub": "የግብፅ መርከቦች በRed Sea ወደ ደቡብ ሲጓዙ… ወዴት ነበር የሄዱት?",
+   "tts": "የግብፅ መርከቦች፣ በቀይ ባሕር ወደ ደቡብ ሲጓዙ፣ ወዴት ነበር የሄዱት?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ታሪክ — ጥያቄ 3። ጥያቄ በጥያቄ እንቀጥላለን!",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ታሪክ፣ ጥያቄ ቁጥር ሶስት። ጥያቄ በጥያቄ እንቀጥላለን።"
+  },
+  "q1": {
+   "sub": "በHorn of Africa ከነበሩት ጥንታዊ መንግሥታት፣ በEgyptian sources ውስጥ የሚገኘው የትኛው ነው?",
+   "tts": "ጥያቄው እንዲህ ይላል። በአፍሪካ ቀንድ ከነበሩት ጥንታዊ መንግሥታት፣ በግብፅ ምንጮች ውስጥ የሚገኘው የትኛው ነው?"
+  },
+  "opts": {
+   "sub": "A Adulis · B Damat · C Zagwe · D Punt",
+   "tts": "አማራጮቹ፣ ኤ አዱሊስ፣ ቢ ዳማት፣ ሲ ዛጉዌ፣ እና ዲ ፑንት ናቸው።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ብዙዎች Adulis ታዋቂ የRed Sea ወደብ ስለሆነ A ይመርጣሉ… ግን ስለ Adulis የጻፈው ማን ነው?",
+   "tts": "ብዙዎች፣ አዱሊስ ታዋቂ ወደብ ስለሆነ፣ ኤን ይመርጣሉ። ግን፣ ስለ አዱሊስ የጻፈው ማን ነው?"
+  },
+  "map": {
+   "sub": "በሰሜን Egypt፣ በደቡብ Horn of Africa — መሃል ላይ Red Sea",
+   "tts": "እስኪ ካርታውን እንይ። በሰሜን ግብፅ፣ በደቡብ የአፍሪካ ቀንድ፣ መሃል ላይ ቀይ ባሕር።"
+  },
+  "voyage": {
+   "sub": "ግብፃውያን በRed Sea ወደ ደቡብ ተጉዘው Punt የተባለው ምድር ደረሱ",
+   "tts": "ግብፃውያን መርከቦች፣ በቀይ ባሕር ወደ ደቡብ ተጉዘው፣ ፑንት ደረሱ።"
+  },
+  "queen": {
+   "sub": "Queen Hatshepsut (≈1470 BCE) የላከችው ጉዞ በDeir el-Bahari ቤተ መቅደስ ግድግዳ ላይ ተቀርጿል",
+   "tts": "የንግሥት ሐትሼፕሱት የፑንት ጉዞ፣ በቤተ መቅደሷ ግድግዳ ላይ፣ በሥዕል ተቀርጿል።"
+  },
+  "cargo": {
+   "sub": "መርከቦቹ incense trees፣ myrrh፣ gold እና ebony ጭነው ተመለሱ",
+   "tts": "መርከቦቹ፣ የዕጣን ዛፎች፣ ከርቤ፣ ወርቅና ጥቁር እንጨት ጭነው ተመለሱ።"
+  },
+  "scribe": {
+   "sub": "የግብፅ ጸሐፊዎች Punt-ን ከ1,000 ዓመት በላይ (≈2500–1100 BCE) ደጋግመው መዝግበዋል — PUNT ✓",
+   "tts": "የግብፅ ጸሐፊዎች፣ ፑንትን፣ ከአንድ ሺህ ዓመታት በላይ፣ ደጋግመው መዝግበዋል።"
+  },
+  "adulis": {
+   "sub": "Adulis = የAksum ወደብ (≈1st c. CE) · የጻፉት Greek እና Roman ነጋዴዎች (Periplus)",
+   "tts": "አዱሊስ፣ የአክሱም ወደብ ነበር። ስለ እሱ የጻፉት፣ የግሪክና የሮም ነጋዴዎች ናቸው።"
+  },
+  "damat": {
+   "sub": "Damat (≈800–400 BCE) የሚታወቀው በራሱ inscriptions ነው — በYeha አካባቢ",
+   "tts": "ዳማት ደግሞ፣ በራሱ ጽሑፎች ይታወቃል። በይሐ አካባቢ የተገኙ፣ የድንጋይ ጽሑፎች።"
+  },
+  "zagwe": {
+   "sub": "Zagwe (1137–1270 CE) የመካከለኛው ዘመን ሥርወ መንግሥት · የሚታወቀው በኢትዮጵያ ምንጮች",
+   "tts": "ዛጉዌ ግን፣ የመካከለኛው ዘመን ሥርወ መንግሥት ነው። የሚታወቀው፣ በኢትዮጵያ ምንጮች ነው።"
+  },
+  "ruler": {
+   "sub": "በጊዜ መስመር፦ Punt ከሁሉም ቀደምት — በግብፅ የPunt ጉዞዎች ዘመን ውስጥ ያለው እሱ ብቻ!",
+   "tts": "በጊዜ መስመር፣ ፑንት ከሁሉም ቀደምት ነው። በግብፅ የጉዞ ዘመን ውስጥ ያለው፣ እሱ ብቻ ነው።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ D — Punt",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ዲ፣ ፑንት ነው።"
+  },
+  "why": {
+   "sub": "A Adulis → Greek/Roman ምንጮች · B Damat → የራሱ inscriptions · C Zagwe → በጣም ዘግይቶ",
+   "tts": "አዱሊስ የግሪክና የሮም ምንጭ ነው። ዳማት የራሱ ጽሑፍ ነው። ዛጉዌ በጣም ዘግይቶ መጣ።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ Egyptian sources → Punt · Greek sources (Periplus) → Adulis",
+   "tts": "የፈተና ምክር። የግብፅ ምንጭ ሲባል ፑንትን፣ የግሪክ ምንጭ ሲባል አዱሊስን አስታውሱ።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ Punt → Egypt · Adulis → Greek/Roman · Damat → የራሱ inscriptions",
+   "tts": "ፑንት በግብፅ መዛግብት። አዱሊስ በግሪክና በሮም ምንጮች። ዳማት በራሱ ጽሑፎች።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 4",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አራትን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "2017 ማትሪክ ታሪክ ጥያቄ 3፦ በEgyptian sources የሚገኘው የትኛው ነው?",
+   "tts": "ጥያቄ ሶስት። በግብፅ ምንጮች ውስጥ የሚገኘው፣ የትኛው ጥንታዊ መንግሥት ነው፤ አዱሊስ፣ ዳማት፣ ዛጉዌ ወይስ ፑንት?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_voyage": {
+   "sub": "ግብፃውያን በRed Sea ወደ ደቡብ ተጉዘው ከPunt incense፣ myrrh እና gold አመጡ",
+   "tts": "ግብፃውያን፣ በቀይ ባሕር ወደ ደቡብ ተጉዘው፣ ከፑንት ዕጣን፣ ከርቤና ወርቅ አመጡ።"
+  },
+  "tt_sources": {
+   "sub": "Adulis → Greek/Roman ጸሐፊዎች · Damat → የራሱ inscriptions · Zagwe → በጣም ዘግይቶ",
+   "tts": "አዱሊስን የጻፉት ግሪኮችና ሮማውያን ናቸው። ዳማት በራሱ ጽሑፍ ይታወቃል። ዛጉዌ ደግሞ በጣም ዘግይቶ መጣ።"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 4 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አራት ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ },
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "opts",
+   "pause",
+   "trap",
+   "map",
+   "voyage",
+   "queen",
+   "cargo",
+   "scribe",
+   "adulis",
+   "damat",
+   "zagwe",
+   "ruler",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "tt_voyage",
+   "tt_sources",
+   "answer",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 3 እና ወጥመዱ (Question & trap)",
+  "map": "ካርታ፦ ከEgypt ወደ Punt (Map & voyage)",
+  "queen": "የቤተ መቅደሱ ግድግዳ (Temple relief)",
+  "adulis": "የምንጭ መርማሪ (Source detective)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ }
+}
