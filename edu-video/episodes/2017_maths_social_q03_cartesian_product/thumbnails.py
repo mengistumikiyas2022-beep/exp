@@ -132,12 +132,11 @@ class ThumbTrap(Scene):
         h1 = amb("ይህ መኪና", 92)
         h2 = amb("ይገባል?", 120, YEL)
         head = VGroup(h1, h2).arrange(DOWN, aligned_edge=LEFT, buff=0.1).to_edge(LEFT, buff=0.55).set_y(mid + 0.15)
-        g = lot().scale(1.05).move_to([3.2, mid - 0.1, 0])
-        c = tcar(2, 3, w=2.6).next_to(g[0], LEFT, buff=0.15).shift(DOWN * 0.15)
-        q = bold("?", 170, YEL, stroke=16).next_to(c, UP, buff=0.0).shift(RIGHT * 0.3)
-        head.next_to(c, LEFT, buff=0.35).set_y(mid + 0.15)
-        if head.get_left()[0] < -config.frame_width / 2 + 0.4:
-            head.to_edge(LEFT, buff=0.4)
+        g = lot().scale(1.05).move_to([0.9, mid - 0.1, 0])
+        c = tcar(2, 3, w=2.6).next_to(g[0], RIGHT, buff=0.12).shift(DOWN * 0.1)
+        q = bold("?", 170, YEL, stroke=16).next_to(c, UP, buff=0.0)
+        VGroup(g, c, q).shift(RIGHT * 0.45)
+        head.to_edge(LEFT, buff=0.35)
         self.add(g, c, glow(q, YEL, w=28), q, head, band)
 
 

@@ -40,8 +40,13 @@ def tex_line(s, size, color=INK, bold=True, hl=(), hl_color=C_ACC):
     import re
     pre = r"\sffamily\bfseries\boldmath " if bold else r"\sffamily "
     keys = [h.replace(" ", "~") for h in hl]
+    for h, k in zip(hl, keys):   # tex_line may be called directly with spaced phrases (texwrap pre-converts them)
+        s = s.replace(h, k)
     parts = [p for p in (re.split("(" + "|".join(map(re.escape, keys)) + ")", s) if keys else [s]) if p]
-    m = Tex(*[pre + p for p in parts], font_size=size, color=color)
+    # TeX swallows a space right after the \boldmath prefix command, so a part that starts with a space
+    # ("Factor~Theorem" + " is …") would run into the previous word: make that space explicit.
+    texed = [pre + ("\\ " + p.lstrip(" ") if i and p.startswith(" ") else p) for i, p in enumerate(parts)]
+    m = Tex(*texed, font_size=size, color=color)
     for i, p in enumerate(parts):
         if p in keys:
             m[i].set_color(hl_color)

@@ -49,6 +49,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-21 · `tex_line`: the space after a highlighted phrase is kept (TeX swallowed it: "productsis"), and spaced
+  phrases are highlighted when tex_line is called directly (only texwrap handled them before).
 - 2026-11-21 · `qa_kit.find_all(line, word)` (every match, ligature-aware) and `readout()` with an empty label.
 - 2026-11-21 · `tools/lint_script.py <EP>`: pre-TTS check — banned public terms, Latin letters/digits left in `tts`,
   cues over ~12 s or over 3 sentences, timeline/cue mismatches. Agents run it before reporting.

@@ -171,8 +171,8 @@ class Q03(QAScene):
         for letter, text in Q["options"].items():
             lt = lat(letter, letter_fs, color=C_ACCENT, weight=BOLD)
             body = set_body(text, fs, split)
-            if body.width > W - (1.0 if PORTRAIT else 1.7):
-                body.scale_to_fit_width(W - (1.0 if PORTRAIT else 1.7))
+            if body.width > W - (1.45 if PORTRAIT else 1.7):
+                body.scale_to_fit_width(W - (1.45 if PORTRAIT else 1.7))
             h = max(body.height + 0.34, 0.74)
             box = RoundedRectangle(corner_radius=0.14, width=W, height=h, stroke_color=DIM, stroke_width=2.5,
                                    fill_color=C_CARD, fill_opacity=1)
@@ -185,8 +185,8 @@ class Q03(QAScene):
         W = L["max_w"]
         badge = self.badge(self.BADGE)
         if not PORTRAIT:
-            stem = texwrap(q["stem"], W, round(52 * k), hl=("Cartesian products",))
-            rows = self.opt_rows(W, round(48 * k), round(44 * k), False)
+            stem = texwrap(q["stem"], W, round(52 * k), hl=("Cartesian products ",))
+            rows = self.opt_rows(W, round(58 * k), round(48 * k), False)
             card = VGroup(badge, stem, rows).arrange(DOWN, buff=0.3)
             stem.align_to(card, LEFT)
             card.move_to(L["cx"] * RIGHT).align_to(UP * L["top"], UP)
@@ -194,13 +194,13 @@ class Q03(QAScene):
             self.q_hl = stem.hl
             return card
         # 9:16: the verbatim stem gets its own screen, then the options get the whole height
-        stem = texwrap(q["stem"], W, 40, hl=("Cartesian products",))
+        stem = texwrap(q["stem"], W, 46, hl=("Cartesian products ",))
         self.q_stemcard = VGroup(badge, stem).arrange(DOWN, buff=0.45)
         stem.align_to(self.q_stemcard, LEFT)
         self.q_stemcard.move_to([L["cx"], 2.2, 0])
-        head = texwrap(r"$A = \{1,2\}$, $B = \{1,3\}$: which Cartesian product is correct?", W, 31,
-                       hl=("Cartesian product",))
-        rows = self.opt_rows(W, round(40 * k), round(40 * k), True)
+        head = texwrap(r"$A = \{1,2\}$, $B = \{1,3\}$: which Cartesian product is correct?", W, 36,
+                       hl=("Cartesian product ",))
+        rows = self.opt_rows(W, round(54 * k), round(48 * k), True)
         card = VGroup(head, rows).arrange(DOWN, buff=0.28)
         head.align_to(card, LEFT)
         card.move_to(L["cx"] * RIGHT).align_to(UP * L["top"], UP)
@@ -351,8 +351,8 @@ class Q03(QAScene):
         cr = car(1, 3, w=3.6).move_to([2.2, -0.2, 0])
         cr.digits.set_opacity(0)
         qs = VGroup(*[MathTex("?", font_size=56, color=INKD).move_to(s) for s in cr.seats]).set_z_index(9)
-        l1 = am("1ኛ መቀመጫ", 26, color=C1, weight=BOLD).next_to(cr, DOWN, buff=0.25).set_x(cr.seats[0].get_x() - 0.3)
-        l2 = am("2ኛ መቀመጫ", 26, color=C2, weight=BOLD).next_to(cr, DOWN, buff=0.25).set_x(cr.seats[1].get_x() + 0.3)
+        l1 = am("1ኛ መቀመጫ", 28, color=C1, weight=BOLD).next_to(cr, LEFT, buff=0.3).set_y(cr.seats.get_y())
+        l2 = am("2ኛ መቀመጫ", 28, color=C2, weight=BOLD).next_to(cr, RIGHT, buff=0.3).set_y(cr.seats.get_y())
         self.sfx("whoosh", -10)
         self.play(Write(defn), run_time=c.t(0.2))
         self.play(FadeIn(SA, shift=RIGHT * 0.2), FadeIn(SB, shift=RIGHT * 0.2), FadeIn(cr, shift=LEFT * 1.5), FadeIn(qs),
@@ -513,10 +513,10 @@ class Q03(QAScene):
     # ---------------------------------------------------------------- A and C: the 5th car is an intruder
     def beat_chkAC(self, c):
         grids, labels = [], []
-        for letter, x in (("A", -3.55), ("C", 3.3)):
+        for letter, x in (("A", -3.6), ("C", 3.4)):
             f, s, pairs = parse_opt(Q["options"][letter])
-            G = PGrid(f, s, [x, -0.75, 0], cw=1.4, ch=0.95, fs=36)
-            lb = opt_label(letter, 30).move_to([x - 0.15, 2.45, 0])
+            G = PGrid(f, s, [x, -0.85, 0], cw=1.6, ch=1.02, fs=40)
+            lb = opt_label(letter, 40, split=True).move_to([x - 0.3, 2.45, 0])
             fit(lb, 6.2)
             grids.append(G)
             labels.append(lb)
@@ -537,7 +537,7 @@ class Q03(QAScene):
     def beat_chkB(self, c, tiktok=False):
         if PORTRAIT:
             G = PGrid("B", "B", [L["cx"] + 0.1, 0.9 if not tiktok else 0.4, 0], cw=1.75, ch=1.1, fs=40)
-            lb = opt_label("B", 32, split=True).move_to([L["cx"], 3.4 if not tiktok else 2.75, 0])
+            lb = opt_label("B", 40, split=True).move_to([L["cx"], 3.4 if not tiktok else 2.75, 0])
         else:
             G = PGrid("B", "B", [-2.6, -0.7, 0], cw=1.8, ch=1.1, fs=42)
             lb = opt_label("B", 40).move_to([0, 2.6, 0])
@@ -572,7 +572,7 @@ class Q03(QAScene):
         T = ValueTracker(0)
         if PORTRAIT:
             G = PGrid("A", "A", [L["cx"] + 0.2, 1.05, 0], cw=2.0, ch=1.25, fs=44)
-            lb = opt_label("D", 36, split=True).move_to([L["cx"], 4.25, 0])
+            lb = opt_label("D", 42, split=True).move_to([L["cx"], 4.25, 0])
             ctr_pos = [L["cx"], -1.45, 0]
         else:
             G = PGrid("A", "A", [-2.5, -0.6, 0], cw=2.0, ch=1.2, fs=46)
@@ -602,16 +602,16 @@ class Q03(QAScene):
 
     # ---------------------------------------------------------------- order: { } ignores it, ( ) does not
     def beat_order(self, c):
-        src = MathTex(r"\{", "(1,1)", ",", "(2,2)", ",", "(2,1)", ",", "(1,2)", r"\}", font_size=60).move_to([-3.3, 2.5, 0])
-        dst = MathTex("=", r"\{", "(1,1)", ",", "(1,2)", ",", "(2,1)", ",", "(2,2)", r"\}", font_size=60)
-        dst.next_to(src, RIGHT, buff=0.3)
+        src = MathTex(r"\{", "(1,1)", ",", "(2,2)", ",", "(2,1)", ",", "(1,2)", r"\}", font_size=58).move_to([0, 2.9, 0])
+        dst = MathTex("=", r"\{", "(1,1)", ",", "(1,2)", ",", "(2,1)", ",", "(2,2)", r"\}", font_size=58)
+        dst.next_to(src, DOWN, buff=0.35).shift(LEFT * (dst[0].get_center()[0] - src.get_left()[0] + 0.55))
         for m in (src, dst):
             for sub in m:
                 if len(sub) == 5:
                     sub[1].set_color(C1)
                     sub[3].set_color(C2)
         ok = tagbox(VGroup(am("{ } ውስጥ ቅደም ተከተል አይቆጠርም", 28, weight=BOLD), check_mark(r=0.16)).arrange(RIGHT, buff=0.15),
-                    C_OK).move_to([0, 1.3, 0])
+                    C_OK).move_to([0, 0.75, 0])
         self.play(FadeIn(src, shift=DOWN * 0.2), run_time=c.t(0.08))
         moves = [(1, 2), (3, 8), (5, 6), (7, 4)]   # src index -> dst index
         self.sfx("whoosh", -12)
@@ -620,9 +620,9 @@ class Q03(QAScene):
         self.sfx("ding", -10)
         self.play(FadeIn(ok, scale=0.8), run_time=0.4)
         c.until(self.at(c, "በጥንድ"))
-        c12 = car(1, 2, w=2.6).move_to([-2.6, -1.0, 0])
-        c21 = car(1, 2, w=2.6).move_to([2.6, -1.0, 0])
-        ne = MathTex(r"\neq", font_size=90, color=C_X).move_to([0, -1.0, 0])
+        c12 = car(1, 2, w=2.4).move_to([-2.6, -1.25, 0])
+        c21 = car(1, 2, w=2.4).move_to([2.6, -1.25, 0])
+        ne = MathTex(r"\neq", font_size=90, color=C_X).move_to([0, -1.25, 0])
         p12 = MathTex("(1,2)", font_size=48).next_to(c12, UP, buff=0.2)
         p21 = MathTex("(2,1)", font_size=48).next_to(c21, UP, buff=0.2)
         for p in (p12, p21):
@@ -633,7 +633,7 @@ class Q03(QAScene):
         self.sfx("pop", -10)
         self.play(d1.animate(path_arc=PI).move_to(d2.get_center()), d2.animate(path_arc=PI).move_to(d1.get_center()),
                   FadeIn(p21), run_time=0.7)
-        tag2 = tagbox(am("( ) ውስጥ ቅደም ተከተል ይቆጠራል", 28, weight=BOLD), C_X).next_to(VGroup(c12, c21), DOWN, buff=0.3)
+        tag2 = tagbox(am("( ) ውስጥ ቅደም ተከተል ይቆጠራል", 28, weight=BOLD), C_X).next_to(ne, DOWN, buff=0.6)
         self.sfx("boing", -12)
         self.play(FadeIn(ne, scale=0.5), FadeIn(tag2, shift=UP * 0.2), run_time=max(0.3, min(0.6, c.left(0.6))))
         self.wait(max(1 / 30, c.left(0.5)))
@@ -665,7 +665,7 @@ class Q03(QAScene):
         chips = VGroup()
         for i, L_ in enumerate(letters):
             n = len(parse_opt(Q["options"][L_])[2])
-            t = VGroup(lat(L_, 34, color=C_ACCENT, weight=BOLD), MathTex(str(n), font_size=40,
+            t = VGroup(lat(L_, 44, color=C_ACCENT, weight=BOLD), MathTex(str(n), font_size=52,
                                                                          color=C_X if n != 4 else INK)).arrange(RIGHT, buff=0.15)
             chips.add(tagbox(t, C_X if n != 4 else DIM, fill=C_CARD))
         chips.arrange(RIGHT, buff=0.22).move_to([L["cx"], 4.9, 0])
@@ -742,7 +742,7 @@ class YouTube(Q03):
             self.reset_card()
             self.beat_answer(c, "D", VERDICT)
         with self.cue("why") as c:
-            self.beat_why_wrong(c, why_chips())
+            self.beat_why_wrong(c, why_chips(), cover=0.3)
         with self.cue("tip") as c:
             self.clear(c.t(0.06))
             self.beat_tip(c)
@@ -812,6 +812,9 @@ class TikTok(Q03):
             self.clear(c.t(0.08))
             self.reset_card()
             self.beat_answer(c, "D", VERDICT)
+            box = self.opts[3][0]   # the kit hangs the tag over row C here; tuck it under row D instead
+            self.play(self.answer_tag.animate.next_to(box, DOWN, buff=0.08).align_to(box, RIGHT).shift(LEFT * 0.3),
+                      run_time=0.25)
         with self.cue("tt_cta") as c:
             self.clear(c.t(0.1))
             nxt = VGroup(am("ቀጣይ", 36, color=DIM), lat("Question 4", 60, weight=BOLD, color=C_ACCENT)
