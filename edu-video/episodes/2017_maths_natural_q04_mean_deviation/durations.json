@@ -63,5 +63,10 @@
   "file": "walkers.wav",
   "dur": 10.49,
   "hash": "0232651ab0"
+ },
+ "median": {
+  "file": "median.wav",
+  "dur": 10.1,
+  "hash": "b846e25a4d"
  }
 }
