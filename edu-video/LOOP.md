@@ -48,6 +48,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-21 · `tools/lint_script.py <EP>`: pre-TTS check — banned public terms, Latin letters/digits left in `tts`,
+  cues over ~12 s or over 3 sentences, timeline/cue mismatches. Agents run it before reporting.
 - 2026-11-21 · QAScene warns at render time when an episode assigns an attribute that shadows a kit method
   (`self.card = …`), so the mistake shows in the first draft log instead of as a crash later.
 - 2026-11-20 · qa_kit honours a portrait `-r 540,960` for TikTok drafts (was always 1080×1920): ~4× fewer pixels per
