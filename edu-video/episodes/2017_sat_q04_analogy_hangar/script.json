@@ -1,0 +1,175 @@
+{
+  "episode": "2017_sat_q04_analogy_hangar",
+  "series": "2017_sat",
+  "question_no": 4,
+  "title_am": "2017 ማትሪክ SAT · ጥያቄ 4 — AUTOMOBILE : GARAGE analogy",
+  "source": "Grade 12 national (university entrance) exam, Scholastic Aptitude Test, 2017 E.C., Question 4 — verbatim from the series manifest (third-party archive; internal only)",
+  "question": {
+    "n": 4,
+    "stem": "AUTOMOBILE: GARAGE; ________ : Hangar",
+    "options": {
+      "A": "Train",
+      "B": "Airplane",
+      "C": "Deck",
+      "D": "Truck"
+    },
+    "key": "B"
+  },
+  "voice_ref_cue": "intro",
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "hook2",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "lab",
+      "garage",
+      "bridge",
+      "map",
+      "dispatch",
+      "tryD",
+      "tryA",
+      "tryC",
+      "tryB",
+      "answer",
+      "whynot",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook2",
+      "tt_q",
+      "opts",
+      "tt_pause",
+      "tt_bridge",
+      "tt_test",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 4 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "garage": "GARAGE ምንድነው? ድልድዩ (Bridge sentence)",
+    "map": "የማቆሚያ ካርታ (Parking map)",
+    "dispatch": "ምርጫዎቹ ወደ Hangar ይላካሉ (Testing the options)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  },
+  "cues": {
+    "hook1": {
+      "sub": "AUTOMOBILE ወደ GARAGE ይገባል… ወደ Hangar የሚገባውስ? Truck ነው ወይስ Airplane?",
+      "tts": "መኪና፣ ወደ ጋራዥ ይገባል። ታዲያ ወደ ሃንጋር የሚገባው፣ ትራክ ነው ወይስ ኤርፕሌን?"
+    },
+    "hook2": {
+      "sub": "Truck-ም እንደ AUTOMOBILE በመንገድ ይሄዳል — ወጥመዱ እዚህ ነው!",
+      "tts": "ትራክም፣ እንደ መኪና በመንገድ ይሄዳል። ወጥመዱ፣ እዚህ ነው!"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ SAT — ጥያቄ 4። ጥያቄ በጥያቄ እንፈታለን!",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኤስ ኤ ቲ፣ ጥያቄ ቁጥር አራት። ጥያቄ በጥያቄ እንፈታለን።"
+    },
+    "q1": {
+      "sub": "AUTOMOBILE ለ GARAGE እንደሆነ፣ ባዶው ቦታ ለ Hangar ነው — የትኛው ይሞላዋል?",
+      "tts": "ኦቶሞቢል ለጋራዥ እንደሆነው፣ ባዶው ቦታ ለሃንጋር ነው። ባዶውን ቦታ፣ የትኛው ይሞላዋል?"
+    },
+    "opts": {
+      "sub": "A Train · B Airplane · C Deck · D Truck",
+      "tts": "ኤ፣ ትሬይን። ቢ፣ ኤርፕሌን። ሲ፣ ዴክ። ዲ፣ ትራክ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች D ይመርጣሉ፦ Truck እንደ AUTOMOBILE ጋራዥ ውስጥ ይቆማል። ግን Hangar ውስጥስ?",
+      "tts": "ብዙዎች ዲን ይመርጣሉ። ትራክ፣ እንደ መኪና ጋራዥ ውስጥ ይቆማል። ግን ሃንጋር ውስጥስ?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "garage": {
+      "sub": "AUTOMOBILE ማለት መኪና ነው — ወደ GARAGE ገብቶ ይቆማል፣ በሩም ይዘጋል",
+      "tts": "መጀመሪያ፣ ኦቶሞቢል ማለት መኪና ነው። ወደ ጋራዥ ገብቶ ይቆማል፣ በሩም ይዘጋል።"
+    },
+    "bridge": {
+      "sub": "ድልድዩ፦ “a GARAGE is the building where an AUTOMOBILE is parked” — vehicle : building",
+      "tts": "ስለዚህ ድልድዩ ይህ ነው። ጋራዥ፣ መኪና የሚቆምበት ሕንፃ ነው። መጀመሪያ ተሽከርካሪ፣ ቀጥሎ ሕንፃ።"
+    },
+    "map": {
+      "sub": "እያንዳንዱ vehicle የራሱ ማቆሚያ አለው፦ car → GARAGE · train → DEPOT · ship → HARBOUR",
+      "tts": "እያንዳንዱ ተሽከርካሪ፣ የራሱ ማቆሚያ ሕንፃ አለው። መኪና ጋራዥ፣ ባቡር ዴፖ፣ መርከብ ደግሞ ወደብ።"
+    },
+    "dispatch": {
+      "sub": "Hangar-ስ? እስኪ እያንዳንዱን ምርጫ ወደ Hangar እንላከው!",
+      "tts": "ሃንጋርስ? እስኪ፣ እያንዳንዱን ምርጫ ወደ ሃንጋር እንላከው!"
+    },
+    "tryD": {
+      "sub": "Truck ተሽከርካሪ ነው ✓ … ግን በግዙፉ Hangar ውስጥ ጠፍቷል — ቤቱ GARAGE ነው!",
+      "tts": "ትራክ፣ ተሽከርካሪ ነው። ግን በግዙፉ ሃንጋር ውስጥ፣ ጠፍቶ ቀረ። ቤቱ፣ ጋራዥ ነው!"
+    },
+    "tryA": {
+      "sub": "Train በሀዲድ ላይ ብቻ ይሄዳል — ወደ Hangar ሀዲድ የለም! ቤቱ DEPOT ነው",
+      "tts": "ትሬይንስ? ባቡር በሀዲድ ላይ ብቻ ይሄዳል። ወደ ሃንጋር ግን ሀዲድ የለም። ቤቱ ዴፖ ነው።"
+    },
+    "tryC": {
+      "sub": "Deck የመርከብ ወለል ነው — vehicle አይደለም፣ ሳንቃ ብቻ!",
+      "tts": "ዴክስ? ዴክ፣ የመርከብ ወለል ነው። ተሽከርካሪ አይደለም፣ ሳንቃ ብቻ ነው!"
+    },
+    "tryB": {
+      "sub": "Airplane ግን ከሰማይ አርፎ ወደ Hangar ይገባል፣ በሩም ይዘጋል — ገጠመ!",
+      "tts": "ኤርፕሌን ግን፣ ከሰማይ አርፎ ወደ ሃንጋር ይገባል። በሩም ይዘጋል። ገጠመ!"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B · Airplane",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ፣ ኤርፕሌን ነው።"
+    },
+    "whynot": {
+      "sub": "A ቤቱ DEPOT ነው · C vehicle አይደለም · D ቤቱ GARAGE ነው",
+      "tts": "ትሬይን የዴፖ ነው። ዴክ ተሽከርካሪ አይደለም። ትራክ የጋራዥ ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ AUTOMOBILE የሚመስለውን ሳይሆን ከ Hangar ጋር የሚገጥመውን ፈልጉ",
+      "tts": "የፈተና ምክር። ከመኪና ጋር የሚመሳሰለውን ሳይሆን፣ ከሃንጋር ጋር የሚገጥመውን ፈልጉ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ GARAGE የመኪና ማቆሚያ · HANGAR የአውሮፕላን ማቆሚያ · TRUCK የ GARAGE ነው",
+      "tts": "ጋራዥ የመኪና ማቆሚያ ነው። ሃንጋር የአውሮፕላን ማቆሚያ ነው። ትራክ የጋራዥ ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 5",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አምስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ SAT ጥያቄ 4፦ AUTOMOBILE : GARAGE ; ____ : Hangar",
+      "tts": "ጥያቄ አራት። ኦቶሞቢል ለጋራዥ ከሆነ፣ ለሃንጋር ምንድነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_bridge": {
+      "sub": "ድልድዩ፦ GARAGE መኪና የሚቆምበት ሕንፃ ነው። Hangar-ስ?",
+      "tts": "ድልድዩ ይህ ነው። ጋራዥ፣ መኪና የሚቆምበት ሕንፃ ነው። ሃንጋርስ የምን ማቆሚያ ነው?"
+    },
+    "tt_test": {
+      "sub": "Deck ሳንቃ ነው ✗ · Train ሀዲድ የለውም ✗ · Truck ወደ GARAGE ይመለሳል ✗ · Airplane ይገባል ✓",
+      "tts": "ዴክ ሳንቃ ነው። ትሬይን ሀዲድ የለውም። ትራክ ወደ ጋራዥ ይመለሳል። ኤርፕሌን ግን ይገባል!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 5 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ አምስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  }
+}

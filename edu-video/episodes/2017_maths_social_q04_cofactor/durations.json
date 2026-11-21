@@ -38,5 +38,45 @@
   "file": "hook.wav",
   "dur": 7.5,
   "hash": "94420838e0"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 7.73,
+  "hash": "e40335377e"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 8.61,
+  "hash": "d0293cc0a0"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.02,
+  "hash": "c39b4feee6"
+ },
+ "grid": {
+  "file": "grid.wav",
+  "dur": 9.25,
+  "hash": "5fcc6f15a0"
+ },
+ "cross": {
+  "file": "cross.wav",
+  "dur": 6.32,
+  "hash": "1d1fe673b0"
+ },
+ "minor": {
+  "file": "minor.wav",
+  "dur": 9.25,
+  "hash": "e8bd31c1c0"
+ },
+ "det": {
+  "file": "det.wav",
+  "dur": 8.45,
+  "hash": "9ab9f51f2c"
+ },
+ "minus": {
+  "file": "minus.wav",
+  "dur": 8.38,
+  "hash": "8e4fd64584"
  }
 }
