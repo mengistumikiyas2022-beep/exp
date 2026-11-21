@@ -113,5 +113,25 @@
   "file": "tt_q.wav",
   "dur": 9.73,
   "hash": "47919099be"
+ },
+ "tt_bank": {
+  "file": "tt_bank.wav",
+  "dur": 10.37,
+  "hash": "5dd49dd909"
+ },
+ "tt_solve": {
+  "file": "tt_solve.wav",
+  "dur": 8.45,
+  "hash": "6f6739b92d"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 5.92,
+  "hash": "a77de512a1"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.24,
+  "hash": "a22afbbf42"
  }
 }
