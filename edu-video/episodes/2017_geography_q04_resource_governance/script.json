@@ -1,0 +1,169 @@
+{
+  "episode": "2017_geography_q04_resource_governance",
+  "series": "2017_geography",
+  "question_no": 4,
+  "title_am": "2017 ማትሪክ ጂኦግራፊ · ጥያቄ 4 — Good governance of natural resources",
+  "source": "Grade 12 national (university entrance) exam, Geography (social science), 2017 E.C., Question 4 — verbatim from the series manifest (third-party archive; internal only, never cite publicly). No answer key published; answer determined independently (A).",
+  "question": {
+    "n": 4,
+    "stem": "If you are a member of an Environmental Protection Club in your locality, how would you ensure good governance of natural resources?",
+    "options": {
+      "A": "By taking part in collaborative management practices",
+      "B": "By minimizing the level of community participation",
+      "C": "By guaranteeing the dominance of influential minority groups",
+      "D": "By prohibiting the practice of environmental impact assessments"
+    },
+    "key": null
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "ደኑን ለመጠበቅ፦ መከልከል ይሻላል ወይስ መተባበር?",
+      "tts": "ደኑን ለመጠበቅ፣ መከልከል ይሻላል፣ ወይስ መተባበር?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ጂኦግራፊ — ጥያቄ 4። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ጂኦግራፊ፣ ጥያቄ ቁጥር አራት። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "የአካባቢ ጥበቃ ክለብ አባል ብትሆኑ፣ የተፈጥሮ ሀብት good governance (መልካም አስተዳደር) እንዴት ታረጋግጣላችሁ?",
+      "tts": "የአካባቢ ጥበቃ ክለብ አባል ብትሆኑ፣ የተፈጥሮ ሀብት መልካም አስተዳደርን፣ እንዴት ታረጋግጣላችሁ?"
+    },
+    "optAB": {
+      "sub": "A · collaborative management (በጋራ አስተዳደር) መሳተፍ · B · community participation መቀነስ",
+      "tts": "ኤ፣ በጋራ የአስተዳደር ተግባራት በመሳተፍ። ቢ፣ የማኅበረሰቡን ተሳትፎ በመቀነስ።"
+    },
+    "optCD": {
+      "sub": "C · የ influential minority (ተጽዕኖ ፈጣሪ ጥቂቶች) የበላይነት · D · EIA (ተጽዕኖ ግምገማ) መከልከል",
+      "tts": "ሲ፣ የጥቂት ተጽዕኖ ፈጣሪዎችን የበላይነት በማረጋገጥ። ዲ፣ የአካባቢ ተጽዕኖ ግምገማን በመከልከል።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "አንዳንዶች D ይመርጣሉ — 'prohibiting' ጠንካራ ጥበቃ ይመስላል። ግን የሚከለከለው ምንድን ነው?",
+      "tts": "አንዳንዶች ዲን ይመርጣሉ፣ መከልከል ጠንካራ ጥበቃ ስለሚመስል። ግን፣ የሚከለከለው ምንድን ነው?"
+    },
+    "eia": {
+      "sub": "ፕሮጀክት ከመጀመሩ በፊት፦ EIA (Environmental Impact Assessment) — ውሃ? ደን? ሕዝብ? ይጎዳል ወይ ብሎ ይፈትሻል",
+      "tts": "ፕሮጀክት ከመጀመሩ በፊት፣ የአካባቢ ተጽዕኖ ግምገማ፣ ውሃን፣ ደንንና ሕዝብን ይጎዳል ወይ ብሎ ይፈትሻል።"
+    },
+    "eia_ban": {
+      "sub": "D ግምገማውን ቢከለክል? በሩ ይነቀላል — ፕሮጀክቱ ሳይፈተሽ ደኑን ያወድማል!",
+      "tts": "ይህን ግምገማ መከልከል ግን፣ በሩን መንቀል ነው። ፕሮጀክቱ ሳይፈተሽ፣ ደኑን ያወድማል።"
+    },
+    "house": {
+      "sub": "Good governance = ጣሪያ፤ ምሰሶዎቹ፦ Participation (ተሳትፎ) · Transparency (ግልጽነት) · Accountability (ተጠያቂነት) · Equity (ፍትሐዊነት)",
+      "tts": "መልካም አስተዳደር ጣሪያ ነው፣ ምሰሶዎቹም ተሳትፎ፣ ግልጽነት፣ ተጠያቂነትና ፍትሐዊነት ናቸው።"
+    },
+    "knock_b": {
+      "sub": "B · participation ሲቀንስ → የ 'ተሳትፎ' ምሰሶ ይወድቃል፣ ጣሪያው ያዘነብላል",
+      "tts": "አማራጭ ቢ፣ የሕዝቡን ተሳትፎ ይቀንሳል። የተሳትፎ ምሰሶው ይወድቃል፣ ጣሪያውም ያዘነብላል።"
+    },
+    "knock_c": {
+      "sub": "C · influential minority ሲገዛ → ብዙሃኑ ይገለላሉ፣ የ 'ፍትሐዊነት' ምሰሶ ይሰበራል",
+      "tts": "አማራጭ ሲ፣ ጥቂቶችን ያነግሣል። ብዙሃኑ ይገለላሉ፣ የፍትሐዊነት ምሰሶም ይሰበራል።"
+    },
+    "knock_d": {
+      "sub": "D · EIA ሲከለከል → መረጃው ይደበቃል፣ የ 'ግልጽነት' ምሰሶ ይወድቃል። ጣሪያው ይፈርሳል!",
+      "tts": "አማራጭ ዲ፣ ግምገማውን ይከለክላል። መረጃው ተደብቆ፣ የግልጽነት ምሰሶ ይወድቃል። ጣሪያው ይፈርሳል!"
+    },
+    "join": {
+      "sub": "Collaborative management፦ ገበሬዎች፣ ሽማግሌዎች፣ ወጣቶች እና ባለሥልጣናት አብረው ይወስናሉ",
+      "tts": "በጋራ አስተዳደር ግን፣ ገበሬዎች፣ ሽማግሌዎች፣ ወጣቶችና ባለሥልጣናት፣ አብረው ይወስናሉ።"
+    },
+    "rebuild": {
+      "sub": "ሁሉም ይሳተፋል · መረጃው ግልጽ ነው · ሁሉም ተጠያቂ ነው · ጥቅሙ ለሁሉም ነው → ጣሪያው ይቆማል!",
+      "tts": "ሁሉም ይሳተፋል፣ መረጃው ግልጽ ነው፣ ሁሉም ተጠያቂ ነው፣ ጥቅሙም ለሁሉም ነው። ጣሪያው ይቆማል!"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A — By taking part in collaborative management practices",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ፣ በጋራ አስተዳደር መሳተፍ ነው።"
+    },
+    "why": {
+      "sub": "B፦ ተሳትፎ ይወድቃል · C፦ ፍትሐዊነት ይሰበራል · D፦ ግልጽነት ይጠፋል",
+      "tts": "ቢ ተሳትፎን ይጥላል። ሲ ፍትሐዊነትን ይሰብራል። ዲ ግልጽነትን ይደብቃል።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ good governance ሲጠየቅ → ሰውን የሚያሳትፈውን እና ግልጽ የሆነውን ምረጡ",
+      "tts": "የፈተና ምክር። መልካም አስተዳደር ሲጠየቅ፣ ሰውን የሚያሳትፈውንና ግልጽ የሆነውን ምረጡ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ Good governance = 4 ምሰሶዎች · B፣ C፣ D ያፈርሳሉ · Collaborative management ያቆማል",
+      "tts": "መልካም አስተዳደር በአራት ምሰሶዎች ይቆማል። ሶስቱ ስህተቶች ምሰሶ ያፈርሳሉ። በጋራ ስንሠራ ሁሉም ይቆማሉ።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 5",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አምስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 4፦ የአካባቢ ጥበቃ ክለብ አባል ብትሆኑ፣ good governance እንዴት ታረጋግጣላችሁ?",
+      "tts": "ጥያቄ አራት። የአካባቢ ጥበቃ ክለብ አባል ብትሆኑ፣ መልካም አስተዳደርን እንዴት ታረጋግጣላችሁ?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_knock": {
+      "sub": "B → ተሳትፎ ✗ · C → ፍትሐዊነት ✗ · D (EIA መከልከል) → ግልጽነት ✗ … ጣሪያው ይፈርሳል!",
+      "tts": "ቢ ተሳትፎን፣ ሲ ፍትሐዊነትን፣ ዲ ደግሞ ግልጽነትን ይጥላሉ። ጣሪያው ይፈርሳል!"
+    },
+    "tt_join": {
+      "sub": "Collaborative management፦ ሁሉም ተባብሮ አራቱንም ምሰሶዎች ያቆማል",
+      "tts": "በጋራ አስተዳደር ግን፣ ሁሉም ተባብሮ፣ አራቱንም ምሰሶዎች ያቆማል።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 5 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ አምስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "optAB",
+      "optCD",
+      "pause",
+      "trap",
+      "eia",
+      "eia_ban",
+      "house",
+      "knock_b",
+      "knock_c",
+      "knock_d",
+      "join",
+      "rebuild",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "house",
+      "tt_knock",
+      "tt_join",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 4 እና ወጥመዱ (Question & trap)",
+    "eia": "EIA፦ ከፕሮጀክት በፊት ያለው በር",
+    "house": "የመልካም አስተዳደር 4 ምሰሶዎች",
+    "join": "Collaborative management",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}
