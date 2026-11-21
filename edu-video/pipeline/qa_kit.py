@@ -324,7 +324,10 @@ class QAScene(VoiceScene):
         for letter, text in q["options"].items():
             lt = lat(letter, f_opt + 6, color=C_ACCENT, weight=BOLD)
             bw = W - (1.55 if PORTRAIT else 2.3)
-            body = texwrap(text, bw, f_opt * 1.25, bold=False) if "$" in text else wrap(text, bw, f_opt)
+            # \dfrac: inline \frac is typeset at script size and is unreadable as an answer option
+            short_frac = "\\frac" in text and len(text) < 40   # a bare fraction answer: make it big and readable
+            body = (texwrap(text.replace("\\frac", "\\dfrac"), bw, f_opt * (1.8 if short_frac else 1.25), bold=False)
+                    if "$" in text else wrap(text, bw, f_opt))
             h = max(body.height + 0.36, 0.78)
             box = RoundedRectangle(corner_radius=0.14, width=W, height=h, stroke_color=DIM, stroke_width=2.5,
                                    fill_color=C_CARD, fill_opacity=1)
