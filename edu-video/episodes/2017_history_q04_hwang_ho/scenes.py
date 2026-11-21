@@ -485,7 +485,7 @@ class Q04(QAScene):
         self.play(FadeIn(start), FadeIn(cap), run_time=c.t(0.06))
         c.until(self.at(c, "በኋላ"))
         self.sfx("whoosh", -12)
-        self.play(Transform(start, end), yr.animate.set_value(500), run_time=c.t(0.2))
+        self.play(Transform(start, end), yr.animate.set_value(500), run_time=max(1 / 30, min(c.t(0.2), c.left(0.6))))
         later = am("በኋላ · later", 28, color=C_YZ, weight=BOLD).next_to(ylab, RIGHT, buff=0.3)
         self.play(FadeIn(later, scale=0.6), Indicate(yz, color=C_YZ, scale_factor=1.0), run_time=max(1 / 30, c.left(0.6)))
 
