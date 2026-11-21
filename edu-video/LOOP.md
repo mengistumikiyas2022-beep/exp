@@ -53,6 +53,9 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 - Backlog: promote History Q4's `GeoMap`/`china_map(w, center)` (lon/lat window map in its thumbnails.py) to a shared map helper.
 
+- Backlog: promote Chemistry Q5's `Particles` box (gas/solid, collision flashes, piston) to the shared kit for gas-law/kinetics episodes.
+- Backlog: `readout()` sans-serif digit option (digits look small/serif beside Amharic labels).
+
 ## Upgrade log
 - 2026-11-21 · `tools/stock_lines.py`: lists every voiced stock line (pause, outro, next, tt_cta, answer …) with how many
   episodes share it, so authors copy the exact wording and `reuse_audio` skips the TTS (≈2 CPU-min saved per cue).

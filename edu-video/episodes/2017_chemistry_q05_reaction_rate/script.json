@@ -1,0 +1,167 @@
+{
+  "episode": "2017_chemistry_q05_reaction_rate",
+  "series": "2017_chemistry",
+  "question_no": 5,
+  "title_am": "2017 ማትሪክ ኬሚስትሪ · ጥያቄ 5 — Reaction rate: which factor does NOT matter for solid reactants?",
+  "source": "Grade 12 national (university entrance) exam, Chemistry, 2017 E.C., Question 5 — verbatim from the series manifest series/2017_chemistry.json (third-party archive; internal only)",
+  "question": {
+    "n": 5,
+    "stem": "Which of the following factors does NOT affect the rate of a chemical reaction having solid reactants?",
+    "options": {
+      "A": "Volume of reaction vessel",
+      "B": "Physical state of reactants",
+      "C": "Temperature of reaction",
+      "D": "Concentration of reactants"
+    },
+    "key": "A"
+  },
+  "voice_ref_cue": "intro",
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "collide",
+      "gas",
+      "solid",
+      "volume",
+      "surface",
+      "temp",
+      "conc",
+      "note",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_box",
+      "tt_others",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 5 እና ወጥመዱ (Question & trap)",
+    "collide": "Collision theory፦ gas vs solid በሳጥን ውስጥ (Volume)",
+    "surface": "Surface area · Temperature · Concentration",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  },
+  "cues": {
+    "hook": {
+      "sub": "ሳጥኑን ብናሰፋው ወይስ acid ን ብናቀጥነው — reaction rate ን የማይቀይረው የትኛው ነው?",
+      "tts": "ሳጥኑን ብናሰፋው ወይስ አሲዱን ብናቀጥነው፣ ፍጥነቱን የማይቀይረው የትኛው ነው?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ኬሚስትሪ — ጥያቄ 5። Reaction rate!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ኬሚስትሪ፣ ጥያቄ ቁጥር አምስት።"
+    },
+    "q1": {
+      "sub": "Solid reactants ባሉበት ምላሽ፣ reaction rate ን የማይነካው (NOT) factor የትኛው ነው?",
+      "tts": "ጠጣር ሪአክታንት ባለው ምላሽ፣ የምላሹን ፍጥነት የማይነካው፣ የትኛው ፋክተር ነው?"
+    },
+    "opts": {
+      "sub": "A Volume · B Physical state · C Temperature · D Concentration",
+      "tts": "ኤ፣ የዕቃው ቮልዩም። ቢ፣ የሪአክታንቶቹ ፊዚካል ሁኔታ። ሲ፣ የሙቀት መጠን። ዲ፣ የሪአክታንቶቹ ኮንሰንትሬሽን።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች D ይመርጣሉ — “solid concentration የለውም” ብለው። ግን solid ብቻውን አይሰራም!",
+      "tts": "ብዙዎች ዲን ይመርጣሉ። ጠጣር ኮንሰንትሬሽን የለውም ብለው። ግን ጠጣሩ ብቻውን አይሰራም!"
+    },
+    "collide": {
+      "sub": "Collision theory፦ particles ሲጋጩ ምላሽ ይፈጠራል — ብዙ እና ጠንካራ ግጭት → rate ↑",
+      "tts": "ምላሽ የሚፈጠረው፣ ቅንጣቶች ሲጋጩ ነው። ግጭቱ ሲበዛና ሲበረታ፣ ፍጥነቱ ይጨምራል።"
+    },
+    "gas": {
+      "sub": "Gas፦ volume ↓ → concentration (pressure) ↑ → ብዙ ግጭት",
+      "tts": "መጀመሪያ ጋዝ እንይ። ሳጥኑ ሲጠብ፣ ቅንጣቶቹ ይጠጋጋሉ። ግጭቱም ይበዛል።"
+    },
+    "solid": {
+      "sub": "Solid፦ particles ተጠጋግተው ታስረዋል — box ቢሰፋም ቢጠብም ምንም አይለወጥም",
+      "tts": "ጠጣር ግን፣ ቅንጣቶቹ ተጠጋግተው የታሰሩ ናቸው። ሳጥኑ ቢሰፋም ቢጠብም፣ ምንም አይለወጥም።"
+    },
+    "volume": {
+      "sub": "Vessel volume የሚሰራው በ gas concentration በኩል ብቻ ነው → solid ላይ ምንም አያደርግም",
+      "tts": "ስለዚህ ቮልዩም፣ የሚሰራው በጋዝ ኮንሰንትሬሽን በኩል ብቻ ነው። ለጠጣር፣ ምንም አያደርግም።"
+    },
+    "surface": {
+      "sub": "B · Physical state፦ lump → pieces → powder = surface area ↑ (96 → 192 → 384 cm²)",
+      "tts": "ቢ፣ ፊዚካል ሁኔታ። አንድ ኩብ ስንቆራርጠው፣ ገጹ እጥፍ ይሆናል። ዱቄት ፈጣን የሆነው ለዚህ ነው።"
+    },
+    "temp": {
+      "sub": "C · Temperature ↑ → particles ይፈጥናሉ → ብዙ ግጭቶች E ≥ Eₐ ያገኛሉ",
+      "tts": "ሲ፣ ሙቀት። ሙቀት ሲጨምር፣ ቅንጣቶቹ ይፈጥናሉ። ብዙ ግጭቶች፣ በቂ ጉልበት ያገኛሉ።"
+    },
+    "conc": {
+      "sub": "D · Concentration፦ marble chips + HCl — concentrated acid → ብዙ H⁺ → ብዙ CO₂ አረፋ",
+      "tts": "ዲ፣ ኮንሰንትሬሽን። ማርብልን በአሲድ ውስጥ እንክተተው። አሲዱ ሲበረታ፣ አረፋው ይበዛል።"
+    },
+    "note": {
+      "sub": "እውነት ነው፦ solid ራሱ concentration የለውም — ግን አብሮት የሚሰራው acid አለው (textbook factor)",
+      "tts": "እውነት ነው፣ ጠጣሩ ራሱ ኮንሰንትሬሽን የለውም። ግን አብሮት የሚሰራው አሲድ አለው።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A · Volume of reaction vessel",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+    },
+    "why": {
+      "sub": "B → surface area · C → particle speed (E ≥ Eₐ) · D → ብዙ ግጭት — ሶስቱም rate ይቀይራሉ",
+      "tts": "ቢ ገጹን ይቀይራል። ሲ የቅንጣቶችን ፍጥነት ይቀይራል። ዲ የግጭቶችን ብዛት ይቀይራል።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ Volume / pressure → gas ብቻ። Solid ላይ ምንም ውጤት የለውም!",
+      "tts": "የፈተና ምክር። ቮልዩም ወይም ግፊት፣ የሚሰራው ለጋዝ ብቻ ነው። ጠጣር ላይ ምንም አያደርግም!"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ rate ← ግጭት · surface area, T, concentration → rate ↑ · volume → gas ብቻ",
+      "tts": "ፍጥነት በግጭት ይወሰናል። ገጽ ሙቀትና ኮንሰንትሬሽን ይቀይሩታል። ቮልዩም ለጋዝ ብቻ ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 6",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ስድስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 5፦ solid reactants ባሉበት ምላሽ፣ rate ን የማይነካው (NOT) የትኛው ነው?",
+      "tts": "ጥያቄ አምስት። ጠጣር ሪአክታንት ባለው ምላሽ፣ ፍጥነቱን የማይነካው የትኛው ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_box": {
+      "sub": "Gas፦ box ሲጠብ ግጭት ↑ · Solid፦ box ቢሰፋም ቢጠብም ምንም አይለወጥም",
+      "tts": "ጋዝ ሲጠብ፣ ግጭቱ ይበዛል። ጠጣር ግን፣ ሳጥኑ ቢሰፋም ቢጠብም አይለወጥም።"
+    },
+    "tt_others": {
+      "sub": "Powder · temperature ↑ · concentrated acid → ሁሉም ግጭት ↑ → rate ↑",
+      "tts": "ዱቄት፣ ሙቀትና የበረታ አሲድ ግን፣ ሁሉም ግጭቱን ያበዛሉ።"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ volume → gas ብቻ!",
+      "tts": "አስታውሱ። ቮልዩም የሚሰራው ለጋዝ ብቻ ነው!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 6 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ስድስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  }
+}
