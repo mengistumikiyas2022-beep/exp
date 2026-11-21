@@ -1,0 +1,165 @@
+{
+  "episode": "2017_maths_natural_q03_scalar_vector",
+  "series": "2017_maths_natural",
+  "question_no": 3,
+  "title_am": "2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) · ጥያቄ 3 — Scalar vs vector: magnitude only vs magnitude + direction",
+  "source": "Grade 12 national (university entrance) exam, Mathematics (Natural Science), 2017 E.C. (2025), Question 3 — verbatim from the series manifest series/2017_maths_natural.json (third-party archive; internal only)",
+  "question": {
+    "n": 3,
+    "stem": "Which of the following statement describes the difference between scalar and vector quantities?",
+    "options": {
+      "A": "Physical quantities that only have direction are scalars, while that have only magnitude are vectors.",
+      "B": "Physical quantities that only have magnitude are scalars, while that have both magnitude and direction are vectors.",
+      "C": "Physical quantities that only have magnitude are vectors, while that have both magnitude and direction are scalars.",
+      "D": "Physical quantities that only have direction are vectors, while that have both magnitude and direction are scalars."
+    },
+    "key": "B"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "25 °C አቅጣጫ አለው? 5 m ጉዞስ — ወዴት ነው?",
+      "tts": "ሃያ አምስት ዲግሪ ሙቀት፣ አቅጣጫ አለው? አምስት ሜትር ጉዞስ፣ ወዴት ነው?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) — ጥያቄ 3",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ሒሳብ፣ ጥያቄ ቁጥር ሶስት።"
+    },
+    "q1": {
+      "sub": "scalar እና vector quantities ልዩነትን የሚገልጸው የትኛው statement ነው?",
+      "tts": "ጥያቄው እንዲህ ይላል። ስኬለርና ቬክተርን የሚለያቸው፣ የትኛው አባባል ነው?"
+    },
+    "optAB": {
+      "sub": "A · direction ብቻ → scalar፣ magnitude ብቻ → vector  ·  B · magnitude ብቻ → scalar፣ ሁለቱም → vector",
+      "tts": "ኤ፣ አቅጣጫ ብቻ ስኬለር፣ መጠን ብቻ ቬክተር። ቢ፣ መጠን ብቻ ስኬለር፣ መጠንና አቅጣጫ ቬክተር።"
+    },
+    "optCD": {
+      "sub": "C · magnitude ብቻ → vector፣ ሁለቱም → scalar  ·  D · direction ብቻ → vector፣ ሁለቱም → scalar",
+      "tts": "ሲ፣ መጠን ብቻ ቬክተር፣ ሁለቱም ስኬለር። ዲ፣ አቅጣጫ ብቻ ቬክተር፣ ሁለቱም ስኬለር።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "አራቱም አንድ አይነት ቃላት — ቦታቸው ብቻ ተቀያይሯል። 'only direction' ደግሞ scientific ይመስላል…",
+      "tts": "አራቱም ምርጫዎች፣ አንድ አይነት ቃላት ናቸው፤ ቦታቸው ብቻ ተቀያይሯል። አቅጣጫ ብቻ የሚለውም፣ ሳይንሳዊ ይመስላል።"
+    },
+    "scalar": {
+      "sub": "scalar = አንድ ቁጥር ብቻ (magnitude)፦ 25 °C · 3 kg — '25 °C ወደ north?' ትርጉም የለውም!",
+      "tts": "ስኬለር፣ አንድ ቁጥር ብቻ ነው። ሃያ አምስት ዲግሪ። ሶስት ኪሎ ግራም። ሙቀት ወደ ሰሜን? ትርጉም የለውም!"
+    },
+    "walk": {
+      "sub": "5 m ወደ east → እዚህ · 5 m ወደ north → ሌላ ቦታ! እኩል magnitude፣ የተለያየ direction",
+      "tts": "አንድ ሰው አምስት ሜትር ይራመዳል። ወደ ምስራቅ ቢሄድ፣ እዚህ ይደርሳል። ወደ ሰሜን ቢሄድ ግን፣ ሌላ ቦታ!"
+    },
+    "add": {
+      "sub": "3 m east + 4 m north → ከመነሻው 5 m (7 አይደለም!)",
+      "tts": "ሶስት ሜትር ምስራቅ፣ ከዚያ አራት ሜትር ሰሜን። ከመነሻው ስንት ራቀ? ሰባት አይደለም፤ አምስት ብቻ!"
+    },
+    "panel": {
+      "sub": "magnitude dial + compass፦ scalar dial ብቻ ይበቃዋል · vector ሁለቱንም ይፈልጋል",
+      "tts": "በሁለት መሳሪያ እንለካ፤ መለኪያና ኮምፓስ። ስኬለር፣ መለኪያው ብቻ ይበቃዋል። ቬክተር ግን፣ ሁለቱንም ይፈልጋል።"
+    },
+    "needle": {
+      "sub": "direction ብቻ? compass 'north' ይላል — ስንት m? አይታወቅም! ርዝመት የሌለው ቀስት quantity አይሆንም",
+      "tts": "አቅጣጫ ብቻ ቢኖርስ? ኮምፓሱ ሰሜን ይላል፤ ግን ስንት ሜትር? አይታወቅም! ርዝመት የሌለው ቀስት፣ መጠን አይሆንም።"
+    },
+    "sort1": {
+      "sub": "speed → scalar · velocity → vector · distance → scalar · displacement → vector",
+      "tts": "እስኪ እንለያቸው። ስፒድ ስኬለር ነው፣ ቬሎሲቲ ቬክተር። ዲስታንስ ስኬለር ነው፣ ዲስፕሌስመንት ቬክተር።"
+    },
+    "sort2": {
+      "sub": "mass → scalar · weight → vector (ሁልጊዜ ወደ ታች ይጎትታል)",
+      "tts": "ማስ ስኬለር ነው፣ ዌይት ግን ቬክተር፤ ሁልጊዜ ወደ ታች ይጎትታል።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+    },
+    "why": {
+      "sub": "A 'direction ብቻ' scalar የለም · C scalar ↔ vector ተቀያይረዋል · D ርዝመት የሌለው vector የለም",
+      "tts": "ኤ አቅጣጫ ብቻ ያለው ስኬለር ይላል። ሲ ስሞቹን ብቻ አቀያይሯል። ዲ ርዝመት የሌለው ቬክተር ይላል።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ scalar = ቁጥር + unit · vector = + direction · 'direction ብቻ' → ውጪ!",
+      "tts": "የፈተና ምክር። ስኬለር ቁጥርና አሀድ ብቻ፤ ቬክተር አቅጣጫም አለው። አቅጣጫ ብቻ የሚል ምርጫ፣ ይውጣ!"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ scalar = magnitude · vector = magnitude + direction · 'direction ብቻ' የለም",
+      "tts": "ስኬለር መጠን ብቻ አለው። ቬክተር መጠንና አቅጣጫ አለው። አቅጣጫ ብቻ ያለው መጠን የለም።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 4",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አራትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 3፦ scalar እና vector — ልዩነታቸውን የሚገልጸው የትኛው ነው?",
+      "tts": "ጥያቄ ሶስት። ስኬለርና ቬክተርን የሚለያቸው፣ የትኛው ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_demo": {
+      "sub": "25 °C → ቁጥር ብቻ (scalar) · 5 m east ወይስ north? → ቦታው ይለያያል (vector)",
+      "tts": "ሃያ አምስት ዲግሪ ሙቀት፣ ቁጥር ብቻ ነው። አምስት ሜትር ጉዞ ግን፣ ምስራቅ ወይስ ሰሜን? ቦታው ይለያያል!"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ scalar = magnitude ብቻ · vector = magnitude + direction",
+      "tts": "አስታውሱ። ስኬለር መጠን ብቻ፤ ቬክተር መጠንና አቅጣጫ።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 4 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ አራት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "optAB",
+      "optCD",
+      "pause",
+      "trap",
+      "scalar",
+      "walk",
+      "add",
+      "panel",
+      "needle",
+      "sort1",
+      "sort2",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_demo",
+      "needle",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 3 እና ወጥመዱ (Question & trap)",
+    "scalar": "Scalar፦ አንድ ቁጥር ብቻ",
+    "walk": "Vector፦ ርዝመትና አቅጣጫ (3 + 4 = 5?)",
+    "panel": "Dial + compass፦ 'direction ብቻ' ለምን አይሰራም",
+    "sort1": "መለየት፦ speed/velocity · distance/displacement · mass/weight",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}
