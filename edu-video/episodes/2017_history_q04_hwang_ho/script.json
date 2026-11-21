@@ -1,166 +1,167 @@
 {
- "episode": "2017_history_q04_hwang_ho",
- "series": "2017_history",
- "question_no": 4,
- "title_am": "2017 ማትሪክ ታሪክ · ጥያቄ 4 — የጥንቷ ቻይና ሥልጣኔ መነሻ",
- "source": "Grade 12 national (university entrance) exam, History (Social Science), 2017 E.C., Question 4 — verbatim from the series manifest (internal only). No key supplied; answer determined independently (A, Hwang Ho Valley; see question.md answer check).",
- "question": {
-  "n": 4,
-  "stem": "Where is the origin of ancient Chinese civilization?",
-  "options": {
-   "A": "Hwang Ho Valley",
-   "B": "Yellow River",
-   "C": "Euphrates River",
-   "D": "Yangtze Valley"
+  "episode": "2017_history_q04_hwang_ho",
+  "series": "2017_history",
+  "question_no": 4,
+  "title_am": "2017 ማትሪክ ታሪክ · ጥያቄ 4 — የጥንቷ ቻይና ሥልጣኔ መነሻ",
+  "source": "Grade 12 national (university entrance) exam, History (Social Science), 2017 E.C., Question 4 — verbatim from the series manifest (internal only). No key supplied; answer determined independently (A, Hwang Ho Valley; see question.md answer check).",
+  "question": {
+    "n": 4,
+    "stem": "Where is the origin of ancient Chinese civilization?",
+    "options": {
+      "A": "Hwang Ho Valley",
+      "B": "Yellow River",
+      "C": "Euphrates River",
+      "D": "Yangtze Valley"
+    },
+    "key": "A"
   },
-  "key": "A"
- },
- "voice_ref_cue": "intro",
- "cues": {
-  "hook": {
-   "sub": "የጥንቷ ቻይና ሥልጣኔ የተወለደው በHwang Ho Valley ነው ወይስ በYellow River?",
-   "tts": "የጥንቷ ቻይና ሥልጣኔ፣ በሁዋንግ ሆ ሸለቆ ነው የተወለደው፣ ወይስ በቢጫው ወንዝ?"
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "የጥንቷ ቻይና ሥልጣኔ የተወለደው በHwang Ho Valley ነው ወይስ በYellow River?",
+      "tts": "የጥንቷ ቻይና ሥልጣኔ፣ በሁዋንግ ሆ ሸለቆ ነው የተወለደው፣ ወይስ በቢጫው ወንዝ?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ታሪክ — ጥያቄ 4። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ታሪክ፣ ጥያቄ ቁጥር አራት። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "የጥንቷ ቻይና ሥልጣኔ መነሻ (origin) የት ነው?",
+      "tts": "ጥያቄው እንዲህ ይላል። የጥንቷ ቻይና ሥልጣኔ መነሻ፣ የት ነው?"
+    },
+    "opts": {
+      "sub": "A Hwang Ho Valley · B Yellow River · C Euphrates River · D Yangtze Valley",
+      "tts": "አማራጮቹ፣ ኤ ሁዋንግ ሆ ሸለቆ፣ ቢ ቢጫው ወንዝ፣ ሲ ኤፍራጥስ ወንዝ፣ እና ዲ ያንግትዜ ሸለቆ ናቸው።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች Yellow River የሚለውን ስም ስለሚያውቁ B ይመርጣሉ… ግን Hwang Ho ማለት ምን ማለት ነው?",
+      "tts": "ብዙዎች፣ ቢጫው ወንዝ የሚለውን ስም ስለሚያውቁ፣ ቢን ይመርጣሉ። ግን፣ ሁዋንግ ሆ ማለት ምን ማለት ነው?"
+    },
+    "name": {
+      "sub": "በቻይንኛ 黄 huáng = ቢጫ (yellow)፣ 河 hé = ወንዝ (river) → Hwang Ho = Yellow River!",
+      "tts": "በቻይንኛ፣ ሁዋንግ ማለት ቢጫ፣ ሆ ማለት ደግሞ ወንዝ ነው። ስለዚህ ሁዋንግ ሆ፣ ራሱ ቢጫው ወንዝ ነው!"
+    },
+    "silt": {
+      "sub": "ወንዙ ቢጫ የሆነው ከLoess Plateau ቢጫ ለም አፈር (loess) ጠራርጎ ስለሚሸከም ነው",
+      "tts": "ወንዙ ቢጫ የሆነው፣ ሎዝ የተባለ ቢጫ ለም አፈር፣ ከደጋው ጠራርጎ ስለሚሸከም ነው።"
+    },
+    "valley": {
+      "sub": "ጎርፉ ይህን አፈር በመካከለኛውና በታችኛው ሸለቆ ያነጥፋል → እጅግ ለም መሬት",
+      "tts": "ጎርፉ ይህን አፈር፣ በመካከለኛውና በታችኛው ሸለቆ ላይ ያነጥፋል። መሬቱም፣ እጅግ ለም ሆነ።"
+    },
+    "farm": {
+      "sub": "ገበሬዎች millet አመረቱ፣ መንደሮች ተመሠረቱ · በኋላ Shang (≈1600–1046 BCE) እዚሁ ተነሳ",
+      "tts": "በዚህ ሸለቆ፣ ገበሬዎች ሚሌት አመረቱ፣ መንደሮችም ተመሠረቱ። በኋላም፣ የሻንግ ሥርወ መንግሥት እዚሁ ተነሳ።"
+    },
+    "same": {
+      "sub": "A እና B አንድ ወንዝን ይጠራሉ — B የተሳሳተ ቦታ አይደለም፤ ጥያቄው ግን መነሻ ቦታውን ይጠይቃል",
+      "tts": "ታዲያ፣ ኤና ቢ፣ አንድ ወንዝን ይጠራሉ። ቢ የተሳሳተ ቦታ አይደለም። ግን ጥያቄው፣ መነሻ ቦታውን ይጠይቃል።"
+    },
+    "place": {
+      "sub": "ሥልጣኔው የተወለደው በወንዙ ዳር ባለው ለም ሸለቆ ነው — መማሪያ መጽሐፉም 'Hwang Ho Valley' ይላል",
+      "tts": "ሥልጣኔው የተወለደው፣ በወንዙ ዳር ባለው ለም ሸለቆ ነው። መማሪያ መጽሐፉም፣ ሁዋንግ ሆ ሸለቆ ይላል።"
+    },
+    "world": {
+      "sub": "ጥንታዊ ሥልጣኔዎች በወንዝ ሸለቆዎች ተወለዱ፦ Nile · Tigris–Euphrates · Indus · Hwang Ho",
+      "tts": "ሌሎቹም ጥንታዊ ሥልጣኔዎች፣ በወንዝ ሸለቆዎች ተወለዱ። ዓባይ፣ ጤግሮስና ኤፍራጥስ፣ ኢንደስ፣ እና ሁዋንግ ሆ።"
+    },
+    "euphrates": {
+      "sub": "Euphrates ግን የMesopotamia ወንዝ ነው — ከቻይና ከ6,000 km በላይ ይርቃል",
+      "tts": "ኤፍራጥስ ግን፣ የሜሶፖታሚያ ወንዝ ነው። ከቻይና፣ ከስድስት ሺህ ኪሎ ሜትር በላይ ይርቃል።"
+    },
+    "yangtze": {
+      "sub": "Yangtze Valley በደቡብ ቻይና ነው — የቻይና ሥልጣኔ ወደዚያ የተስፋፋው በኋላ ነው",
+      "tts": "ያንግትዜ ሸለቆ ደግሞ፣ በደቡብ ቻይና ነው። የቻይና ሥልጣኔ ወደዚያ የተስፋፋው፣ በኋላ ነው።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A — Hwang Ho Valley",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ፣ ሁዋንግ ሆ ሸለቆ ነው።"
+    },
+    "why": {
+      "sub": "B → ወንዙን ብቻ ይጠራል · C → Mesopotamia · D → በኋላ የተስፋፋበት",
+      "tts": "ቢጫው ወንዝ ወንዙን ብቻ ይጠራል። ኤፍራጥስ የሜሶፖታሚያ ነው። ያንግትዜ በኋላ የደረሰበት ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ ሁለት አማራጮች አንድ ሲሆኑ ጥያቄውን አንብቡ — origin (መነሻ ቦታ) → Valley",
+      "tts": "የፈተና ምክር። ሁለት አማራጮች አንድ ሲሆኑ፣ ጥያቄውን በደንብ አንብቡ። መነሻ ቦታ ከሆነ፣ ሸለቆውን ምረጡ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ Hwang Ho = Yellow River · መነሻው → Hwang Ho Valley · Euphrates → Mesopotamia",
+      "tts": "ሁዋንግ ሆ ማለት ቢጫው ወንዝ ነው። ሥልጣኔው የተወለደው በሸለቆው ነው። ኤፍራጥስ የሜሶፖታሚያ ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 5",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አምስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ታሪክ ጥያቄ 4፦ የጥንቷ ቻይና ሥልጣኔ መነሻ የት ነው?",
+      "tts": "ጥያቄ አራት። የጥንቷ ቻይና ሥልጣኔ መነሻ፣ የት ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_others": {
+      "sub": "Euphrates → Mesopotamia · Yangtze → በኋላ የተስፋፋበት",
+      "tts": "ኤፍራጥስ የሜሶፖታሚያ ወንዝ ነው። ያንግትዜ ደግሞ፣ በኋላ የተስፋፋበት ነው።",
+      "seed": 11
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 5 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ አምስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
   },
-  "intro": {
-   "sub": "የ2017 ማትሪክ ታሪክ — ጥያቄ 4። ጥያቄ በጥያቄ እንቀጥላለን!",
-   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ታሪክ፣ ጥያቄ ቁጥር አራት። ጥያቄ በጥያቄ እንቀጥላለን።"
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "name",
+      "silt",
+      "valley",
+      "farm",
+      "same",
+      "place",
+      "world",
+      "euphrates",
+      "yangtze",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "name",
+      "place",
+      "tt_others",
+      "answer",
+      "tt_cta"
+    ]
   },
-  "q1": {
-   "sub": "የጥንቷ ቻይና ሥልጣኔ መነሻ (origin) የት ነው?",
-   "tts": "ጥያቄው እንዲህ ይላል። የጥንቷ ቻይና ሥልጣኔ መነሻ፣ የት ነው?"
-  },
-  "opts": {
-   "sub": "A Hwang Ho Valley · B Yellow River · C Euphrates River · D Yangtze Valley",
-   "tts": "አማራጮቹ፣ ኤ ሁዋንግ ሆ ሸለቆ፣ ቢ ቢጫው ወንዝ፣ ሲ ኤፍራጥስ ወንዝ፣ እና ዲ ያንግትዜ ሸለቆ ናቸው።"
-  },
-  "pause": {
-   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
-   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
-  },
-  "trap": {
-   "sub": "ብዙዎች Yellow River የሚለውን ስም ስለሚያውቁ B ይመርጣሉ… ግን Hwang Ho ማለት ምን ማለት ነው?",
-   "tts": "ብዙዎች፣ ቢጫው ወንዝ የሚለውን ስም ስለሚያውቁ፣ ቢን ይመርጣሉ። ግን፣ ሁዋንግ ሆ ማለት ምን ማለት ነው?"
-  },
-  "name": {
-   "sub": "በቻይንኛ 黄 huáng = ቢጫ (yellow)፣ 河 hé = ወንዝ (river) → Hwang Ho = Yellow River!",
-   "tts": "በቻይንኛ፣ ሁዋንግ ማለት ቢጫ፣ ሆ ማለት ደግሞ ወንዝ ነው። ስለዚህ ሁዋንግ ሆ፣ ራሱ ቢጫው ወንዝ ነው!"
-  },
-  "silt": {
-   "sub": "ወንዙ ቢጫ የሆነው ከLoess Plateau ቢጫ ለም አፈር (loess) ጠራርጎ ስለሚሸከም ነው",
-   "tts": "ወንዙ ቢጫ የሆነው፣ ሎዝ የተባለ ቢጫ ለም አፈር፣ ከደጋው ጠራርጎ ስለሚሸከም ነው።"
-  },
-  "valley": {
-   "sub": "ጎርፉ ይህን አፈር በመካከለኛውና በታችኛው ሸለቆ ያነጥፋል → እጅግ ለም መሬት",
-   "tts": "ጎርፉ ይህን አፈር፣ በመካከለኛውና በታችኛው ሸለቆ ላይ ያነጥፋል። መሬቱም፣ እጅግ ለም ሆነ።"
-  },
-  "farm": {
-   "sub": "ገበሬዎች millet አመረቱ፣ መንደሮች ተመሠረቱ · በኋላ Shang (≈1600–1046 BCE) እዚሁ ተነሳ",
-   "tts": "በዚህ ሸለቆ፣ ገበሬዎች ሚሌት አመረቱ፣ መንደሮችም ተመሠረቱ። በኋላም፣ የሻንግ ሥርወ መንግሥት እዚሁ ተነሳ።"
-  },
-  "same": {
-   "sub": "A እና B አንድ ወንዝን ይጠራሉ — B የተሳሳተ ቦታ አይደለም፤ ጥያቄው ግን መነሻ ቦታውን ይጠይቃል",
-   "tts": "ታዲያ፣ ኤና ቢ፣ አንድ ወንዝን ይጠራሉ። ቢ የተሳሳተ ቦታ አይደለም። ግን ጥያቄው፣ መነሻ ቦታውን ይጠይቃል።"
-  },
-  "place": {
-   "sub": "ሥልጣኔው የተወለደው በወንዙ ዳር ባለው ለም ሸለቆ ነው — መማሪያ መጽሐፉም 'Hwang Ho Valley' ይላል",
-   "tts": "ሥልጣኔው የተወለደው፣ በወንዙ ዳር ባለው ለም ሸለቆ ነው። መማሪያ መጽሐፉም፣ ሁዋንግ ሆ ሸለቆ ይላል።"
-  },
-  "world": {
-   "sub": "ጥንታዊ ሥልጣኔዎች በወንዝ ሸለቆዎች ተወለዱ፦ Nile · Tigris–Euphrates · Indus · Hwang Ho",
-   "tts": "ሌሎቹም ጥንታዊ ሥልጣኔዎች፣ በወንዝ ሸለቆዎች ተወለዱ። ዓባይ፣ ጤግሮስና ኤፍራጥስ፣ ኢንደስ፣ እና ሁዋንግ ሆ።"
-  },
-  "euphrates": {
-   "sub": "Euphrates ግን የMesopotamia ወንዝ ነው — ከቻይና ከ6,000 km በላይ ይርቃል",
-   "tts": "ኤፍራጥስ ግን፣ የሜሶፖታሚያ ወንዝ ነው። ከቻይና፣ ከስድስት ሺህ ኪሎ ሜትር በላይ ይርቃል።"
-  },
-  "yangtze": {
-   "sub": "Yangtze Valley በደቡብ ቻይና ነው — የቻይና ሥልጣኔ ወደዚያ የተስፋፋው በኋላ ነው",
-   "tts": "ያንግትዜ ሸለቆ ደግሞ፣ በደቡብ ቻይና ነው። የቻይና ሥልጣኔ ወደዚያ የተስፋፋው፣ በኋላ ነው።"
-  },
-  "answer": {
-   "sub": "ትክክለኛው መልስ፦ A — Hwang Ho Valley",
-   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ፣ ሁዋንግ ሆ ሸለቆ ነው።"
-  },
-  "why": {
-   "sub": "B → ወንዙን ብቻ ይጠራል · C → Mesopotamia · D → በኋላ የተስፋፋበት",
-   "tts": "ቢጫው ወንዝ ወንዙን ብቻ ይጠራል። ኤፍራጥስ የሜሶፖታሚያ ነው። ያንግትዜ በኋላ የደረሰበት ነው።"
-  },
-  "tip": {
-   "sub": "የፈተና ምክር፦ ሁለት አማራጮች አንድ ሲሆኑ ጥያቄውን አንብቡ — origin (መነሻ ቦታ) → Valley",
-   "tts": "የፈተና ምክር። ሁለት አማራጮች አንድ ሲሆኑ፣ ጥያቄውን በደንብ አንብቡ። መነሻ ቦታ ከሆነ፣ ሸለቆውን ምረጡ።"
-  },
-  "recap": {
-   "sub": "ማጠቃለያ፦ Hwang Ho = Yellow River · መነሻው → Hwang Ho Valley · Euphrates → Mesopotamia",
-   "tts": "ሁዋንግ ሆ ማለት ቢጫው ወንዝ ነው። ሥልጣኔው የተወለደው በሸለቆው ነው። ኤፍራጥስ የሜሶፖታሚያ ነው።"
-  },
-  "next": {
-   "sub": "ቀጣይ ክፍል፦ ጥያቄ 5",
-   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አምስትን እንፈታለን። እንዳያመልጣችሁ!"
-  },
-  "outro": {
-   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
-   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
-  },
-  "tt_q": {
-   "sub": "2017 ማትሪክ ታሪክ ጥያቄ 4፦ የጥንቷ ቻይና ሥልጣኔ መነሻ የት ነው?",
-   "tts": "ጥያቄ አራት። የጥንቷ ቻይና ሥልጣኔ መነሻ፣ የት ነው?"
-  },
-  "tt_pause": {
-   "sub": "3… 2… 1…",
-   "tts": "ሶስት፣ ሁለት፣ አንድ።"
-  },
-  "tt_others": {
-   "sub": "Euphrates → Mesopotamia · Yangtze → በኋላ የተስፋፋበት",
-   "tts": "ኤፍራጥስ የሜሶፖታሚያ ወንዝ ነው። ያንግትዜ ደግሞ፣ በኋላ የተስፋፋበት ነው።"
-  },
-  "tt_cta": {
-   "sub": "ጥያቄ 5 ይቀጥላል — follow አድርጉ!",
-   "tts": "ጥያቄ አምስት ይቀጥላል። ፎሎው አድርጉ!"
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 4 እና ወጥመዱ (Question & trap)",
+    "name": "Hwang Ho ማለት ምን ማለት ነው? (The name)",
+    "silt": "ቢጫው አፈርና ለሙ ሸለቆ (Loess & the valley)",
+    "same": "ወንዝ ወይስ ሸለቆ? (River or valley?)",
+    "world": "የወንዝ ሸለቆ ሥልጣኔዎች (River-valley civilizations)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
   }
- },
- "timelines": {
-  "youtube": [
-   "hook",
-   "intro",
-   "q1",
-   "opts",
-   "pause",
-   "trap",
-   "name",
-   "silt",
-   "valley",
-   "farm",
-   "same",
-   "place",
-   "world",
-   "euphrates",
-   "yangtze",
-   "answer",
-   "why",
-   "tip",
-   "recap",
-   "next",
-   "outro"
-  ],
-  "tiktok": [
-   "hook",
-   "tt_q",
-   "tt_pause",
-   "name",
-   "place",
-   "tt_others",
-   "answer",
-   "tt_cta"
-  ]
- },
- "chapters": {
-  "hook": "መግቢያ (Intro)",
-  "q1": "ጥያቄ 4 እና ወጥመዱ (Question & trap)",
-  "name": "Hwang Ho ማለት ምን ማለት ነው? (The name)",
-  "silt": "ቢጫው አፈርና ለሙ ሸለቆ (Loess & the valley)",
-  "same": "ወንዝ ወይስ ሸለቆ? (River or valley?)",
-  "world": "የወንዝ ሸለቆ ሥልጣኔዎች (River-valley civilizations)",
-  "answer": "መልስ (Answer)",
-  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
- }
 }

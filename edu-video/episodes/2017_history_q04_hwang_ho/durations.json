@@ -88,5 +88,40 @@
   "file": "euphrates.wav",
   "dur": 9.24,
   "hash": "f92a059b1e"
+ },
+ "yangtze": {
+  "file": "yangtze.wav",
+  "dur": 9.51,
+  "hash": "753edb7820"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 5.33,
+  "hash": "8743d50ecf"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 10.08,
+  "hash": "f3da226574"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 11.06,
+  "hash": "bb7c0a8dfd"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 10.51,
+  "hash": "1cf8015d43"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 5.3,
+  "hash": "d54443b83c"
+ },
+ "tt_others": {
+  "file": "tt_others.wav",
+  "dur": 8.12,
+  "hash": "6bd8fbc77e"
  }
 }
