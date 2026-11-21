@@ -1,0 +1,174 @@
+{
+  "episode": "2017_physics_q05_block_collision",
+  "series": "2017_physics",
+  "question_no": 5,
+  "title_am": "2017 ማትሪክ ፊዚክስ · ጥያቄ 5 — Collision: momentum 84 = 32 + 12 v₂ → v₂ ≈ 4.33 m/s (+x)",
+  "source": "Grade 12 national (university entrance) exam, Physics, 2017 E.C., Question 5 — verbatim from the series manifest series/2017_physics.json (third-party archive; internal only). Subscripts m$_1$ etc. re-marked as $m_1$ for typesetting; words unchanged.",
+  "question": {
+    "n": 5,
+    "stem": "Block A of mass $m_1$ = 8.0 kg travelling initially at $u_1$ = 6 m/s in the positive x-direction collides with block B of mass $m_2$ = 12 kg moving in the same direction at $u_2$ = 3 m/s. If the velocity of block A, immediately after the collision, is $v_1$ = 4 m/s to the positive x-axis, what is the velocity of block B, immediately after the collision?",
+    "options": {
+      "A": "4.33 m/s to the negative x-axis",
+      "B": "3.71 m/s to the negative x-axis",
+      "C": "3.71 m/s to the positive x-axis",
+      "D": "4.33 m/s to the positive x-axis"
+    },
+    "key": "D"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "ከግጭቱ በኋላ block B ወዴት ይሄዳል? → ወይስ ←?",
+      "tts": "ከግጭቱ በኋላ፣ ብሎክ ቢ ወደ ፊት ይሄዳል ወይስ ወደ ኋላ ይመለሳል?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ፊዚክስ — ጥያቄ 5",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ፊዚክስ፣ ጥያቄ ቁጥር አምስት።"
+    },
+    "q1": {
+      "sub": "Block A፦ m₁ = 8.0 kg፣ u₁ = 6 m/s ወደ +x",
+      "tts": "ጥያቄው እንዲህ ይላል። ስምንት ኪሎ የሆነው ብሎክ ኤ፣ በስድስት ሜትር በሰከንድ ይጓዛል።"
+    },
+    "q2": {
+      "sub": "Block B፦ m₂ = 12 kg፣ u₂ = 3 m/s በዚያው አቅጣጫ",
+      "tts": "አስራ ሁለት ኪሎ የሆነው ብሎክ ቢ ደግሞ፣ በሶስት ሜትር በሰከንድ ከፊቱ ይሄዳል።"
+    },
+    "q3": {
+      "sub": "ከግጭቱ በኋላ v₁ = 4 m/s (+x)። የ B velocity v₂ ስንት ነው?",
+      "tts": "ከግጭቱ በኋላ፣ ኤ በአራት ሜትር በሰከንድ ይቀጥላል። የቢ ቬሎሲቲ ስንት ነው?"
+    },
+    "opts": {
+      "sub": "A · 4.33 m/s (−x)   B · 3.71 m/s (−x)",
+      "tts": "ኤ፣ አራት ነጥብ ሶስት ሶስት ኔጌቲቭ። ቢ፣ ሶስት ነጥብ ሰባት አንድ ኔጌቲቭ።"
+    },
+    "opts2": {
+      "sub": "C · 3.71 m/s (+x)   D · 4.33 m/s (+x)",
+      "tts": "ሲ፣ ሶስት ነጥብ ሰባት አንድ ፖዘቲቭ። ዲ፣ አራት ነጥብ ሶስት ሶስት ፖዘቲቭ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች B ወደ ኋላ የሚመለስ ይመስላቸዋል፤ ሲቀንሱም ምልክቱን ገልብጠው (32 − 84) → negative ይመርጣሉ",
+      "tts": "ብዙዎች፣ ቢ ወደ ኋላ የሚመለስ ይመስላቸዋል። ሲቀንሱም ምልክቱን ገልብጠው፣ ኔጌቲቭ ይመርጣሉ።"
+    },
+    "before": {
+      "sub": "momentum p = m·v ፦ A 8 × 6 = 48፣ B 12 × 3 = 36 → total 84 kg·m/s",
+      "tts": "ሞመንተም፣ ማስ ጊዜ ቬሎሲቲ ነው። ኤ አርባ ስምንት፣ ቢ ሰላሳ ስድስት፣ በድምሩ ሰማንያ አራት።"
+    },
+    "bank": {
+      "sub": "ሲጋጩ total momentum 84 አይቀየርም። A 48 → 32 ሲዘገይ 16 ለ B ይሰጣል",
+      "tts": "ሲጋጩ፣ ጠቅላላው ሞመንተም ሰማንያ አራት አይቀየርም። ኤ ሲዘገይ፣ አስራ ስድስቱን ለቢ ይሰጣል።"
+    },
+    "solve": {
+      "sub": "B፦ 36 + 16 = 52 → v₂ = 52 ÷ 12 ≈ 4.33 m/s",
+      "tts": "ቢ አሁን ሃምሳ ሁለት አለው። ሃምሳ ሁለት ለአስራ ሁለት፣ አራት ነጥብ ሶስት ሶስት ሜትር በሰከንድ።"
+    },
+    "sign": {
+      "sub": "12 v₂ = 84 − 32 = +52 (32 − 84 አይደለም) → positive → B ወደ +x ይገፋል",
+      "tts": "ቅደም ተከተሉ፣ ሰማንያ አራት ቀንስ ሰላሳ ሁለት ነው። ውጤቱ ፖዘቲቭ ነው፣ ቢ ወደ ፊት ይገፋል።"
+    },
+    "sanity": {
+      "sub": "ማረጋገጫ፦ B ከፊት ነው → v₂ ≥ v₁ = 4 m/s። 3.71 ቢሆን A በ B ውስጥ ያልፍ ነበር!",
+      "tts": "ሌላ ማረጋገጫ። ቢ ከአራት ቀስ ብሎ ቢሄድ፣ ኤ በቢ ውስጥ አልፎ ይሄድ ነበር።"
+    },
+    "energy": {
+      "sub": "momentum 84 → 84፣ KE ግን 198 J → 177 J → inelastic collision",
+      "tts": "ሞመንተም ቢጠበቅም፣ ኪነቲክ ኢነርጂው ግን ከመቶ ዘጠና ስምንት ወደ መቶ ሰባ ሰባት ጁል ይወርዳል።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ D",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ዲ ነው።"
+    },
+    "why": {
+      "sub": "A · B negative → momentum ይጠፋል · C 3.71 < 4 → blocks ይተላለፋሉ",
+      "tts": "ምርጫ ኤ ሞመንተሙን ያጠፋል። ምርጫ ቢም ሞመንተሙን ያጠፋል። ምርጫ ሲ ከአራት ስለሚያንስ ብሎኮቹ ይተላለፋሉ።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ ፣ ከዚያ +/− አቅጣጫውን በስዕሉ አረጋግጡ",
+      "tts": "የፈተና ምክር። ከግጭቱ በፊትና በኋላ፣ ሞመንተሙን እኩል አድርጉ። ከዚያ አቅጣጫውን በስዕሉ አረጋግጡ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ p = 84 · A 16 ለ B ይሰጣል · v₂ ≈ 4.33 m/s (+x)",
+      "tts": "ከግጭቱ በፊት ሰማንያ አራት። ኤ አስራ ስድስት ለቢ ይሰጣል። ቢ በአራት ነጥብ ሶስት ሶስት ወደ ፊት ይሄዳል።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 6",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ስድስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 5፦ 8 kg በ 6 m/s፣ 12 kg በ 3 m/s። ከግጭቱ በኋላ A 4 m/s። B?",
+      "tts": "ጥያቄ አምስት። ስምንት ኪሎ በስድስት፣ አስራ ሁለት ኪሎ በሶስት ይጋጫሉ። ኤ በአራት ይቀጥላል።"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_bank": {
+      "sub": "momentum፦ 48 + 36 = 84 አይቀየርም። A 16 ለ B ይሰጣል",
+      "tts": "ሞመንተም፣ አርባ ስምንት ሲደመር ሰላሳ ስድስት፣ ሰማንያ አራት ነው። ኤ አስራ ስድስቱን ለቢ ይሰጣል።"
+    },
+    "tt_solve": {
+      "sub": "52 ÷ 12 ≈ 4.33 m/s → +x",
+      "tts": "ቢ ሃምሳ ሁለት ያገኛል። ለአስራ ሁለት ሲካፈል፣ አራት ነጥብ ሶስት ሶስት፣ ወደ ፊት።"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ momentum ይጠበቃል፣ አቅጣጫውን አረጋግጡ",
+      "tts": "አስታውሱ። ሞመንተም ይጠበቃል፣ አቅጣጫውንም አረጋግጡ።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 6 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ስድስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "q2",
+      "q3",
+      "opts",
+      "opts2",
+      "pause",
+      "trap",
+      "before",
+      "bank",
+      "solve",
+      "sign",
+      "sanity",
+      "energy",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_bank",
+      "tt_solve",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 5 እና ወጥመዱ (Question & trap)",
+    "before": "Momentum p = mv፦ 48 + 36 = 84",
+    "bank": "ግጭቱ፦ A 16 ለ B ይሰጣል",
+    "sign": "አቅጣጫ፦ + ወይስ −? (v₂ ≥ v₁)",
+    "energy": "KE ይቀንሳል፦ inelastic",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}

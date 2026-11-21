@@ -1,0 +1,87 @@
+{
+ "series": "2017_physics",
+ "n": 5,
+ "topic_title": "Collision & Momentum Conservation",
+ "playlist_hook": "ከግጭቱ በኋላ B ወዴት ይሄዳል?",
+ "titles": [
+  "2017 ማትሪክ ፊዚክስ ጥያቄ 5 | Collision · Momentum Conservation",
+  "ከግጭቱ በኋላ B ወዴት ይሄዳል? 2017 ማትሪክ ፊዚክስ Q5 በአማርኛ",
+  "Grade 12 Physics Exam 2017 E.C. Q5 in Amharic | Momentum, Collision, p = mv"
+ ],
+ "desc_hook": "የ2017 ማትሪክ ፊዚክስ ጥያቄ 5 — 8 kg block በ 6 m/s፣ 12 kg block በ 3 m/s በዚያው አቅጣጫ ይጋጫሉ። ከግጭቱ በኋላ A በ 4 m/s ይቀጥላል። B ወዴት፣ በስንት ይሄዳል? በሁለት block፣ በ momentum bar (p = mv) እና በ 'ቢሆንስ?' አኒሜሽን በአማርኛ እንፈታዋለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Physics · Question 5 — conservation of momentum in a collision, the sign of the answer and a physical sanity check, solved step by step in Amharic.",
+ "learn": [
+  "momentum p = m·v፦ A 8 × 6 = 48፣ B 12 × 3 = 36 → total 84 kg·m/s",
+  "በግጭት total momentum አይቀየርም፦ A 48 → 32 ሲዘገይ 16 ለ B ይሰጣል → B 52",
+  "v₂ = 52 ÷ 12 ≈ 4.33 m/s — 12 v₂ = 84 − 32 = +52፣ ስለዚህ ወደ +x",
+  "ማረጋገጫ፦ B ከፊት ነው → v₂ ≥ v₁ = 4 m/s፣ አለበለዚያ A በ B ውስጥ ያልፍ ነበር",
+  "KE 198 J → 177 J ይቀንሳል — inelastic collision፣ momentum ግን ይጠበቃል"
+ ],
+ "next": "ጥያቄ 6",
+ "hashtags": [
+  "#ማትሪክ",
+  "#EntranceExam",
+  "#Physics",
+  "#Grade12",
+  "#Ethiopia",
+  "#ፊዚክስ",
+  "#Momentum",
+  "#EUEE"
+ ],
+ "tags": [
+  "2017 ማትሪክ",
+  "ማትሪክ ፊዚክስ",
+  "2017 entrance exam",
+  "2017 entrance exam physics",
+  "grade 12 physics",
+  "grade 12 entrance exam",
+  "ethiopian entrance exam",
+  "ethiopian national exam",
+  "matric exam ethiopia",
+  "EUEE",
+  "momentum",
+  "conservation of momentum",
+  "collision",
+  "inelastic collision",
+  "physics in amharic",
+  "ፊዚክስ በአማርኛ",
+  "የ12ኛ ክፍል ፈተና",
+  "matric physics"
+ ],
+ "pinned": "🧠 ቪዲዮውን ከማየታችሁ በፊት የመረጣችሁት የትኛው ነበር? A፣ B፣ C ወይስ D? 👇\nትክክል የመለሳችሁ ❤️ ስጡ። የተሳሳታችሁም አትጨነቁ — 'momentum በፊት = momentum በኋላ፣ ከዚያ አቅጣጫውን አረጋግጡ' አስታውሱ፣ ፈተናው ላይ አትሳሳቱም!\nቀጣዩ፦ ጥያቄ 6 🔔",
+ "poll_text": "📝 2017 ማትሪክ ፊዚክስ · ጥያቄ 5\n8 kg at 6 m/s hits 12 kg at 3 m/s (same direction). After: A at 4 m/s. Velocity of B?\nምረጡና መልሱን በቪዲዮው እዩ 👇",
+ "poll_opts": [
+  "A · 4.33 m/s (−x)",
+  "B · 3.71 m/s (−x)",
+  "C · 3.71 m/s (+x)",
+  "D · 4.33 m/s (+x)"
+ ],
+ "reply": "ጥሩ ሙከራ ነው! 💪 ቪዲዮው ላይ የ momentum bar ን ተከታተሉ — ከግጭቱ በፊት ስንት ነበር፣ A ስንት ለ B ሰጠ? ከዚያ B ወደ ኋላ መመለስ ይችላል ወይ አስቡ 😉",
+ "shorts_title": "ከግጭቱ በኋላ B ወዴት ይሄዳል? 😳 2017 ማትሪክ ፊዚክስ ጥያቄ 5 · Momentum #Shorts",
+ "shorts_desc": "2017 ማትሪክ ፊዚክስ ጥያቄ 5 — 8 kg በ 6 m/s፣ 12 kg በ 3 m/s ይጋጫሉ፣ A በ 4 m/s ይቀጥላል። B ወዴት? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Physics #Grade12 #Ethiopia #Shorts",
+ "tiktok": "ከግጭቱ በኋላ B ወደ ፊት ወይስ ወደ ኋላ? 🤯 የ2017 ማትሪክ ፊዚክስ ጥያቄ 5 — momentum እና collision፣ comment ላይ ጻፉ 👇 ጥያቄ 6 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #physics #ፊዚክስ #habesha #studytok",
+ "telegram": "📚 የ2017 ማትሪክ ፊዚክስ — ጥያቄ 5 ተፈታ!\n\n“Block A of mass 8.0 kg … 6 m/s … collides with block B of mass 12 kg … 3 m/s … velocity of block A … is 4 m/s … what is the velocity of block B?”\n'negative' ብዙዎችን ያታልላል 😳 በሁለት block፣ በ momentum bar እና በ 'ቢሆንስ?' አኒሜሽን በአማርኛ እዩ 👇\n▶️ [LINK]\n\n🔔 ሁሉንም የ2017 ጥያቄዎች አንድ በአንድ እንፈታለን — ቻናሉን subscribe አድርጉ፣ ለጓደኞቻችሁም አጋሩ!",
+ "thumbs": [
+  {
+   "img": "thumb_A_trap.png",
+   "file": "thumb_A_trap.png",
+   "first": true,
+   "title": "A · B ወዴት ይሄዳል?",
+   "caption": "Two blocks on a track: A (6 m/s) has just hit B; above B a '?' with equal forward and back arrows. The answer is not shown.",
+   "alt": "Thumbnail A: exam banner '2017 ማትሪክ | ENTRANCE EXAM | Q5', 'B ወዴት ይሄዳል?', '8 kg → 12 kg' and two colliding blocks"
+  },
+  {
+   "img": "thumb_B_versus.png",
+   "file": "thumb_B_versus.png",
+   "title": "B · → ወይስ ←",
+   "caption": "The trap, huge: forward or back, with the two speeds from the options (4.33 · 3.71 m/s), neither highlighted.",
+   "alt": "Thumbnail B: exam banner, a right arrow 'ወይስ' a left arrow, '4.33 · 3.71 m/s' and two colliding blocks"
+  },
+  {
+   "img": "thumb_C_grid.png",
+   "file": "thumb_C_grid.png",
+   "title": "C · የትኛው ትክክል ነው?",
+   "caption": "Exam-paper feel: four answer tiles with a question mark, none highlighted.",
+   "alt": "Thumbnail C: exam banner, 'የትኛው ትክክል ነው?', COLLISION · MOMENTUM and A B C D tiles with a question mark"
+  }
+ ]
+}
