@@ -58,5 +58,45 @@
   "file": "collide.wav",
   "dur": 8.55,
   "hash": "933be3f7e3"
+ },
+ "gas": {
+  "file": "gas.wav",
+  "dur": 7.54,
+  "hash": "9f082f530f"
+ },
+ "solid": {
+  "file": "solid.wav",
+  "dur": 9.39,
+  "hash": "fb03a84812"
+ },
+ "volume": {
+  "file": "volume.wav",
+  "dur": 9.68,
+  "hash": "9d210bafcd"
+ },
+ "surface": {
+  "file": "surface.wav",
+  "dur": 9.78,
+  "hash": "9143c0fa1e"
+ },
+ "temp": {
+  "file": "temp.wav",
+  "dur": 8.26,
+  "hash": "13ec0d9844"
+ },
+ "conc": {
+  "file": "conc.wav",
+  "dur": 9.27,
+  "hash": "c13e0c2380"
+ },
+ "note": {
+  "file": "note.wav",
+  "dur": 8.81,
+  "hash": "210843f69a"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 9.02,
+  "hash": "db08292576"
  }
 }

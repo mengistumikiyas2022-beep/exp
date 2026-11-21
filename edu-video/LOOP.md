@@ -58,6 +58,9 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 - Backlog: promote Biology Q5's nutrient meter (labelled bars, particles flying to a bar, per-row tick, "n / 4" counter) to the kit.
 
+- Backlog: `build_question` short-maths-option enlarging doesn't trigger in 16:9 for options like $3.4000$, $\sqrt{0.04}$ (Maths natural Q4 and Q5 each enlarge locally via `enlarge_opts`): find why and fix in the kit.
+- Backlog: promote Maths natural Q5's fraction machine (`build_machine`, `feed`, `shelve`, `beat_jam`) for number-classification questions.
+
 ## Upgrade log
 - 2026-11-21 · `tools/record_kit.py EP URL`: records the published kit URL and rebuilds the catalogue in one step
   (replaces an inline python edit of kit_urls.json + a separate make_catalog run each episode).
