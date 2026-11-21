@@ -93,5 +93,40 @@
   "file": "answer.wav",
   "dur": 4.73,
   "hash": "8782476373"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 10.93,
+  "hash": "23c3d36d21"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 7.62,
+  "hash": "321820d26f"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 9.85,
+  "hash": "e9a8387c18"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 8.34,
+  "hash": "308f003bb4"
+ },
+ "tt_map": {
+  "file": "tt_map.wav",
+  "dur": 9.37,
+  "hash": "5f06ce746e"
+ },
+ "tt_gauze": {
+  "file": "tt_gauze.wav",
+  "dur": 9.23,
+  "hash": "6729311d58"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 6.12,
+  "hash": "00ed9f0b59"
  }
 }
