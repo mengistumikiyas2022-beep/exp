@@ -13,5 +13,15 @@
   "file": "tt_pause.wav",
   "dur": 2.1,
   "hash": "67b1fb623d"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.64,
+  "hash": "56c8a8fac7"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.19,
+  "hash": "800b251c12"
  }
 }
