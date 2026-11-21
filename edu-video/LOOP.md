@@ -10,8 +10,8 @@ Internal working note. Never publish anything from this file.
    in script.json, or respell its `tts`, and re-queue (if a second seed fails on the SAME words, the wording is the
    problem: rephrase into shorter, plainer sentences instead of trying more seeds) the episode with tools/q.sh (only that cue is re-voiced). LOOK at both contact sheets and thumb A. Then publish
    `out/<EP>/upload_kit.html` (files img/thumb_A_trap.png, thumb_B_versus.png, thumb_C_grid.png, shorts_cover.png),
-   SendUserFile the two MP4s, the srt, thumb A, the Shorts cover and the playlist cover, add the kit URL to
-   `series/kit_urls.json`, rerun `tools/make_catalog.py` and republish the catalogue, commit + push.
+   SendUserFile the two MP4s, the srt, thumb A, the Shorts cover and the playlist cover, run
+   `python tools/record_kit.py EP <kit url>` (records the URL + rebuilds the catalogue), republish the catalogue, commit + push.
    After every 10 episodes: `python tools/make_playlists_kit.py` and republish the playlists artifact.
 3. **Keep the queue fed.** At most 2 episodes waiting to build. If fewer, spawn authoring agents (general-purpose, background)
    for the next subjects in the rotation, each with `series/2017_AGENT_BRIEF.md` + the "Quality bar" below + the current
@@ -59,6 +59,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: promote Biology Q5's nutrient meter (labelled bars, particles flying to a bar, per-row tick, "n / 4" counter) to the kit.
 
 ## Upgrade log
+- 2026-11-21 · `tools/record_kit.py EP URL`: records the published kit URL and rebuilds the catalogue in one step
+  (replaces an inline python edit of kit_urls.json + a separate make_catalog run each episode).
 - 2026-11-21 · `wait_ep.sh` follows an episode's LATEST build: when a re-queued q.sh is pending it waits for the new
   result instead of returning the earlier FAIL at once (History Q4 re-voice).
 - 2026-11-21 · `beat_highlight_word`: the stem highlight box hugs the word horizontally (0.03 per side instead of 0.08),
