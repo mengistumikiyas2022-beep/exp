@@ -58,5 +58,20 @@
   "file": "trap.wav",
   "dur": 10.39,
   "hash": "0193827f90"
+ },
+ "claim": {
+  "file": "claim.wav",
+  "dur": 7.96,
+  "hash": "e3d36d7582"
+ },
+ "howcan": {
+  "file": "howcan.wav",
+  "dur": 9.09,
+  "hash": "da916f552b"
+ },
+ "pillar": {
+  "file": "pillar.wav",
+  "dur": 7.33,
+  "hash": "a096ee1d66"
  }
 }

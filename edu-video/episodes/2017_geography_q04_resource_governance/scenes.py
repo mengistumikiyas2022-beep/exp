@@ -32,23 +32,23 @@ from thumbnails import (C_DEAD, C_EQ, C_MUD, C_PART, C_TRANS, PILLARS, ROLES, Ho
 Q = json.loads((HERE / "script.json").read_text())["question"]
 
 if PORTRAIT:
-    P = dict(house=np.array([-0.3, 1.6, 0]), W=5.6, H=1.85, roof_h=0.95, am=20, en=17,
-             chip=np.array([-0.3, 0.75, 0]), count=np.array([-0.3, 0.1, 0]), panel=np.array([-0.3, -1.3, 0]),
-             ring_r=0.85, ring_s=0.62, cnt=26)
-    HK = dict(title=4.55, forest=np.array([-0.3, 1.85, 0]), fh=1.0, fs=4.2, river=(-3.0, 2.4, 1.55),
-              left=np.array([-1.95, -0.55, 0]), right=np.array([1.3, -0.55, 0]), cb=0.68, rr=0.95, rs=0.62)
+    P = dict(house=np.array([-0.3, 1.2, 0]), W=5.9, H=2.3, roof_h=1.1, am=24, en=20,
+             chip=np.array([-0.3, 0.75, 0]), count=np.array([-0.3, 0.3, 0]), panel=np.array([-0.3, -1.4, 0]),
+             ring_r=0.92, ring_s=0.66, cnt=28)
+    HK = dict(title=4.6, forest=np.array([-0.3, 1.75, 0]), fh=1.45, fs=4.6, river=(-3.0, 2.4, 1.45),
+              left=np.array([-1.95, -0.75, 0]), right=np.array([1.25, -0.75, 0]), cb=0.82, rr=1.1, rs=0.72)
     EI = dict(road=0.2, x0=-3.6, x1=3.2, dz=np.array([-2.9, 0, 0]), dz_stop=-1.75, dz_end=2.0, dzs=0.7,
               gate_x=-0.55, gate_h=0.95, arm=1.0, cb=np.array([-0.3, 3.4, 0]), cbs=0.95,
               forest=np.array([1.35, 0, 0]), fh=0.95, fs=2.4, river_y=-0.75, ppl=np.array([-0.3, -1.55, 0]))
 else:
-    P = dict(house=np.array([-3.3, -1.9, 0]), W=5.6, H=2.4, roof_h=1.25, am=22, en=20,
+    P = dict(house=np.array([-3.3, -1.95, 0]), W=6.0, H=2.6, roof_h=1.25, am=23, en=21,
              chip=np.array([3.6, 3.05, 0]), count=np.array([3.6, 2.2, 0]), panel=np.array([3.6, -0.35, 0]),
              ring_r=1.25, ring_s=0.78, cnt=30)
-    HK = dict(title=2.9, forest=np.array([0.0, -0.75, 0]), fh=1.25, fs=3.2, river=(-2.4, 2.4, -1.55),
-              left=np.array([-4.5, -0.35, 0]), right=np.array([4.5, -0.35, 0]), cb=0.85, rr=1.2, rs=0.8)
-    EI = dict(road=-1.3, x0=-7.2, x1=7.2, dz=np.array([-5.4, 0, 0]), dz_stop=-3.75, dz_end=3.3, dzs=1.0,
-              gate_x=-1.6, gate_h=1.15, arm=1.5, cb=np.array([-1.6, 1.55, 0]), cbs=0.92,
-              forest=np.array([2.9, 0, 0]), fh=1.35, fs=4.0, river_y=-2.15, ppl=np.array([5.95, 0, 0]))
+    HK = dict(title=2.95, forest=np.array([0.0, -0.9, 0]), fh=1.75, fs=3.6, river=(-2.6, 2.6, -1.7),
+              left=np.array([-4.75, -0.2, 0]), right=np.array([4.6, -0.2, 0]), cb=1.15, rr=1.45, rs=0.95)
+    EI = dict(road=-1.05, x0=-7.2, x1=7.2, dz=np.array([-5.6, 0, 0]), dz_stop=-3.6, dz_end=3.6, dzs=1.55,
+              gate_x=-1.55, gate_h=1.5, arm=1.6, cb=np.array([-1.55, 1.95, 0]), cbs=1.12,
+              forest=np.array([2.75, 0, 0]), fh=1.75, fs=3.9, river_y=-2.0, ppl=np.array([6.05, 0, 0]))
 
 KNOCK = {"B": 0, "C": 3, "D": 1}          # which pillar each wrong option knocks out
 CHIP = {"B": ("participation ↓", "ተሳትፎ", C_PART), "C": ("influential few", "ፍትሐዊነት", C_EQ),
@@ -87,11 +87,11 @@ class Q04(QAScene):
         self.play(FadeIn(left[1], scale=1.8), run_time=c.t(0.07))
         c.until(self.at(c, "መተባበር"))
         self.sfx("pop", -10)
-        self.play(LaggedStart(*[FadeIn(p, scale=0.4) for p in right[1]], lag_ratio=0.08), FadeIn(right[2]),
-                  run_time=c.t(0.12))
-        self.play(Create(right[0]), run_time=c.t(0.08))
+        self.play(LaggedStart(*[FadeIn(p, scale=0.4) for p in right[1]], lag_ratio=0.06), FadeIn(right[2]),
+                  run_time=c.left(0.3))
+        self.play(Create(right[0]), run_time=c.left(0.4))
         self.play(Indicate(title[-1], color=C_ACC, scale_factor=1.6), Wiggle(left), Wiggle(right),
-                  run_time=max(1 / 30, c.left(0.7)))
+                  run_time=max(1 / 30, c.left(0.8)))
         self.hook = VGroup(fr, rv, title, left, right)
 
     # ------------------------------------------------------------------ question card
@@ -138,11 +138,11 @@ class Q04(QAScene):
         if PORTRAIT:
             ppl = VGroup(*[person(INK, 0.75) for _ in range(5)]).arrange(RIGHT, buff=0.15).move_to(EI["ppl"])
         else:
-            ppl = VGroup(*[person(INK, 0.7) for _ in range(3)]).arrange(DOWN, buff=0.12)
-            ppl.move_to(EI["ppl"] + UP * (y + 0.2), aligned_edge=DOWN)
+            ppl = VGroup(*[person(INK, 0.95) for _ in range(3)]).arrange(RIGHT, buff=0.08)
+            ppl.move_to(EI["ppl"] + UP * (y + 0.06), aligned_edge=DOWN)
         dz = bulldozer(EI["dzs"])
         dz.move_to(EI["dz"] + UP * (y + 0.04), aligned_edge=DOWN)
-        pj = am("ፕሮጀክት", 22, color=DIM).next_to(dz, UP, buff=0.12)
+        pj = am("ፕሮጀክት", 26 if not PORTRAIT else 22, color=DIM).next_to(dz, UP, buff=0.12)
         dz_g = VGroup(dz, pj)
         gt = gate(EI["gate_h"], EI["arm"]).move_to([EI["gate_x"], y + 0.04, 0], aligned_edge=DOWN)
         gt.shift(RIGHT * (EI["gate_x"] - gt[0].get_x()))
@@ -206,6 +206,7 @@ class Q04(QAScene):
     def build_house(self):
         h = House(P["W"], P["H"], P["roof_h"], am_size=P["am"], en_size=P["en"])
         h.shift(P["house"] - h.base.get_bottom())
+        h.xs = [q.get_x() for q in h.pillars]      # absolute x of each pillar (rubble piles, flashes)
         self.hs = h
         self.standing = ValueTracker(0)
         lbl = am("ቆመው ያሉ ምሰሶዎች", P["cnt"] - 6, color=DIM)
@@ -244,7 +245,7 @@ class Q04(QAScene):
         t = VGroup(lat(en, 30, color=color, weight=BOLD),
                    am("→ " + amh + " ✗", 28, color=color, weight=BOLD)).arrange(RIGHT, buff=0.18)
         g = VGroup(VGroup(disc, n), t).arrange(RIGHT, buff=0.22).move_to(P["chip"])
-        return fit(g, 6.3 if PORTRAIT else 6.4)
+        return fit(g, 6.2 if PORTRAIT else 5.9)
 
     def swap_chip(self, chip, rt):
         anims = [FadeIn(chip, shift=DOWN * 0.2)]
@@ -386,15 +387,19 @@ class Q04(QAScene):
 
     # ------------------------------------------------------------------ TikTok: all three knocks in one cue
     def beat_tt_knock(self, c):
+        causes = {"B": lambda: fewer_people(1.0), "C": lambda: few_rule(1.15), "D": lambda: banned_eia(0.62)}
         for letter, mk in (("B", "ቢ ተሳትፎን"), ("C", "ሲ ፍትሐዊነትን"), ("D", "ዲ ደግሞ")):
             c.until(self.at(c, mk))
-            self.knock(letter, min(1.3, c.t(0.12)), self.tilt(letter))
+            self.swap_cause(causes[letter](), 0.25)
+            self.knock(letter, min(1.2, c.t(0.11)), self.tilt(letter))
         c.until(self.at(c, "ጣሪያው"))
         self.crash(min(1.6, c.left(0.85)))
 
     def beat_tt_join(self, c):
         ring = self.build_ring()
         h = self.hs
+        self.drop(self.cause, rt=0.2)
+        self.cause = None
         self.play(self.count_row.animate.set_color(INK), FadeIn(ring[2], scale=0.6),
                   LaggedStart(*[FadeIn(p, scale=0.4) for p in ring[1]], lag_ratio=0.08), run_time=c.t(0.2))
         self.play(Create(ring[0]), Transform(h.roof, h.roof.saved_state.copy().shift(UP * 0.4)), run_time=c.t(0.1))

@@ -246,11 +246,11 @@ class House(VGroup):
                 lbl.scale_to_fit_width(pw * 0.8)
             lbl.move_to(drums)
             p = VGroup(col_g, lbl)
-            p.drums, p.flutes, p.cap, p.foot, p.lbl, p.color = drums, flutes, cap, foot, lbl, col
+            p.drums, p.flutes, p.cap, p.foot, p.lbl = drums, flutes, cap, foot, lbl
             self.pillars.add(p)
             a = Text(am_t, font=AM_FONT, font_size=am_size, color=col, weight=BOLD)
-            if a.width > gap * 0.98:
-                a.scale_to_fit_width(gap * 0.98)
+            if a.width > gap * 0.9:
+                a.scale_to_fit_width(gap * 0.9)
             self.am_labels.add(a.next_to(step, DOWN, buff=0.12).set_x(x))
         if not labels:
             self.am_labels = VGroup()
