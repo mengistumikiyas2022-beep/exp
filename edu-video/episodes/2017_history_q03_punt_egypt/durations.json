@@ -23,5 +23,10 @@
   "file": "tt_cta.wav",
   "dur": 4.0,
   "hash": "b0dea3166e"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 7.31,
+  "hash": "75c8f7e6b4"
  }
 }
