@@ -376,6 +376,8 @@ class QAScene(VoiceScene):
         """Pulse the highlighted word(s) (e.g. 'not') in the stem."""
         grp = self.q_hl if len(self.q_hl) else self.q_stem
         box = SurroundingRectangle(grp, color=C_BAD, buff=0.08, corner_radius=0.08)
+        # Tight sides: a word space is ~0.1 wide, so a 0.08 side buff touched the next word ("governance|of").
+        box.stretch_to_fit_width(grp.width + 0.06)
         self.sfx("pop", -10)
         self.play(Create(box), grp.animate.scale(1.25), run_time=c.t(frac * 0.5))
         self.play(grp.animate.scale(1 / 1.25), Wiggle(box), run_time=c.left(0.7))

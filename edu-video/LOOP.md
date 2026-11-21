@@ -57,6 +57,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: `readout()` sans-serif digit option (digits look small/serif beside Amharic labels).
 
 ## Upgrade log
+- 2026-11-21 · `beat_highlight_word`: the stem highlight box hugs the word horizontally (0.03 per side instead of 0.08),
+  so it no longer touches the next word ("good governance|of" in Geography Q4).
 - 2026-11-21 · `tools/stock_lines.py`: lists every voiced stock line (pause, outro, next, tt_cta, answer …) with how many
   episodes share it, so authors copy the exact wording and `reuse_audio` skips the TTS (≈2 CPU-min saved per cue).
 - 2026-11-21 · `beat_answer`: when the option text runs under the ANSWER tag, the tag now rides on the row's top border
