@@ -28,5 +28,55 @@
   "file": "tt_cta.wav",
   "dur": 4.0,
   "hash": "b0dea3166e"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 8.28,
+  "hash": "f8a718fcfd"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 9.19,
+  "hash": "2c0944925e"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 9.05,
+  "hash": "59ada5382a"
+ },
+ "optAB": {
+  "file": "optAB.wav",
+  "dur": 9.94,
+  "hash": "b3d64c273a"
+ },
+ "optCD": {
+  "file": "optCD.wav",
+  "dur": 8.36,
+  "hash": "bd3b837f35"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 11.5,
+  "hash": "f13f74a99f"
+ },
+ "zoom": {
+  "file": "zoom.wav",
+  "dur": 9.19,
+  "hash": "f3310fff4d"
+ },
+ "words": {
+  "file": "words.wav",
+  "dur": 9.1,
+  "hash": "8591f5908c"
+ },
+ "wish": {
+  "file": "wish.wav",
+  "dur": 6.38,
+  "hash": "74733c3055"
+ },
+ "report": {
+  "file": "report.wav",
+  "dur": 7.95,
+  "hash": "0ec42d16d2"
  }
 }

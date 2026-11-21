@@ -48,6 +48,9 @@ Next n per subject = smallest question without `"status": "done"` and without an
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-21 · Orchestrator now dry-runs (`manim --dry_run`, no frames, ~1 min) any episode whose agent reports an
+  unrendered last fix, before queueing. SAT Q3 still drifted 0.28 s; its tail now scales to `c.left()` so it fits
+  real audio too. Lesson for briefs: budget fixed-length tails against `c.left()`, don't hard-code run_times.
 - 2026-11-21 · `beat_answer`: the ANSWER tag ALWAYS sits inside the answer's own row (scaled to the row, on an opaque
   plate over the end of its own text when needed) — it can no longer hang over a neighbouring option in either aspect.
 - 2026-11-21 · `tex_line`: the space after a highlighted phrase is kept (TeX swallowed it: "productsis"), and spaced
