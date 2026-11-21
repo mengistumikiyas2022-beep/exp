@@ -73,5 +73,60 @@
   "file": "scribe.wav",
   "dur": 8.09,
   "hash": "7de8af858f"
+ },
+ "adulis": {
+  "file": "adulis.wav",
+  "dur": 8.54,
+  "hash": "9f47dee42a"
+ },
+ "damat": {
+  "file": "damat.wav",
+  "dur": 8.4,
+  "hash": "8942b43ad8"
+ },
+ "zagwe": {
+  "file": "zagwe.wav",
+  "dur": 9.45,
+  "hash": "4ab082c415"
+ },
+ "ruler": {
+  "file": "ruler.wav",
+  "dur": 9.32,
+  "hash": "1c1565aef3"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 4.32,
+  "hash": "1ecb14e045"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 8.82,
+  "hash": "dcc20c0fa4"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.02,
+  "hash": "e81305a6d9"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 8.37,
+  "hash": "e3b1e45abf"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 11.75,
+  "hash": "8fffdfcfe6"
+ },
+ "tt_voyage": {
+  "file": "tt_voyage.wav",
+  "dur": 8.4,
+  "hash": "0ee331eb88"
+ },
+ "tt_sources": {
+  "file": "tt_sources.wav",
+  "dur": 11.19,
+  "hash": "db802a7a04"
  }
 }
