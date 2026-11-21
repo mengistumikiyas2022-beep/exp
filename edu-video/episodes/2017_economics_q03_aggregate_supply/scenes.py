@@ -35,12 +35,12 @@ X0, P0 = 5.3125, 5.25
 
 if PORTRAIT:
     M = dict(ax_c=np.array([-0.45, 3.0, 0]), ax_w=5.0, ax_h=2.6, read=np.array([-0.3, 4.98, 0]), font=24,
-             fac=np.array([-2.4, 0.05, 0]), fs=0.62, meter=np.array([-0.7, 0.05, 0]), gauge=np.array([1.4, -0.1, 0]),
-             ms=0.72, lev=np.array([-3.05, -1.0, 0]), lvs=0.62, cmp=np.array([-0.3, -2.0, 0]), cmp_w=6.3, cmp_f=22)
+             fac=np.array([-2.4, 0.25, 0]), fs=0.62, meter=np.array([-0.7, 0.25, 0]), gauge=np.array([1.4, 0.1, 0]),
+             ms=0.72, lev=np.array([-3.05, -1.2, 0]), lvs=0.62, cmp=np.array([-0.3, -2.2, 0]), cmp_w=6.3, cmp_f=22)
 else:
     M = dict(ax_c=np.array([3.65, -0.4, 0]), ax_w=5.6, ax_h=4.0, read=np.array([3.65, 2.3, 0]), font=28,
              fac=np.array([-4.75, 1.3, 0]), fs=1.0, meter=np.array([-2.75, 1.3, 0]), gauge=np.array([-0.95, 1.05, 0]),
-             ms=1.0, lev=np.array([-6.2, -0.5, 0]), lvs=0.9, cmp=np.array([-3.3, -1.85, 0]), cmp_w=6.4, cmp_f=26)
+             ms=1.0, lev=np.array([-6.2, -0.8, 0]), lvs=0.9, cmp=np.array([-3.3, -2.05, 0]), cmp_w=6.4, cmp_f=26)
 
 
 # ------------------------------------------------------------------ demo curves (same as Q1/Q2)
@@ -357,13 +357,17 @@ class Q03(QAScene):
         self.build_graph()
         self.play(Create(self.axes_grp[0]), FadeIn(self.axes_grp[1:]), run_time=c.t(0.1))
         # "all the factories together" → the AS curve
-        start = self.fac.get_right() + RIGHT * 0.1 + UP * 0.2
+        start = self.fac.belt.get_right() + RIGHT * 0.1
         end = self.ax.c2p(2.6, 3.0)
-        link = CurvedArrow(start, end, angle=-0.5 if not PORTRAIT else 0.6, color=C_S, stroke_width=5)
-        sig = VGroup(lat("Σ", 40, color=C_S, weight=BOLD), am("ሁሉም ፋብሪካዎች", 24, color=C_S)).arrange(RIGHT, buff=0.12)
-        sig.next_to(link.point_from_proportion(0.5), UP if not PORTRAIT else RIGHT, buff=0.1)
         if PORTRAIT:
-            sig.scale(0.8).next_to(link.point_from_proportion(0.5), RIGHT, buff=0.1)
+            link = Arrow(start, end, buff=0.05, color=C_S, stroke_width=5)
+        else:
+            link = CurvedArrow(start, end, angle=0.45, color=C_S, stroke_width=5)
+        sig = VGroup(lat("Σ", 40, color=C_S, weight=BOLD), am("ሁሉም ፋብሪካዎች", 24, color=C_S)).arrange(RIGHT, buff=0.12)
+        if PORTRAIT:
+            sig.scale(0.85).move_to(self.ax.c2p(6.6, 2.2))
+        else:
+            sig.move_to([-1.6, -0.55, 0])
         sig.set_z_index(8)
         c.until(self.at(c, "ድምር"))
         self.play(Create(link), FadeIn(sig), run_time=c.t(0.12))
@@ -432,7 +436,7 @@ class Q03(QAScene):
     def beat_lever(self, c, k, marks, quick=False, tail=True):
         cfg = self.LEV[k]
         if getattr(self, "lev_bits", None) is not None:
-            self.reset_world(0.45 if quick else c.t(0.05))
+            self.reset_world(0.35 if quick else c.t(0.05))
         lv = lever(k, cfg["col"], M["lvs"]).move_to(M["lev"])
         chip_t = VGroup(lat(k, M["cmp_f"] + 6, color=C_ACCENT, weight=BOLD), lat(cfg["label"], M["cmp_f"] + 2, color=cfg["col"], weight=BOLD)
                         ).arrange(RIGHT, buff=0.18)
@@ -440,7 +444,7 @@ class Q03(QAScene):
                                        stroke_color=cfg["col"], stroke_width=3, fill_color=C_PANEL, fill_opacity=1), chip_t)
         chip_t.move_to(chip[0])
         chip.next_to(lv, RIGHT, buff=0.25)
-        self.play(FadeIn(lv, shift=UP * 0.2), FadeIn(chip, shift=RIGHT * 0.2), run_time=0.4)
+        self.play(FadeIn(lv, shift=UP * 0.2), FadeIn(chip, shift=RIGHT * 0.2), run_time=0.3 if quick else 0.4)
         bits = [lv, chip]
         # 1 · pull the lever: the factory meter reacts
         c.until(self.at(c, marks[0]))
@@ -453,7 +457,7 @@ class Q03(QAScene):
             anims.append(Indicate(dial[3] if cfg["tr"] == "cost" else dial[4], color=WHITE, scale_factor=1.15))
         else:    # demand: the factory's meters do not move
             anims += [Wiggle(self.meter[0], scale_value=1.05), Wiggle(self.gauge[0], scale_value=1.05)]
-        self.play(*anims, run_time=0.8 if quick else 1.0)
+        self.play(*anims, run_time=0.6 if quick else 1.0)
         # 2 · the graph moves
         c.until(self.at(c, marks[1]) - 0.2)
         which = "AD" if cfg["tr"] is None else "AS"
@@ -463,7 +467,7 @@ class Q03(QAScene):
         self.sfx("whoosh", -10)
         trk = self.sD if which == "AD" else self.sS
         tgt = cfg["sD"] if which == "AD" else cfg["sS"]
-        self.play(trk.animate.set_value(tgt), run_time=1.0 if quick else 1.3, rate_func=smooth)
+        self.play(trk.animate.set_value(tgt), run_time=0.8 if quick else 1.3, rate_func=smooth)
         y = 7.0 if which == "AS" else 7.3
         fn = as_f if which == "AS" else ad_f
         col = C_S if which == "AS" else C_D
@@ -599,7 +603,7 @@ class TikTok(Q03):
             self.beat_lever(c, "C", ("ድጎማ", "ወደ ቀኝ", "ኤና ሲ"), quick=True)
         with self.cue("tt_mgr") as c:
             self.beat_lever(c, "B", ("ፍላጎት", "ዲማንድ", "ምርት ይቀንሳል"), quick=True, tail=False)
-            self.beat_lever(c, "D", ("ብቁ", "ሰፕላይን", "ይገፋሉ"), quick=True)
+            self.beat_lever(c, "D", ("ብቁ", "ሰፕላይን", "ወደ ቀኝ ይገፋሉ"), quick=True)
         with self.cue("answer") as c:
             self.clear(c.t(0.08))
             reset_card(self)

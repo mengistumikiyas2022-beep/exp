@@ -63,5 +63,15 @@
   "file": "nest.wav",
   "dur": 7.53,
   "hash": "915f5beffb"
+ },
+ "bridge": {
+  "file": "bridge.wav",
+  "dur": 5.84,
+  "hash": "7c4acaff4d"
+ },
+ "gallery": {
+  "file": "gallery.wav",
+  "dur": 8.5,
+  "hash": "389a873daf"
  }
 }

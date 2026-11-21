@@ -10,7 +10,8 @@ Internal working note. Never publish anything from this file.
    in script.json, or respell its `tts`, and re-queue (if a second seed fails on the SAME words, the wording is the
    problem: rephrase into shorter, plainer sentences instead of trying more seeds) the episode with tools/q.sh (only that cue is re-voiced). LOOK at both contact sheets and thumb A. Then publish
    `out/<EP>/upload_kit.html` (files img/thumb_A_trap.png, thumb_B_versus.png, thumb_C_grid.png, shorts_cover.png),
-   SendUserFile the two MP4s, the srt, thumb A, the Shorts cover and the playlist cover, commit + push.
+   SendUserFile the two MP4s, the srt, thumb A, the Shorts cover and the playlist cover, add the kit URL to
+   `series/kit_urls.json`, rerun `tools/make_catalog.py` and republish the catalogue, commit + push.
    After every 10 episodes: `python tools/make_playlists_kit.py` and republish the playlists artifact.
 3. **Keep the queue fed.** At most 2 episodes waiting to build. If fewer, spawn authoring agents (general-purpose, background)
    for the next subjects in the rotation, each with `series/2017_AGENT_BRIEF.md` + the "Quality bar" below + the current
@@ -48,6 +49,9 @@ Next n per subject = smallest question without `"status": "done"` and without an
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-21 · `tools/make_catalog.py` → out/catalog/index.html (published as the "Matric Episode Catalogue" artifact):
+  every built episode with answer, paper-key status, teacher-check flag, lengths and upload-kit link. Add each new kit
+  URL to `series/kit_urls.json`, rerun, republish (same file path / artifact URL).
 - 2026-11-21 · Orchestrator now dry-runs (`manim --dry_run`, no frames, ~1 min) any episode whose agent reports an
   unrendered last fix, before queueing. SAT Q3 still drifted 0.28 s; its tail now scales to `c.left()` so it fits
   real audio too. Lesson for briefs: budget fixed-length tails against `c.left()`, don't hard-code run_times.
