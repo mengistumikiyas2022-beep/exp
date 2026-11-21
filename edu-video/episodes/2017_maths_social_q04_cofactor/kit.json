@@ -1,0 +1,87 @@
+{
+ "series": "2017_maths_social",
+ "n": 4,
+ "topic_title": "Cofactor of a matrix entry",
+ "playlist_hook": "ረድፍና አምድ በሌዘር፦ የ π cofactor",
+ "titles": [
+  "2017 ማትሪክ ሒሳብ ጥያቄ 4 | Cofactor of a 3×3 matrix entry | Grade 12 Maths (Social)",
+  "የ π cofactor π አለው? 2017 ማትሪክ ሒሳብ (Social) Q4 · Minor እና Cofactor",
+  "Grade 12 Maths Entrance Exam 2017 E.C. Q4 in Amharic | Minor and Cofactor of a Matrix"
+ ],
+ "desc_hook": "የ2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) ጥያቄ 4 — በ 3 × 3 matrix ውስጥ ያለው የ entry π cofactor ስንት ነው? የ π row እና column በሌዘር ይሰረዛሉ፣ የቀሩት 4 ቁጥሮች minor ይሰራሉ፣ የምልክት ሰሌዳው (+ − +) ደግሞ ምልክቱን ይሰጣል። −11 ወይስ −11π? ደረጃ በደረጃ በአማርኛ።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Social Science) · Question 4 — the minor and cofactor of an entry of a 3×3 matrix, the sign chessboard, and why entry × cofactor is not the cofactor, explained step by step in Amharic.",
+ "learn": [
+  "Minor M₂₃፦ row 2 እና column 3 ሰርዙ፣ የቀረውን 2 × 2 determinant ውሰዱ",
+  "2 × 2 determinant፦ ad − bc (− × − = +)",
+  "Cofactor C₂₃ = (−1)²⁺³ · M₂₃ — የምልክት ሰሌዳ + − + / − + − / + − +",
+  "Cofactor የራሱን entry አይይዝም፤ entry × cofactor የ det term ነው"
+ ],
+ "next": "ጥያቄ 5",
+ "hashtags": [
+  "#ማትሪክ",
+  "#EntranceExam",
+  "#Maths",
+  "#Grade12",
+  "#Ethiopia",
+  "#ሒሳብ",
+  "#Matrix",
+  "#EUEE"
+ ],
+ "tags": [
+  "2017 ማትሪክ",
+  "ማትሪክ ሒሳብ",
+  "2017 entrance exam",
+  "2017 entrance exam maths",
+  "grade 12 maths",
+  "grade 12 entrance exam",
+  "ethiopian entrance exam",
+  "ethiopian national exam",
+  "matric exam ethiopia",
+  "EUEE",
+  "social science maths",
+  "cofactor",
+  "minor of a matrix",
+  "determinant",
+  "3x3 matrix",
+  "maths in amharic",
+  "ሒሳብ በአማርኛ",
+  "የ12ኛ ክፍል ፈተና",
+  "entrance exam answers"
+ ],
+ "pinned": "🧠 ቪዲዮውን ከማየታችሁ በፊት የመረጣችሁት የትኛው ነበር? A፣ B፣ C ወይስ D? 👇\nትክክል የመለሳችሁ ❤️ ስጡ። C ያላችሁ — π-ን ማባዛት አያስፈልግም ነበር 😉\nቀጣዩ፦ ጥያቄ 5 🔔",
+ "poll_text": "📝 2017 ማትሪክ ሒሳብ (Social) · ጥያቄ 4\nMatrix [[2, −3, 1], [0, −1, π], [3, 1, 4]] — What is the cofactor of entry π?\nπ በመልሱ ውስጥ ይኖራል ወይስ አይኖርም? ምረጡና መልሱን በቪዲዮው እዩ 👇",
+ "poll_opts": [
+  "A · 7",
+  "B · −11",
+  "C · −11π",
+  "D · −7π"
+ ],
+ "reply": "ጥሩ ሙከራ ነው! 💪 አስታውሱ፦ ሰርዙ → det ውሰዱ → ምልክት ስጡ። Cofactor የራሱን entry አይይዝም — π × cofactor የ det term ብቻ ነው። ቪዲዮው ላይ የምልክት ሰሌዳውን እንደገና እዩት 😉",
+ "shorts_title": "የ π cofactor π አለው? 😳 2017 ማትሪክ ሒሳብ ጥያቄ 4 · Matrix #Shorts",
+ "shorts_desc": "2017 ማትሪክ ሒሳብ (Social) ጥያቄ 4 — በ 3 × 3 matrix ውስጥ የ entry π cofactor ስንት ነው? A 7፣ B −11፣ C −11π ወይስ D −7π? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+ "tiktok": "የ π cofactor π አለው? 🤔 የ2017 ማትሪክ ሒሳብ ጥያቄ 4 — −11 ወይስ −11π? comment ላይ ጻፉ 👇 ጥያቄ 5 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok",
+ "telegram": "📚 የ2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) — ጥያቄ 4 ተፈታ!\n\n“Consider the matrix [[2, −3, 1], [0, −1, π], [3, 1, 4]]. What is the cofactor of entry π?”\nየ π row እና column በሌዘር ይሰረዛሉ፣ የቀሩት 4 ቁጥሮች minor ይሰራሉ፣ የምልክት ሰሌዳው ምልክቱን ይሰጣል 🔴➖ በአኒሜሽን፣ በአማርኛ እዩ 👇\n▶️ [LINK]\n\n🔔 ሁሉንም የ2017 ሒሳብ ጥያቄዎች አንድ በአንድ እንፈታለን — ቻናሉን subscribe አድርጉ፣ ለጓደኞቻችሁም አጋሩ!",
+ "thumbs": [
+  {
+   "img": "thumb_A_trap.png",
+   "file": "thumb_A_trap.png",
+   "first": true,
+   "title": "A · COFACTOR π አለው?",
+   "caption": "The 3×3 matrix as tiles, π's row and column crossed by red laser bars and π glowing, with 'COFACTOR π አለው?' and a question mark; the value is not shown.",
+   "alt": "Thumbnail A: exam banner '2017 ማትሪክ | ENTRANCE EXAM | ሒሳብ · MATHS SOCIAL | Q4', 'COFACTOR π አለው?' and a 3-by-3 tile matrix with a glowing π and red laser lines through its row and column"
+  },
+  {
+   "img": "thumb_B_versus.png",
+   "file": "thumb_B_versus.png",
+   "title": "B · −11 ወይስ −11π?",
+   "caption": "The two tempting values −11 and −11π side by side with 'ወይስ' and 'COFACTOR የ π?'; neither is marked.",
+   "alt": "Thumbnail B: exam banner, big '−11 ወይስ −11π' and 'COFACTOR የ π?'"
+  },
+  {
+   "img": "thumb_C_grid.png",
+   "file": "thumb_C_grid.png",
+   "title": "C · የትኛው ልክ ነው?",
+   "caption": "Exam-paper feel: the small 3×3 matrix with π highlighted and four option tiles 7, −11, −11π, −7π with a question mark, none highlighted.",
+   "alt": "Thumbnail C: exam banner, 'የትኛው ልክ ነው?', a small matrix with π and four tiles A 7, B −11, C −11π, D −7π with a question mark"
+  }
+ ]
+}

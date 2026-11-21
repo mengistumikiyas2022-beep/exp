@@ -308,9 +308,14 @@ class QAScene(VoiceScene):
         f_body, f_opt = round(L["body"] * k), round(L["opt"] * k)
         badge = self.badge(self.BADGE)
         if "$" in q["stem"]:   # inline maths: LaTeX wrap (Text-based wrap would show the raw $…$ markup)
-            stem = texwrap(q["stem"], W, f_body * 1.25, bold=True, hl=tuple(h for h in highlight if "$" not in h),
-                           hl_color=C_BAD)
-            self.q_hl = VGroup(*[g for g in stem.hl if len(g)])
+            hl = tuple(h for h in highlight if "$" not in h)
+            import re as _re
+            parts = [p for p in _re.split(r"(?<=[.?])\s+(?=[A-Z])", q["stem"]) if p] if "matrix" in q["stem"] else [q["stem"]]
+            # tall display maths (a matrix) squeezes everything onto one tiny line: give each sentence its own block
+            blocks = [texwrap(p, W, f_body * 1.25, bold=True, hl=hl, hl_color=C_BAD) for p in parts]
+            stem = VGroup(*blocks).arrange(DOWN, aligned_edge=LEFT, buff=0.18)
+            stem.hl = VGroup(*[b.hl for b in blocks])
+            self.q_hl = VGroup(*[g for b in blocks for g in b.hl if len(g)])
         else:
             stem = wrap(q["stem"], W, f_body, weight=BOLD, break_at=";")
             self.q_hl = VGroup()
@@ -325,7 +330,7 @@ class QAScene(VoiceScene):
             lt = lat(letter, f_opt + 6, color=C_ACCENT, weight=BOLD)
             bw = W - (1.55 if PORTRAIT else 2.3)
             # \dfrac: inline \frac is typeset at script size and is unreadable as an answer option
-            short_frac = "\\frac" in text and len(text) < 40   # a bare fraction answer: make it big and readable
+            short_frac = len(text.replace("$", "")) < 40 and text.strip().startswith("$")   # bare maths answer: big
             body = (texwrap(text.replace("\\frac", "\\dfrac"), bw, f_opt * (1.8 if short_frac else 1.25), bold=False)
                     if "$" in text else wrap(text, bw, f_opt))
             h = max(body.height + 0.36, 0.78)
