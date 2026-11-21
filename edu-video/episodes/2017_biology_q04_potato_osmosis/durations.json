@@ -98,5 +98,35 @@
   "file": "why.wav",
   "dur": 9.06,
   "hash": "d1d6c3990e"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 10.47,
+  "hash": "7ac2540240"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 10.3,
+  "hash": "6cd8782172"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 9.25,
+  "hash": "b456f1b861"
+ },
+ "tt_hyper": {
+  "file": "tt_hyper.wav",
+  "dur": 8.85,
+  "hash": "9c5730e03f"
+ },
+ "tt_hypo": {
+  "file": "tt_hypo.wav",
+  "dur": 9.07,
+  "hash": "f89cec52d2"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 5.42,
+  "hash": "ba835177fe"
  }
 }
