@@ -73,5 +73,50 @@
   "file": "structural.wav",
   "dur": 11.46,
   "hash": "fdd04bffea"
+ },
+ "conflict": {
+  "file": "conflict.wav",
+  "dur": 10.17,
+  "hash": "3883565e5d"
+ },
+ "match": {
+  "file": "match.wav",
+  "dur": 6.8,
+  "hash": "fa6697de5c"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 5.57,
+  "hash": "e66bd19957"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 6.54,
+  "hash": "4803bea885"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.71,
+  "hash": "132e9219ed"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 9.89,
+  "hash": "89016a5c73"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 10.47,
+  "hash": "0d73fa329f"
+ },
+ "tt_types": {
+  "file": "tt_types.wav",
+  "dur": 10.59,
+  "hash": "e068996b75"
+ },
+ "tt_fence": {
+  "file": "tt_fence.wav",
+  "dur": 10.16,
+  "hash": "f5a405556f"
  }
 }
