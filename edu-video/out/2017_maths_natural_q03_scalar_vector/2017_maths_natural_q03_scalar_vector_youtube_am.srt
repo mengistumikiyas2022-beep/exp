@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:07,500
+25 °C አቅጣጫ አለው? 5 m ጉዞስ — ወዴት ነው?
+
+2
+00:00:07,766 --> 00:00:16,386
+የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) — ጥያቄ 3
+
+3
+00:00:16,633 --> 00:00:24,743
+scalar እና vector quantities ልዩነትን የሚገልጸው የትኛው statement ነው?
+
+4
+00:00:25,000 --> 00:00:34,350
+A · direction ብቻ → scalar፣ magnitude ብቻ → vector  ·  B · magnitude ብቻ → scalar፣ ሁለቱም → vector
+
+5
+00:00:34,600 --> 00:00:42,910
+C · magnitude ብቻ → vector፣ ሁለቱም → scalar  ·  D · direction ብቻ → vector፣ ሁለቱም → scalar
+
+6
+00:00:43,166 --> 00:00:50,756
+ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…
+
+7
+00:00:51,000 --> 00:01:03,050
+አራቱም አንድ አይነት ቃላት — ቦታቸው ብቻ ተቀያይሯል። 'only direction' ደግሞ scientific ይመስላል…
+
+8
+00:01:03,299 --> 00:01:13,749
+scalar = አንድ ቁጥር ብቻ (magnitude)፦ 25 °C · 3 kg — '25 °C ወደ north?' ትርጉም የለውም!
+
+9
+00:01:13,999 --> 00:01:24,519
+5 m ወደ east → እዚህ · 5 m ወደ north → ሌላ ቦታ! እኩል magnitude፣ የተለያየ direction
+
+10
+00:01:24,766 --> 00:01:34,936
+3 m east + 4 m north → ከመነሻው 5 m (7 አይደለም!)
+
+11
+00:01:35,199 --> 00:01:46,839
+magnitude dial + compass፦ scalar dial ብቻ ይበቃዋል · vector ሁለቱንም ይፈልጋል
+
+12
+00:01:47,099 --> 00:01:58,849
+direction ብቻ? compass 'north' ይላል — ስንት m? አይታወቅም! ርዝመት የሌለው ቀስት quantity አይሆንም
+
+13
+00:01:59,099 --> 00:02:09,939
+speed → scalar · velocity → vector · distance → scalar · displacement → vector
+
+14
+00:02:10,199 --> 00:02:16,839
+mass → scalar · weight → vector (ሁልጊዜ ወደ ታች ይጎትታል)
+
+15
+00:02:17,099 --> 00:02:20,729
+ትክክለኛው መልስ፦ B
+
+16
+00:02:20,966 --> 00:02:31,136
+A 'direction ብቻ' scalar የለም · C scalar ↔ vector ተቀያይረዋል · D ርዝመት የሌለው vector የለም
+
+17
+00:02:31,399 --> 00:02:41,809
+የፈተና ምክር፦ scalar = ቁጥር + unit · vector = + direction · 'direction ብቻ' → ውጪ!
+
+18
+00:02:42,066 --> 00:02:51,326
+ማጠቃለያ፦ scalar = magnitude · vector = magnitude + direction · 'direction ብቻ' የለም
+
+19
+00:02:51,566 --> 00:02:59,016
+ቀጣይ ክፍል፦ ጥያቄ 4
+
+20
+00:02:59,266 --> 00:03:07,346
+መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!

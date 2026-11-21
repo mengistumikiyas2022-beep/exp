@@ -1,0 +1,8 @@
+0:00 መግቢያ (Intro)
+0:16 ጥያቄ 3 እና ወጥመዱ (Question & trap)
+1:03 Scalar፦ አንድ ቁጥር ብቻ
+1:13 Vector፦ ርዝመትና አቅጣጫ (3 + 4 = 5?)
+1:35 Dial + compass፦ 'direction ብቻ' ለምን አይሰራም
+1:59 መለየት፦ speed/velocity · distance/displacement · mass/weight
+2:17 መልስ (Answer)
+2:31 የፈተና ምክር እና ማጠቃለያ (Tip & recap)
