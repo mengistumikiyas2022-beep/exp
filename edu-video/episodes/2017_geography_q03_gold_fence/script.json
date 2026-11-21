@@ -1,0 +1,130 @@
+{
+  "episode": "2017_geography_q03_gold_fence",
+  "series": "2017_geography",
+  "question_no": 3,
+  "title_am": "2017 ማትሪክ ጂኦግራፊ · ጥያቄ 3 — Types of resource scarcity: supply, demand, structural",
+  "source": "Grade 12 national (university entrance) exam, Geography (social science), 2017 E.C., Question 3 — verbatim from the series manifest (third-party archive; internal only, never cite publicly). No answer key published; answer determined independently (C).",
+  "question": {
+    "n": 3,
+    "stem": "What type of scarcity is associated with a conflict arising between people due to unequal access to gold mine?",
+    "options": {
+      "A": "Population growth-induced scarcity",
+      "B": "Demand-induced scarcity",
+      "C": "Structural-induced scarcity",
+      "D": "Supply-induced scarcity"
+    },
+    "key": null
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "ወርቁ አልቀነሰም፣ ሰውም አልጨመረም። ታዲያ ለምን ተጣሉ?",
+      "tts": "ወርቁ አልቀነሰም፣ ሰውም አልጨመረም። ታዲያ፣ ለምን ተጣሉ?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ጂኦግራፊ — ጥያቄ 3። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ጂኦግራፊ፣ ጥያቄ ቁጥር ሶስት። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "በወርቅ ማዕድን ላይ unequal access (እኩል ያልሆነ ተደራሽነት) ግጭት ሲፈጥር፣ ይህ ምን ዓይነት scarcity (እጥረት) ነው?",
+      "tts": "ጥያቄው እንዲህ ይላል። በወርቅ ማዕድን ላይ፣ እኩል ያልሆነ ተደራሽነት ግጭት ሲፈጥር፣ ይህ ምን ዓይነት እጥረት ነው?"
+    },
+    "optAB": {
+      "sub": "A · Population growth-induced (በሕዝብ ዕድገት) · B · Demand-induced (በፍላጎት)",
+      "tts": "ኤ፣ በሕዝብ ዕድገት የሚመጣ እጥረት። ቢ፣ በፍላጎት የሚመጣ እጥረት።"
+    },
+    "optCD": {
+      "sub": "C · Structural-induced (መዋቅራዊ) · D · Supply-induced (በአቅርቦት)",
+      "tts": "ሲ፣ መዋቅራዊ እጥረት። ዲ፣ በአቅርቦት የሚመጣ እጥረት።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች D (Supply) ይመርጣሉ — ወርቅ ጥቂት ስለሆነ። ግን ወርቁ በእርግጥ ቀንሷል?",
+      "tts": "ብዙዎች ዲን ይመርጣሉ፣ ወርቅ ጥቂትና ውድ ስለሆነ። ግን፣ ወርቁ በእርግጥ ቀንሷል?"
+    },
+    "pie": {
+      "sub": "ወርቁን እንደ ኬክ እናስበው፦ 100 kg ወርቅ፣ 10 ሰዎች → ለእያንዳንዱ 10 kg",
+      "tts": "እስኪ ወርቁን፣ እንደ አንድ ኬክ እናስበው። መቶ ኪሎ ወርቅ፣ አስር ሰዎች። ለእያንዳንዱ፣ አስር ኪሎ ይደርሳል።"
+    },
+    "supply": {
+      "sub": "1 · Supply-induced፦ ማዕድኑ ሲሟጠጥ ኬኩ ራሱ ያንሳል (100 → 50 kg) → ድርሻ 5 kg",
+      "tts": "አንደኛ፣ የአቅርቦት እጥረት። ማዕድኑ ሲሟጠጥ፣ ኬኩ ራሱ ያንሳል። ድርሻው፣ ወደ አምስት ኪሎ ይወርዳል።"
+    },
+    "demand": {
+      "sub": "2 · Demand-induced፦ ኬኩ ያው ነው፣ ሰዎች ግን ይበዛሉ (10 → 20)። Population growth-induced የዚሁ ዓይነት ነው",
+      "tts": "ሁለተኛ፣ የፍላጎት እጥረት። ኬኩ ያው ነው፣ ሰዎች ግን ይበዛሉ። በሕዝብ ዕድገት የሚመጣውም፣ የዚሁ ዓይነት ነው።"
+    },
+    "structural": {
+      "sub": "3 · Structural-induced፦ ኬኩም ሰዎቹም አልተለወጡም። ግን አጥር ተሠርቶ፣ 2 ሰዎች 80 kg ያዙ",
+      "tts": "ሦስተኛ፣ መዋቅራዊ እጥረት። ኬኩም ሰዎቹም አልተለወጡም። ግን አጥር ተሠርቶ፣ ሁለት ሰዎች ሰማኒያ ኪሎውን ያዙ።"
+    },
+    "conflict": {
+      "sub": "የቀሩት 8 ሰዎች 20 kg ብቻ ይካፈላሉ → 2.5 kg። ኢፍትሐዊ ክፍፍል → ግጭት!",
+      "tts": "የቀሩት ስምንቱ፣ ሃያ ኪሎ ብቻ ይካፈላሉ። ሁለት ኪሎ ተኩል ብቻ! ኢፍትሐዊ ክፍፍል፣ ግጭት ያስነሳል።"
+    },
+    "match": {
+      "sub": "ጥያቄውን እዩ፦ 'unequal access' = ይኸው አጥር!",
+      "tts": "አሁን ጥያቄውን እዩ። እኩል ያልሆነ ተደራሽነት፣ ይኸው አጥሩ ነው።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ C — Structural-induced scarcity",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ፣ መዋቅራዊ እጥረት ነው።"
+    },
+    "why": {
+      "sub": "A፦ ሕዝቡ አልጨመረም · B፦ ፍላጎቱ አልጨመረም · D፦ ወርቁ አልቀነሰም",
+      "tts": "ሕዝቡ አልጨመረም። ፍላጎቱም አልጨመረም። ወርቁም አልቀነሰም።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ unequal access / distribution ወይም ጥቂቶች ሀብቱን ሲቆጣጠሩ → Structural",
+      "tts": "የፈተና ምክር። እኩል ያልሆነ ክፍፍል፣ ወይም ጥቂቶች ሀብቱን ሲቆጣጠሩ፣ መልሱ መዋቅራዊ ነው።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ Supply → ኬኩ ያንሳል · Demand → ሰው ይበዛል · Structural → ጥቂቶች ይይዛሉ",
+      "tts": "አቅርቦት ሲቀንስ ኬኩ ያንሳል። ፍላጎት ሲጨምር ሰው ይበዛል። መዋቅራዊ ሲሆን ጥቂቶች ይይዛሉ።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 4",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አራትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 3፦ በወርቅ ማዕድን unequal access ግጭት ሲፈጥር — ምን ዓይነት scarcity ነው?",
+      "tts": "ጥያቄ ሶስት። በወርቅ ማዕድን ላይ እኩል ያልሆነ ተደራሽነት ግጭት ሲፈጥር፣ ምን ዓይነት እጥረት ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_types": {
+      "sub": "Supply፦ ኬኩ ያንሳል · Demand፦ ሰዎች ይበዛሉ (Population growth-ም እዚህ ነው)",
+      "tts": "አቅርቦት ሲቀንስ፣ ኬኩ ራሱ ያንሳል። ፍላጎት ሲጨምር፣ ሰዎች ይበዛሉ። የሕዝብ ዕድገትም እዚህ ይገባል።"
+    },
+    "tt_fence": {
+      "sub": "እዚህ ግን ኬኩም ሰዎቹም አልተለወጡም — አጥሩ ነው! 2 ሰዎች 80 kg → unequal access → ግጭት",
+      "tts": "እዚህ ግን፣ ኬኩም ሰዎቹም አልተለወጡም። አጥር ተሠርቶ፣ ሁለት ሰዎች አብዛኛውን ያዙ። ይኸው ግጭት!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 4 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ አራት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": ["hook", "intro", "q1", "optAB", "optCD", "pause", "trap", "pie", "supply", "demand", "structural",
+                "conflict", "match", "answer", "why", "tip", "recap", "next", "outro"],
+    "tiktok": ["hook", "tt_q", "tt_pause", "tt_types", "tt_fence", "answer", "tt_cta"]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 3 እና ወጥመዱ (Question & trap)",
+    "pie": "የወርቅ ኬክ፦ Supply እና Demand",
+    "structural": "Structural፦ አጥሩ እና ግጭቱ",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}

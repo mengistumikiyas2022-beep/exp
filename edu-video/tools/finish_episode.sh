@@ -25,5 +25,14 @@ PY
 mkdir -p $O/img
 for t in thumb_A_trap thumb_B_versus thumb_C_grid; do cp $O/${EP}_$t.png $O/img/$t.png; done
 cp $O/${EP}_shorts_cover_9x16.png $O/img/shorts_cover.png
+python3 - "$O/${EP}_youtube_16x9.mp4" "$O/${EP}_tiktok_9x16.mp4" <<'PY' || fail "true peak above -1 dBFS (re-run pipeline/mix.py on the render)"
+import re, subprocess, sys
+for f in sys.argv[1:]:
+    v = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", f, "-af", "ebur128=peak=true", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    tp = float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", v)[-1])
+    if tp > -1.0:
+        print(f"{f}: true peak {tp} dBFS"); sys.exit(1)
+PY
 grep -E "\[mix\]" $LOG | sed 's/.*_\(youtube\|tiktok\)/\1/' | cut -c1-90
 echo "TikTok ${TT}s · sheets in $SHEETS · OK"

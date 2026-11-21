@@ -49,6 +49,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-21 · Peak guard: `mix.py` re-trims the audio (video copied) when AAC encoding pushes the true peak over
+  -1 dBFS, and `finish_episode.sh` now fails on any cut above -1 dBFS (Economics Q3 TikTok was -0.5 → fixed to -1.4).
 - 2026-11-21 · `tools/make_catalog.py` → out/catalog/index.html (published as the "Matric Episode Catalogue" artifact):
   every built episode with answer, paper-key status, teacher-check flag, lengths and upload-kit link. Add each new kit
   URL to `series/kit_urls.json`, rerun, republish (same file path / artifact URL).

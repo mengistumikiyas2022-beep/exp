@@ -7,7 +7,7 @@ sidechain compressor, then two-pass EBU R128 loudnorm to -14 LUFS / -1 dBTP
 
     python pipeline/mix.py <manim.mp4> <out.mp4> [--music assets/music/bed_tizita.wav] [--music-db -20]
 """
-import argparse, json, re, subprocess
+import argparse, json, os, re, subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -56,6 +56,18 @@ def main():
                        capture_output=True, text=True).stderr
     I = re.findall(r"I:\s+(-?[\d.]+) LUFS", v)[-1]
     tp = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", v)[-1]
+    if float(tp) > -1.0:   # AAC encoding can overshoot the limiter: trim the audio only (video stream copied)
+        trim = float(tp) + 1.3
+        tmp = a.out + ".peakfix.mp4"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", a.out, "-map", "0:v", "-map", "0:a", "-c:v", "copy",
+                        "-af", f"volume=-{trim:.2f}dB", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", tmp],
+                       check=True)
+        os.replace(tmp, a.out)
+        v = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", a.out, "-af", "ebur128=peak=true", "-f", "null",
+                            "-"], capture_output=True, text=True).stderr
+        I = re.findall(r"I:\s+(-?[\d.]+) LUFS", v)[-1]
+        tp = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", v)[-1]
+        print(f"[mix] true peak over -1 dBFS after encoding: audio trimmed by {trim:.2f} dB")
     print(f"[mix] {a.out}: {L:.1f}s, integrated {I} LUFS, true peak {tp} dBFS (input was {m['input_i']} LUFS)")
 
 
