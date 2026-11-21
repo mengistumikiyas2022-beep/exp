@@ -19,6 +19,9 @@ Grade 12 (matric / EUEE) students. The pipeline lives in `/home/user/exp/edu-vid
   - `question` holds `n`, `stem`, `options`, `key`. Copy them verbatim from the manifest, including the paper's own grammar and typos.
   - `cues` as `{id: {sub, tts}}`, `timelines.youtube`, `timelines.tiktok`, `chapters`. Same format as the reference.
   - Keep it lean: about 18–24 cues in total. Aim for a YouTube cut of about 2:00–3:00 and narration ≤ 55 s on the TikTok timeline. TikTok must be ≤ 60 s. Use dedicated short `tt_*` cues where needed. Check with `python tools/tt_budget.py episodes/<EP>` (must say OK) and `python tools/lint_script.py episodes/<EP>` (0 errors; fix warnings where you can).
+  - Voice pitfalls seen so far (each cost a re-build): strings of one-word questions ("ኬቭ? ዴን?") get repeated or
+    garbled — write one flowing sentence; long chemistry/English terms mid-sentence get dropped — keep them in short,
+    plain sentences. `tools/lint_script.py` warns about the first.
   - Narration (`tts`) is Amharic. Technical terms are transliterated into Ge'ez script; numbers and units are spelled out in words; use `፣` and `።`.
   - Subtitles (`sub`) are Amharic with technical terms in English/Latin.
   - For English-subject or SAT questions, the English words being tested stay in English in `sub`. In `tts`, read them in Ge'ez transliteration.

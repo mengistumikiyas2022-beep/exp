@@ -28,5 +28,95 @@
   "file": "tt_cta.wav",
   "dur": 4.0,
   "hash": "b0dea3166e"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 6.14,
+  "hash": "bfc53e55ba"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 6.85,
+  "hash": "f5d2ce0bc6"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 7.01,
+  "hash": "9c7db3f873"
+ },
+ "optAB": {
+  "file": "optAB.wav",
+  "dur": 8.67,
+  "hash": "c54d53e376"
+ },
+ "optCD": {
+  "file": "optCD.wav",
+  "dur": 8.22,
+  "hash": "75d2700ed1"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.7,
+  "hash": "e11c4ca6a9"
+ },
+ "factory": {
+  "file": "factory.wav",
+  "dur": 9.84,
+  "hash": "326e6b506f"
+ },
+ "graph": {
+  "file": "graph.wav",
+  "dur": 10.27,
+  "hash": "9cbb2c65e9"
+ },
+ "levA": {
+  "file": "levA.wav",
+  "dur": 11.28,
+  "hash": "50d9905550"
+ },
+ "levC": {
+  "file": "levC.wav",
+  "dur": 10.84,
+  "hash": "8d2814ce19"
+ },
+ "levB": {
+  "file": "levB.wav",
+  "dur": 11.64,
+  "hash": "8e76dbb52f"
+ },
+ "levD": {
+  "file": "levD.wav",
+  "dur": 11.03,
+  "hash": "673a870713"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 7.1,
+  "hash": "7055ccfa51"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.78,
+  "hash": "d8eb330555"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 9.66,
+  "hash": "55f4ec3ffe"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 6.42,
+  "hash": "f85f995048"
+ },
+ "tt_cost": {
+  "file": "tt_cost.wav",
+  "dur": 9.79,
+  "hash": "5687c58a27"
+ },
+ "tt_mgr": {
+  "file": "tt_mgr.wav",
+  "dur": 10.13,
+  "hash": "2aa4193601"
  }
 }
