@@ -36,7 +36,7 @@ if PORTRAIT:
     P = dict(chip=np.array([-0.3, 5.05, 0]), lx=-3.3, vx=1.15, rows=[0.3, -0.35, -1.0], bar_y=-1.42, row4=-1.95,
              bar_w=6.1, lbl=24, val=34)
 else:
-    LAB = dict(c=(-3.3, 0.35), R=1.4, ring=2.2, ps=0.9, dr=0.6)
+    LAB = dict(c=(-3.3, 0.35), R=1.4, ring=2.2, ps=0.9, dr=0.65)
     HOOK = dict(c=(0.0, -0.4), R=1.3, ring=2.05, ps=0.85, dr=0.55)
     P = dict(chip=np.array([3.7, 3.2, 0]), lx=1.1, vx=4.75, rows=[2.0, 1.1, 0.2], bar_y=-0.32, row4=-1.15,
              bar_w=5.3, lbl=28, val=40)
@@ -88,8 +88,8 @@ class Lab:
         """animations for the structural split: 2 people (1, 6) become the crowned few; 8 move into the crumbs."""
         anims = []
         elite = {1: 0.4 * PI, 6: -0.4 * PI}
-        crowd = {9: (0.95, 0), 0: (0.85, 0), 2: (0.958, 1), 3: (0.875, 1),      # go round over the top
-                 8: (-0.95, 0), 7: (-0.85, 0), 5: (-0.958, 1), 4: (-0.875, 1)}  # go round underneath
+        crowd = {9: (0.953, 0), 0: (0.86, 0), 2: (0.948, 1), 3: (0.845, 1),      # go round over the top
+                 8: (-0.953, 0), 7: (-0.86, 0), 5: (-0.948, 1), 4: (-0.845, 1)}  # go round underneath
         for i, a1 in elite.items():
             p = self.people[i]
             new = person(C_STRUCT, self.ps, crown=True).move_to(self.spot(a1)).set_z_index(5)
@@ -100,7 +100,7 @@ class Lab:
             if i == 9:
                 a0 += TAU            # -1.1π → 0.9π: travel the short way
             a1 = a1 * PI
-            r1 = row * self.dr
+            r1 = 0.1 + row * self.dr
 
             def upd(m, alpha, a0=a0, a1=a1, r1=r1):
                 s = smooth(alpha)
@@ -130,8 +130,8 @@ class Q03(QAScene):
         self.sfx("whoosh", -8)
         self.play(FadeIn(lab.wedges, scale=0.6), LaggedStart(*[FadeIn(p, scale=0.5) for p in lab.people],
                                                              lag_ratio=0.08), run_time=c.t(0.12))
-        ok1 = VGroup(am("ወርቅ", 26, color=C_GOLD, weight=BOLD), check_mark(r=0.16)).arrange(RIGHT, buff=0.12)
-        ok2 = VGroup(am("ሰው", 26, color=C_CROWD, weight=BOLD), check_mark(r=0.16)).arrange(RIGHT, buff=0.12)
+        ok1 = VGroup(am("ወርቅ", 30, color=C_GOLD, weight=BOLD), check_mark(r=0.16)).arrange(RIGHT, buff=0.12)
+        ok2 = VGroup(am("ሰው", 30, color=C_CROWD, weight=BOLD), check_mark(r=0.16)).arrange(RIGHT, buff=0.12)
         if PORTRAIT:
             VGroup(ok1, ok2).arrange(RIGHT, buff=0.8).move_to(L["cx"] * RIGHT + UP * (lab.C[1] - lab.ring - 0.85))
         else:
@@ -149,29 +149,35 @@ class Q03(QAScene):
         fz = lab.fences()
         self.sfx("whoosh", -6)
         self.play(*[Create(f) for f in fz], run_time=c.t(0.08))
-        self.play(lab.to(STRC), *lab.grab(), run_time=c.t(0.16))
+        self.play(lab.to(STRC), *lab.grab(), run_time=c.t(0.13))
         sparks = self.sparks(lab, fz)
         self.sfx("wrong", -10)
         self.play(FadeIn(title, shift=DOWN * 0.3), LaggedStart(*[FadeIn(b, scale=0.3) for b in sparks], lag_ratio=0.2),
-                  lab.crowd().animate.set_color(C_ANGRY), run_time=c.t(0.12))
+                  lab.crowd().animate.set_color(C_ANGRY), run_time=c.t(0.1))
         self.play(Wiggle(title), Wiggle(sparks), run_time=max(1 / 30, c.left(0.6)))
         lab.wedges.clear_updaters()
         self.hook = VGroup(title, ok1, ok2, fz, sparks, lab.wedges, lab.people)
 
     def sparks(self, lab, fz):
         s = 0.55 if PORTRAIT else 0.7
-        pts = [polar(lab.C, START + 0.06, lab.ring + 0.15), polar(lab.C, START + 0.4 * PI - 0.06, lab.ring + 0.15),
-               polar(lab.C, PI, lab.ring + lab.dr + 0.6)]
+        pts = [polar(lab.C, START - 0.17, lab.ring + 0.35), polar(lab.C, START + 0.4 * PI + 0.17, lab.ring + 0.35),
+               polar(lab.C, PI, lab.ring + lab.dr + 0.75)]
         return VGroup(*[bolt(s).move_to(p).rotate(0.3 * (k - 1)) for k, p in enumerate(pts)]).set_z_index(8)
 
     # ------------------------------------------------------------------ question card
+    def row_icon(self, i):
+        row = self.opts[i]
+        ic = opt_icon("ABCD"[i], 1).scale_to_fit_height(row[0].height * 0.55)
+        if ic.width > (0.8 if PORTRAIT else 1.2):
+            ic.scale_to_fit_width(0.8 if PORTRAIT else 1.2)
+        return ic.next_to(row[2], RIGHT, buff=0.3)
+
     def opt_rows_in(self, c, markers):
         for i, mk in markers:
             c.until(self.at(c, mk))
             row = self.opts[i]
-            ic = opt_icon("ABCD"[i], 1).scale_to_fit_height(row[0].height * 0.55)
-            ic.next_to(row[2], RIGHT, buff=0.35)
-            row.add(ic)
+            if not PORTRAIT:
+                row.add(self.row_icon(i))
             self.sfx("pop", -14)
             self.play(FadeIn(row, shift=RIGHT * 0.3), row[0].animate.set_stroke(C_ACCENT, width=4), run_time=0.35)
             self.play(row[0].animate.set_stroke(DIM, width=2.5), run_time=0.2)
@@ -372,7 +378,7 @@ class Q03(QAScene):
         self.play(LaggedStart(*[FadeIn(b, scale=0.3) for b in sparks], lag_ratio=0.25),
                   lab.crowd().animate.set_color(C_ANGRY), run_time=c.t(0.14))
         boom = am("ግጭት!", 40 if PORTRAIT else 46, color=C_BAD, weight=BOLD)
-        boom.move_to(polar(lab.C, PI, lab.ring + lab.dr + 0.25) + UP * (lab.ring * 0.95))
+        boom.move_to(lab.C + LEFT * 1.9 + UP * 2.55)
         if PORTRAIT:
             boom.move_to(polar(lab.C, 0.5 * PI, 0) + RIGHT * 1.9 + UP * 1.75)
         self.play(FadeIn(boom, scale=1.6), Wiggle(sparks), run_time=c.t(0.1))
@@ -401,7 +407,7 @@ class Q03(QAScene):
         c.until(self.at(c, "እኩል"))
         ul = VGroup(*[Underline(h, color=C_STRUCT, stroke_width=5, buff=0.06) for h in hl])
         self.sfx("pop", -8)
-        self.play(hl.animate.set_color(C_STRUCT).scale(1.12), Create(ul), run_time=c.t(0.14))
+        self.play(hl.animate.set_color(C_STRUCT), Create(ul), run_time=c.t(0.14))
         c.until(self.at(c, "ይኸው"))
         tip = polar(lab.C, START + 0.2 * PI, lab.ring + lab.dr + 0.1)
         src = hl[0].get_left() + LEFT * 0.1 if not PORTRAIT else hl[0].get_top() + UP * 0.1
@@ -458,16 +464,18 @@ class Q03(QAScene):
         self.play(*[Create(f) for f in fz], run_time=c.t(0.07))
         self.bar_col = C_STRUCT
         self.play(lab.to(STRC), *lab.grab(), self.share.animate.set_value(2.5), self.few.animate.set_value(40),
-                  FadeIn(self.row4), run_time=c.t(0.2))
+                  FadeIn(self.row4), run_time=c.t(0.17))
         key = VGroup(lat("unequal access", 34, color=C_STRUCT, weight=BOLD))
         ul = Underline(key[0], color=C_STRUCT, stroke_width=5)
         key.add(ul)
         key.move_to(P["chip"])
+        self.sfx("pop", -8)
+        self.play(FadeIn(key, scale=1.3), run_time=c.t(0.06))
         c.until(self.at(c, "ይኸው"))
         sparks = self.sparks(lab, fz)
         self.sfx("wrong", -10)
-        self.play(LaggedStart(*[FadeIn(b, scale=0.3) for b in sparks], lag_ratio=0.2), FadeIn(key, scale=1.3),
-                  lab.crowd().animate.set_color(C_ANGRY), run_time=c.t(0.12))
+        self.play(LaggedStart(*[FadeIn(b, scale=0.3) for b in sparks], lag_ratio=0.2),
+                  lab.crowd().animate.set_color(C_ANGRY), run_time=c.t(0.1))
         self.play(Wiggle(sparks), Indicate(key, color=C_ACC), run_time=max(1 / 30, c.left(0.6)))
 
     # ------------------------------------------------------------------ cards
@@ -569,10 +577,6 @@ class TikTok(Q03):
             self.play(Write(self.q_stem), run_time=c.t(0.25))
             c.until(self.at(c, "እኩል"))
             self.play(Indicate(self.q_hl, color=C_STRUCT, scale_factor=1.15), run_time=c.t(0.1))
-            for i in range(4):
-                row = self.opts[i]
-                ic = opt_icon("ABCD"[i], 1).scale_to_fit_height(row[0].height * 0.55).next_to(row[2], RIGHT, buff=0.3)
-                row.add(ic)
             self.sfx("pop", -12)
             self.play(LaggedStart(*[FadeIn(r, shift=RIGHT * 0.3) for r in self.opts], lag_ratio=0.25),
                       run_time=max(1 / 30, c.left(0.8)))

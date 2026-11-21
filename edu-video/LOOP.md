@@ -44,6 +44,7 @@ Next n per subject = smallest question without `"status": "done"` and without an
    the ✗ chips understand (maths episodes override locally; TikTok option text ends up small).
 10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
 13a. Shared icon set (rope, shirt, stocking, switch, pan, window…) + 2×2 "property → use" card grid.
+11d. `readout()`: Indicate on a live readout crashes when the digit count changes mid-play (pulse the label instead).
 13. Shared Ethiopia map helper (`EthMap`, lat/lon → scene `ll()`): the outline is copied in 3 episodes.
 13b. Shared `readout()` (DecimalNumber digits drop to z-index 0 on every set_value and hide behind boxes; re-set it) / `gear()` helpers for maths "machine" explanations.
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.

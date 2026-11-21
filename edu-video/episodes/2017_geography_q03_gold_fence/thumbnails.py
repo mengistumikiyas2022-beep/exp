@@ -153,23 +153,21 @@ def bolt(s=1.0, color=C_BAD):
 
 
 def fenced_pie(r=1.6, stroke=None):
-    """thumbnail picture: a pie, two crowned people behind a fence holding most of it, a crowd outside."""
+    """thumbnail picture: a pie, two crowned people behind a fence holding most of it, a crowd squeezed outside."""
+    st = 0.8 * PI
     shares = [0.4, 0.4] + [0.025] * 8
-    pie = pie_shape(r, shares, start=PI / 2 + 0.8 * TAU / 2 * 0 + 0.2 * TAU, sw=4)
+    k = r / 1.6
+    ring, dr, ps = r + 0.7 * k, 0.75 * k, 0.95 * k
+    pie = pie_shape(r, shares, start=st, sw=4)
     ppl = VGroup()
-    a = PI / 2 + 0.2 * TAU
-    for i, f in enumerate(shares):
-        mid = a - f * TAU / 2
-        elite = i < 2
-        p = person(C_STRUCT if elite else C_CROWD, 0.9 * r / 1.6, crown=elite, stroke=stroke)
-        rr = r + 0.55 * r / 1.6 if elite else r + 0.55 * r / 1.6
-        p.move_to(np.array([np.cos(mid), np.sin(mid), 0]) * rr)
-        ppl.add(p)
-        a -= f * TAU
-    b0 = PI / 2 + 0.2 * TAU
-    b1 = b0 - 0.8 * TAU
-    fences = VGroup(*[fence(ORIGIN, np.array([np.cos(b), np.sin(b), 0]) * (r + 0.9 * r / 1.6), w=9)
-                      for b in (b0, b1)])
+    for a in (0.4 * PI, -0.4 * PI):
+        ppl.add(person(C_STRUCT, ps, crown=True, stroke=stroke).move_to(np.array([np.cos(a), np.sin(a), 0]) * ring))
+    for row, angs in ((0, (0.86, 0.953, 1.047, 1.14)), (1, (0.845, 0.948, 1.052, 1.155))):
+        for a in angs:
+            rr = ring + 0.1 * k + row * dr
+            ppl.add(person(C_CROWD, ps, stroke=stroke).move_to(np.array([np.cos(a * PI), np.sin(a * PI), 0]) * rr))
+    out = ring + dr + 0.45 * k
+    fences = VGroup(*[fence(ORIGIN, np.array([np.cos(b), np.sin(b), 0]) * out, w=9) for b in (st, st + 0.4 * PI)])
     return VGroup(pie, nuggets(r), fences, ppl)
 
 
@@ -221,10 +219,11 @@ class ThumbTrap(Scene):
         head.to_edge(LEFT, buff=0.55).set_y(top - 0.45 - head.height / 2)
         sub = bold("SCARCITY?", 64, WHITE, stroke=9).next_to(head, DOWN, buff=0.35, aligned_edge=LEFT)
         pic = fenced_pie(1.45, stroke=4)
-        pic.scale_to_fit_height(top + config.frame_height / 2 - 1.2).to_edge(RIGHT, buff=0.7)
+        pic.scale_to_fit_height(top + config.frame_height / 2 - 1.3).to_edge(RIGHT, buff=1.25)
         pic.align_to(UP * (top - 0.3), UP)
-        bolts = VGroup(bolt(0.9).move_to(pic.get_center() + LEFT * 2.2 + DOWN * 0.3).rotate(0.3),
-                       bolt(0.75).move_to(pic.get_center() + DOWN * 2.0 + RIGHT * 0.3).rotate(-0.4))
+        f = pic[2]
+        bolts = VGroup(bolt(0.8).move_to(f[0][0].get_end() + RIGHT * 0.45 + DOWN * 0.1).rotate(0.3),
+                       bolt(0.8).move_to(f[1][0].get_end() + RIGHT * 0.45 + UP * 0.1).rotate(-0.4))
         self.add(pic, bolts, head, sub, band)
 
 
@@ -273,6 +272,9 @@ class ShortsCover(Scene):
         head = VGroup(h1, h2).arrange(DOWN, buff=0.05).next_to(band, DOWN, buff=0.4).set_x(-0.3)
         if head.width > 6.4:
             head.scale_to_fit_width(6.4)
-        pic = fenced_pie(1.45, stroke=4).scale_to_fit_width(5.6).next_to(head, DOWN, buff=0.45).set_x(-0.3)
+        pic = fenced_pie(1.45, stroke=4).scale_to_fit_height(3.7).next_to(head, DOWN, buff=0.4).set_x(-0.3)
+        f = pic[2]
+        bolts = VGroup(bolt(0.6).move_to(f[0][0].get_end() + RIGHT * 0.35 + DOWN * 0.1).rotate(0.3),
+                       bolt(0.6).move_to(f[1][0].get_end() + RIGHT * 0.35 + UP * 0.1).rotate(-0.4))
         topic = bold("SCARCITY?", 64, WHITE, stroke=8).scale_to_fit_width(4.6).next_to(pic, DOWN, buff=0.35).set_x(-0.3)
-        self.add(pic, head, topic, band)
+        self.add(pic, bolts, head, topic, band)
