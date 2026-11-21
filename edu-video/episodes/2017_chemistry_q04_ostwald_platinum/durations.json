@@ -63,5 +63,35 @@
   "file": "pipe.wav",
   "dur": 9.02,
   "hash": "9eeb3f2e8c"
+ },
+ "contact": {
+  "file": "contact.wav",
+  "dur": 9.66,
+  "hash": "3ef1c9c1f3"
+ },
+ "gauze": {
+  "file": "gauze.wav",
+  "dur": 10.76,
+  "hash": "78daa7328a"
+ },
+ "atoms": {
+  "file": "atoms.wav",
+  "dur": 9.82,
+  "hash": "d644b3c76f"
+ },
+ "acid": {
+  "file": "acid.wav",
+  "dur": 10.13,
+  "hash": "ca82c12e53"
+ },
+ "match": {
+  "file": "match.wav",
+  "dur": 8.56,
+  "hash": "c7ade9829c"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 4.73,
+  "hash": "8782476373"
  }
 }
