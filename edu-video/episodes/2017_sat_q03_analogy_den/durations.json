@@ -78,5 +78,10 @@
   "file": "lion.wav",
   "dur": 5.91,
   "hash": "9356fe3be5"
+ },
+ "tryA": {
+  "file": "tryA.wav",
+  "dur": 7.73,
+  "hash": "75629ad944"
  }
 }
