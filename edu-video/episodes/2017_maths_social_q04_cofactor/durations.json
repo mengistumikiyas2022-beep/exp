@@ -33,5 +33,10 @@
   "file": "intro.wav",
   "dur": 8.61,
   "hash": "9ea6add82e"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 7.5,
+  "hash": "94420838e0"
  }
 }
