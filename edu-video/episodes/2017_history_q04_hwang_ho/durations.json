@@ -58,5 +58,35 @@
   "file": "silt.wav",
   "dur": 8.36,
   "hash": "9035c6d8d9"
+ },
+ "valley": {
+  "file": "valley.wav",
+  "dur": 9.51,
+  "hash": "57bd51a2ef"
+ },
+ "farm": {
+  "file": "farm.wav",
+  "dur": 11.26,
+  "hash": "113f6128d3"
+ },
+ "same": {
+  "file": "same.wav",
+  "dur": 10.58,
+  "hash": "addd30c942"
+ },
+ "place": {
+  "file": "place.wav",
+  "dur": 10.35,
+  "hash": "6705a6880e"
+ },
+ "world": {
+  "file": "world.wav",
+  "dur": 11.31,
+  "hash": "b57db2295f"
+ },
+ "euphrates": {
+  "file": "euphrates.wav",
+  "dur": 9.24,
+  "hash": "f92a059b1e"
  }
 }
