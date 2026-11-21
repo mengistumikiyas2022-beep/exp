@@ -51,6 +51,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-21 · Peak guard margin: mix.py now re-trims at > -1.2 dBFS (to about -1.5), because a re-measurement can
+  read 0.1 dB hotter than mix.py's own (Chemistry Q4 TikTok passed mix.py at -1.0 and failed the gate at -0.9).
 - 2026-11-21 · `build_question`: fraction answers are typeset as display fractions (`\dfrac`) and bare-fraction
   options are drawn ~45 % larger, so "1/4 · 8/5 · 5/8 · 1/2" style options are readable on a phone.
 - 2026-11-21 · `build_question` typesets `$…$` stems and options natively (texwrap; highlight phrases still coloured);

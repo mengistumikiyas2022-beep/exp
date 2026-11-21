@@ -56,8 +56,8 @@ def main():
                        capture_output=True, text=True).stderr
     I = re.findall(r"I:\s+(-?[\d.]+) LUFS", v)[-1]
     tp = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", v)[-1]
-    if float(tp) > -1.0:   # AAC encoding can overshoot the limiter: trim the audio only (video stream copied)
-        trim = float(tp) + 1.3
+    if float(tp) > -1.2:   # (margin: re-measurement can differ by ~0.1 dB) AAC encoding can overshoot the limiter: trim the audio only (video stream copied)
+        trim = float(tp) + 1.5
         tmp = a.out + ".peakfix.mp4"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", a.out, "-map", "0:v", "-map", "0:a", "-c:v", "copy",
                         "-af", f"volume=-{trim:.2f}dB", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", tmp],
