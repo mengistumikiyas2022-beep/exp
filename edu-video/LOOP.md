@@ -7,7 +7,8 @@ Internal working note. Never publish anything from this file.
    that has `episodes/<EP>/` but no `out/<EP>/*_tiktok_9x16.mp4` (`setsid nohup tools/q.sh episodes/<EP> >> $SCRATCH/queue.log 2>&1 < /dev/null &`).
 2. **Finish what built.** For each newly finished episode: `tools/finish_episode.sh <SID> <EP> <n> $SCRATCH/sheets`
    (gates: ASR clean, no sync drift, TikTok ≤ 59.5 s). On an ASR flag: add `"seed": 11` (then 13, 17…) to the flagged cue
-   in script.json, or respell its `tts`, and re-queue the episode with tools/q.sh (only that cue is re-voiced). LOOK at both contact sheets and thumb A. Then publish
+   in script.json, or respell its `tts`, and re-queue (if a second seed fails on the SAME words, the wording is the
+   problem: rephrase into shorter, plainer sentences instead of trying more seeds) the episode with tools/q.sh (only that cue is re-voiced). LOOK at both contact sheets and thumb A. Then publish
    `out/<EP>/upload_kit.html` (files img/thumb_A_trap.png, thumb_B_versus.png, thumb_C_grid.png, shorts_cover.png),
    SendUserFile the two MP4s, the srt, thumb A, the Shorts cover and the playlist cover, commit + push.
    After every 10 episodes: `python tools/make_playlists_kit.py` and republish the playlists artifact.
