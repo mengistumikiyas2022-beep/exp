@@ -49,9 +49,11 @@ Next n per subject = smallest question without `"status": "done"` and without an
 13b. Shared `readout()` (DecimalNumber digits drop to z-index 0 on every set_value and hide behind boxes; re-set it) / `gear()` helpers for maths "machine" explanations.
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
-- Backlog: warn when an episode assigns `.color = …` on a VGroup (silently recolours every child; hid pillar labels in a Geography Q4 draft). Do it between builds.
+- Backlog: a runtime warning when an episode assigns `.color = …` on a VGroup (do it between builds; the brief rule is in).
 
 ## Upgrade log
+- 2026-11-21 · Brief: new Manim pitfall rule, no `.color = …` on groups (it recoloured a Geography Q4 draft's pillar labels
+  into their pillars); authors get it from the start instead of finding it in a render.
 - 2026-11-21 · `check_queued.sh`: skips the episode being built, dry-runs into a scratch media dir (never an episode's
   `media/` mid-build), reports each episode separately (one failure no longer hid the rest) and calls a timeout SLOW, not BROKEN.
 - 2026-11-21 · Brief: the dry-run sync check now passes `--media_dir <own dir>`, so agents' checks never write into an
