@@ -78,5 +78,60 @@
   "file": "report.wav",
   "dur": 7.95,
   "hash": "0ec42d16d2"
+ },
+ "though": {
+  "file": "though.wav",
+  "dur": 9.55,
+  "hash": "d1994c0e61"
+ },
+ "scale": {
+  "file": "scale.wav",
+  "dur": 6.47,
+  "hash": "66c7f8f827"
+ },
+ "testAC": {
+  "file": "testAC.wav",
+  "dur": 7.36,
+  "hash": "8acf7a11e5"
+ },
+ "testD": {
+  "file": "testD.wav",
+  "dur": 9.1,
+  "hash": "3e6fb1d24c"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 7.31,
+  "hash": "0d3248f7c2"
+ },
+ "fear": {
+  "file": "fear.wav",
+  "dur": 8.39,
+  "hash": "4bf5075c18"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 10.57,
+  "hash": "c1d7aa50bd"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 10.47,
+  "hash": "4c4573916c"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 6.99,
+  "hash": "c8d69547e9"
+ },
+ "tt_demo": {
+  "file": "tt_demo.wav",
+  "dur": 11.02,
+  "hash": "c2ae0efce8"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 5.67,
+  "hash": "3a11ecd710"
  }
 }
