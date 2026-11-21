@@ -78,5 +78,45 @@
   "file": "more.wav",
   "dur": 9.84,
   "hash": "031098ec7c"
+ },
+ "curve": {
+  "file": "curve.wav",
+  "dur": 11.44,
+  "hash": "d6d9ff84c6"
+ },
+ "trapBD": {
+  "file": "trapBD.wav",
+  "dur": 9.26,
+  "hash": "bed3c5941f"
+ },
+ "adshape": {
+  "file": "adshape.wav",
+  "dur": 10.17,
+  "hash": "9ed3807953"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 8.09,
+  "hash": "4c913813cd"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.02,
+  "hash": "9ddc6d18db"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 10.1,
+  "hash": "8c03132c45"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 6.66,
+  "hash": "d71f4e637d"
+ },
+ "tt_build": {
+  "file": "tt_build.wav",
+  "dur": 10.09,
+  "hash": "884de814d1"
  }
 }
