@@ -78,5 +78,70 @@
   "file": "minus.wav",
   "dur": 8.38,
   "hash": "8e4fd64584"
+ },
+ "sign": {
+  "file": "sign.wav",
+  "dur": 7.64,
+  "hash": "a1cdf79597"
+ },
+ "cofac": {
+  "file": "cofac.wav",
+  "dur": 8.4,
+  "hash": "37e016e728"
+ },
+ "term": {
+  "file": "term.wav",
+  "dur": 8.82,
+  "hash": "04bdd92804"
+ },
+ "expand": {
+  "file": "expand.wav",
+  "dur": 8.73,
+  "hash": "da0f72fbcf"
+ },
+ "slip": {
+  "file": "slip.wav",
+  "dur": 10.84,
+  "hash": "66fdb01048"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 8.13,
+  "hash": "aaf0067e89"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.5,
+  "hash": "b35b0b59ba"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 10.31,
+  "hash": "0694e93aba"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 6.64,
+  "hash": "b4d1f40d96"
+ },
+ "tt_cross": {
+  "file": "tt_cross.wav",
+  "dur": 6.56,
+  "hash": "9d05d7529d"
+ },
+ "tt_det": {
+  "file": "tt_det.wav",
+  "dur": 7.51,
+  "hash": "574fb4f5e6"
+ },
+ "tt_sign": {
+  "file": "tt_sign.wav",
+  "dur": 7.65,
+  "hash": "bf90f75649"
+ },
+ "tt_term": {
+  "file": "tt_term.wav",
+  "dur": 6.86,
+  "hash": "2010e11d39"
  }
 }
