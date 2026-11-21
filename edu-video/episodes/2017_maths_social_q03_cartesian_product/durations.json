@@ -88,5 +88,45 @@
   "file": "chkB.wav",
   "dur": 9.16,
   "hash": "9bf70f6d49"
+ },
+ "chkD": {
+  "file": "chkD.wav",
+  "dur": 7.29,
+  "hash": "2040fba4f3"
+ },
+ "order": {
+  "file": "order.wav",
+  "dur": 8.61,
+  "hash": "23d62efd54"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 9.09,
+  "hash": "2c0acafc6b"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 10.05,
+  "hash": "29cc289b27"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 11.19,
+  "hash": "1196b8afd6"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 6.39,
+  "hash": "59951d85bd"
+ },
+ "tt_grid": {
+  "file": "tt_grid.wav",
+  "dur": 7.34,
+  "hash": "b6a3cc2b1d"
+ },
+ "tt_check": {
+  "file": "tt_check.wav",
+  "dur": 8.62,
+  "hash": "48c3de3d64"
  }
 }
