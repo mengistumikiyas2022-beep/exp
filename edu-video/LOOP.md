@@ -41,8 +41,6 @@ Next n per subject = smallest question without `"status": "done"` and without an
 8. LaTeX options and `[IMG:]` stems in `build_question` natively, plus a 2×2 grid option layout that beat_answer and
    the ✗ chips understand (maths episodes override locally; TikTok option text ends up small).
 10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
-11b. QAScene: warn (or raise) when an episode assigns an attribute that shadows a kit method (Biology Q3 overwrote
-    `self.card` and lost a render).
 12. ANSWER tag still hangs over a long neighbouring option during the reveal itself (before any chips).
 13a. Shared icon set (rope, shirt, stocking, switch, pan, window…) + 2×2 "property → use" card grid.
 13. Shared Ethiopia map helper (`EthMap`, lat/lon → scene `ll()`): the outline is copied in 3 episodes.
@@ -50,6 +48,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-21 · QAScene warns at render time when an episode assigns an attribute that shadows a kit method
+  (`self.card = …`), so the mistake shows in the first draft log instead of as a crash later.
 - 2026-11-20 · qa_kit honours a portrait `-r 540,960` for TikTok drafts (was always 1080×1920): ~4× fewer pixels per
   agent draft render. Final builds still pass `-r 1080,1920` explicitly.
 - 2026-11-20 · `QAScene.readout(label, tracker, unit)`: live number display bound to a ValueTracker whose digits keep

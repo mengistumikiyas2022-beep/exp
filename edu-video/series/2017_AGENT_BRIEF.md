@@ -77,7 +77,7 @@ Grade 12 (matric / EUEE) students. The pipeline lives in `/home/user/exp/edu-vid
     `cd episodes/<EP> && manim -ql --media_dir /tmp/claude-0/-home-user-exp/6f15df28-a04e-55fb-8275-8e3b8f66717d/scratchpad/drafts/<EP> scenes.py YouTube`
     and `ASPECT=9:16 manim -ql -r 540,960 --media_dir <same> scenes.py TikTok`.
   - Thumbnails: `manim -s -r 1280,720 --media_dir <same> thumbnails.py ThumbTrap ThumbVersus ThumbGrid` and `ASPECT=9:16 manim -s -r 1080,1920 --media_dir <same> thumbnails.py ShortsCover`.
-  - Always use your own media_dir, never the episode's `media/`. Render each at most 3 times. Check the log says `sync drift ... none`.
+  - Always use your own media_dir, never the episode's `media/`. Render each at most 3 times. Check the log says `sync drift ... none` and has no `[qa_kit] WARNING` lines.
   - Make a contact sheet with ffmpeg (`fps=1/5,scale=480:-1,tile=4x6`) and LOOK at it with Read: no overlaps, nothing clipped, Ge'ez renders, TikTok inside the safe box, the answer never visible before the reveal.
 - **Do not edit shared files:** `pipeline/*`, `series/*.json`, other episodes, the reference episode. Put any helpers inside your own `scenes.py` / `thumbnails.py`. If you think the shared kit needs a change, say so in your report.
 - Do not commit or push; the orchestrator does that.

@@ -160,6 +160,16 @@ def x_mark(color=C_BAD, r=0.26):
 
 
 class QAScene(VoiceScene):
+    def __setattr__(self, name, value):
+        # catch `self.card = ...` style mistakes that silently replace a kit method (cost Biology Q3 a render)
+        if not name.startswith("_") and not callable(value):
+            for klass in type(self).__mro__:
+                if klass.__name__ in ("QAScene", "VoiceScene") and callable(klass.__dict__.get(name)):
+                    print(f"[qa_kit] WARNING: self.{name} = ... shadows the kit method {klass.__name__}.{name}(); "
+                          f"rename your attribute", flush=True)
+                    break
+        super().__setattr__(name, value)
+
     PORTRAIT = PORTRAIT
     SUB_SIZE = 34 if PORTRAIT else 30
     BADGE = "EUEE · Physics"          # e.g. "EUEE 2018 E.C. · Physics · Version 1 · Q1"
