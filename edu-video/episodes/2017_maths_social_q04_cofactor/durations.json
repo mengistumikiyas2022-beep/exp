@@ -28,5 +28,10 @@
   "file": "tt_cta.wav",
   "dur": 4.19,
   "hash": "800b251c12"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 8.61,
+  "hash": "9ea6add82e"
  }
 }

@@ -25,6 +25,8 @@ Grade 12 (matric / EUEE) students. The pipeline lives in `/home/user/exp/edu-vid
   - Narration (`tts`) is Amharic. Technical terms are transliterated into Ge'ez script; numbers and units are spelled out in words; use `፣` and `።`.
   - Subtitles (`sub`) are Amharic with technical terms in English/Latin.
   - For English-subject or SAT questions, the English words being tested stay in English in `sub`. In `tts`, read them in Ge'ez transliteration.
+  - The hook may contrast the answer with the trap as a question ("5/8 or 8/5?") but must not colour or single out
+    the correct one (no green on the right answer before the reveal).
   - Story arc: hook (the trap, as a question) → brand → read the question and options → 3-2-1 pause → the tempting wrong answer → animated explanation → reveal → why the others fail → exam tip → **recap** → "next: Question N+1" → outro.
   - Recap (YouTube only): a `recap` cue of three short spoken phrases separated by `፣`/`።`, animated with
     `self.beat_recap(c, [line1, line2, line3])` (each line ≤ ~40 characters, Amharic with Latin terms).
