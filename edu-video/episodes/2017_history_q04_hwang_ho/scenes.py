@@ -38,7 +38,7 @@ Q = json.loads((HERE / "script.json").read_text())["question"]
 if PORTRAIT:
     H = dict(title_y=4.85, w=6.0, c=np.array([-0.3, 1.0, 0]), l1=np.array([-0.9, 3.75, 0]),
              l2=np.array([0.4, -1.75, 0]))
-    P = dict(cn_w=5.0, cn_c=np.array([-0.3, -0.05, 0]), wd_w=6.4, wd_c=np.array([-0.3, 3.3, 0]))
+    P = dict(cn_w=6.0, cn_c=np.array([-0.3, -0.1, 0]), wd_w=6.4, wd_c=np.array([-0.3, 3.55, 0]))
 else:
     H = dict(title_y=3.35, w=6.0, c=np.array([0.0, -0.25, 0]), l1=np.array([-5.0, 1.3, 0]),
              l2=np.array([5.0, -0.9, 0]))
@@ -149,7 +149,7 @@ class Q04(QAScene):
     # ------------------------------------------------------------------ the name: 黄河 = Yellow River
     def beat_name(self, c):
         if PORTRAIT:
-            xs, yc, yp, ym, chain_y, s = (-1.9, 1.3), 3.7, 2.5, 1.7, -0.6, 1.15
+            xs, yc, yp, ym, chain_y, s = (-1.95, 1.35), 3.6, 2.2, 1.35, -0.7, 1.5
         else:
             xs, yc, yp, ym, chain_y, s = (-2.4, 2.4), 2.0, 0.75, 0.0, -1.85, 1.25
         cards = [char_card(ch, s).move_to([x, yc, 0]) for ch, x in zip("黄河", xs)]
@@ -158,6 +158,8 @@ class Q04(QAScene):
         means = [VGroup(sw, am("ቢጫ · yellow", 30, color=C_HH, weight=BOLD)).arrange(RIGHT, buff=0.2),
                  VGroup(wave_icon(0.7), am("ወንዝ · river", 30, color=C_WATER, weight=BOLD)).arrange(RIGHT, buff=0.2)]
         for mn, x in zip(means, xs):
+            if PORTRAIT:
+                mn.scale_to_fit_width(min(mn.width, 2.9))
             mn.move_to([x, ym, 0])
         self.sfx("whoosh", -12)
         self.play(*[FadeIn(cd, scale=0.8) for cd in cards], *[FadeIn(p, shift=UP * 0.1) for p in pins], run_time=c.t(0.1))
@@ -168,14 +170,15 @@ class Q04(QAScene):
         self.sfx("pop", -10)
         self.play(FadeIn(means[1], shift=UP * 0.2), Indicate(cards[1], color=C_WATER, scale_factor=1.1), run_time=c.t(0.1))
         c.until(self.at(c, "ስለዚህ"))
-        items = [han("黄河", 40, C_HH), lat("Huáng Hé", 32, color=INK, weight=BOLD), lat("Hwang Ho", 32, color=C_HH, weight=BOLD),
-                 lat("Yellow River", 32, color=C_HH, weight=BOLD)]
+        k = 1.3 if PORTRAIT else 1.0
+        items = [han("黄河", 40 * k, C_HH), lat("Huáng Hé", 32 * k, color=INK, weight=BOLD),
+                 lat("Hwang Ho", 32 * k, color=C_HH, weight=BOLD), lat("Yellow River", 32 * k, color=C_HH, weight=BOLD)]
         arrows = [Arrow(LEFT * 0.3, RIGHT * 0.3, color=DIM, stroke_width=5, buff=0) for _ in range(3)]
         if PORTRAIT:
             r1 = VGroup(items[0], arrows[0], items[1]).arrange(RIGHT, buff=0.18)
-            eq = lat("=", 44, color=C_ACC, weight=BOLD)
-            r2 = VGroup(items[2], eq, items[3]).arrange(RIGHT, buff=0.22)
-            chain = VGroup(r1, r2).arrange(DOWN, buff=0.4)
+            eq = lat("=", 56, color=C_ACC, weight=BOLD)
+            r2 = VGroup(items[2], eq, items[3]).arrange(RIGHT, buff=0.3)
+            chain = VGroup(r1, r2).arrange(DOWN, buff=0.55)
             parts = [r1, r2]
         else:
             eq = lat("=", 48, color=C_ACC, weight=BOLD)
@@ -304,16 +307,16 @@ class Q04(QAScene):
     # ------------------------------------------------------------------ river (B) vs valley (A)
     def build_rv(self):
         if PORTRAIT:
-            la, lb = neutral_label("A  Hwang Ho Valley", 26), neutral_label("B  Yellow River", 26)
-            la.move_to([L["cx"], 4.75, 0])
-            lb.move_to([L["cx"], 3.95, 0])
-            W, yc = 6.2, 1.75
+            la, lb = neutral_label("A  Hwang Ho Valley", 32), neutral_label("B  Yellow River", 32)
+            la.move_to([L["cx"], 4.6, 0])
+            lb.move_to([L["cx"], 3.6, 0])
+            W, yc = 5.6, 1.35
         else:
             la, lb = neutral_label("A  Hwang Ho Valley", 30), neutral_label("B  Yellow River", 30)
             la.move_to([-3.4, 2.85, 0])
             lb.move_to([3.4, 2.85, 0])
             W, yc = 11.6, 0.55
-        band = Rectangle(width=W, height=1.9, fill_color=C_FARM, fill_opacity=0.16, stroke_width=0).move_to([L["cx"], yc, 0])
+        band = Rectangle(width=W, height=2.3 if PORTRAIT else 1.9, fill_color=C_FARM, fill_opacity=0.16, stroke_width=0).move_to([L["cx"], yc, 0])
         edges = VGroup(*[DashedLine(band.get_corner(a), band.get_corner(b), color=C_FARM, stroke_width=2,
                                     dash_length=0.12) for a, b in ((UL, UR), (DL, DR))])
         river = FunctionGraph(lambda x: 0.12 * np.sin(2.2 * x), x_range=[-W / 2, W / 2], color=C_HH,
@@ -386,17 +389,20 @@ class Q04(QAScene):
             blab.next_to(band, DOWN, buff=0.12).align_to(band, RIGHT)
         else:
             blab.next_to(band, DOWN, buff=0.12).align_to(band, LEFT)
-        rlab = am("ወንዝ · river (line)", 22, color=C_HH).next_to(R["river"].point_from_proportion(0.82), UP, buff=0.2)
+        rlab = am("ወንዝ · river (line)", 22, color=C_HH)
+        rlab = VGroup(BackgroundRectangle(rlab, color=BG, fill_opacity=0.8, buff=0.05), rlab).next_to(
+            R["river"].point_from_proportion(0.8), DOWN, buff=0.3).set_z_index(6)
         uv = find_word(R["la"][1], "Valley")
         self.play(GrowFromCenter(brace), FadeIn(blab), FadeIn(rlab), *([uv.animate.set_color(C_FARM)] if uv is not None else []),
                   run_time=c.t(0.1))
         c.until(self.at(c, "መማሪያ"))
-        bk = book(0.8, C_ACC)
-        btxt = VGroup(am("መማሪያ መጽሐፍ", 22, color=DIM), lat("“Hwang Ho Valley”", 28, color=C_ACC, weight=BOLD)
+        bk = book(1.0 if PORTRAIT else 0.8, C_ACC)
+        btxt = VGroup(am("መማሪያ መጽሐፍ", 26 if PORTRAIT else 22, color=DIM),
+                      lat("“Hwang Ho Valley”", 34 if PORTRAIT else 28, color=C_ACC, weight=BOLD)
                       ).arrange(DOWN, aligned_edge=LEFT, buff=0.06)
         bg = VGroup(bk, btxt).arrange(RIGHT, buff=0.3)
         if PORTRAIT:
-            bg.move_to([L["cx"], -0.9, 0])
+            bg.move_to([L["cx"], -1.15, 0])
         else:
             bg.move_to([L["cx"], -2.15, 0])
         if "ques" in R:
