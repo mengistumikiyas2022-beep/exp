@@ -56,6 +56,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: promote Chemistry Q5's `Particles` box (gas/solid, collision flashes, piston) to the shared kit for gas-law/kinetics episodes.
 - Backlog: `readout()` sans-serif digit option (digits look small/serif beside Amharic labels).
 
+- Backlog: promote Biology Q5's nutrient meter (labelled bars, particles flying to a bar, per-row tick, "n / 4" counter) to the kit.
+
 ## Upgrade log
 - 2026-11-21 · `beat_highlight_word`: the stem highlight box hugs the word horizontally (0.03 per side instead of 0.08),
   so it no longer touches the next word ("good governance|of" in Geography Q4).

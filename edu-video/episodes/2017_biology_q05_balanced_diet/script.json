@@ -1,0 +1,155 @@
+{
+  "episode": "2017_biology_q05_balanced_diet",
+  "series": "2017_biology",
+  "question_no": 5,
+  "title_am": "2017 ማትሪክ ባዮሎጂ · ጥያቄ 5 — Balanced diet: vegetables, beans, banana and orange — which nutrient is missing?",
+  "source": "Grade 12 national (university entrance) exam, Biology, 2017 E.C., Question 5 — verbatim from the series manifest series/2017_biology.json (internal only)",
+  "question": {
+    "n": 5,
+    "stem": "A man eats only vegetables, beans, banana and orange for one week continuously in his lunch and dinner. For this man, what nutrients are most likely missed in his meal to be a balanced diet?",
+    "options": {
+      "A": "Carbohydrates",
+      "B": "Lipids",
+      "C": "Proteins",
+      "D": "Minerals"
+    },
+    "key": "B"
+  },
+  "voice_ref_cue": "intro",
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "lab",
+      "veg",
+      "banana",
+      "beans",
+      "empty",
+      "lipids",
+      "fix",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_foods",
+      "beans",
+      "empty",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 5 እና ወጥመዱ (Question & trap)",
+    "lab": "Nutrient meter · ሳህኑን እንሙላ",
+    "beans": "ባቄላ = protein · ባዶው lipid ባር",
+    "lipids": "Lipids ለምን ያስፈልጋሉ?",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  },
+  "cues": {
+    "hook": {
+      "sub": "ስጋ የሌለበት ምግብ — የሚጎድለው protein ነው ወይስ lipid?",
+      "tts": "ስጋ የሌለበት ይህ ምግብ፣ የሚጎድለው ፕሮቲን ነው ወይስ ሊፒድ?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ባዮሎጂ — ጥያቄ 5። Balanced diet በሳህን ላይ!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ባዮሎጂ፣ ጥያቄ ቁጥር አምስት።"
+    },
+    "q1": {
+      "sub": "አንድ ሰው ለአንድ ሳምንት በምሳና በእራት vegetables፣ beans፣ banana እና orange ብቻ ይበላል — ምን ይጎድለዋል?",
+      "tts": "አንድ ሰው ለአንድ ሳምንት፣ በምሳና በእራት፣ አትክልት፣ ባቄላ፣ ሙዝና ብርቱካን ብቻ ይበላል። ምን ይጎድለዋል?"
+    },
+    "opts": {
+      "sub": "A Carbohydrates · B Lipids · C Proteins · D Minerals",
+      "tts": "ኤ፣ ካርቦሃይድሬት። ቢ፣ ሊፒድ። ሲ፣ ፕሮቲን። ዲ፣ ሚኒራል።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች C ይመርጣሉ — ስጋ ስለሌለ protein የለም ብለው ያስባሉ። ግን ባቄላ (beans)ስ?",
+      "tts": "ብዙዎች ሲን ይመርጣሉ። ስጋ ስለሌለ፣ ፕሮቲን የለም ብለው ያስባሉ። ግን ባቄላስ?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው! — ሳህን + nutrient meter",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "veg": {
+      "sub": "መጀመሪያ vegetables እና orange → minerals እና vitamins ይሰጣሉ",
+      "tts": "መጀመሪያ፣ አትክልትና ብርቱካን። ሚኒራልና ቫይታሚን ይሰጣሉ።"
+    },
+    "banana": {
+      "sub": "banana በ sugar እና starch የበለጸገ ነው → carbohydrate = ለሰውነት ጉልበት",
+      "tts": "ሙዝ ደግሞ፣ በስኳርና በስታርች የበለጸገ ነው። ይህ ካርቦሃይድሬት፣ ለሰውነት ጉልበት ይሰጣል።"
+    },
+    "beans": {
+      "sub": "beans (legume) በ protein የበለጸገ ነው — ስጋ ባይኖርም protein አለ!",
+      "tts": "ባቄላ ጥራጥሬ ነው፣ በፕሮቲን የበለጸገ ነው። ስጋ ባይኖርም፣ ፕሮቲን አለ!"
+    },
+    "empty": {
+      "sub": "አራቱንም ምግቦች ጨመርን — ግን የ lipid ባሩ አሁንም ባዶ ነው!",
+      "tts": "አራቱንም ምግቦች ጨመርን። ግን የሊፒድ ባሩ፣ አሁንም ባዶ ነው!"
+    },
+    "lipids": {
+      "sub": "lipid = ስብና ዘይት፦ energy ያከማቻል · cell membrane ይሰራል · vitamins A D E K እንዲመጠጡ ይረዳል",
+      "tts": "ሊፒድ፣ ማለትም ስብና ዘይት፣ ሃይል ያከማቻል። የሴል ሜምብሬንን ይሰራል። ቫይታሚኖችንም ለመምጠጥ ይረዳል።"
+    },
+    "fix": {
+      "sub": "አንድ ማንኪያ oil ወይም avocado ብንጨምር → lipid ይሞላል → balanced diet!",
+      "tts": "አንድ ማንኪያ ዘይት ወይም አቮካዶ ብንጨምር፣ የሊፒድ ባሩ ይሞላል። አሁን ምግቡ ተመጣጠነ!"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B · Lipids",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+    },
+    "why": {
+      "sub": "A banana → carbohydrate · C beans → protein · D vegetables እና fruit → minerals",
+      "tts": "ሙዝ ካርቦሃይድሬት ይሰጣል። ባቄላ ፕሮቲን ይሰጣል። አትክልትና ፍራፍሬ ሚኒራል ይሰጣሉ።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ oil፣ butter ወይም nuts ከሌሉ → lipid ይጎድላል · beans = protein!",
+      "tts": "የፈተና ምክር። ዘይት፣ ቅቤ ወይም ለውዝ ከሌለ፣ ሊፒድ ይጎድላል። ባቄላ ግን፣ ፕሮቲን ነው!"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ beans → protein · banana → carbohydrate · oil የለም → lipid ይጎድላል",
+      "tts": "ባቄላ ፕሮቲን ይሰጣል። ሙዝ ካርቦሃይድሬት ይሰጣል። ዘይት ስለሌለ ሊፒድ ይጎድላል።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 6",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ስድስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 5፦ vegetables፣ beans፣ banana እና orange ብቻ ለአንድ ሳምንት — ምን ይጎድላል?",
+      "tts": "ጥያቄ አምስት። አትክልት፣ ባቄላ፣ ሙዝና ብርቱካን ብቻ ለአንድ ሳምንት። ምን ይጎድላል?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_foods": {
+      "sub": "banana → carbohydrate · vegetables እና orange → minerals",
+      "tts": "ሙዝ ካርቦሃይድሬት ይሰጣል። አትክልትና ብርቱካን ደግሞ፣ ሚኒራል ይሰጣሉ።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 6 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ስድስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  }
+}
