@@ -23,5 +23,50 @@
   "file": "hook.wav",
   "dur": 8.57,
   "hash": "e418409c46"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 6.38,
+  "hash": "ed27678761"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 9.18,
+  "hash": "556585061b"
+ },
+ "q2": {
+  "file": "q2.wav",
+  "dur": 8.58,
+  "hash": "72075e9289"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 10.48,
+  "hash": "532cf6e571"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.72,
+  "hash": "c1e57df5af"
+ },
+ "load": {
+  "file": "load.wav",
+  "dur": 8.36,
+  "hash": "58dd804c1f"
+ },
+ "turn": {
+  "file": "turn.wav",
+  "dur": 11.64,
+  "hash": "3d503a0ed4"
+ },
+ "vr": {
+  "file": "vr.wav",
+  "dur": 9.24,
+  "hash": "43bed3cdef"
+ },
+ "ideal": {
+  "file": "ideal.wav",
+  "dur": 7.54,
+  "hash": "4846610bc6"
  }
 }

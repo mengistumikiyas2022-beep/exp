@@ -45,11 +45,15 @@ Next n per subject = smallest question without `"status": "done"` and without an
 10. `beat_answer` should restore the dimmed rows' opacity/colour afterwards; shared `pulse()` (Indicate repaints filled chips).
 13a. Shared icon set (rope, shirt, stocking, switch, pan, window…) + 2×2 "property → use" card grid.
 11d. `readout()`: Indicate on a live readout crashes when the digit count changes mid-play (pulse the label instead).
+11e. `build_question` should handle `$…$` in stems (Text-based wrap shows raw markup; Chemistry Q4 overrides) and
+    an upright-formula option for tex_line (chemical formulas render italic).
 13. Shared Ethiopia map helper (`EthMap`, lat/lon → scene `ll()`): the outline is copied in 3 episodes.
 13b. Shared `readout()` (DecimalNumber digits drop to z-index 0 on every set_value and hide behind boxes; re-set it) / `gear()` helpers for maths "machine" explanations.
 14. Scene clock in qa_kit: `.animate`/FadeIn on mobjects with updaters freezes them; a shared clock ValueTracker fixes waves.
 
 ## Upgrade log
+- 2026-11-21 · `build_queue.sh` runs `tools/reuse_audio.py` right before TTS, so stock lines voiced by the episode just
+  ahead in the queue (e.g. a new round's "question N+1" next/tt_cta) are reused instead of re-synthesised.
 - 2026-11-21 · `clear()` / `drop()` skip the FadeOut for objects with no points (an always_redraw arrow switched off)
   instead of crashing with "has no points"; they are just removed.
 - 2026-11-21 · Peak guard: `mix.py` re-trims the audio (video copied) when AAC encoding pushes the true peak over

@@ -1,0 +1,168 @@
+{
+  "episode": "2017_chemistry_q04_ostwald_platinum",
+  "series": "2017_chemistry",
+  "question_no": 4,
+  "title_am": "2017 ማትሪክ ኬሚስትሪ · ጥያቄ 4 — Industrial chemistry: the Ostwald process catalyst (Pt gauze → HNO₃)",
+  "source": "Grade 12 national (university entrance) exam, Chemistry, 2017 E.C., Question 4 — verbatim from the series manifest series/2017_chemistry.json (third-party archive; internal only)",
+  "question": {
+    "n": 4,
+    "stem": "Which of the following catalyst is used in the Ostwald process for the production of $HNO_3$?",
+    "options": {
+      "A": "CuO",
+      "B": "Fe",
+      "C": "$V_2O_5$",
+      "D": "Pt"
+    },
+    "key": "D"
+  },
+  "voice_ref_cue": "intro",
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "map",
+      "haber",
+      "pipe",
+      "contact",
+      "gauze",
+      "atoms",
+      "acid",
+      "match",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_map",
+      "tt_gauze",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 4 እና ወጥመዱ (Question & trap)",
+    "map": "3ቱ ፋብሪካዎች፦ Haber · Ostwald · Contact",
+    "gauze": "Ostwald converter፦ የጋለ Pt–Rh gauze",
+    "match": "Catalyst ማዛመጃ (Matching game)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  },
+  "cues": {
+    "hook": {
+      "sub": "NH₃ ይገባል፣ HNO₃ ይወጣል — በመሀል ያለው catalyst Fe ነው ወይስ Pt?",
+      "tts": "አሞኒያ ይገባል፣ ናይትሪክ አሲድ ይወጣል። በመሀል ያለው ካታሊስት ብረት ነው ወይስ ፕላቲነም?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ኬሚስትሪ — ጥያቄ 4። Industrial chemistry!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ኬሚስትሪ፣ ጥያቄ ቁጥር አራት።"
+    },
+    "q1": {
+      "sub": "HNO₃ ለማምረት በ Ostwald process ውስጥ የሚያገለግለው catalyst የትኛው ነው?",
+      "tts": "ናይትሪክ አሲድ ለማምረት፣ በኦስትዋልድ ሂደት የሚያገለግለው ካታሊስት የትኛው ነው?"
+    },
+    "opts": {
+      "sub": "A CuO · B Fe · C V₂O₅ · D Pt",
+      "tts": "ኤ፣ ኮፐር ኦክሳይድ። ቢ፣ አይረን። ሲ፣ ቫናዲየም ፔንታ ኦክሳይድ። ዲ፣ ፕላቲነም።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች Fe ይመርጣሉ — NH₃ በ Fe ስለሚሰራ። ግን ጥያቄው HNO₃ ነው!",
+      "tts": "ብዙዎች አይረንን ይመርጣሉ፣ አሞኒያ በአይረን ስለሚሰራ። ግን ጥያቄው ናይትሪክ አሲድ ነው!"
+    },
+    "map": {
+      "sub": "ሶስቱ ትልልቅ ፋብሪካዎች፦ Haber process · Ostwald process · Contact process",
+      "tts": "ሶስት ትልልቅ የኬሚካል ፋብሪካዎችን እንይ። ሀበር፣ ኦስትዋልድ እና ኮንታክት።"
+    },
+    "haber": {
+      "sub": "Haber process፦ N₂ + 3H₂ ⇌ 2NH₃ · catalyst = Fe (iron)",
+      "tts": "በሀበር ሂደት፣ ናይትሮጅንና ሃይድሮጅን አሞኒያ ይሆናሉ። ካታሊስቱ አይረን ነው።"
+    },
+    "pipe": {
+      "sub": "ይህ NH₃ በቧንቧ ወደ Ostwald ፋብሪካ ይሄዳል — ለዚህ ነው Fe እና Pt የሚምታቱት",
+      "tts": "ይህ አሞኒያ፣ በቧንቧ ወደ ኦስትዋልድ ፋብሪካ ይሄዳል። ለዚህ ነው ብዙዎች የሚምታቱት።"
+    },
+    "contact": {
+      "sub": "Contact process፦ SO₂ → SO₃ → H₂SO₄ · catalyst = V₂O₅",
+      "tts": "በኮንታክት ሂደት ደግሞ፣ ሰልፈሪክ አሲድ ይሰራል። ካታሊስቱ ቫናዲየም ፔንታ ኦክሳይድ ነው።"
+    },
+    "gauze": {
+      "sub": "Ostwald converter፦ NH₃ እና አየር በጋለ Pt–Rh gauze (ወንፊት) ውስጥ ያልፋሉ",
+      "tts": "አሁን ወደ ኦስትዋልድ ማሽኑ ውስጥ እንግባ። አሞኒያና አየር፣ በጋለ የፕላቲነም ወንፊት ውስጥ ያልፋሉ።"
+    },
+    "atoms": {
+      "sub": "≈ 900 °C፦ 4NH₃ + 5O₂ → 4NO + 6H₂O — አተሞቹ በ Pt ላይ እንደገና ይደራጃሉ",
+      "tts": "ሙቀቱ ዘጠኝ መቶ ዲግሪ ያህል ነው። በፕላቲነሙ ላይ፣ አሞኒያ ናይትሪክ ኦክሳይድና ውሃ ይሆናል።"
+    },
+    "acid": {
+      "sub": "2NO + O₂ → 2NO₂ (ቡናማ ጋዝ) · 3NO₂ + H₂O → 2HNO₃ + NO",
+      "tts": "ናይትሪክ ኦክሳይድ ከአየር ጋር፣ ቡናማ ጋዝ ይሆናል። በውሃ ሲሟሟ ደግሞ፣ ናይትሪክ አሲድ ይሆናል!"
+    },
+    "match": {
+      "sub": "Catalyst ማዛመጃ፦ Fe → Haber · Pt → Ostwald · V₂O₅ → Contact",
+      "tts": "አይረን ለሀበር። ፕላቲነም ለኦስትዋልድ። ቫናዲየም ፔንታ ኦክሳይድ ለኮንታክት።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ D · Pt (platinum)",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ዲ፣ ፕላቲነም ነው።"
+    },
+    "why": {
+      "sub": "A CuO የትኛውም ፋብሪካ catalyst አይደለም · B Fe → Haber (NH₃) · C V₂O₅ → Contact (H₂SO₄)",
+      "tts": "ኤ ኮፐር ኦክሳይድ እዚህ አይገባም። ቢ አይረን የሀበር ነው። ሲ ቫናዲየም ፔንታ ኦክሳይድ የኮንታክት ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ NH₃ ለመስራት → Fe · NH₃ ን ለማቃጠል (→ HNO₃) → Pt",
+      "tts": "የፈተና ምክር። አሞኒያ ለመስራት አይረን። አሞኒያን ለማቃጠል ፕላቲነም!"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ NH₃ → Fe (Haber) · HNO₃ → Pt (Ostwald) · H₂SO₄ → V₂O₅ (Contact)",
+      "tts": "አሞኒያ በአይረን። ናይትሪክ አሲድ በፕላቲነም። ሰልፈሪክ አሲድ በቫናዲየም ፔንታ ኦክሳይድ።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 5",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አምስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 4፦ HNO₃ በሚሰራበት Ostwald process ውስጥ catalyst የትኛው ነው?",
+      "tts": "ጥያቄ አራት። በኦስትዋልድ ሂደት፣ ናይትሪክ አሲድ ሲሰራ፣ ካታሊስቱ የትኛው ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_map": {
+      "sub": "ወጥመዱ፦ NH₃ በ Fe ይሰራል (Haber) — ከዚያ ወደ Ostwald ይሄዳል",
+      "tts": "ወጥመዱ ይህ ነው። አሞኒያ የሚሰራው በአይረን ነው። ከዚያ ወደ ኦስትዋልድ ፋብሪካ ይሄዳል።"
+    },
+    "tt_gauze": {
+      "sub": "እዚያ NH₃ በጋለ Pt gauze ላይ ይቃጠላል (≈900 °C) → NO → NO₂ → HNO₃",
+      "tts": "እዚያ አሞኒያ፣ በጋለ የፕላቲነም ወንፊት ላይ ይቃጠላል። ከዚያ ናይትሪክ አሲድ ይሆናል።"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ NH₃ ለመስራት → Fe · ለማቃጠል → Pt!",
+      "tts": "አስታውሱ። አሞኒያ ለመስራት አይረን፣ ለማቃጠል ፕላቲነም!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 5 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ አምስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  }
+}
