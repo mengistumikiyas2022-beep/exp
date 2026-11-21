@@ -56,6 +56,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: promote History Q4's `GeoMap`/`china_map(w, center)` (lon/lat window map in its thumbnails.py) to a shared map helper.
 
 ## Upgrade log
+- 2026-11-21 · `tools/wait_ep.sh EP`: one reusable build waiter (matches the exact episode name, so a prefix like
+  `q04` can never catch a sibling's result), replacing hand-typed until-loops.
 - 2026-11-21 · Brief: new Manim pitfall rule, no `.color = …` on groups (it recoloured a Geography Q4 draft's pillar labels
   into their pillars); authors get it from the start instead of finding it in a render.
 - 2026-11-21 · `check_queued.sh`: skips the episode being built, dry-runs into a scratch media dir (never an episode's
