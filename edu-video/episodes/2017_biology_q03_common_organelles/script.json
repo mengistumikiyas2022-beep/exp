@@ -1,0 +1,164 @@
+{
+  "episode": "2017_biology_q03_common_organelles",
+  "series": "2017_biology",
+  "question_no": 3,
+  "title_am": "2017 ማትሪክ ባዮሎጂ · ጥያቄ 3 — Animal vs plant cell: which organelles are common?",
+  "source": "Grade 12 national (university entrance) exam, Biology, 2017 E.C., Question 3 — verbatim from the series manifest series/2017_biology.json (third-party archive; internal only)",
+  "question": {
+    "n": 3,
+    "stem": "From the following alternatives select the common features that are found both in animal and plant cells.",
+    "options": {
+      "A": "Cell membrane, nucleus, cytoplasm, lysosome and Golgi apparatus",
+      "B": "Cell membrane, nucleus, cytoplasm, mitochondria and endoplasmic reticulum",
+      "C": "Cell membrane, nucleus, cytoplasm, chloroplast and Golgi apparatus",
+      "D": "Cell membrane, nucleus, cytoplasm, large vacuole and Golgi apparatus"
+    },
+    "key": "B"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "animal cell እና plant cell — ሁለቱም ያላቸው የትኛው ነው? lysosome ወይስ mitochondria?",
+      "tts": "እንስሳና ዕፅዋት ሴል፣ ሁለቱም ያላቸው የትኛው ነው? ላይሶዞም፣ ወይስ ማይቶኮንድሪያ?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ባዮሎጂ — ጥያቄ 3። ጥያቄ በጥያቄ እንፈታለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ባዮሎጂ፣ ጥያቄ ቁጥር ሶስት። ጥያቄ በጥያቄ እንፈታለን።"
+    },
+    "q1": {
+      "sub": "በእንስሳም በዕፅዋትም ሴል ውስጥ የሚገኙትን የጋራ ክፍሎች ምረጡ",
+      "tts": "ጥያቄው እንዲህ ይላል። በእንስሳም፣ በዕፅዋትም ሴል ውስጥ፣ የሚገኙትን የጋራ ክፍሎች ምረጡ።"
+    },
+    "opts": {
+      "sub": "A lysosome · B mitochondria + endoplasmic reticulum · C chloroplast · D large vacuole",
+      "tts": "ኤ፣ ላይሶዞም። ቢ፣ ማይቶኮንድሪያና ኢንዶፕላዝሚክ ሬቲኩለም። ሲ፣ ክሎሮፕላስት። ዲ፣ ትልቅ ቫኩዎል።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች A ይመርጣሉ — lysosome የተለመደ ስም ስለሆነ። ግን በplant cell ውስጥ አለ?",
+      "tts": "ብዙዎች ኤን ይመርጣሉ፣ ላይሶዞም የተለመደ ስም ስለሆነ። ግን፣ በዕፅዋት ሴል ውስጥ አለ?"
+    },
+    "cells": {
+      "sub": "ሁለቱን ሴሎች እንሳል፦ animal cell ክብ ነው · plant cell ግን cell wall፣ ትልቅ vacuole እና chloroplast አለው",
+      "tts": "ሁለቱን ሴሎች እንሳል። የእንስሳ ሴል ክብ ነው። የዕፅዋት ሴል ግን፣ ሴል ዎል፣ ትልቅ ቫኩዎልና ክሎሮፕላስት አለው።"
+    },
+    "venn": {
+      "sub": "ሁለቱም ያላቸው → መሃል፦ nucleus · mitochondria · endoplasmic reticulum · Golgi",
+      "tts": "ሁለቱም ያላቸው፣ ወደ መሃል። ኒውክሊየስ፣ ማይቶኮንድሪያ፣ ኢንዶፕላዝሚክ ሬቲኩለም፣ ጎልጂ።"
+    },
+    "sides": {
+      "sub": "animal ብቻ፦ lysosome · centriole   plant ብቻ፦ chloroplast · large vacuole · cell wall",
+      "tts": "የእንስሳ ብቻ፣ ላይሶዞምና ሴንትሪዮል። የዕፅዋት ብቻ፣ ክሎሮፕላስት፣ ትልቅ ቫኩዎልና ሴል ዎል።"
+    },
+    "club": {
+      "sub": "መሃሉ club ነው — በሩ ላይ ዘበኛ አለ። membership card ላይ ሁለቱም ሴሎች ከሌሉ አይገባም!",
+      "tts": "መሃሉ ክለብ ነው። በሩ ላይ ዘበኛ አለ። ሁለቱም ሴሎች ከሌሉ፣ አይገባም!"
+    },
+    "checkA": {
+      "sub": "ምርጫ A፦ ሶስቱ እና Golgi ይገባሉ · lysosome ግን ስሙ ዝርዝሩ ላይ የለም!",
+      "tts": "ምርጫ ኤ። ሶስቱና ጎልጂ ይገባሉ። ላይሶዞም ግን፣ ስሙ ዝርዝሩ ላይ የለም!"
+    },
+    "checkB": {
+      "sub": "ምርጫ B፦ mitochondria ይገባል · endoplasmic reticulum ይገባል — አምስቱም ገቡ!",
+      "tts": "ምርጫ ቢ። ማይቶኮንድሪያ ይገባል። ኢንዶፕላዝሚክ ሬቲኩለምም ይገባል። አምስቱም ገቡ!"
+    },
+    "checkCD": {
+      "sub": "C፦ chloroplast የplant ብቻ ነው · D፦ large vacuole እንዲሁ — ሁለቱም ተመለሱ!",
+      "tts": "ሲ፣ ክሎሮፕላስት የዕፅዋት ብቻ ነው። ዲ፣ ትልቅ ቫኩዎልም እንዲሁ። ሁለቱም ተመለሱ!"
+    },
+    "note": {
+      "sub": "ማስታወሻ፦ ዕፅዋትም የሚፈጩ (lytic) vacuoles አሏቸው — በtextbook ግን lysosome የanimal cell ክፍል ነው",
+      "tts": "ማስታወሻ። ዕፅዋትም፣ የሚፈጩ ቫኩዎሎች አሏቸው። በመማሪያ መጽሐፍ ግን፣ ላይሶዞም የእንስሳ ነው።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+    },
+    "why": {
+      "sub": "A · lysosome → animal ብቻ   C · chloroplast → plant ብቻ   D · large vacuole → plant ብቻ",
+      "tts": "ኤ ላይሶዞም የእንስሳ ብቻ። ሲ ክሎሮፕላስት የዕፅዋት ብቻ። ዲ ትልቅ ቫኩዎልም የዕፅዋት ብቻ።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ ኃይል ሁሉም ሴል ይፈልጋል → mitochondria የጋራ · ፀሐይ የሚጠቀሙት ዕፅዋት ብቻ → chloroplast",
+      "tts": "የፈተና ምክር። ኃይል፣ ሁሉም ሴል ይፈልጋል። ፀሐይን ግን፣ ዕፅዋት ብቻ ይጠቀማሉ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ ሁለቱም = mitochondria · animal ብቻ = lysosome · plant ብቻ = chloroplast",
+      "tts": "ሁለቱም ማይቶኮንድሪያ አላቸው። ላይሶዞም የእንስሳ ብቻ ነው። ክሎሮፕላስት የዕፅዋት ብቻ ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 4",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አራትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 3፦ animal እና plant cell ሁለቱም ያላቸው ክፍሎች የትኞቹ ናቸው?",
+      "tts": "ጥያቄ ሶስት። የእንስሳና የዕፅዋት ሴል፣ ሁለቱም ያላቸው ክፍሎች የትኞቹ ናቸው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_demo": {
+      "sub": "ሁለቱም፦ mitochondria + ER · animal ብቻ፦ lysosome · plant ብቻ፦ chloroplast + large vacuole",
+      "tts": "ሁለቱም ሴሎች፣ ማይቶኮንድሪያና ኢንዶፕላዝሚክ ሬቲኩለም አላቸው። ላይሶዞም፣ የእንስሳ ብቻ ነው። ክሎሮፕላስትና ትልቅ ቫኩዎል፣ የዕፅዋት ብቻ ናቸው።"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ mitochondria → የጋራ · chloroplast → plant ብቻ!",
+      "tts": "አስታውሱ። ማይቶኮንድሪያ የጋራ ነው። ክሎሮፕላስት የዕፅዋት ብቻ ነው!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 4 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ አራት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "cells",
+      "venn",
+      "sides",
+      "club",
+      "checkA",
+      "checkB",
+      "checkCD",
+      "note",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_demo",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 3 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "cells": "Animal cell vs plant cell",
+    "venn": "Venn diagram: የጋራ ክፍሎች",
+    "club": "የ'ሁለቱም' club ዘበኛ (checking A–D)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}
