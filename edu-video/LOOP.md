@@ -51,11 +51,12 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 - Backlog: a runtime warning when an episode assigns `.color = …` on a VGroup (do it between builds; the brief rule is in).
 
-- Backlog: `beat_answer` in TikTok puts the ANSWER tag over the end of a long answer ("Hwang Ho Vall…"): shrink the tag or move it
-  to the row's empty end / above the row. Do it between builds and dry-run queued episodes after.
 - Backlog: promote History Q4's `GeoMap`/`china_map(w, center)` (lon/lat window map in its thumbnails.py) to a shared map helper.
 
 ## Upgrade log
+- 2026-11-21 · `beat_answer`: when the option text runs under the ANSWER tag, the tag now rides on the row's top border
+  (smaller, opaque plate) instead of covering the answer's own last words ("Hwang Ho Vall…", "…positive x-axis").
+  First seen live in Economics Q4's TikTok; verify on its contact sheet.
 - 2026-11-21 · `tools/wait_ep.sh EP`: one reusable build waiter (matches the exact episode name, so a prefix like
   `q04` can never catch a sibling's result), replacing hand-typed until-loops.
 - 2026-11-21 · Brief: new Manim pitfall rule, no `.color = …` on groups (it recoloured a Geography Q4 draft's pillar labels

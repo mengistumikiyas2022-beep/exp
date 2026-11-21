@@ -447,10 +447,13 @@ class QAScene(VoiceScene):
         if tag.height > row[0].height - 0.1:
             tag.scale_to_fit_height(row[0].height - 0.1)
             inside_x = row[0].get_right()[0] - 0.85 - tag.width / 2
-        # Always inside the answer's own row (right side, before the ✓): if the option text runs that far, the tag
-        # covers the end of the answer's own text — never a neighbouring row. Opaque plate keeps it readable.
+        # Inside the answer's own row (right side, before the ✓) when the option text leaves room. When the text runs
+        # that far, the tag would hide the answer's own deciding words ("…positive x-axis"), so it rides on the row's
+        # top border instead, smaller, on an opaque plate: the full answer text stays readable.
         tag.move_to([inside_x, row[0].get_y(), 0]).set_z_index(15)
         if inside_x - tag.width / 2 <= content_right + 0.2:
+            tag.scale_to_fit_height(min(tag.height, max(0.26, row[0].height * 0.5)))
+            tag.move_to([row[0].get_right()[0] - 0.85 - tag.width / 2, row[0].get_top()[1], 0])
             plate = BackgroundRectangle(tag, color="#2A2610", fill_opacity=1, buff=0.06).set_z_index(14)
             tag = VGroup(plate, tag)
         self.play(row[0].animate.set_stroke(C_ACC, width=7).set_fill("#2A2610", opacity=1),
