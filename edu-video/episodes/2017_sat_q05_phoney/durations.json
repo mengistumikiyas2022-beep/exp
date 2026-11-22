@@ -83,5 +83,20 @@
   "file": "meter.wav",
   "dur": 9.32,
   "hash": "f061d2d7ba"
+ },
+ "opp": {
+  "file": "opp.wav",
+  "dur": 9.95,
+  "hash": "dc7e3f554a"
+ },
+ "twins": {
+  "file": "twins.wav",
+  "dur": 9.52,
+  "hash": "7d1a171eb7"
+ },
+ "funny": {
+  "file": "funny.wav",
+  "dur": 9.25,
+  "hash": "186e8146f1"
  }
 }
