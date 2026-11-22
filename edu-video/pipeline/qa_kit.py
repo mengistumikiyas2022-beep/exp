@@ -375,9 +375,21 @@ class QAScene(VoiceScene):
     def beat_highlight_word(self, c, frac=0.5):
         """Pulse the highlighted word(s) (e.g. 'not') in the stem."""
         grp = self.q_hl if len(self.q_hl) else self.q_stem
-        box = SurroundingRectangle(grp, color=C_BAD, buff=0.08, corner_radius=0.08)
-        # Tight sides: a word space is ~0.1 wide, so a 0.08 side buff touched the next word ("governance|of").
-        box.stretch_to_fit_width(grp.width + 0.06)
+        # One box per stem line the highlight sits on: a phrase that wraps ("in | common") used to get a single box
+        # spanning the full width of both lines. Tight sides: a word space is ~0.1 wide ("governance|of").
+        lines = []
+        for g in (grp if len(self.q_hl) else [grp]):
+            for ln in lines:
+                if abs(ln[0].get_y() - g.get_y()) < 0.15:
+                    ln.append(g); break
+            else:
+                lines.append([g])
+        box = VGroup()
+        for ln in lines:
+            piece = VGroup(*ln)
+            b = SurroundingRectangle(piece, color=C_BAD, buff=0.08, corner_radius=0.08)
+            b.stretch_to_fit_width(piece.width + 0.06)
+            box.add(b)
         self.sfx("pop", -10)
         self.play(Create(box), grp.animate.scale(1.25), run_time=c.t(frac * 0.5))
         self.play(grp.animate.scale(1 / 1.25), Wiggle(box), run_time=c.left(0.7))

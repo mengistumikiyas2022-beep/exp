@@ -1,0 +1,173 @@
+{
+  "episode": "2017_history_q05_writing_systems",
+  "series": "2017_history",
+  "question_no": 5,
+  "title_am": "2017 ማትሪክ ታሪክ · ጥያቄ 5 — የግብፅ፣ የሜሶፖታሚያና የቻይና የጋራ ስኬት",
+  "source": "Grade 12 national (university entrance) exam, History (Social Science), 2017 E.C., Question 5 — verbatim from the series manifest (internal only). No key supplied; answer determined independently (D, development of writing systems; see question.md answer check).",
+  "question": {
+    "n": 5,
+    "stem": "Which of the following achievements did ancient civilizations of Egypt, Mesopotamia and China have in common?",
+    "options": {
+      "A": "Construction of huge tombs",
+      "B": "Rule by religious authorities",
+      "C": "Permanent peaceful relations with neighbors",
+      "D": "Development of writing systems"
+    },
+    "key": "D"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "ግብፅ፣ Mesopotamia እና ቻይና በጋራ የነበራቸው… ግዙፍ መቃብር ነው ወይስ ጽሑፍ?",
+      "tts": "ግብፅ፣ ሜሶፖታሚያና ቻይና፣ በጋራ የነበራቸው፣ ግዙፍ መቃብር ነው፣ ወይስ ጽሑፍ?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ታሪክ — ጥያቄ 5። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ታሪክ፣ ጥያቄ ቁጥር አምስት። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "የጥንቷ ግብፅ፣ Mesopotamia እና ቻይና ሥልጣኔዎች በጋራ (in common) የነበራቸው ስኬት የትኛው ነው?",
+      "tts": "ጥያቄው እንዲህ ይላል። የጥንቷ ግብፅ፣ የሜሶፖታሚያና የቻይና ሥልጣኔዎች፣ በጋራ የነበራቸው ስኬት፣ የትኛው ነው?"
+    },
+    "opts": {
+      "sub": "A ግዙፍ መቃብሮች · B የሃይማኖት መሪዎች አገዛዝ · C ዘላቂ ሰላም · D የጽሑፍ ሥርዓት",
+      "tts": "አማራጮቹ፣ ኤ ግዙፍ መቃብሮች፣ ቢ የሃይማኖት መሪዎች አገዛዝ፣ ሲ ዘላቂ ሰላም፣ እና ዲ የጽሑፍ ሥርዓት ናቸው።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች የግብፅ pyramids ስለሚታወሷቸው A ይመርጣሉ… ግን 'in common' ማለት ምን ማለት ነው?",
+      "tts": "ብዙዎች፣ የግብፅ ፒራሚዶች ስለሚታወሷቸው፣ ኤን ይመርጣሉ። ግን፣ በጋራ ማለት ምን ማለት ነው?"
+    },
+    "rule": {
+      "sub": "in common = ለሶስቱም እውነት መሆን አለበት · አንዱ ላይ ቢወድቅ ምርጫው ይወድቃል",
+      "tts": "በጋራ ማለት፣ ለሶስቱም እውነት መሆን አለበት። አንዱ ላይ ብቻ ቢወድቅ፣ ምርጫው ይወድቃል።"
+    },
+    "tombs": {
+      "sub": "ግብፅ → pyramids · ቻይና → ትላልቅ የነገሥታት መቃብሮች · Mesopotamia → ziggurat",
+      "tts": "ግብፅ፣ ፒራሚዶችን ገነባች። ቻይናም፣ ትላልቅ የነገሥታት መቃብሮች ነበሯት። ሜሶፖታሚያ ግን፣ በዚጉራቷ ትታወቃለች።"
+    },
+    "ziggurat": {
+      "sub": "ziggurat መቃብር አይደለም — ቤተ መቅደስ (temple) ነው → A ለሶስቱም አይሠራም",
+      "tts": "ዚጉራት ግን መቃብር አይደለም፣ ቤተ መቅደስ ነው። ስለዚህ፣ ኤ ለሶስቱም አይሠራም።"
+    },
+    "religion": {
+      "sub": "B: ሃይማኖት በሶስቱም አስፈላጊ ነበር፤ ዋና ገዢዎቹ ግን ነገሥታት ነበሩ (pharaoh · king · king)",
+      "tts": "ቢ ደግሞ፣ ሃይማኖት በሶስቱም አስፈላጊ ነበር። ዋና ገዢዎቹ ግን፣ ነገሥታት ነበሩ።"
+    },
+    "war": {
+      "sub": "C: 'permanent peace'? ሶስቱም ከጎረቤቶቻቸው ጋር ብዙ ጦርነቶችን አድርገዋል",
+      "tts": "ሲ፣ ዘላቂ ሰላም ይላል። ሶስቱም ግን፣ ከጎረቤቶቻቸው ጋር፣ ብዙ ጦርነቶችን አድርገዋል።"
+    },
+    "egypt": {
+      "sub": "D: ግብፅ → hieroglyphs (የሥዕል ጽሑፍ) · በድንጋይና በpapyrus ላይ",
+      "tts": "ዲ፣ ጽሑፍስ? ግብፅ፣ ሃይሮግሊፍ የተባለ የሥዕል ጽሑፍ ነበራት። በድንጋይና በፓፒረስ ላይ ይጽፉ ነበር።"
+    },
+    "meso": {
+      "sub": "Mesopotamia → cuneiform (Sumer ≈3200 BCE) · በሸምበቆ ብዕር በእርጥብ ሸክላ ላይ የሽብልቅ ምልክቶች",
+      "tts": "ሜሶፖታሚያ፣ ኪዩኒፎርም ነበራት። በሸምበቆ ብዕር፣ በእርጥብ ሸክላ ላይ፣ የሽብልቅ ምልክቶችን ይጫኑ ነበር።"
+    },
+    "china": {
+      "sub": "ቻይና → Shang oracle-bone script · የዛሬው Chinese characters ቅድመ አያት",
+      "tts": "ቻይናም፣ በሻንግ ዘመን፣ በአጥንት ላይ ትጽፍ ነበር። ይህ ጽሑፍ፣ የዛሬው የቻይንኛ ፊደል ቅድመ አያት ነው።"
+    },
+    "table": {
+      "sub": "ሰንጠረዡ፦ ለሶስቱም ✓ ያገኘው D ብቻ ነው",
+      "tts": "እስኪ ሰንጠረዡን እንይ። ለሶስቱም ምልክት ያገኘው፣ ዲ ብቻ ነው።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ D — Development of writing systems",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ዲ ነው።"
+    },
+    "why": {
+      "sub": "A → Mesopotamia አይሠራም · B → ገዢዎቹ ነገሥታት · C → ጦርነቶች ነበሩ",
+      "tts": "መቃብር ለሜሶፖታሚያ አይሠራም። ገዢዎቹ ነገሥታት ነበሩ። ሶስቱም ተዋግተዋል።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ 'in common' → እያንዳንዱን ምርጫ ለሶስቱም ፈትሹ · አንዱ ላይ ቢወድቅ ውድቅ ነው",
+      "tts": "የፈተና ምክር። በጋራ ሲባል፣ እያንዳንዱን ምርጫ ለሶስቱም ፈትሹ። አንዱ ላይ ቢወድቅ፣ ውድቅ ነው።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ Egypt → hieroglyphs · Mesopotamia → cuneiform · China → oracle-bone script",
+      "tts": "ግብፅ ሃይሮግሊፍ ነበራት። ሜሶፖታሚያ ኪዩኒፎርም ነበራት። ቻይና በአጥንት ላይ ጻፈች።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 6",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ስድስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ታሪክ ጥያቄ 5፦ ግብፅ፣ Mesopotamia እና ቻይና በጋራ የነበራቸው ስኬት የትኛው ነው?",
+      "tts": "ጥያቄ አምስት። ግብፅ፣ ሜሶፖታሚያና ቻይና፣ በጋራ የነበራቸው ስኬት፣ የትኛው ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_rule": {
+      "sub": "in common = ለሶስቱም · ziggurat ግን መቃብር ሳይሆን ቤተ መቅደስ ነው → A ይወድቃል",
+      "tts": "በጋራ ማለት፣ ለሶስቱም ማለት ነው። የሜሶፖታሚያ ዚጉራት ግን፣ መቃብር ሳይሆን ቤተ መቅደስ ነው።"
+    },
+    "tt_write": {
+      "sub": "ጽሑፍ ግን ሶስቱም ነበራቸው፦ hieroglyphs · cuneiform · oracle-bone script",
+      "tts": "ጽሑፍ ግን ሶስቱም ነበራቸው። ሃይሮግሊፍ፣ ኪዩኒፎርም፣ እና በአጥንት ላይ የተጻፈ ጽሑፍ።"
+    },
+    "tt_others": {
+      "sub": "B → ገዢዎቹ ነገሥታት ነበሩ · C → ሶስቱም ተዋግተዋል",
+      "tts": "ገዢዎቹ ደግሞ ነገሥታት ነበሩ። ሶስቱም፣ ጦርነትም አድርገዋል።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 6 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ስድስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "rule",
+      "tombs",
+      "ziggurat",
+      "religion",
+      "war",
+      "egypt",
+      "meso",
+      "china",
+      "table",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_rule",
+      "tt_write",
+      "tt_others",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 5 እና ወጥመዱ (Question & trap)",
+    "rule": "'በጋራ' ማለትና መቃብሮቹ (In common & the tombs)",
+    "religion": "አገዛዝና ጦርነት (Rulers & wars)",
+    "egypt": "ሶስቱ የጽሑፍ ሥርዓቶች (Three writing systems)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}
