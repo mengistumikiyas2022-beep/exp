@@ -298,6 +298,16 @@ dictionary gives "confident" as a synonym of *content*. Please have an English t
 - Kept historical claims modest: only the well-known c. 3200 BCE date for Sumerian cuneiform (in a subtitle only);
   "China's large royal tombs" is said without dates.
 
+## history_q06_aksum_christianity — video answer **?** (not built yet)
+
+- No key supplied; the answer is our own: **A, ≈ 80 % confidence.**
+- Nuance: "rapidly" is the textbook framing relative to before (a few foreign merchants). Among ordinary people the
+  spread took time and accelerated with the Nine Saints (late 5th century). The video says "with state support it
+  spread faster than before" and shows the Nine Saints' boost honestly (curve: flat → rising → faster).
+- B, C and D are clearly wrong under standard textbook history, so A is the best answer even with the "rapidly" nuance.
+  C is the main trap (bishops of the Ethiopian church came from Alexandria for centuries).
+- Claims kept standard and modest; dates only "4th century" and "late 5th century".
+
 ## maths_natural_q06_sine_graph — video answer **?**
 
 No key in the manifest, so the answer is my own. Confidence ≈ 99 %.

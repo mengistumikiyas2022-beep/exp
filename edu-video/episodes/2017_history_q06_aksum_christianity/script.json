@@ -1,0 +1,152 @@
+{
+  "episode": "2017_history_q06_aksum_christianity",
+  "series": "2017_history",
+  "question_no": 6,
+  "title_am": "2017 ማትሪክ ታሪክ · ጥያቄ 6 — ክርስትና በአክሱም",
+  "source": "Grade 12 national (university entrance) exam, History (Social Science), 2017 E.C., Question 6 — verbatim from the series manifest (internal only). No key supplied; answer determined independently (A; see question.md answer check, ~80 % confidence).",
+  "question": {
+    "n": 6,
+    "stem": "Which of the following is true about Christianity in Aksum?",
+    "options": {
+      "A": "It spread rapidly after it became a state religion.",
+      "B": "It suffered a lot of attack and persecution by the state.",
+      "C": "It was introduced by Egyptian missionaries and monks.",
+      "D": "It led to the weakening of the power of the kings."
+    },
+    "key": null
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "ክርስትና ወደ አክሱም የገባው በግብፅ መነኮሳት ነው… ወይስ በንጉሡ ቤተ መንግሥት?",
+      "tts": "ክርስትና ወደ አክሱም የገባው፣ በግብፅ መነኮሳት ነው፣ ወይስ በንጉሡ ቤተ መንግሥት?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ታሪክ — ጥያቄ 6። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ታሪክ፣ ጥያቄ ቁጥር ስድስት። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "በአክሱም ስለነበረው ክርስትና (Christianity in Aksum) ከሚከተሉት ውስጥ ትክክል (true) የሆነው የትኛው ነው?",
+      "tts": "ጥያቄው እንዲህ ይላል። በአክሱም ስለነበረው ክርስትና፣ ከሚከተሉት ውስጥ፣ ትክክል የሆነው የትኛው ነው?"
+    },
+    "opts": {
+      "sub": "A የመንግሥት ሃይማኖት ከሆነ በኋላ በፍጥነት ተስፋፋ · B በመንግሥት ብዙ ጥቃትና ስደት ደረሰበት",
+      "tts": "ኤ፣ የመንግሥት ሃይማኖት ከሆነ በኋላ፣ በፍጥነት ተስፋፋ። ቢ፣ በመንግሥት ብዙ ጥቃትና ስደት ደረሰበት።"
+    },
+    "opts2": {
+      "sub": "C በግብፅ ሚሲዮናውያንና መነኮሳት ገባ · D የነገሥታቱን ሥልጣን አዳከመ",
+      "tts": "ሲ፣ በግብፅ ሚሲዮናውያንና መነኮሳት ገባ። ዲ፣ የነገሥታቱን ሥልጣን አዳከመ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች C ይመርጣሉ — ጳጳሳቱ ለዘመናት ከግብፅ (Alexandria) ይመጡ ነበርና… ግን መጀመሪያ ያመጣው ማን ነው?",
+      "tts": "ብዙዎች ሲን ይመርጣሉ። ጳጳሳቱ ለዘመናት ከግብፅ ይመጡ ነበርና። ግን፣ መጀመሪያ ያመጣው ማን ነው?"
+    },
+    "voyage": {
+      "sub": "4ኛው ክፍለ ዘመን፦ Frumentius የተባለ ሶርያዊ (Syrian) ክርስቲያን ወጣት በRed Sea በመርከብ ተጓዘ",
+      "tts": "በአራተኛው ክፍለ ዘመን፣ ፍሬምናጦስ የተባለ ሶርያዊ ክርስቲያን ወጣት፣ በቀይ ባሕር በመርከብ ተጓዘ።"
+    },
+    "court": {
+      "sub": "Frumentius ወደ አክሱም ቤተ መንግሥት ተወሰደ — ወጣቱን ልዑል Ezana አስተማረ",
+      "tts": "ፍሬምናጦስ፣ ወደ አክሱም ቤተ መንግሥት ተወሰደ። እዚያም፣ ወጣቱን ልዑል ኢዛናን አስተማረ።"
+    },
+    "ezana": {
+      "sub": "ንጉሥ Ezana ክርስትናን ተቀበለ → የመንግሥት ሃይማኖት (state religion) ሆነ · ሳንቲሙም ተለወጠ",
+      "tts": "ንጉሥ ኢዛና፣ ክርስትናን ተቀበለ። ክርስትናም፣ የመንግሥት ሃይማኖት ሆነ።"
+    },
+    "salama": {
+      "sub": "Frumentius ወደ Alexandria ሄደ → Athanasius ጳጳስ አድርጎ ሾመው · አባ ሰላማ (Abba Salama)",
+      "tts": "ፍሬምናጦስ ወደ እስክንድርያ ሄደ። አትናቴዎስም ጳጳስ አድርጎ ሾመው፣ አባ ሰላማ ተባለ።"
+    },
+    "spread": {
+      "sub": "ከላይ ወደ ታች፦ ቤተ መንግሥት → መኳንንት (nobles) → ከተሞች (towns) → ገጠር (countryside)",
+      "tts": "ከዚያ ክርስትና፣ ከቤተ መንግሥት ወደ መኳንንት፣ ወደ ከተሞች፣ እና ወደ ገጠር ወረደ።"
+    },
+    "saints": {
+      "sub": "5ኛው ክፍለ ዘመን መጨረሻ፦ ዘጠኙ ቅዱሳን (Nine Saints) → መጻሕፍት ወደ ግዕዝ (Ge'ez) · ገዳማት",
+      "tts": "በአምስተኛው ክፍለ ዘመን መጨረሻ፣ ዘጠኙ ቅዱሳን መጡ። መጻሕፍትን ወደ ግዕዝ ተረጎሙ፣ ገዳማትንም መሠረቱ።"
+    },
+    "curve": {
+      "sub": "ከዚህ በፊት ክርስቲያኖቹ ጥቂት የውጭ ነጋዴዎች ነበሩ · state religion ከሆነ በኋላ በፍጥነት ተስፋፋ",
+      "tts": "ከዚህ በፊት፣ ጥቂት የውጭ ነጋዴዎች ብቻ ክርስቲያን ነበሩ። የመንግሥት ሃይማኖት ከሆነ በኋላ ግን፣ በፍጥነት ተስፋፋ።"
+    },
+    "persecute": {
+      "sub": "B? ክርስትና የነገሥታቱ ሃይማኖት ነበር — መንግሥቱ ጠበቀው እንጂ አላሳደደውም",
+      "tts": "ቢስ? ክርስትና የነገሥታቱ ሃይማኖት ነበር። መንግሥቱ ጠበቀው እንጂ፣ አላሳደደውም።"
+    },
+    "egypt": {
+      "sub": "C? ያስተዋወቀው ሶርያዊው Frumentius ነው · ግብፅ (Alexandria) ጳጳሱን ብቻ ሾመች",
+      "tts": "ሲም ትክክል አይደለም። ያስተዋወቀው፣ ሶርያዊው ፍሬምናጦስ ነው። ግብፅ፣ ጳጳሱን ብቻ ሾመች።"
+    },
+    "kings": {
+      "sub": "D? ተቃራኒው ነው — ቤተ ክርስቲያን ከዙፋኑ ጋር ተባበረች፣ የንጉሡን ሥልጣን አጠናከረች",
+      "tts": "ዲም ተቃራኒ ነው። ቤተ ክርስቲያን ከዙፋኑ ጋር ተባበረች፣ የንጉሡንም ሥልጣን አጠናከረች።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A — It spread rapidly after it became a state religion",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+    },
+    "why": {
+      "sub": "B → መንግሥቱ ጠበቀው · C → ያመጣው Frumentius · D → ሥልጣኑን አጠናከረ",
+      "tts": "መንግሥቱ ጠበቀው። ያመጣው ፍሬምናጦስ ነው። የነገሥታቱን ሥልጣን አጠናከረ።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ በአክሱም ክርስትና ከላይ ወደ ታች ተስፋፋ — ከንጉሡ ወደ ሕዝቡ",
+      "tts": "የፈተና ምክር። በአክሱም፣ ክርስትና ከላይ ወደ ታች ተስፋፋ። ከንጉሡ ጀምሮ ወደ ሕዝቡ ወረደ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ Ezana → state religion · Frumentius → አስተዋወቀ · Nine Saints → አስፋፉ",
+      "tts": "ኢዛና ክርስትናን ተቀበለ። ፍሬምናጦስ አስተዋወቀው። ዘጠኙ ቅዱሳን አስፋፉት።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 7",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሰባትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ታሪክ ጥያቄ 6፦ ስለ አክሱም ክርስትና ትክክል (true) የሆነው የትኛው ነው?",
+      "tts": "ጥያቄ ስድስት። ስለ አክሱም ክርስትና፣ ትክክል የሆነው የትኛው ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_story": {
+      "sub": "ሶርያዊው Frumentius ወደ ቤተ መንግሥት መጣ · ንጉሥ Ezana ክርስትናን state religion አደረገ",
+      "tts": "ሶርያዊው ፍሬምናጦስ፣ ወደ ቤተ መንግሥት መጣ። ንጉሥ ኢዛናም፣ ክርስትናን የመንግሥት ሃይማኖት አደረገ።"
+    },
+    "tt_spread": {
+      "sub": "ከዚያ፦ ቤተ መንግሥት → መኳንንት → ከተሞች → ገጠር · በፍጥነት ተስፋፋ",
+      "tts": "ከዚያ፣ ከቤተ መንግሥት ወደ መኳንንት፣ ወደ ከተሞችና ወደ ገጠር በፍጥነት ተስፋፋ።"
+    },
+    "tt_others": {
+      "sub": "B → መንግሥቱ አላሳደደውም · C → ግብፅ ጳጳሱን ብቻ ሾመች · D → ሥልጣኑን አጠናከረ",
+      "tts": "መንግሥቱ አላሳደደውም። ግብፅ ጳጳሱን ብቻ ሾመች። የንጉሡንም ሥልጣን አጠናከረ።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 7 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሰባት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": ["hook", "intro", "q1", "opts", "opts2", "pause", "trap", "voyage", "court", "ezana", "salama",
+                "spread", "saints", "curve", "persecute", "egypt", "kings", "answer", "why", "tip", "recap",
+                "next", "outro"],
+    "tiktok": ["hook", "tt_q", "tt_pause", "tt_story", "tt_spread", "tt_others", "answer", "tt_cta"]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 6 እና ወጥመዱ (Question & trap)",
+    "voyage": "ፍሬምናጦስና ንጉሥ ኢዛና (Frumentius & Ezana)",
+    "spread": "ከላይ ወደ ታች መስፋፋት (Spread from the top)",
+    "persecute": "B፣ C እና D ለምን ይወድቃሉ (Why B, C, D fail)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}
