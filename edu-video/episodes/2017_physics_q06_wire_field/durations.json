@@ -73,5 +73,20 @@
   "file": "flip.wav",
   "dur": 9.03,
   "hash": "040e41c6ad"
+ },
+ "formula": {
+  "file": "formula.wav",
+  "dur": 9.52,
+  "hash": "ca4fa3eb51"
+ },
+ "distance": {
+  "file": "distance.wav",
+  "dur": 10.37,
+  "hash": "a029a0ab93"
+ },
+ "current": {
+  "file": "current.wav",
+  "dur": 8.54,
+  "hash": "3d4132fef7"
  }
 }
