@@ -88,6 +88,8 @@ Grade 12 (matric / EUEE) students. The pipeline lives in `/home/user/exp/edu-vid
     run `manim --dry_run --media_dir <same> scenes.py YouTube` (and TikTok): it renders no frames but still prints the sync drift. Scale any
     fixed sequence of plays at the end of a cue to `c.left()` instead of hard-coding run_times. Render each at most 3 times. Check the log says `sync drift ... none` and has no `[qa_kit] WARNING` lines.
   - Make a contact sheet with ffmpeg (`fps=1/5,scale=480:-1,tile=4x6`) and LOOK at it with Read: no overlaps, nothing clipped, Ge'ez renders, TikTok inside the safe box, the answer never visible before the reveal.
+- **Short maths options** ("$20$ and $6$", "$\sqrt{29}$") are drawn big by `build_question` itself now — do not add a
+  local `enlarge_opts` (that doubled the size).
 - **Questions with a figure** (stem contains `[IMG:…]`): never show, download or reference the original image or its URL. The
   orchestrator describes the figure in your prompt (exact axes, ticks, key points); redraw it yourself in Manim (Axes/shapes),
   put it in the question card, and strip the `[IMG:…]` placeholder from everything shown and spoken.
