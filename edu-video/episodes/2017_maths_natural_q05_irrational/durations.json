@@ -78,5 +78,60 @@
   "file": "conveyor.wav",
   "dur": 7.96,
   "hash": "df9e0a5a9e"
+ },
+ "trick": {
+  "file": "trick.wav",
+  "dur": 11.28,
+  "hash": "133a9747fb"
+ },
+ "fracC": {
+  "file": "fracC.wav",
+  "dur": 6.34,
+  "hash": "e71a83ff11"
+ },
+ "jam": {
+  "file": "jam.wav",
+  "dur": 6.79,
+  "hash": "238867b1ad"
+ },
+ "tiles": {
+  "file": "tiles.wav",
+  "dur": 12.01,
+  "hash": "b6e10f4a81"
+ },
+ "zoom": {
+  "file": "zoom.wav",
+  "dur": 11.61,
+  "hash": "9d5116ddf9"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 7.67,
+  "hash": "f0a3581d56"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 7.84,
+  "hash": "d8b05bddad"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 12.17,
+  "hash": "4cd90ddbac"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 6.62,
+  "hash": "91e3479d2a"
+ },
+ "tt_abc": {
+  "file": "tt_abc.wav",
+  "dur": 9.01,
+  "hash": "f2696a9013"
+ },
+ "tt_d": {
+  "file": "tt_d.wav",
+  "dur": 6.64,
+  "hash": "097a8b8c80"
  }
 }
