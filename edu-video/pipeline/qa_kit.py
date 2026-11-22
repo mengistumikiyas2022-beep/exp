@@ -338,12 +338,13 @@ class QAScene(VoiceScene):
         else:
             stem = wrap(q["stem"], W, f_body, weight=BOLD, break_at=";")
             self.q_hl = VGroup()
-            for line in stem:  # colour the key word(s) ("not") on whichever line they fall
-                for h in highlight:
-                    g = find_word(line, h)
-                    if g is not None:
-                        g.set_color(C_BAD)
-                        self.q_hl.add(g)
+            for h in highlight:  # colour the key word(s) ("not") on whichever line they fall
+                hits = [g for g in (find_word(line, h) for line in stem) if g is not None]
+                if not hits and " " in h:   # phrase wrapped over a line break ("small | intestine"): word by word
+                    hits = [g for w in h.split() for g in (find_word(line, w) for line in stem) if g is not None]
+                for g in hits:
+                    g.set_color(C_BAD)
+                    self.q_hl.add(g)
         rows = VGroup()
         for letter, text in q["options"].items():
             lt = lat(letter, f_opt + 6, color=C_ACCENT, weight=BOLD)

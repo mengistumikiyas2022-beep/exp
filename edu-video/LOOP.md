@@ -68,9 +68,11 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 - Backlog: `beat_why_wrong` chips over the shared part of options when every row is full (Chemistry Q6 local `beat_why`); `readout` trailing-label alignment as digits change; Indicate on groups with a BackgroundRectangle recolours the plate.
 
-- Backlog: `build_question` highlight phrases should match across a line break ("small | intestine" in 9:16 found nothing; Biology Q6 used ("intestine",) for TikTok). Promote Biology Q6's `GutMap` / `villus()` (gut.py) for later digestion questions.
+- Backlog: promote Biology Q6's `GutMap` / `villus()` (gut.py) for later digestion questions.
 
 ## Upgrade log
+- 2026-11-22 · `build_question`: a highlight phrase that wraps over a line break ("small | intestine" in 9:16) falls back to
+  word-by-word matching instead of silently highlighting nothing; with the per-line boxes each piece gets its own box.
 - 2026-11-22 · `build_question`: found why short maths options stayed small (three episodes enlarged them locally): TeX
   at a given font size draws ~30 % smaller than Pango text, so ×1.8 only matched a plain row (measured 0.39 vs 0.41).
   Short bare-maths options now ×2.2 (×2.5 looked oversized beside the stem in a test still), longer maths options ×1.4 — they read as the big answers they are.
