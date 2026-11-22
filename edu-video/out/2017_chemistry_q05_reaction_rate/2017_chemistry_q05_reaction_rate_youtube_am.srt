@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:08,730
+ሳጥኑን ብናሰፋው ወይስ acid ን ብናቀጥነው — reaction rate ን የማይቀይረው የትኛው ነው?
+
+2
+00:00:08,966 --> 00:00:18,126
+የ2017 ማትሪክ ኬሚስትሪ — ጥያቄ 5። Reaction rate!
+
+3
+00:00:18,366 --> 00:00:27,086
+Solid reactants ባሉበት ምላሽ፣ reaction rate ን የማይነካው (NOT) factor የትኛው ነው?
+
+4
+00:00:27,333 --> 00:00:38,483
+A Volume · B Physical state · C Temperature · D Concentration
+
+5
+00:00:38,733 --> 00:00:46,323
+ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…
+
+6
+00:00:46,566 --> 00:00:55,996
+ብዙዎች D ይመርጣሉ — “solid concentration የለውም” ብለው። ግን solid ብቻውን አይሰራም!
+
+7
+00:00:56,233 --> 00:01:04,783
+Collision theory፦ particles ሲጋጩ ምላሽ ይፈጠራል — ብዙ እና ጠንካራ ግጭት → rate ↑
+
+8
+00:01:05,099 --> 00:01:12,639
+Gas፦ volume ↓ → concentration (pressure) ↑ → ብዙ ግጭት
+
+9
+00:01:12,966 --> 00:01:22,356
+Solid፦ particles ተጠጋግተው ታስረዋል — box ቢሰፋም ቢጠብም ምንም አይለወጥም
+
+10
+00:01:22,666 --> 00:01:32,346
+Vessel volume የሚሰራው በ gas concentration በኩል ብቻ ነው → solid ላይ ምንም አያደርግም
+
+11
+00:01:32,666 --> 00:01:42,446
+B · Physical state፦ lump → pieces → powder = surface area ↑ (96 → 192 → 384 cm²)
+
+12
+00:01:42,699 --> 00:01:50,959
+C · Temperature ↑ → particles ይፈጥናሉ → ብዙ ግጭቶች E ≥ Eₐ ያገኛሉ
+
+13
+00:01:51,266 --> 00:02:00,536
+D · Concentration፦ marble chips + HCl — concentrated acid → ብዙ H⁺ → ብዙ CO₂ አረፋ
+
+14
+00:02:00,866 --> 00:02:09,676
+እውነት ነው፦ solid ራሱ concentration የለውም — ግን አብሮት የሚሰራው acid አለው (textbook factor)
+
+15
+00:02:09,999 --> 00:02:13,629
+ትክክለኛው መልስ፦ A · Volume of reaction vessel
+
+16
+00:02:13,866 --> 00:02:22,886
+B → surface area · C → particle speed (E ≥ Eₐ) · D → ብዙ ግጭት — ሶስቱም rate ይቀይራሉ
+
+17
+00:02:23,133 --> 00:02:32,653
+የፈተና ምክር፦ Volume / pressure → gas ብቻ። Solid ላይ ምንም ውጤት የለውም!
+
+18
+00:02:32,966 --> 00:02:42,636
+ማጠቃለያ፦ rate ← ግጭት · surface area, T, concentration → rate ↑ · volume → gas ብቻ
+
+19
+00:02:42,899 --> 00:02:50,589
+ቀጣይ ክፍል፦ ጥያቄ 6
+
+20
+00:02:50,833 --> 00:02:58,913
+መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!

@@ -23,5 +23,65 @@
   "file": "tt_pause.wav",
   "dur": 2.1,
   "hash": "67b1fb623d"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.69,
+  "hash": "30ce694e4c"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.24,
+  "hash": "a22afbbf42"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 6.64,
+  "hash": "21edfecbbd"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 8.99,
+  "hash": "8db7580644"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 11.31,
+  "hash": "55a1b5eb6d"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 5.34,
+  "hash": "d04f306310"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 8.23,
+  "hash": "22a59e31f2"
+ },
+ "veg": {
+  "file": "veg.wav",
+  "dur": 6.59,
+  "hash": "087a40d885"
+ },
+ "banana": {
+  "file": "banana.wav",
+  "dur": 9.89,
+  "hash": "4347580200"
+ },
+ "beans": {
+  "file": "beans.wav",
+  "dur": 7.53,
+  "hash": "74b3f730b3"
+ },
+ "empty": {
+  "file": "empty.wav",
+  "dur": 6.32,
+  "hash": "432ebe143d"
+ },
+ "lipids": {
+  "file": "lipids.wav",
+  "dur": 11.21,
+  "hash": "bb92a0ead2"
  }
 }

@@ -65,7 +65,9 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - 2026-11-21 · `tools/record_kit.py EP URL`: records the published kit URL and rebuilds the catalogue in one step
   (replaces an inline python edit of kit_urls.json + a separate make_catalog run each episode).
 - 2026-11-21 · `wait_ep.sh` follows an episode's LATEST build: when a re-queued q.sh is pending it waits for the new
-  result instead of returning the earlier FAIL at once (History Q4 re-voice).
+  result instead of returning the earlier FAIL at once (History Q4 re-voice). Fixed same night: it first also counted
+  the *running* build as a re-queue and never fired (Physics Q5); now it waits for a new build only when the latest logged one
+  already has a result.
 - 2026-11-21 · `beat_highlight_word`: the stem highlight box hugs the word horizontally (0.03 per side instead of 0.08),
   so it no longer touches the next word ("good governance|of" in Geography Q4).
 - 2026-11-21 · `tools/stock_lines.py`: lists every voiced stock line (pause, outro, next, tt_cta, answer …) with how many
