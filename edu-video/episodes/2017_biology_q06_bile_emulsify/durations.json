@@ -53,5 +53,60 @@
   "file": "trap.wav",
   "dur": 11.66,
   "hash": "4f8069fc6d"
+ },
+ "map": {
+  "file": "map.wav",
+  "dur": 7.3,
+  "hash": "ba8d908c49"
+ },
+ "stomach": {
+  "file": "stomach.wav",
+  "dur": 10.32,
+  "hash": "5ac9f6ac7c"
+ },
+ "protease": {
+  "file": "protease.wav",
+  "dur": 7.7,
+  "hash": "ef68355e89"
+ },
+ "bile": {
+  "file": "bile.wav",
+  "dur": 9.44,
+  "hash": "426b25e11d"
+ },
+ "emulsify": {
+  "file": "emulsify.wav",
+  "dur": 9.88,
+  "hash": "e46942dce4"
+ },
+ "area": {
+  "file": "area.wav",
+  "dur": 8.66,
+  "hash": "552b219747"
+ },
+ "lipase": {
+  "file": "lipase.wav",
+  "dur": 8.67,
+  "hash": "853575bb74"
+ },
+ "villus": {
+  "file": "villus.wav",
+  "dur": 6.22,
+  "hash": "3d3229da24"
+ },
+ "lacteal": {
+  "file": "lacteal.wav",
+  "dur": 8.41,
+  "hash": "3a16da8370"
+ },
+ "colon": {
+  "file": "colon.wav",
+  "dur": 9.74,
+  "hash": "0f18db74ab"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 8.11,
+  "hash": "26699c2bb1"
  }
 }
