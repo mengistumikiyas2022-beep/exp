@@ -118,5 +118,25 @@
   "file": "tip.wav",
   "dur": 9.51,
   "hash": "1bef05d52b"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 8.28,
+  "hash": "c32ba9b762"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 6.99,
+  "hash": "bbf5b07625"
+ },
+ "tt_story": {
+  "file": "tt_story.wav",
+  "dur": 10.97,
+  "hash": "f5f67f6860"
+ },
+ "tt_spread": {
+  "file": "tt_spread.wav",
+  "dur": 8.51,
+  "hash": "47b31b9c67"
  }
 }
