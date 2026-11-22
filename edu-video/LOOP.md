@@ -79,6 +79,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: `readout(label_font="sans")` (labels are serif MathTex; Physics Q7 worked around it). Promote Physics Q7's `Lattice` / `Slab` (semiconductor lattice, drifting carriers) for Q8 onward.
 
 ## Upgrade log
+- 2026-11-22 · `tools/build_times.py`: per-episode build minutes from the queue log, the recent median and an ETA for
+  the queue — tells when to start the next author so a script is ready just as a build slot frees.
 - 2026-11-22 · `tools/thumb_check.py`: measures the bottom-right duration-stamp corner of each thumbnail. Found the grid
   thumbnail (ThumbGrid, copied across episodes) covered there in 50 of 58 episodes; fixed the template rule in the brief,
   patched History Q6 before its build, and `finish_episode.sh` now warns. (Grid is thumbnail C — A is the default upload.)
