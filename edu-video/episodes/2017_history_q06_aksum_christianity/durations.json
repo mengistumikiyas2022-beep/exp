@@ -28,5 +28,40 @@
   "file": "tt_cta.wav",
   "dur": 4.02,
   "hash": "352ad0ed2b"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 8.81,
+  "hash": "33e21fd490"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 11.92,
+  "hash": "b1ab0fd46b"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 10.98,
+  "hash": "c22103d1d5"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 10.58,
+  "hash": "fc8ea76c3d"
+ },
+ "opts2": {
+  "file": "opts2.wav",
+  "dur": 7.97,
+  "hash": "fe7c6c7cec"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 10.13,
+  "hash": "4dfd0b8878"
+ },
+ "voyage": {
+  "file": "voyage.wav",
+  "dur": 10.76,
+  "hash": "063af2a7ad"
  }
 }

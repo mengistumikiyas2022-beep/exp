@@ -1,0 +1,165 @@
+{
+  "episode": "2017_chemistry_q07_kc_direction",
+  "series": "2017_chemistry",
+  "question_no": 7,
+  "title_am": "2017 ማትሪክ ኬሚስትሪ · ጥያቄ 7 — Kc alone cannot predict the direction (Qc vs Kc)",
+  "source": "Grade 12 national (university entrance) exam, Chemistry, 2017 E.C., Question 7 — verbatim from the series manifest series/2017_chemistry.json (internal only)",
+  "question": {
+    "n": 7,
+    "stem": "At a particular temperature, the equilibrium constant, Kc = 0.36 for the reaction SO$_3$(g) ⇌ SO$_2$(g) + O$_2$(g). Which of the following predictions can be drawn from the given data?",
+    "options": {
+      "A": "It is not possible to predict the direction of the reaction.",
+      "B": "The reaction will proceed to the right.",
+      "C": "The reaction will proceed to the left.",
+      "D": "The reaction is at equilibrium."
+    },
+    "key": "A"
+  },
+  "voice_ref_cue": "intro",
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "k_means",
+      "k_end",
+      "qc",
+      "rule",
+      "missing",
+      "mix1",
+      "mix2",
+      "mix3",
+      "same",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "rule",
+      "missing",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 7 እና ወጥመዱ (Question & trap)",
+    "k_means": "ትንሽ Kc ምን ይነግረናል? (What Kc means)",
+    "qc": "Qc vs Kc፦ የአቅጣጫ ሕግ (Reaction quotient)",
+    "mix1": "ሶስት ምሳሌ mixtures (Same Kc, three outcomes)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  },
+  "cues": {
+    "hook": {
+      "sub": "Kc = 0.36 < 1 ። reaction ወደ ግራ (←) ይሄዳል ወይስ አቅጣጫውን መተንበይ አይቻልም?",
+      "tts": "ኬ ሲ ከአንድ ያንሳል። ታዲያ ምላሹ ወደ ግራ ይሄዳል፣ ወይስ አቅጣጫውን መተንበይ አይቻልም?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ኬሚስትሪ — ጥያቄ 7። Chemical equilibrium!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ኬሚስትሪ፣ ጥያቄ ቁጥር ሰባት።"
+    },
+    "q1": {
+      "sub": "በአንድ temperature፣ SO₃(g) ⇌ SO₂(g) + O₂(g) Kc = 0.36 ነው። ከዚህ data ምን መተንበይ ይቻላል?",
+      "tts": "በአንድ የሙቀት መጠን፣ የዚህ ምላሽ ኬ ሲ፣ ዜሮ ነጥብ ሶስት ስድስት ነው። ከዚህ መረጃ ምን መተንበይ ይቻላል?"
+    },
+    "opts": {
+      "sub": "A መተንበይ አይቻልም · B ወደ ቀኝ · C ወደ ግራ · D equilibrium ላይ ነው",
+      "tts": "ኤ፣ አቅጣጫውን መተንበይ አይቻልም። ቢ፣ ወደ ቀኝ ይሄዳል። ሲ፣ ወደ ግራ ይሄዳል። ዲ፣ ምላሹ ሚዛን ላይ ነው።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች C ይመርጣሉ — “Kc < 1 ስለሆነ ወደ ግራ ይሄዳል” ብለው።",
+      "tts": "ብዙዎች ሲን ይመርጣሉ። ኬ ሲ ከአንድ ስለሚያንስ፣ ምላሹ ወደ ግራ ይሄዳል ብለው።"
+    },
+    "k_means": {
+      "sub": "ትንሽ Kc የሚነግረን፦ equilibrium ላይ ሲደርስ reactant (SO₃) ከ products ይበዛል — ይህ ብቻ!",
+      "tts": "ትንሽ ኬ ሲ የሚነግረን፣ ሚዛን ላይ ሲደርስ፣ ሪአክታንቱ እንደሚበዛ ብቻ ነው።"
+    },
+    "k_end": {
+      "sub": "ይህ የመድረሻው (equilibrium) ምስል ነው — አሁን ያለው mixture ወዴት እንደሚሄድ አይነግረንም።",
+      "tts": "ይህ ግን የመድረሻው ምስል ነው። አሁን ያለው ድብልቅ፣ ወዴት እንደሚሄድ አይነግረንም።"
+    },
+    "qc": {
+      "sub": "አቅጣጫ ለማወቅ፦ Qc = [SO₂][O₂] / [SO₃] — እንደ Kc ቀመር፣ ግን በአሁኑ (current) concentrations",
+      "tts": "አቅጣጫውን ለማወቅ፣ ኪው ሲ ያስፈልገናል። ቀመሩ አንድ ነው፣ ግን የአሁኑን ኮንሰንትሬሽን ይጠቀማል።"
+    },
+    "rule": {
+      "sub": "Qc < Kc → ወደ ቀኝ (→) · Qc > Kc → ወደ ግራ (←) · Qc = Kc → equilibrium",
+      "tts": "ኪው ከኬ ካነሰ፣ ምላሹ ወደ ቀኝ ይሄዳል። ከበለጠ፣ ወደ ግራ። እኩል ከሆኑ፣ ሚዛን ላይ ነው።"
+    },
+    "missing": {
+      "sub": "ጥያቄው ግን አንድም concentration አልሰጠንም → Qc = ? → Qc ን ማስላት አንችልም!",
+      "tts": "ጥያቄው ግን፣ አንድም ኮንሰንትሬሽን አልሰጠንም። ስለዚህ ኪው ሲን ማስላት አንችልም!"
+    },
+    "mix1": {
+      "sub": "ምሳሌ 1፦ [SO₃] = 1.0 · [SO₂] = 0.2 · [O₂] = 0.5 M → Qc = 0.10 < Kc → ወደ ቀኝ (→)",
+      "tts": "ለምሳሌ፣ ይህ ድብልቅ ኪው ዜሮ ነጥብ አንድ ይሰጣል። ከኬ ስለሚያንስ፣ ወደ ቀኝ ይሄዳል።"
+    },
+    "mix2": {
+      "sub": "ምሳሌ 2፦ [SO₃] = 0.2 · [SO₂] = 0.6 · [O₂] = 0.4 M → Qc = 1.2 > Kc → ወደ ግራ (←)",
+      "tts": "ይህኛው ድብልቅ ደግሞ፣ ኪው አንድ ነጥብ ሁለት ይሰጣል። ከኬ ስለሚበልጥ፣ ወደ ግራ ይሄዳል።"
+    },
+    "mix3": {
+      "sub": "ምሳሌ 3፦ [SO₃] = 0.5 · [SO₂] = 0.6 · [O₂] = 0.3 M → Qc = 0.36 = Kc → equilibrium",
+      "tts": "ይህኛው ደግሞ፣ ኪው በትክክል ዜሮ ነጥብ ሶስት ስድስት ነው። ምላሹ ሚዛን ላይ ነው።"
+    },
+    "same": {
+      "sub": "አንድ አይነት Kc = 0.36 — ሶስት የተለያዩ ውጤቶች። Kc ብቻውን አቅጣጫ አይነግርም!",
+      "tts": "አንድ አይነት ኬ ሲ፣ ሶስት የተለያዩ ውጤቶች! ኬ ሲ ብቻውን፣ አቅጣጫ አይነግረንም።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A · It is not possible to predict the direction of the reaction.",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+    },
+    "why": {
+      "sub": "B → Qc < Kc ያስፈልጋል · C → Qc > Kc ያስፈልጋል (Kc < 1 በቂ አይደለም) · D → Qc = Kc ያስፈልጋል",
+      "tts": "ቢ ኪው ከኬ ማነሱን ይፈልጋል። ሲ ኪው ከኬ መብለጡን ይፈልጋል። ዲ ኪውና ኬ እኩል መሆናቸውን ይፈልጋል።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ K → መድረሻው (equilibrium) · Q vs K → አቅጣጫው። Q ከሌለ አቅጣጫ የለም!",
+      "tts": "የፈተና ምክር። ኬ መድረሻውን ይነግራል። ኪው ከኬ ጋር ሲነጻጸር ደግሞ፣ አቅጣጫውን ይነግራል።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ Kc → መድረሻው · Qc vs Kc → አቅጣጫ · Qc ከሌለ → መተንበይ አይቻልም",
+      "tts": "ኬ ሲ መድረሻውን ያሳያል። ኪው ሲ አቅጣጫውን ይወስናል። ኪው ከሌለ ትንበያ የለም።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 8",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ስምንትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 7፦ SO₃ ⇌ SO₂ + O₂ · Kc = 0.36 ብቻ ተሰጥቷል። ምን መተንበይ ይቻላል?",
+      "tts": "ጥያቄ ሰባት። ኬ ሲ ብቻ ተሰጥቶናል። ምን መተንበይ ይቻላል?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ Qc ከሌለ → አቅጣጫ የለም!",
+      "tts": "አስታውሱ። ኪው ከሌለ፣ አቅጣጫ የለም!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 8 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ስምንት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  }
+}

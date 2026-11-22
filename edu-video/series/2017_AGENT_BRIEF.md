@@ -99,6 +99,8 @@ Grade 12 (matric / EUEE) students. The pipeline lives in `/home/user/exp/edu-vid
 - **Thumbnails:** keep the bottom-right ~20 % × 16 % of every 1280×720 thumbnail empty (YouTube's duration stamp). The ThumbGrid
   template copied between episodes put tile D there — scale the 2×2 tiles to `top − bottom − 1.75` and align them to the top.
   Check with `python tools/thumb_check.py <your thumbnail pngs>`.
+- Render YouTube and TikTok drafts into **separate** media dirs (`/tmp/x/yt`, `/tmp/x/tt`): two renders sharing one media dir race
+  on the text cache (missing .svg).
 - Before reporting, run `python tools/scene_lint.py episodes/<EP>` (static checks for the pitfalls below) and fix every WARN.
 - **Never grow a word that sits inside a line of text** (`Indicate(word)` default scale 1.2, `.animate.scale(…)` on a stem
   word): it runs into its neighbours ("wordcontentas", "Themagnetic fieldcreated"). Use `Indicate(word, scale_factor=1)`,

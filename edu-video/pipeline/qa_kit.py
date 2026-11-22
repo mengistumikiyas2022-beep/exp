@@ -223,6 +223,20 @@ class QAScene(VoiceScene):
         empty = [m for m in mobs if not any(x.has_points() for x in m.get_family())]
         mobs = [m for m in mobs if m not in empty]
         self.remove(*empty)
+        # always_redraw / updater-driven objects can crash FadeOut (the redraw rebuilds them mid-fade): fade a frozen
+        # snapshot instead and drop the live object at once
+        live = [m for m in mobs if any(x.updaters for x in m.get_family())]
+        snaps = []
+        for m in live:
+            try:
+                c = m.copy()
+                c.clear_updaters()
+                snaps.append(c)
+            except Exception:
+                pass
+        self.remove(*live)
+        mobs = [m for m in mobs if m not in live] + snaps
+        self.add(*snaps)
         if mobs:
             self.play(*[FadeOut(m) for m in mobs], run_time=rt)
         for m in mobs:
