@@ -1,0 +1,174 @@
+{
+  "episode": "2017_sat_q06_theft",
+  "series": "2017_sat",
+  "question_no": 6,
+  "title_am": "2017 ማትሪክ SAT · ጥያቄ 6 — THEFT synonym (closest in meaning)",
+  "source": "Grade 12 national (university entrance) exam, Scholastic Aptitude Test, 2017 E.C., Question 6 (synonym section) — verbatim from the series manifest (internal only)",
+  "question": {
+    "n": 6,
+    "stem": "THEFT",
+    "options": {
+      "A": "Gossip",
+      "B": "Suspicion",
+      "C": "Burglary",
+      "D": "Hypocrisy"
+    },
+    "key": "C"
+  },
+  "voice_ref_cue": "intro",
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "hook2",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "lab",
+      "scene",
+      "core",
+      "test",
+      "suspicion",
+      "gossip",
+      "hypocrisy",
+      "burglary",
+      "fits",
+      "answer",
+      "whynot",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook2",
+      "tt_q",
+      "opts",
+      "tt_pause",
+      "tt_core",
+      "tt_test",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 6 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "scene": "የሌሊቱ ታሪክ (The night scene)",
+    "test": "የትርጉም ፈተና (The meaning test)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  },
+  "cues": {
+    "hook1": {
+      "sub": "THEFT ማለት Suspicion ነው ወይስ Burglary?",
+      "tts": "ቴፍት ማለት፣ ሰስፒሽን ማለት ነው፣ ወይስ በርግላሪ ማለት ነው?"
+    },
+    "hook2": {
+      "sub": "Suspicion እና Burglary ሁለቱም ከስርቆት ታሪክ ጋር ይሄዳሉ — ግን ከ THEFT ጋር በትርጉም የሚገጥመው የትኛው ነው?",
+      "tts": "ሰስፒሽን እና በርግላሪ፣ ሁለቱም ከስርቆት ታሪክ ጋር ይሄዳሉ። ግን፣ ከቴፍት ጋር በትርጉም የሚገጥመው የትኛው ነው?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ SAT — ጥያቄ 6። ጥያቄ በጥያቄ እንፈታለን!",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኤስ ኤ ቲ፣ ጥያቄ ቁጥር ስድስት። ጥያቄ በጥያቄ እንፈታለን።"
+    },
+    "q1": {
+      "sub": "Synonym ክፍል፦ ለ THEFT በትርጉም በጣም የሚቀርበውን ቃል (closest in meaning) ምረጡ",
+      "tts": "ይህ፣ የሲኖኒም ክፍል ነው። ቴፍት ለሚለው ቃል፣ በትርጉም በጣም የሚቀርበውን ቃል ምረጡ።"
+    },
+    "opts": {
+      "sub": "A Gossip · B Suspicion · C Burglary · D Hypocrisy",
+      "tts": "ኤ፣ ጎሲፕ። ቢ፣ ሰስፒሽን። ሲ፣ በርግላሪ። ዲ፣ ሂፖክራሲ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች B ይመርጣሉ፦ Suspicion ከስርቆት ታሪክ ጋር አብሮ ይመጣል። ግን ትርጉሙ አንድ ነው?",
+      "tts": "ብዙዎች ቢን ይመርጣሉ። ሰስፒሽን፣ ከስርቆት ታሪክ ጋር አብሮ ይመጣልና። ግን፣ ትርጉሙ አንድ ነው?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "scene": {
+      "sub": "መጀመሪያ THEFT ምን እንደሆነ እንይ፦ አንድ ሰው በሌሊት የሌላ ሰውን ቦርሳ ወስዶ ይሄዳል",
+      "tts": "መጀመሪያ፣ ቴፍት ምን እንደሆነ እንይ። አንድ ሰው በሌሊት፣ የሌላ ሰውን ቦርሳ ወስዶ ይሄዳል።"
+    },
+    "core": {
+      "sub": "THEFT = መውሰድ (take) + የሌላ ሰው (not yours) — ይህ ነው ዋናው ትርጉም (core meaning)",
+      "tts": "ቴፍት፣ ሁለት ክፍሎች አሉት። መውሰድ፣ እና የሌላ ሰው መሆን። ይህ ነው ዋናው ትርጉም።"
+    },
+    "test": {
+      "sub": "እያንዳንዱን ምርጫ በዚህ ቁልፍ እንፈትሽ፦ ሁለቱም ክፍሎች አሉት? (2 / 2)",
+      "tts": "አሁን፣ እያንዳንዱን ምርጫ በዚህ ቁልፍ እንፈትሽ። ሁለቱንም ክፍሎች ይይዛል ወይ?"
+    },
+    "suspicion": {
+      "sub": "Suspicion = ጥርጣሬ፦ ጎረቤቱ የሚያስበው ሀሳብ · ከታሪኩ ጋር ይገናኛል፣ ግን ምንም አይወስድም (0 / 2)",
+      "tts": "ሰስፒሽን ማለት ጥርጣሬ ነው፤ ጎረቤቱ የሚያስበው ሀሳብ። ከታሪኩ ጋር ይገናኛል፣ ግን ምንም አይወስድም።"
+    },
+    "gossip": {
+      "sub": "Gossip = ሐሜት፦ ስለ ሌሎች ሰዎች የሚወራ ወሬ · ወሬ እንጂ መውሰድ አይደለም (0 / 2)",
+      "tts": "ጎሲፕ ማለት ሐሜት ነው፤ ስለ ሌሎች ሰዎች የሚወራ ወሬ። ወሬ እንጂ፣ መውሰድ አይደለም።"
+    },
+    "hypocrisy": {
+      "sub": "Hypocrisy = ግብዝነት፦ አንድ ነገር ተናግሮ ሌላ ማድረግ · ሌላ ጥፋት እንጂ ስርቆት አይደለም (0 / 2)",
+      "tts": "ሂፖክራሲ ማለት ግብዝነት ነው፤ አንድ ነገር ተናግሮ፣ ሌላ ማድረግ። ሌላ ጥፋት ነው እንጂ፣ ስርቆት አይደለም።"
+    },
+    "burglary": {
+      "sub": "Burglary = ለመስረቅ ቤት ሰብሮ መግባት · መውሰድ ✓ · የሌላ ሰው ንብረት ✓ (2 / 2)",
+      "tts": "በርግላሪ ማለት፣ ለመስረቅ ቤት ሰብሮ መግባት ነው። መውሰድም አለ፣ የሌላ ሰው ንብረትም አለ።"
+    },
+    "fits": {
+      "sub": "Burglary የ THEFT አይነት ነው (a kind of theft) — ዋናውን ትርጉም ይጋራል። ገጠመ!",
+      "tts": "ስለዚህ፣ በርግላሪ የቴፍት አይነት ነው። ዋናውን ትርጉም ይጋራል። ገጠመ!"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ C · Burglary",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ ነው።"
+    },
+    "whynot": {
+      "sub": "A Gossip ወሬ ብቻ · B Suspicion ሀሳብ ብቻ · D Hypocrisy ሌላ ጥፋት",
+      "tts": "ጎሲፕ ወሬ ብቻ ነው። ሰስፒሽን ሀሳብ ብቻ ነው። ሂፖክራሲ ሌላ ጥፋት ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ ከአንድ ታሪክ የመጡ ቃላት ወጥመድ ሊሆኑ ይችላሉ · ዋናውን ትርጉም የሚጋራውን ቃል ምረጡ (same meaning, not same story)",
+      "tts": "የፈተና ምክር። ከአንድ ታሪክ የመጡ ቃላት፣ ወጥመድ ሊሆኑ ይችላሉ። ዋናውን ትርጉም የሚጋራውን ቃል ምረጡ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ THEFT = የሌላውን መውሰድ · Burglary የ THEFT አይነት · same story ≠ same meaning",
+      "tts": "ቴፍት ማለት የሌላውን ነገር መውሰድ ነው። በርግላሪ የቴፍት አይነት ነው። አንድ ታሪክ አንድ ትርጉም አይደለም።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 7",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሰባትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ SAT ጥያቄ 6፦ THEFT — በትርጉም የሚቀርበው (synonym)?",
+      "tts": "ጥያቄ ስድስት። ለቴፍት፣ በትርጉም የሚቀርበው የትኛው ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_core": {
+      "sub": "THEFT = የሌላ ሰውን ነገር መውሰድ (take + not yours)",
+      "tts": "ቴፍት ማለት፣ የሌላ ሰውን ነገር መውሰድ ነው።"
+    },
+    "tt_test": {
+      "sub": "Suspicion ሀሳብ ብቻ ✗ · Gossip ወሬ ✗ · Hypocrisy ግብዝነት ✗ · Burglary ሁለቱንም ይይዛል ✓",
+      "tts": "ሰስፒሽን ሀሳብ ብቻ ነው። ጎሲፕ ወሬ ነው፤ ሂፖክራሲ ደግሞ ግብዝነት። በርግላሪ ግን፣ ሁለቱንም ክፍሎች ይይዛል!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 7 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሰባት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  }
+}

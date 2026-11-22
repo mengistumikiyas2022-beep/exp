@@ -38,5 +38,35 @@
   "file": "hook.wav",
   "dur": 5.53,
   "hash": "4238ae480a"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 10.49,
+  "hash": "2a85c7cdf8"
+ },
+ "q2": {
+  "file": "q2.wav",
+  "dur": 11.47,
+  "hash": "5fafc94c68"
+ },
+ "opts1": {
+  "file": "opts1.wav",
+  "dur": 3.86,
+  "hash": "a48bc8a53a"
+ },
+ "opts2": {
+  "file": "opts2.wav",
+  "dur": 5.83,
+  "hash": "cb5dccb904"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 10.32,
+  "hash": "1053043fc5"
+ },
+ "lines": {
+  "file": "lines.wav",
+  "dur": 8.81,
+  "hash": "db14edf56e"
  }
 }
