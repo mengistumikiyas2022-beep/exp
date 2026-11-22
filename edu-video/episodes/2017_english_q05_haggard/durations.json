@@ -63,5 +63,30 @@
   "file": "dict.wav",
   "dur": 8.8,
   "hash": "d6f726f978"
+ },
+ "nomatch": {
+  "file": "nomatch.wav",
+  "dur": 9.09,
+  "hash": "22d335c5b4"
+ },
+ "para": {
+  "file": "para.wav",
+  "dur": 8.8,
+  "hash": "ca6ae21c0f"
+ },
+ "clues": {
+  "file": "clues.wav",
+  "dur": 9.93,
+  "hash": "21d1570e42"
+ },
+ "link": {
+  "file": "link.wav",
+  "dur": 8.28,
+  "hash": "91b094c7bd"
+ },
+ "testA": {
+  "file": "testA.wav",
+  "dur": 9.07,
+  "hash": "241174ed0d"
  }
 }
