@@ -68,5 +68,50 @@
   "file": "lines.wav",
   "dur": 8.81,
   "hash": "db14edf56e"
+ },
+ "region": {
+  "file": "region.wav",
+  "dur": 11.19,
+  "hash": "dfb05ab864"
+ },
+ "corners": {
+  "file": "corners.wav",
+  "dur": 8.65,
+  "hash": "f516d15770"
+ },
+ "slide_min": {
+  "file": "slide_min.wav",
+  "dur": 11.92,
+  "hash": "8b3f8b6451"
+ },
+ "slide_max": {
+  "file": "slide_max.wav",
+  "dur": 11.33,
+  "hash": "9efd7abf07"
+ },
+ "table": {
+  "file": "table.wav",
+  "dur": 8.96,
+  "hash": "3c782ca846"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 8.99,
+  "hash": "ad3b34488e"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.96,
+  "hash": "65cae750f6"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 9.05,
+  "hash": "c5137723eb"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 9.03,
+  "hash": "4b0e4d4985"
  }
 }
