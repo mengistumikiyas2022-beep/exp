@@ -108,5 +108,30 @@
   "file": "why.wav",
   "dur": 8.11,
   "hash": "26699c2bb1"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.5,
+  "hash": "331e672aaa"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 7.31,
+  "hash": "d30d661c5d"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 7.94,
+  "hash": "5155ea3638"
+ },
+ "tt_bile": {
+  "file": "tt_bile.wav",
+  "dur": 8.12,
+  "hash": "b01a2b50cf"
+ },
+ "tt_lipase": {
+  "file": "tt_lipase.wav",
+  "dur": 4.9,
+  "hash": "63b1144928"
  }
 }

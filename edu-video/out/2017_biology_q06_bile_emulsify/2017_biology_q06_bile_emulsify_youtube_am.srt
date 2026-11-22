@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:08,810
+small intestine ውስጥ — HCl protein ይፈጫል? ወይስ bile fat ይበትናል?
+
+2
+00:00:09,066 --> 00:00:18,126
+የ2017 ማትሪክ ባዮሎጂ — ጥያቄ 6። Small intestine በአኒሜሽን!
+
+3
+00:00:18,366 --> 00:00:26,086
+ስለ small intestine ውስጥ digestion ወይም absorption — ትክክለኛው የትኛው ነው?
+
+4
+00:00:26,333 --> 00:00:33,913
+A HCl + amylase · B bile + lipase · C water + wastes · D starch + lacteal
+
+5
+00:00:34,166 --> 00:00:41,756
+ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…
+
+6
+00:00:42,000 --> 00:00:53,660
+ብዙዎች A ይመርጣሉ — protein → amino acids እውነት ነው፣ ግን በ HCl እና amylase አይደለም!
+
+7
+00:00:53,900 --> 00:01:01,200
+ምግብ፦ stomach → small intestine → large intestine
+
+8
+00:01:01,466 --> 00:01:11,786
+HCl የሚገኘው በ stomach ነው · amylase → starch ይፈጫል እንጂ protein አይደለም
+
+9
+00:01:12,033 --> 00:01:19,733
+protein → amino acids የሚቆርጡት proteases ናቸው፦ pepsin · trypsin · peptidase
+
+10
+00:01:19,999 --> 00:01:29,439
+bile በ liver ይሰራል · በ gall bladder ይጠራቀማል · bile ኢንዛይም (enzyme) የለውም
+
+11
+00:01:29,699 --> 00:01:39,579
+bile ትልቁን fat ጠብታ ወደ ብዙ ትናንሽ droplets ይበትናል = emulsification
+
+12
+00:01:39,833 --> 00:01:48,493
+volume አልተቀየረም — surface area ግን ×2፣ ከዚያም ×4!
+
+13
+00:01:48,733 --> 00:01:57,403
+lipase ከ pancreas ይመጣል · በጠብታው surface ላይ ብቻ ይሰራል → fatty acids + glycerol
+
+14
+00:01:57,666 --> 00:02:03,886
+ወደ አንድ villus እናጉላ — glucose → blood capillary
+
+15
+00:02:04,133 --> 00:02:12,543
+fatty acids + glycerol → lacteal · starch ሳይፈጭ (non-hydrolyzed) አይመጠጥም
+
+16
+00:02:12,799 --> 00:02:22,539
+water reabsorption → large intestine (ዋና ስራው) · metabolic waste (urea) → kidney
+
+17
+00:02:22,799 --> 00:02:26,429
+ትክክለኛው መልስ፦ B · bile emulsifies fats
+
+18
+00:02:26,666 --> 00:02:34,776
+A HCl → stomach · C urea → kidney · D glucose → blood capillary
+
+19
+00:02:35,033 --> 00:02:44,533
+የፈተና ምክር፦ bile = enzyme አይደለም፣ fat ይበትናል · ፍጨቱን የሚሰራው lipase ነው
+
+20
+00:02:44,799 --> 00:02:52,109
+ማጠቃለያ፦ bile fat ይበትናል · surface area ይጨምራል · lipase በፍጥነት ይፈጫል
+
+21
+00:02:52,366 --> 00:02:59,826
+ቀጣይ ክፍል፦ ጥያቄ 7
+
+22
+00:03:00,066 --> 00:03:08,146
+መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!
