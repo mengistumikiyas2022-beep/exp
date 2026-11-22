@@ -75,9 +75,9 @@ def texwrap(text, width, size, color=INK, bold=True, hl=(), hl_color=C_ACC, line
         toks += [part] if part.startswith("$") else part.split()
     lines, cur = [], ""
     for t in toks:
-        glue = "" if (cur == "" or t[0] in ",.;:?") else " "
+        glue = "" if (cur == "" or t[0] in ",.;:?!)]") else " "   # ")": "$O = 8$ )" read as a stray space
         trial = cur + glue + t
-        if cur and t[0] not in ",.;:?" and tex_line(trial, size, bold=bold).width > width:   # never strand punctuation
+        if cur and t[0] not in ",.;:?!)]" and tex_line(trial, size, bold=bold).width > width:   # never strand punctuation
             lines.append(cur)
             cur = t
         else:
