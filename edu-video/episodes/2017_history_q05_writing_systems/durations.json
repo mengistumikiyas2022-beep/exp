@@ -68,5 +68,40 @@
   "file": "ziggurat.wav",
   "dur": 8.4,
   "hash": "294ca536d3"
+ },
+ "religion": {
+  "file": "religion.wav",
+  "dur": 8.4,
+  "hash": "89300abc94"
+ },
+ "war": {
+  "file": "war.wav",
+  "dur": 8.82,
+  "hash": "198ebcac09"
+ },
+ "egypt": {
+  "file": "egypt.wav",
+  "dur": 10.54,
+  "hash": "b653cd1f4e"
+ },
+ "meso": {
+  "file": "meso.wav",
+  "dur": 11.22,
+  "hash": "b1f2783658"
+ },
+ "china": {
+  "file": "china.wav",
+  "dur": 10.86,
+  "hash": "c6aa4a83e6"
+ },
+ "table": {
+  "file": "table.wav",
+  "dur": 6.61,
+  "hash": "4371f9ba7e"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 8.36,
+  "hash": "bd7887bebb"
  }
 }
