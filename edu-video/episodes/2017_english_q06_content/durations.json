@@ -73,5 +73,35 @@
   "file": "noun.wav",
   "dur": 8.68,
   "hash": "a53b52cb5a"
+ },
+ "adj": {
+  "file": "adj.wav",
+  "dur": 9.09,
+  "hash": "f638a79aa2"
+ },
+ "gram": {
+  "file": "gram.wav",
+  "dur": 8.59,
+  "hash": "bf2be011c8"
+ },
+ "clues": {
+  "file": "clues.wav",
+  "dur": 9.02,
+  "hash": "5a5e479048"
+ },
+ "testD": {
+  "file": "testD.wav",
+  "dur": 11.11,
+  "hash": "cef8309def"
+ },
+ "testBC": {
+  "file": "testBC.wav",
+  "dur": 11.39,
+  "hash": "97c68d822c"
+ },
+ "testA": {
+  "file": "testA.wav",
+  "dur": 8.66,
+  "hash": "5cb6d20cb2"
  }
 }
