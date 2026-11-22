@@ -88,5 +88,30 @@
   "file": "fix.wav",
   "dur": 9.38,
   "hash": "63f42504c6"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 9.42,
+  "hash": "5cfd92910d"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 8.94,
+  "hash": "52acfc01f8"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 8.75,
+  "hash": "2fd9fe5096"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 8.81,
+  "hash": "106805e178"
+ },
+ "tt_foods": {
+  "file": "tt_foods.wav",
+  "dur": 7.76,
+  "hash": "5664e9988a"
  }
 }
