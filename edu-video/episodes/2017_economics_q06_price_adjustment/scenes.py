@@ -763,7 +763,7 @@ class YouTube(Q06):
             self.play(FadeOut(self.brand, shift=UP * 0.3), run_time=c.t(0.06))
             self.play(FadeIn(self.q_badge, shift=DOWN * 0.2), run_time=c.t(0.06))
             self.play(Write(self.q_stem), run_time=c.t(0.45))
-            self.play(Indicate(self.q_hl, color=C_P, scale_factor=1.04), run_time=max(1 / 30, c.left(0.6)))
+            self.play(Indicate(self.q_hl, color=C_P, scale_factor=1.0), run_time=max(1 / 30, c.left(0.6)))
         with self.cue("optAB", subtitle=False) as c:   # options are on screen; a 2-line caption would cover them
             self.beat_opts(c, "AB")
         with self.cue("optCD", subtitle=False) as c:
@@ -826,7 +826,7 @@ class TikTok(Q06):
             for row in self.opts:
                 self.sfx("pop", -14)
                 self.play(FadeIn(row, shift=RIGHT * 0.3), run_time=c.t(0.07))
-            self.play(Indicate(self.q_hl, color=C_P, scale_factor=1.04), run_time=max(1 / 30, c.left(0.6)))
+            self.play(Indicate(self.q_hl, color=C_P, scale_factor=1.0), run_time=max(1 / 30, c.left(0.6)))
         with self.cue("tt_pause") as c:
             self.beat_countdown(c)
         with self.cue("tt_below") as c:

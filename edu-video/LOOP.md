@@ -73,6 +73,9 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: 2×2 rule grid with option tokens for two-part options (Economics Q6: claim ✓/✗ per cell, "half right breaks").
 
 ## Upgrade log
+- 2026-11-22 · Traced the last "words run together" glitch (English Q6 "wordcontentas") with full-res frames to an
+  episode's own `Indicate(stem_word)` (default ×1.2). Brief rule: never scale a word that sits in a line — Circumscribe,
+  colour flash or `scale_factor=1` instead.
 - 2026-11-22 · Brief: two more Manim pitfalls from Economics Q6 (Indicate on always_redraw children leaves ghosts;
   `.animate` stroke changes lift boxes over un-indexed labels), so the next author avoids both without a wasted render.
 - 2026-11-22 · `status.sh` shows how long the current build has run and which step it is in (tts / asr / render YouTube|TikTok /
