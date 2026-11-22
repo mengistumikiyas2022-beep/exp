@@ -454,8 +454,10 @@ class QAScene(VoiceScene):
         # top border instead, smaller, on an opaque plate: the full answer text stays readable.
         tag.move_to([inside_x, row[0].get_y(), 0]).set_z_index(15)
         if inside_x - tag.width / 2 <= content_right + 0.2:
-            tag.scale_to_fit_height(min(tag.height, max(0.26, row[0].height * 0.5)))
-            tag.move_to([row[0].get_right()[0] - 0.85 - tag.width / 2, row[0].get_top()[1], 0])
+            # Small and mostly ABOVE the border: it may dip ~0.08 into this row's top padding (0.18) and the gap /
+            # dimmed row above, never into the option's first line (two-line options in 9:16: "…of aggregate").
+            tag.scale_to_fit_height(min(tag.height, 0.28))
+            tag.move_to([row[0].get_right()[0] - 0.85 - tag.width / 2, row[0].get_top()[1] + 0.06, 0])
             plate = BackgroundRectangle(tag, color="#2A2610", fill_opacity=1, buff=0.06).set_z_index(14)
             tag = VGroup(plate, tag)
         self.play(row[0].animate.set_stroke(C_ACC, width=7).set_fill("#2A2610", opacity=1),
