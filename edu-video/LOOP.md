@@ -71,6 +71,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: promote Biology Q6's `GutMap` / `villus()` (gut.py) for later digestion questions.
 
 ## Upgrade log
+- 2026-11-22 · `status.sh` shows how long the current build has run and which step it is in (tts / asr / render YouTube|TikTok /
+  mix), so a stuck step is visible at a glance instead of inferred from ps.
 - 2026-11-22 · `build_question`: one-word ALL-CAPS stems (SAT synonym items: PHONEY, THEFT) get the section instruction
   natively — a SYNONYM chip, "Choose the word closest in meaning to:" and the word big — instead of a bare word card.
 - 2026-11-22 · `build_question`: a highlight phrase that wraps over a line break ("small | intestine" in 9:16) falls back to
