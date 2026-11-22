@@ -68,5 +68,55 @@
   "file": "split.wav",
   "dur": 8.81,
   "hash": "1fb113ee89"
+ },
+ "terms": {
+  "file": "terms.wav",
+  "dur": 9.22,
+  "hash": "f4dee3d128"
+ },
+ "jump": {
+  "file": "jump.wav",
+  "dur": 8.59,
+  "hash": "ee4303c4c5"
+ },
+ "ratio": {
+  "file": "ratio.wav",
+  "dur": 7.13,
+  "hash": "199caaf7f6"
+ },
+ "whatif": {
+  "file": "whatif.wav",
+  "dur": 11.03,
+  "hash": "290b47ec05"
+ },
+ "stair": {
+  "file": "stair.wav",
+  "dur": 11.19,
+  "hash": "3459d4ef46"
+ },
+ "formula": {
+  "file": "formula.wav",
+  "dur": 8.01,
+  "hash": "251bea8086"
+ },
+ "check": {
+  "file": "check.wav",
+  "dur": 10.59,
+  "hash": "2b2f2cc1b9"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 8.81,
+  "hash": "4c80ed538b"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 10.84,
+  "hash": "8b583a21cb"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 9.71,
+  "hash": "03732fb673"
  }
 }
