@@ -78,5 +78,55 @@
   "file": "fall.wav",
   "dur": 8.25,
   "hash": "f1893089dd"
+ },
+ "below": {
+  "file": "below.wav",
+  "dur": 10.37,
+  "hash": "febf924e79"
+ },
+ "rise": {
+  "file": "rise.wav",
+  "dur": 9.17,
+  "hash": "b542a50553"
+ },
+ "bowl": {
+  "file": "bowl.wav",
+  "dur": 9.05,
+  "hash": "a34cf97735"
+ },
+ "lras": {
+  "file": "lras.wav",
+  "dur": 10.97,
+  "hash": "7f4f72af52"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 10.48,
+  "hash": "8985f5177b"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 12.01,
+  "hash": "01969e0d17"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 10.08,
+  "hash": "2a3692e95e"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 5.96,
+  "hash": "47747edc10"
+ },
+ "tt_adjust": {
+  "file": "tt_adjust.wav",
+  "dur": 9.7,
+  "hash": "c064c23767"
+ },
+ "tt_lras": {
+  "file": "tt_lras.wav",
+  "dur": 6.59,
+  "hash": "0177f5d49c"
  }
 }

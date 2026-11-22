@@ -391,8 +391,8 @@ class QAScene(VoiceScene):
             b.stretch_to_fit_width(piece.width + 0.06)
             box.add(b)
         self.sfx("pop", -10)
-        self.play(Create(box), grp.animate.scale(1.25), run_time=c.t(frac * 0.5))
-        self.play(grp.animate.scale(1 / 1.25), Wiggle(box), run_time=c.left(0.7))
+        self.play(Create(box), grp.animate.scale(1.1), run_time=c.t(frac * 0.5))   # 1.25 grew into the neighbours ("aboutshort-run")
+        self.play(grp.animate.scale(1 / 1.1), Wiggle(box), run_time=c.left(0.7))
         self.not_box = box
 
     def phrase(self, row, phrase):

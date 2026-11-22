@@ -66,6 +66,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: `build_question(instruction=…, big_stem=True)` for one-word synonym stems (SAT Q5 override), plus a shared "closest in meaning" kit: SAT Q5's meter/tile/fly + English Q5's substitution machine.
 
 ## Upgrade log
+- 2026-11-22 · `beat_highlight_word` pulse ×1.1 instead of ×1.25: the bigger pulse swallowed the spaces next to the word
+  for a moment ("aboutshort-run equilibriumin", "eatsonly", "haggardas" on contact sheets); the box + wiggle carry the emphasis.
 - 2026-11-22 · `beat_highlight_word` draws one box per stem line the highlight sits on, so a wrapped phrase
   ("in | common", History Q5) no longer gets one box spanning both full lines.
 - 2026-11-22 · `mix.py` true-peak guard re-trims anything above -1.5 dBFS (was -1.2): SAT Q5's YouTube cut landed at
