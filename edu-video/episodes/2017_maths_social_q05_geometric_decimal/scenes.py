@@ -47,7 +47,7 @@ if PORTRAIT:
              wy=[3.75, 2.75, 1.85, 0.95], wmore=0.3, wline=-0.05, wsum=-0.6, verdict=(L["cx"], -1.6))
 else:
     G = dict(cw=0.95, x0=-5.6, fs=68, ys=[2.2, 1.0, -0.1, -1.2], more=-2.0,
-             head=(0.0, 3.25), head_size=44, panel=(4.85, 0.3), pfs=60,
+             head=(0.0, 3.25), head_size=44, panel=(5.05, 1.0), pfs=60,
              wy=[2.2, 1.2, 0.25, -0.7], wmore=-1.35, wline=-1.72, wsum=-2.25, verdict=(4.95, 0.2))
 
 
@@ -74,7 +74,7 @@ def num_row(places, y, base=INK, size=None, tail=False):
         d[k] = MathTex(ch, font_size=size, color=col).move_to([px(k), y, 0])
     g = VGroup(u, dot, *[d[k] for k in sorted(d)])
     if tail:
-        g.add(MathTex(r"\ldots", font_size=size, color=base).move_to([px(N) + 0.75 * G["cw"], y - 0.12, 0]))
+        g.add(MathTex(r"\ldots", font_size=size, color=base).move_to([px(N) + 0.95 * G["cw"], y - 0.12, 0]))
     g.d, g.u, g.dot = d, u, dot
     return g
 
@@ -269,7 +269,7 @@ class Q05(QAScene):
         self.show_decimal(0.9)
         self.beat_blocks(c, self.at(c, "በሁለት"), rt=1.2)
         c.until(self.at(c, "እያንዳንዱ"))
-        labs = VGroup(*[mtx("25", BC[b], 28 if not PORTRAIT else 24).next_to(self.boxes[b], UP, buff=0.08)
+        labs = VGroup(*[mtx("25", BC[b], 34 if not PORTRAIT else 26).next_to(self.boxes[b], UP, buff=0.14)
                         for b in range(4)])
         self.play(LaggedStart(*[AnimationGroup(Indicate(self.boxes[b], color=BC[b], scale_factor=1.12), FadeIn(labs[b]))
                                 for b in range(4)], lag_ratio=0.25), run_time=max(0.5, min(1.4, c.left(0.7))))
@@ -343,7 +343,7 @@ class Q05(QAScene):
         else:
             panel = VGroup(l1, l2).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
         panel.move_to([*G["panel"], 0])
-        fit(panel, L["max_w"] - 0.3 if PORTRAIT else 4.2)
+        fit(panel, L["max_w"] - 0.3 if PORTRAIT else 3.0)
         c.until(t_r)
         self.play(TransformFromCopy(VGroup(self.tboxes[1], self.rows[1].d[3], self.rows[1].d[4]), l1[2][0]),
                   TransformFromCopy(VGroup(self.tboxes[0], self.rows[0].d[1], self.rows[0].d[2]), l1[2][2]),
@@ -510,9 +510,9 @@ class Q05(QAScene):
             self.play(Write(f3), run_time=0.6)
         c.until(t_res)
         self.sfx("ding", -10)
-        self.play(Write(f4), FadeIn(x100), run_time=0.6)
+        self.play(Write(f4), *([] if short else [FadeIn(x100)]), run_time=0.6)
         self.play(Create(box), Flash(f4[1], color=C_S, line_length=0.3), run_time=max(0.3, min(0.6, c.left(0.6))))
-        self.formula = VGroup(lines, box, x100)
+        self.formula = VGroup(lines, box) if short else VGroup(lines, box, x100)
         self.f4 = f4
 
     # ------------------------------------------------------------------ check: 25 ÷ 99 by long division
@@ -561,7 +561,7 @@ class Q05(QAScene):
         c.until(t2)
         self.play(TransformFromCopy(r1[6], r2[0]), FadeIn(r2[1:6]), run_time=0.6)
         self.play(Write(r2[6]), TransformFromCopy(r2[4][0], qd[1]), run_time=0.45)
-        loop = CurvedArrow(r2[6].get_bottom() + DOWN * 0.08, r1[0].get_left() + LEFT * 0.12, angle=PI * 0.75,
+        loop = CurvedArrow(r2[6].get_bottom() + DOWN * 0.08, r1[0].get_left() + LEFT * 0.12, angle=-PI * 0.75,
                            color=C_ACC, stroke_width=5, tip_length=0.22)
         ll = am("ተመልሶ መጣ", 24 if PORTRAIT else 28, color=C_ACC, weight=BOLD)
         c.until(t3)

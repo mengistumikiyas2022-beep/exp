@@ -1,0 +1,87 @@
+{
+ "series": "2017_maths_social",
+ "n": 5,
+ "topic_title": "Recurring decimal as a geometric series",
+ "playlist_hook": "0.2525… በብሎኮች፦ a እና r",
+ "titles": [
+  "2017 ማትሪክ ሒሳብ ጥያቄ 5 | Recurring decimal → Geometric series | Grade 12 Maths (Social)",
+  "r = 0.1 ወይስ 0.01? 2017 ማትሪክ ሒሳብ (Social) Q5 · 0.2525… ወደ ክፍልፋይ",
+  "Grade 12 Maths Entrance Exam 2017 E.C. Q5 in Amharic | First Term and Common Ratio of 0.2525…"
+ ],
+ "desc_hook": "የ2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) ጥያቄ 5 — 0.252525… ን በ geometric series ወደ fraction ስንቀይር first term እና common ratio ስንት ናቸው? ዴሲማሉ በ 2-digit blocks ይቆረጣል፣ እያንዳንዱ block ሁለት ቦታ ወደ ቀኝ ይዘላል፣ ድምሩም 25/99 ይሆናል። r = 0.1 ወይስ 0.01? ደረጃ በደረጃ በአማርኛ።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Social Science) · Question 5 — writing the recurring decimal 0.2525… as a convergent geometric series: first term, common ratio, the sum a/(1 − r) = 25/99 and why r is not 0.1, explained step by step in Amharic.",
+ "learn": [
+  "0.2525… = 0.25 + 0.0025 + 0.000025 + … (2-digit blocks)",
+  "First term a = 0.25፤ common ratio r = 0.0025 ÷ 0.25 = 0.01",
+  "Block ሁለት ቦታ ወደ ቀኝ ይዘላል → ÷ 100 (r = 0.1 ቢሆን 0.2777… ይመጣል)",
+  "|r| < 1 → S = a / (1 − r) = 0.25 / 0.99 = 25/99 (ማረጋገጫ፦ 25 ÷ 99 = 0.2525…)"
+ ],
+ "next": "ጥያቄ 6",
+ "hashtags": [
+  "#ማትሪክ",
+  "#EntranceExam",
+  "#Maths",
+  "#Grade12",
+  "#Ethiopia",
+  "#ሒሳብ",
+  "#GeometricSeries",
+  "#EUEE"
+ ],
+ "tags": [
+  "2017 ማትሪክ",
+  "ማትሪክ ሒሳብ",
+  "2017 entrance exam",
+  "2017 entrance exam maths",
+  "grade 12 maths",
+  "grade 12 entrance exam",
+  "ethiopian entrance exam",
+  "ethiopian national exam",
+  "matric exam ethiopia",
+  "EUEE",
+  "social science maths",
+  "geometric series",
+  "common ratio",
+  "recurring decimal to fraction",
+  "repeating decimal",
+  "maths in amharic",
+  "ሒሳብ በአማርኛ",
+  "የ12ኛ ክፍል ፈተና",
+  "entrance exam answers"
+ ],
+ "pinned": "🧠 ቪዲዮውን ከማየታችሁ በፊት የመረጣችሁት የትኛው ነበር? A፣ B፣ C ወይስ D? 👇\nትክክል የመለሳችሁ ❤️ ስጡ። C ያላችሁ — block-ኡ ሁለት digits ስላሉት ሁለት ቦታ ይዘላል 😉\nቀጣዩ፦ ጥያቄ 6 🔔",
+ "poll_text": "📝 2017 ማትሪክ ሒሳብ (Social) · ጥያቄ 5\n0.2525… ን በ geometric series ስንጽፍ first term እና common ratio ስንት ናቸው?\nr = 0.1 ወይስ 0.01? ምረጡና መልሱን በቪዲዮው እዩ 👇",
+ "poll_opts": [
+  "A · 0.25 እና 0.01",
+  "B · 25 እና 0.01",
+  "C · 0.25 እና 0.1",
+  "D · 2.5 እና 0.1"
+ ],
+ "reply": "ጥሩ ሙከራ ነው! 💪 አስታውሱ፦ የሚደጋገመውን block digits ቁጠሩ — 2 digits ከሆኑ r = 0.01 ነው። ድምሩ a/(1 − r) = 0.25/0.99 = 25/99። ቪዲዮው ላይ blocks ሲዘሉ እንደገና እዩ 😉",
+ "shorts_title": "r = 0.1 ወይስ 0.01? 😳 2017 ማትሪክ ሒሳብ ጥያቄ 5 · Geometric series #Shorts",
+ "shorts_desc": "2017 ማትሪክ ሒሳብ (Social) ጥያቄ 5 — 0.2525… ን በ geometric series ስንጽፍ first term እና common ratio? A 0.25 እና 0.01፣ B 25 እና 0.01፣ C 0.25 እና 0.1 ወይስ D 2.5 እና 0.1? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+ "tiktok": "0.2525… — r = 0.1 ወይስ 0.01? 🤔 የ2017 ማትሪክ ሒሳብ ጥያቄ 5 — comment ላይ ጻፉ 👇 ጥያቄ 6 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok",
+ "telegram": "📚 የ2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) — ጥያቄ 5 ተፈታ!\n\n“When converting the recurring decimal 0.(25) into a fraction using convergent geometric series, then what are the first term and the common ratio respectively?”\nዴሲማሉ በ 2-digit blocks ይቆረጣል፣ blocks ሁለት ቦታ ይዘላሉ፣ ድምሩም 25/99 ይሆናል 🟨🟧🟪 በአኒሜሽን፣ በአማርኛ እዩ 👇\n▶️ [LINK]\n\n🔔 ሁሉንም የ2017 ሒሳብ ጥያቄዎች አንድ በአንድ እንፈታለን — ቻናሉን subscribe አድርጉ፣ ለጓደኞቻችሁም አጋሩ!",
+ "thumbs": [
+  {
+   "img": "thumb_A_trap.png",
+   "file": "thumb_A_trap.png",
+   "first": true,
+   "title": "A · r = ? ስንት ነው?",
+   "caption": "The decimal 0.2525… as three coloured '25' blocks with a hop arrow and a question mark, beside 'r = ? ስንት ነው?'; the ratio is not shown.",
+   "alt": "Thumbnail A: exam banner '2017 ማትሪክ | ENTRANCE EXAM | ሒሳብ · MATHS SOCIAL | Q5', 'r = ? ስንት ነው?' and 0.25 25 25… as coloured blocks with a curved arrow and a question mark"
+  },
+  {
+   "img": "thumb_B_versus.png",
+   "file": "thumb_B_versus.png",
+   "title": "B · 0.1 ወይስ 0.01?",
+   "caption": "The two tempting ratios 0.1 and 0.01 side by side with 'ወይስ' and 'RATIO 0.2525…'; neither is marked.",
+   "alt": "Thumbnail B: exam banner, big '0.1 ወይስ 0.01' and 'RATIO' with two coloured 25 blocks"
+  },
+  {
+   "img": "thumb_C_grid.png",
+   "file": "thumb_C_grid.png",
+   "title": "C · የትኛው ልክ ነው?",
+   "caption": "Exam-paper feel: 0.2525… as blocks and four option tiles (0.25, 0.01 · 25, 0.01 · 0.25, 0.1 · 2.5, 0.1) with a question mark, none highlighted.",
+   "alt": "Thumbnail C: exam banner, 'የትኛው ልክ ነው?', small coloured blocks 0.2525… and four tiles A 0.25, 0.01, B 25, 0.01, C 0.25, 0.1, D 2.5, 0.1 with a question mark"
+  }
+ ]
+}

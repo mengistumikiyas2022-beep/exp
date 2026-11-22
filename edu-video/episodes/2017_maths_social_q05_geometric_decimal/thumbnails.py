@@ -128,11 +128,10 @@ class ThumbTrap(Scene):
                     bold("= ?", 150, WHITE, stroke=14)).arrange(RIGHT, buff=0.3)
         h2 = amb("ስንት ነው?", 96, YEL)
         head = VGroup(h1, h2).arrange(DOWN, aligned_edge=LEFT, buff=0.2).to_edge(LEFT, buff=0.55).set_y(mid + 0.1)
-        b = blocks(1.0).move_to([3.0, mid - 0.25, 0])
-        if b.get_right()[0] > config.frame_width / 2 - 0.3:
-            b.scale_to_fit_width(b.width - (b.get_right()[0] - config.frame_width / 2 + 0.3)).shift(LEFT * 0.0)
-            b.set_x(config.frame_width / 2 - 0.3 - b.width / 2)
-        self.add(b, head, band)
+        b = blocks(1.4)
+        b.scale_to_fit_width(min(b.width, 6.8)).move_to([3.2, mid - 0.35, 0])
+        q = b[2]
+        self.add(glow(q, YEL, w=26), b, head, band)
 
 
 # ---------------------------------------------------------------- variant B: 0.1 or 0.01?
@@ -146,7 +145,7 @@ class ThumbVersus(Scene):
         b = MathTex("0.01", font_size=220, color=WHITE).set_stroke(BLK, 14, background=True)
         vs = amb("ወይስ", 84, YEL)
         row = VGroup(a, vs, b).arrange(RIGHT, buff=0.5).move_to([-0.3, mid + 0.6, 0])
-        sub = VGroup(bold("RATIO", 70, WHITE, stroke=10), blocks(0.55, n=2, hop=False)).arrange(RIGHT, buff=0.45)
+        sub = VGroup(bold("RATIO", 84, WHITE, stroke=12), blocks(0.8, n=2, hop=False)).arrange(RIGHT, buff=0.5)
         sub.next_to(row, DOWN, buff=0.45).set_x(-0.8)
         self.add(row, sub, band)
 
@@ -167,6 +166,7 @@ class ThumbGrid(Scene):
             sq = RoundedRectangle(corner_radius=0.22, width=3.3, height=1.9, stroke_color=BLK, stroke_width=7,
                                   fill_color=WHITE, fill_opacity=0.94)
             mm = MathTex(x + r",\ " + y, font_size=70, color=BLK)
+            mm.scale_to_fit_width(min(mm.width, 2.9))
             t = VGroup(Text(Lt, font=LAT, font_size=50, color="#5B21B6", weight=HEAVY), mm).arrange(DOWN, buff=0.12)
             tiles.add(VGroup(sq, t.move_to(sq)))
         tiles.arrange_in_grid(2, 2, buff=0.25)
@@ -175,7 +175,7 @@ class ThumbGrid(Scene):
             tiles.scale_to_fit_width(6.4)
         tiles.to_edge(RIGHT, buff=0.5)
         tiles.set_y((top + (-config.frame_height / 2)) / 2)
-        mark = bold("?", 190, YEL, stroke=16).move_to(tiles)
+        mark = bold("?", 150, YEL, stroke=14).move_to(tiles)
         self.add(tiles, glow(mark, YEL, w=30), mark, m, head, band)
 
 
@@ -189,5 +189,5 @@ class ShortsCover(Scene):
         h2 = amb("ስንት ነው?", 110, YEL)
         head = VGroup(h1, h2).arrange(DOWN, buff=0.2).next_to(band, DOWN, buff=0.6).set_x(-0.3)
         b = blocks(0.78).next_to(head, DOWN, buff=0.9)
-        b.scale_to_fit_width(min(b.width, 6.6)).set_x(-0.3)
+        b.scale_to_fit_width(6.4).next_to(head, DOWN, buff=0.9).set_x(-0.3)
         self.add(b, head, band)
