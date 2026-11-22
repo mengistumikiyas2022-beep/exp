@@ -63,5 +63,55 @@
   "file": "circle.wav",
   "dur": 9.93,
   "hash": "4b196e8431"
+ },
+ "circle2": {
+  "file": "circle2.wav",
+  "dur": 10.81,
+  "hash": "e32987c086"
+ },
+ "test0": {
+  "file": "test0.wav",
+  "dur": 7.31,
+  "hash": "b638b81098"
+ },
+ "sincos0": {
+  "file": "sincos0.wav",
+  "dur": 7.18,
+  "hash": "e023e139b7"
+ },
+ "shift": {
+  "file": "shift.wav",
+  "dur": 6.45,
+  "hash": "982f1df8d9"
+ },
+ "sec": {
+  "file": "sec.wav",
+  "dur": 6.89,
+  "hash": "041be04cfa"
+ },
+ "asym": {
+  "file": "asym.wav",
+  "dur": 10.78,
+  "hash": "9f52deed10"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 7.96,
+  "hash": "114f412cfc"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 8.22,
+  "hash": "640fd075c9"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 8.79,
+  "hash": "f2c36971f6"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 5.13,
+  "hash": "1f23883956"
  }
 }
