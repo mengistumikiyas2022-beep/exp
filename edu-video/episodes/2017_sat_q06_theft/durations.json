@@ -108,5 +108,30 @@
   "file": "whynot.wav",
   "dur": 7.33,
   "hash": "25ae6010f2"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 11.03,
+  "hash": "1f0bfceb88"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 11.61,
+  "hash": "eaa9377983"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 6.16,
+  "hash": "56a1b19d82"
+ },
+ "tt_core": {
+  "file": "tt_core.wav",
+  "dur": 4.65,
+  "hash": "05f37c1df7"
+ },
+ "tt_test": {
+  "file": "tt_test.wav",
+  "dur": 11.49,
+  "hash": "67e86dcce3"
  }
 }
