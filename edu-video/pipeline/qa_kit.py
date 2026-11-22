@@ -235,7 +235,10 @@ class QAScene(VoiceScene):
         lab = MathTex(label + "=", font_size=size, color=color) if label else VGroup()
         num = DecimalNumber(tracker.get_value(), num_decimal_places=decimals, font_size=size, color=color)
         uni = lat(unit, size * 0.8, color=color) if unit else VGroup()
+        ubuff = 0.03 if unit[:1] in ("°", "%", "′", "″") else 0.12   # "90°", "40%": no gap before the sign
         g = VGroup(lab, num, uni).arrange(RIGHT, buff=0.12)
+        if unit:
+            uni.next_to(num, RIGHT, buff=ubuff)
 
         def upd(m):
             m.set_value(tracker.get_value())
@@ -246,7 +249,13 @@ class QAScene(VoiceScene):
                 sub.set_z_index(z)
         num.add_updater(upd)
         if unit:
-            uni.add_updater(lambda m: m.next_to(num, RIGHT, buff=0.12))
+            sup = unit[:1] in ("°", "′", "″")
+
+            def uupd(m):
+                m.next_to(num, RIGHT, buff=ubuff)
+                if sup:
+                    m.align_to(num, UP)
+            uni.add_updater(uupd)
         g.set_z_index(z)
         return g
 

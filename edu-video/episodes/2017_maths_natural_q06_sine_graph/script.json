@@ -1,0 +1,166 @@
+{
+  "episode": "2017_maths_natural_q06_sine_graph",
+  "series": "2017_maths_natural",
+  "question_no": 6,
+  "title_am": "2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) · ጥያቄ 6 — Which function represents the graph?",
+  "source": "Grade 12 national (university entrance) exam, Mathematics (Natural Science), 2017 E.C. (2025), Question 6 — from the series manifest series/2017_maths_natural.json (internal only); the figure placeholder is removed and the graph is redrawn in the animation",
+  "question": {
+    "n": 6,
+    "stem": "Consider the graph of a certain trigonometric function given below. Which one of the following functions represents the above graph for $-\\frac{\\pi}{2} \\leq x \\leq \\frac{5\\pi}{2}$?",
+    "options": {
+      "A": "$y = \\sec x$",
+      "B": "$y = \\sin x$",
+      "C": "$y = \\csc x$",
+      "D": "$y = \\cos x$"
+    },
+    "key": null
+  },
+  "voice_ref_cue": "intro",
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts1",
+      "opts2",
+      "pause",
+      "trap",
+      "circle",
+      "circle2",
+      "test0",
+      "sincos0",
+      "shift",
+      "sec",
+      "asym",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_circle",
+      "test0",
+      "sincos0",
+      "tt_asym",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 6 እና ወጥመዱ (Question & trap)",
+    "circle": "sin = የሚዞር ነጥብ ከፍታ (unit circle)",
+    "test0": "ፈተና፦ x = 0 ላይ sin 0 = 0፣ cos 0 = 1",
+    "shift": "cos x = በ π/2 የተገፋ sin",
+    "sec": "sec እና csc፦ asymptote እና |y| ≥ 1",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  },
+  "cues": {
+    "hook": {
+      "sub": "ይህ ሞገድ sin x ነው ወይስ cos x?",
+      "tts": "ይህ ሞገድ፣ ሳይን ኤክስ ነው ወይስ ኮሳይን ኤክስ?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) — ጥያቄ 6",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ሒሳብ፣ ጥያቄ ቁጥር ስድስት።"
+    },
+    "q1": {
+      "sub": "ከ −π/2 እስከ 5π/2 ያለውን ይህን ግራፍ የሚወክለው trigonometric function የትኛው ነው?",
+      "tts": "ጥያቄው እንዲህ ይላል። ይህን ግራፍ የሚወክለው፣ የትኛው ትሪጎኖሜትሪክ ፋንክሽን ነው?"
+    },
+    "opts1": {
+      "sub": "A y = sec x · B y = sin x",
+      "tts": "ኤ፣ ዋይ እኩል ሴካንት ኤክስ። ቢ፣ ዋይ እኩል ሳይን ኤክስ።"
+    },
+    "opts2": {
+      "sub": "C y = csc x · D y = cos x",
+      "tts": "ሲ፣ ዋይ እኩል ኮሴካንት ኤክስ። ዲ፣ ዋይ እኩል ኮሳይን ኤክስ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች ሞገድ ሲያዩ cos ይመርጣሉ። ግን sin እና cos ሁለቱም ሞገድ ናቸው — እንዴት እንለያቸዋለን?",
+      "tts": "ብዙዎች ሞገድ ሲያዩ፣ ኮሳይንን ይመርጣሉ። ግን ሳይንም ኮሳይንም ሞገድ ናቸው። እንዴት እንለያቸዋለን?"
+    },
+    "circle": {
+      "sub": "sin θ = በunit circle ላይ የሚዞር ነጥብ ከፍታ · θ = π/2 → ከፍታ 1",
+      "tts": "ሳይን፣ በዩኒት ሰርክል ላይ የሚዞር ነጥብ ከፍታ ነው። በፓይ በሁለት ላይ፣ ከፍታው አንድ ይሆናል።"
+    },
+    "circle2": {
+      "sub": "π → 0 · 3π/2 → −1 · ከፍታው የጥያቄውን ግራፍ ይስላል",
+      "tts": "በፓይ ላይ ዜሮ፣ በሶስት ፓይ በሁለት ላይ ኔጌቲቭ አንድ ይሆናል። ከፍታው፣ ልክ የጥያቄውን ግራፍ ይስላል።"
+    },
+    "test0": {
+      "sub": "ፈተና፦ x = 0 ላይ ግራፉ y = 0 — በመነሻው (origin) ያልፋል",
+      "tts": "አሁን አንድ ነጥብ እንፈትሽ። ኤክስ ዜሮ ላይ፣ ግራፉ በመነሻው ያልፋል።"
+    },
+    "sincos0": {
+      "sub": "sin 0 = 0 ✓ · cos 0 = 1 ✗ → D ይወድቃል",
+      "tts": "ሳይን ዜሮ፣ ዜሮ ነው። ኮሳይን ዜሮ ግን፣ አንድ ነው። ስለዚህ ዲ ይወድቃል።"
+    },
+    "shift": {
+      "sub": "cos x ያው ሞገድ ነው — ግን በ π/2 ወደ ግራ የተገፋ",
+      "tts": "ኮሳይን ያው ሞገድ ነው። ግን በፓይ በሁለት፣ ወደ ግራ ተገፍቷል።"
+    },
+    "sec": {
+      "sub": "sec x = 1/cos x · csc x = 1/sin x",
+      "tts": "ሴካንት፣ አንድ በኮሳይን ነው። ኮሴካንት ደግሞ፣ አንድ በሳይን ነው።"
+    },
+    "asym": {
+      "sub": "cos / sin = 0 → asymptote · በ −1 እና 1 መካከል አይገቡም",
+      "tts": "ኮሳይን ወይም ሳይን ዜሮ ሲሆን፣ ግራፉ ይቋረጣል። በኔጌቲቭ አንድና በአንድ መካከልም፣ ፈጽሞ አይገቡም።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B · y = sin x",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+    },
+    "why": {
+      "sub": "A sec · C csc → asymptote አላቸው · D cos 0 = 1",
+      "tts": "ኤ ሴካንት ይቋረጣል። ሲ ኮሴካንትም ይቋረጣል። ዲ ኮሳይን ከአንድ ይጀምራል።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ x = 0 ላይ ፈትሹ — 0 ከሆነ sin፣ 1 ከሆነ cos",
+      "tts": "የፈተና ምክር። ኤክስ ዜሮ ላይ ፈትሹ። ዜሮ ከሆነ ሳይን፣ አንድ ከሆነ ኮሳይን ነው።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ sin በመነሻው ያልፋል · cos ከ 1 ይጀምራል · sec እና csc ይቋረጣሉ",
+      "tts": "ሳይን በመነሻው ያልፋል። ኮሳይን ከአንድ ይጀምራል። ሴካንትና ኮሴካንት ይቋረጣሉ።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 7",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሰባትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 6፦ ይህ ግራፍ የትኛው function ነው?",
+      "tts": "ጥያቄ ስድስት። ይህ ግራፍ፣ የትኛው ፋንክሽን ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_circle": {
+      "sub": "sin = የሚዞር ነጥብ ከፍታ — ከፍታው ይህን ሞገድ ይስላል",
+      "tts": "ሳይን፣ የሚዞር ነጥብ ከፍታ ነው። ከፍታው፣ ልክ ይህን ሞገድ ይስላል።"
+    },
+    "tt_asym": {
+      "sub": "sec እና csc ይቋረጣሉ (asymptote) — ለስላሳ ሞገድ አይደሉም",
+      "tts": "ሴካንትና ኮሴካንት ደግሞ ይቋረጣሉ። ለስላሳ ሞገድ አይደሉም።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 7 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሰባት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  }
+}
