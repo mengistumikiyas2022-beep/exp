@@ -108,5 +108,30 @@
   "file": "why.wav",
   "dur": 8.35,
   "hash": "65e436f6a1"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 10.14,
+  "hash": "2762581cce"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 12.21,
+  "hash": "003fed5f70"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 5.31,
+  "hash": "4461eae877"
+ },
+ "tt_below": {
+  "file": "tt_below.wav",
+  "dur": 7.69,
+  "hash": "2db4e4c7cc"
+ },
+ "tt_above": {
+  "file": "tt_above.wav",
+  "dur": 6.58,
+  "hash": "4a60197e6f"
  }
 }
