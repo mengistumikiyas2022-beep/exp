@@ -88,6 +88,9 @@ Grade 12 (matric / EUEE) students. The pipeline lives in `/home/user/exp/edu-vid
     run `manim --dry_run --media_dir <same> scenes.py YouTube` (and TikTok): it renders no frames but still prints the sync drift. Scale any
     fixed sequence of plays at the end of a cue to `c.left()` instead of hard-coding run_times. Render each at most 3 times. Check the log says `sync drift ... none` and has no `[qa_kit] WARNING` lines.
   - Make a contact sheet with ffmpeg (`fps=1/5,scale=480:-1,tile=4x6`) and LOOK at it with Read: no overlaps, nothing clipped, Ge'ez renders, TikTok inside the safe box, the answer never visible before the reveal.
+- **Shell pitfall (twice now):** a shell variable is NOT kept between your Bash calls. Define it in the same command that
+  uses it, e.g. `D=/tmp/q05_$$; mkdir -p $D; manim ... --media_dir $D/m > $D/tt1.log 2>&1`. An unset `$D` writes to `/tt1.log` at the
+  filesystem root, which you then cannot delete. Prefer literal /tmp paths.
 - **Manim pitfall:** never assign `.color = …` on a VGroup/group (it silently recolours every child, e.g. labels vanish into
   their pillar). Call `set_color` on the exact parts you mean, or keep the colour in your own variable.
 - **Do not edit shared files:** `pipeline/*`, `series/*.json`, other episodes, the reference episode. Put any helpers inside your own `scenes.py` / `thumbnails.py`. If you think the shared kit needs a change, say so in your report.

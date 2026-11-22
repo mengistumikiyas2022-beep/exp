@@ -63,7 +63,11 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 - Backlog: promote English Q5's substitution machine (sentence slot, option tags, live fit meter) and parametric `face(w)` (fresh→haggard) to the kit for every "closest in meaning / as used in ¶X" question (English + SAT).
 
+- Backlog: `build_question(instruction=…, big_stem=True)` for one-word synonym stems (SAT Q5 override), plus a shared "closest in meaning" kit: SAT Q5's meter/tile/fly + English Q5's substitution machine.
+
 ## Upgrade log
+- 2026-11-22 · Brief: shell pitfall rule (shell variables don't persist between agent Bash calls; an unset `$D` put
+  `/tt1.log` at the filesystem root in Physics Q5 and SAT Q5). Literal /tmp paths, defined in the same command.
 - 2026-11-22 · `finish_episode.sh` ends with `status.sh`, so every finish shows what is building/queued and flags any
   authored episode not yet queued — the check now happens without having to remember it.
 - 2026-11-22 · `tools/status.sh`: building / queued / authored-but-NOT-queued at a glance. Maths natural Q5 sat authored

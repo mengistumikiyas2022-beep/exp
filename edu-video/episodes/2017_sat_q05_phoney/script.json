@@ -1,0 +1,174 @@
+{
+  "episode": "2017_sat_q05_phoney",
+  "series": "2017_sat",
+  "question_no": 5,
+  "title_am": "2017 ማትሪክ SAT · ጥያቄ 5 — PHONEY synonym (closest in meaning)",
+  "source": "Grade 12 national (university entrance) exam, Scholastic Aptitude Test, 2017 E.C., Question 5 (synonym section) — verbatim from the series manifest (third-party archive; internal only)",
+  "question": {
+    "n": 5,
+    "stem": "PHONEY",
+    "options": {
+      "A": "Genuine",
+      "B": "Authentic",
+      "C": "Fake",
+      "D": "Funny"
+    },
+    "key": "C"
+  },
+  "voice_ref_cue": "intro",
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "hook2",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "lab",
+      "note",
+      "phoney",
+      "examples",
+      "meter",
+      "opp",
+      "twins",
+      "funny",
+      "fake",
+      "answer",
+      "whynot",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook2",
+      "tt_q",
+      "opts",
+      "tt_pause",
+      "tt_note",
+      "tt_test",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 5 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "note": "የብር ኖቱ ፍተሻ (The banknote test)",
+    "meter": "እውነተኛ ←→ የውሸት መለኪያ (The meter)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  },
+  "cues": {
+    "hook1": {
+      "sub": "PHONEY ማለት Funny ነው ወይስ Fake?",
+      "tts": "ፎኒ ማለት፣ ፋኒ ማለት ነው፣ ወይስ ፌክ ማለት ነው?"
+    },
+    "hook2": {
+      "sub": "PHONEY እና Funny በድምፅ በጣም ይመሳሰላሉ — ወጥመዱ እዚህ ነው!",
+      "tts": "ፎኒ እና ፋኒ፣ በድምፅ በጣም ይመሳሰላሉ። ወጥመዱ፣ እዚህ ነው!"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ SAT — ጥያቄ 5። ጥያቄ በጥያቄ እንፈታለን!",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኤስ ኤ ቲ፣ ጥያቄ ቁጥር አምስት። ጥያቄ በጥያቄ እንፈታለን።"
+    },
+    "q1": {
+      "sub": "Synonym ክፍል፦ ለ PHONEY በትርጉም በጣም የሚቀርበውን ቃል (closest in meaning) ምረጡ",
+      "tts": "ይህ፣ የሲኖኒም ክፍል ነው። ፎኒ ለሚለው ቃል፣ በትርጉም በጣም የሚቀርበውን ቃል ምረጡ።"
+    },
+    "opts": {
+      "sub": "A Genuine · B Authentic · C Fake · D Funny",
+      "tts": "ኤ፣ ጀንዩን። ቢ፣ ኦቴንቲክ። ሲ፣ ፌክ። ዲ፣ ፋኒ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች D ይመርጣሉ፦ PHONEY እና Funny በጆሮ ይመሳሰላሉ። ግን በትርጉም ይመሳሰላሉ?",
+      "tts": "ብዙዎች ዲን ይመርጣሉ። ፎኒ እና ፋኒ፣ በጆሮ ይመሳሰላሉና። ግን፣ በትርጉም ይመሳሰላሉ?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "note": {
+      "sub": "የብር ኖትን በመብራት እንፈትሽ፦ genuine (እውነተኛ) ኖት watermark (የውሃ ምልክት) አለው",
+      "tts": "መጀመሪያ፣ አንድ የብር ኖት በመብራት ስር እንፈትሽ። እውነተኛው ኖት፣ የውሃ ምልክት አለው።"
+    },
+    "phoney": {
+      "sub": "ይህኛው watermark የለውም → PHONEY ኖት ነው፣ ማለትም የውሸት (not genuine)",
+      "tts": "ይህኛው ግን፣ የውሃ ምልክት የለውም። ይህ ኖት፣ ፎኒ ነው። ማለትም፣ የውሸት ነው።"
+    },
+    "examples": {
+      "sub": "ምሳሌ፦ a phoney smile = የውሸት ፈገግታ · a phoney doctor = የውሸት ሐኪም",
+      "tts": "ሌሎች ምሳሌዎች። ፎኒ ስማይል፣ የውሸት ፈገግታ ነው። ፎኒ ዶክተር፣ የውሸት ሐኪም ነው።"
+    },
+    "meter": {
+      "sub": "መለኪያ፦ እውነተኛ (real) ←→ የውሸት (not real) · PHONEY የውሸቱ ጫፍ ላይ ነው",
+      "tts": "አሁን፣ ከእውነተኛ እስከ የውሸት የሚሄድ መለኪያ እንሥራ። ፎኒ፣ የውሸቱ ጫፍ ላይ ያርፋል።"
+    },
+    "opp": {
+      "sub": "Genuine እና Authentic = እውነተኛ → ከ PHONEY ተቃራኒ ጫፍ ላይ (opposites)",
+      "tts": "ጀንዩን እና ኦቴንቲክ፣ ሁለቱም እውነተኛ ማለት ናቸው። ስለዚህ፣ ከፎኒ ተቃራኒ ጫፍ ላይ ያርፋሉ።"
+    },
+    "twins": {
+      "sub": "A እና B መንታ ናቸው (A = B) — መልሱ አንድ ብቻ ስለሆነ ሁለቱም ይወጣሉ",
+      "tts": "ሁለቱ ምርጫዎች፣ አንድ አይነት ትርጉም አላቸው። መልሱ አንድ ብቻ ስለሆነ፣ ሁለቱም ይወጣሉ።"
+    },
+    "funny": {
+      "sub": "Funny በድምፅ ከ PHONEY ጋር ይመሳሰላል፤ ትርጉሙ ግን አስቂኝ ነው — መለኪያው ላይ ቦታ የለውም",
+      "tts": "ፋኒ፣ በድምፅ ከፎኒ ጋር ይመሳሰላል። ትርጉሙ ግን አስቂኝ ነው፤ መለኪያው ላይ ቦታ የለውም።"
+    },
+    "fake": {
+      "sub": "Fake = የውሸት → ልክ PHONEY ባለበት ቦታ ያርፋል — ገጠመ!",
+      "tts": "ፌክ ግን፣ የውሸት ማለት ነው። ልክ ፎኒ ባለበት ቦታ ያርፋል። ገጠመ!"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ C · Fake",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ ነው።"
+    },
+    "whynot": {
+      "sub": "A ተቃራኒ ነው · B ይህም ተቃራኒ ነው · D በድምፅ ብቻ ይመሳሰላል",
+      "tts": "ጀንዩን ተቃራኒ ነው። ኦቴንቲክም ተቃራኒ ነው። ፋኒ በድምፅ ብቻ ይመሳሰላል።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ ሁለት ምርጫዎች አንድ ትርጉም ካላቸው ሁለቱንም አስወጡ · በድምፅ ሳይሆን በትርጉም ምረጡ",
+      "tts": "የፈተና ምክር። ሁለት ምርጫዎች አንድ ትርጉም ካላቸው፣ ሁለቱንም አስወጡ። በድምፅ ሳይሆን፣ በትርጉም ምረጡ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ PHONEY = FAKE (የውሸት) · መንታ ምርጫዎች ይወጣሉ · Funny ≈ ድምፅ ብቻ",
+      "tts": "ፎኒ ማለት የውሸት ማለት ነው። መንታ ምርጫዎች ሁለቱም ይወጣሉ። ፋኒ በድምፅ ብቻ ይመሳሰላል።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 6",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ስድስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ SAT ጥያቄ 5፦ PHONEY — በትርጉም የሚቀርበው (synonym)?",
+      "tts": "ጥያቄ አምስት። ለፎኒ፣ በትርጉም የሚቀርበው የትኛው ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_note": {
+      "sub": "watermark የሌለው ኖት PHONEY ነው = የውሸት (not genuine)",
+      "tts": "የውሃ ምልክት የሌለው ኖት፣ ፎኒ ነው። ማለትም፣ የውሸት ነው።"
+    },
+    "tt_test": {
+      "sub": "Genuine = Authentic፦ መንታ ተቃራኒዎች ✗ · Funny ድምፅ ብቻ ✗ · Fake ይገጥማል ✓",
+      "tts": "ጀንዩንና ኦቴንቲክ፣ መንታ ተቃራኒዎች ናቸው። ፋኒ፣ በድምፅ ብቻ ይመሳሰላል። ፌክ ግን ይገጥማል!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 6 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ስድስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  }
+}
