@@ -113,5 +113,15 @@
   "file": "tt_q.wav",
   "dur": 5.13,
   "hash": "1f23883956"
+ },
+ "tt_circle": {
+  "file": "tt_circle.wav",
+  "dur": 6.9,
+  "hash": "f9388811de"
+ },
+ "tt_asym": {
+  "file": "tt_asym.wav",
+  "dur": 6.59,
+  "hash": "986d76a361"
  }
 }

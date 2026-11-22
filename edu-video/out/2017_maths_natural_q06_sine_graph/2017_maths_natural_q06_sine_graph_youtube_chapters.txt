@@ -1,0 +1,8 @@
+0:00 መግቢያ (Intro)
+0:14 ጥያቄ 6 እና ወጥመዱ (Question & trap)
+0:54 sin = የሚዞር ነጥብ ከፍታ (unit circle)
+1:16 ፈተና፦ x = 0 ላይ sin 0 = 0፣ cos 0 = 1
+1:31 cos x = በ π/2 የተገፋ sin
+1:37 sec እና csc፦ asymptote እና |y| ≥ 1
+1:55 መልስ (Answer)
+2:08 የፈተና ምክር እና ማጠቃለያ (Tip & recap)
