@@ -78,5 +78,40 @@
   "file": "comp.wav",
   "dur": 9.02,
   "hash": "bd049867d1"
+ },
+ "recon": {
+  "file": "recon.wav",
+  "dur": 8.56,
+  "hash": "99baf6a154"
+ },
+ "examples": {
+  "file": "examples.wav",
+  "dur": 10.57,
+  "hash": "d170205166"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 9.51,
+  "hash": "aa023471f6"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 8.61,
+  "hash": "b92145a082"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 9.37,
+  "hash": "920c2f4f91"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 9.22,
+  "hash": "29ef66d842"
+ },
+ "tt_court": {
+  "file": "tt_court.wav",
+  "dur": 7.05,
+  "hash": "ac9d1c5fdc"
  }
 }
