@@ -69,6 +69,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 - Backlog: `beat_why_wrong` chips over the shared part of options when every row is full (Chemistry Q6 local `beat_why`); `readout` trailing-label alignment as digits change; Indicate on groups with a BackgroundRectangle recolours the plate.
 
+- Backlog: `build_question` highlight phrases should match across a line break ("small | intestine" in 9:16 found nothing; Biology Q6 used ("intestine",) for TikTok). Promote Biology Q6's `GutMap` / `villus()` (gut.py) for later digestion questions.
+
 ## Upgrade log
 - 2026-11-22 · `texwrap`: a closing bracket (or !) after a maths span glues to it, so "(Atomic number of $O = 8$)" no
   longer renders with a stray space before ")" — and never wraps onto a line of its own.

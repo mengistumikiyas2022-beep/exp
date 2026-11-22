@@ -19,6 +19,13 @@ lysosome = animal cell, and B has no such caveat at all (mitochondria and ER are
 best and intended answer. The video says this honestly in the `note` cue ("plants also have digesting vacuoles, but in
 the textbook the lysosome is an animal-cell organelle"). Confidence in B: high.
 
+## biology_q06_bile_emulsify — video answer **B** (not built yet)
+
+Physiologically most water (≈ 80–90 %) is in fact absorbed in the small intestine. The video therefore does NOT claim
+"the small intestine absorbs no water"; it says "reabsorbing water is the large intestine's main job" (textbook framing)
+and uses the definitive reason for C in the why-wrong chip: metabolic waste (urea) is excreted by the kidney.
+Fat absorption is kept at textbook level: "fatty acids and glycerol → lacteal" (no micelles / chylomicrons).
+
 ## chemistry_q03_nylon_fibre — video answer **C**
 
 - No ambiguity in the answer. Hair combs alone could be made from several plastics; ropes, clothes and stockings point
@@ -251,7 +258,7 @@ from the writer's opinion sentence, not from the word. Please have an English te
   Chinese civilization/states *spread* there later (the textbook framing), shown as a glow spreading south.
 - Confidence: A is the intended answer ≈85 %; the facts shown in the video ≈95 %.
 
-## history_q05_writing_systems — video answer **D** (not built yet)
+## history_q05_writing_systems — video answer **D**
 
 - No key supplied; the answer is our own. D is the clear textbook answer: writing is the one achievement all three
   undeniably share. Confidence ≈ 95 %.

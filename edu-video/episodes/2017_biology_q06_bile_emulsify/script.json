@@ -1,0 +1,174 @@
+{
+  "episode": "2017_biology_q06_bile_emulsify",
+  "series": "2017_biology",
+  "question_no": 6,
+  "title_am": "2017 ማትሪክ ባዮሎጂ · ጥያቄ 6 — Small intestine: bile emulsifies fats for lipase",
+  "source": "Grade 12 national (university entrance) exam, Biology, 2017 E.C., Question 6 — verbatim from the series manifest series/2017_biology.json (internal only)",
+  "question": {
+    "n": 6,
+    "stem": "Which of the following is correct about the process of digestion or absorption of food in the small intestine?",
+    "options": {
+      "A": "Proteins are converted into amino acids by the action of hydrochloric acid and amylase.",
+      "B": "Bile emulsifies fats to increase the surface area to make it easier for lipase.",
+      "C": "Water is reabsorbed into the small intestine and metabolic wastes are excreted.",
+      "D": "Glucose and non-hydrolyzed starch molecules are absorbed through the lacteal."
+    },
+    "key": "B"
+  },
+  "voice_ref_cue": "intro",
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "map",
+      "stomach",
+      "protease",
+      "bile",
+      "emulsify",
+      "area",
+      "lipase",
+      "villus",
+      "lacteal",
+      "colon",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_bile",
+      "area",
+      "tt_lipase",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 6 እና ወጥመዱ (Question & trap)",
+    "map": "የምግብ መንገድ · HCl፣ amylase፣ proteases",
+    "bile": "Bile → emulsification → surface area",
+    "lipase": "Lipase · villus · lacteal",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  },
+  "cues": {
+    "hook": {
+      "sub": "small intestine ውስጥ — HCl protein ይፈጫል? ወይስ bile fat ይበትናል?",
+      "tts": "በትንሹ አንጀት ውስጥ፣ ፕሮቲንን የሚፈጨው አሲድ ነው፣ ወይስ ስብን የሚበትነው ቢል?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ባዮሎጂ — ጥያቄ 6። Small intestine በአኒሜሽን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ባዮሎጂ፣ ጥያቄ ቁጥር ስድስት።"
+    },
+    "q1": {
+      "sub": "ስለ small intestine ውስጥ digestion ወይም absorption — ትክክለኛው የትኛው ነው?",
+      "tts": "ስለ ትንሹ አንጀት፣ ስለ ምግብ መፈጨትና መመጠጥ፣ ትክክለኛው የትኛው ነው?"
+    },
+    "opts": {
+      "sub": "A HCl + amylase · B bile + lipase · C water + wastes · D starch + lacteal",
+      "tts": "ኤ፣ አሲድና አሚሌዝ። ቢ፣ ቢልና ሊፔዝ። ሲ፣ ውሃና ቆሻሻ። ዲ፣ ስታርችና ላክቲያል።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች A ይመርጣሉ — protein → amino acids እውነት ነው፣ ግን በ HCl እና amylase አይደለም!",
+      "tts": "ብዙዎች ኤን ይመርጣሉ። ፕሮቲን ወደ አሚኖ አሲድ ይቀየራል፣ ይህ እውነት ነው። ግን በአሲድና በአሚሌዝ አይደለም!"
+    },
+    "map": {
+      "sub": "ምግብ፦ stomach → small intestine → large intestine",
+      "tts": "ምግብ ከጨጓራ፣ ወደ ትንሹ አንጀት፣ ከዚያም ወደ ትልቁ አንጀት ይሄዳል።"
+    },
+    "stomach": {
+      "sub": "HCl የሚገኘው በ stomach ነው · amylase → starch ይፈጫል እንጂ protein አይደለም",
+      "tts": "ሃይድሮክሎሪክ አሲድ፣ የሚገኘው በጨጓራ ነው። አሚሌዝ ደግሞ፣ ስታርችን እንጂ ፕሮቲንን አይፈጭም።"
+    },
+    "protease": {
+      "sub": "protein → amino acids የሚቆርጡት proteases ናቸው፦ pepsin · trypsin · peptidase",
+      "tts": "ፕሮቲንን የሚቆርጡት፣ ፕሮቲዬዞች ናቸው። ፔፕሲን፣ ትሪፕሲንና ፔፕቲዴዝ።"
+    },
+    "bile": {
+      "sub": "bile በ liver ይሰራል · በ gall bladder ይጠራቀማል · bile ኢንዛይም (enzyme) የለውም",
+      "tts": "ቢል የሚሰራው በጉበት ነው። የሚጠራቀመው በሐሞት ከረጢት ነው። ቢል ግን ኢንዛይም የለውም።"
+    },
+    "emulsify": {
+      "sub": "bile ትልቁን fat ጠብታ ወደ ብዙ ትናንሽ droplets ይበትናል = emulsification",
+      "tts": "ቢል ትልቁን የስብ ጠብታ፣ ወደ ብዙ ትናንሽ ጠብታዎች ይበትነዋል። ይህ ኢሙልሲፊኬሽን ይባላል።"
+    },
+    "area": {
+      "sub": "volume አልተቀየረም — surface area ግን ×2፣ ከዚያም ×4!",
+      "tts": "የስቡ መጠን አልተቀየረም። ግን የገጽ ስፋቱ፣ ሁለት እጥፍ፣ ከዚያም አራት እጥፍ ሆነ!"
+    },
+    "lipase": {
+      "sub": "lipase ከ pancreas ይመጣል · በጠብታው surface ላይ ብቻ ይሰራል → fatty acids + glycerol",
+      "tts": "ሊፔዝ ከቆሽት ይመጣል። የሚሰራው በጠብታው ገጽ ላይ ብቻ ነው። ብዙ ገጽ፣ ፈጣን ፍጨት!"
+    },
+    "villus": {
+      "sub": "ወደ አንድ villus እናጉላ — glucose → blood capillary",
+      "tts": "ወደ አንድ ቪለስ እናጉላ። ግሉኮስ፣ ወደ ደም ካፒላሪ ይገባል።"
+    },
+    "lacteal": {
+      "sub": "fatty acids + glycerol → lacteal · starch ሳይፈጭ (non-hydrolyzed) አይመጠጥም",
+      "tts": "ፋቲ አሲድና ግሊሰሮል ግን፣ ወደ ላክቲያል ይገባሉ። ስታርች ሳይፈጭ፣ አይመጠጥም።"
+    },
+    "colon": {
+      "sub": "water reabsorption → large intestine (ዋና ስራው) · metabolic waste (urea) → kidney",
+      "tts": "ውሃን መልሶ መምጠጥ፣ የትልቁ አንጀት ዋና ስራ ነው። ዩሪያን የሚያስወጣው ደግሞ፣ ኩላሊት ነው።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B · bile emulsifies fats",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+    },
+    "why": {
+      "sub": "A HCl → stomach · C urea → kidney · D glucose → blood capillary",
+      "tts": "ኤ፣ አሲዱ በጨጓራ ነው። ሲ፣ ዩሪያ በኩላሊት ይወጣል። ዲ፣ ግሉኮስ ወደ ደም ይገባል።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ bile = enzyme አይደለም፣ fat ይበትናል · ፍጨቱን የሚሰራው lipase ነው",
+      "tts": "የፈተና ምክር። ቢል ኢንዛይም አይደለም፣ ስብን ብቻ ይበትናል። ፍጨቱን የሚሰራው፣ ሊፔዝ ነው።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ bile fat ይበትናል · surface area ይጨምራል · lipase በፍጥነት ይፈጫል",
+      "tts": "ቢል ስብን ይበትናል። የገጽ ስፋት ይጨምራል። ሊፔዝ በፍጥነት ይፈጫል።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 7",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሰባትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 6፦ small intestine ውስጥ ስለ digestion እና absorption — የቱ ትክክል ነው?",
+      "tts": "ጥያቄ ስድስት። በትንሹ አንጀት ውስጥ፣ ስለ ፍጨትና መመጠጥ፣ የቱ ነው ትክክል?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_bile": {
+      "sub": "bile ኢንዛይም የለውም — ትልቁን fat ጠብታ ወደ ትናንሽ droplets ይበትናል",
+      "tts": "ቢል ኢንዛይም የለውም። ትልቁን የስብ ጠብታ፣ ወደ ትናንሽ ጠብታዎች ይበትናል።"
+    },
+    "tt_lipase": {
+      "sub": "ብዙ surface → lipase fat ን በፍጥነት ይፈጫል!",
+      "tts": "ብዙ ገጽ ሲኖር፣ ሊፔዝ ስቡን በፍጥነት ይፈጫል።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 7 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሰባት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  }
+}
