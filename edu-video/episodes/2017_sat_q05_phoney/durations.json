@@ -98,5 +98,40 @@
   "file": "funny.wav",
   "dur": 9.25,
   "hash": "186e8146f1"
+ },
+ "fake": {
+  "file": "fake.wav",
+  "dur": 6.72,
+  "hash": "755411084e"
+ },
+ "whynot": {
+  "file": "whynot.wav",
+  "dur": 7.95,
+  "hash": "394ae9f8f6"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 11.26,
+  "hash": "539b55d658"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 9.71,
+  "hash": "a84e0d0157"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 5.81,
+  "hash": "119946af61"
+ },
+ "tt_note": {
+  "file": "tt_note.wav",
+  "dur": 6.08,
+  "hash": "baef29a583"
+ },
+ "tt_test": {
+  "file": "tt_test.wav",
+  "dur": 9.94,
+  "hash": "6c6daada47"
  }
 }
