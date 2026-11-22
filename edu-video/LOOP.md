@@ -75,6 +75,9 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Re-render candidates (published, minor brief glitch where an episode scaled a stem word ×1.2, words touch for <1 s): Geography Q5, English Q6, Physics Q6. Re-render only if the user asks.
 
 ## Upgrade log
+- 2026-11-22 · `tools/scene_lint.py`: static checks on an episode's scenes.py (growing a stem word via Indicate/scale,
+  `.color =` on groups). Run by `check_queued.sh` and required in the brief before an author reports. First sweep found the
+  pattern in many built episodes (History Q2–Q5 …) — explains the occasional "words touch" frame; new episodes are clean.
 - 2026-11-22 · Traced the last "words run together" glitch (English Q6 "wordcontentas") with full-res frames to an
   episode's own `Indicate(stem_word)` (default ×1.2). Brief rule: never scale a word that sits in a line — Circumscribe,
   colour flash or `scale_factor=1` instead.

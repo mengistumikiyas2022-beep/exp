@@ -96,6 +96,7 @@ Grade 12 (matric / EUEE) students. The pipeline lives in `/home/user/exp/edu-vid
 - **Shell pitfall (twice now):** a shell variable is NOT kept between your Bash calls. Define it in the same command that
   uses it, e.g. `D=/tmp/q05_$$; mkdir -p $D; manim ... --media_dir $D/m > $D/tt1.log 2>&1`. An unset `$D` writes to `/tt1.log` at the
   filesystem root, which you then cannot delete. Prefer literal /tmp paths.
+- Before reporting, run `python tools/scene_lint.py episodes/<EP>` (static checks for the pitfalls below) and fix every WARN.
 - **Never grow a word that sits inside a line of text** (`Indicate(word)` default scale 1.2, `.animate.scale(…)` on a stem
   word): it runs into its neighbours ("wordcontentas", "Themagnetic fieldcreated"). Use `Indicate(word, scale_factor=1)`,
   `Circumscribe(word)` or a colour flash; the kit's `beat_highlight_word` already does a box + wiggle.

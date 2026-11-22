@@ -12,6 +12,7 @@ for ep in episodes/2017_*; do
   [ -f out/$n/${n}_tiktok_9x16.mp4 ] && [ out/$n/${n}_tiktok_9x16.mp4 -nt $ep/scenes.py ] && continue
   [ -f $ep/scenes.py ] || continue
   [ "$n" = "$building" ] && { echo "SKIP $n (building now)"; continue; }
+  python3 tools/scene_lint.py $ep || true
   st=OK
   for cut in YouTube TikTok; do
     asp=""; [ $cut = TikTok ] && asp="9:16"
