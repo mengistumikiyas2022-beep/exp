@@ -66,6 +66,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: `build_question(instruction=…, big_stem=True)` for one-word synonym stems (SAT Q5 override), plus a shared "closest in meaning" kit: SAT Q5's meter/tile/fly + English Q5's substitution machine.
 
 ## Upgrade log
+- 2026-11-22 · `mix.py` true-peak guard re-trims anything above -1.5 dBFS (was -1.2): SAT Q5's YouTube cut landed at
+  -1.2, a hair from the -1.0 gate; the wider margin keeps every cut clearly inside the platform limit.
 - 2026-11-22 · `beat_answer` border tag: capped at 0.28 tall and lifted to sit mostly above the row's top edge, so it
   dips only into padding, never into a two-line option's first line (Economics Q5 9:16 "…of aggregate").
 - 2026-11-22 · `tools/frame.sh EP SECONDS [yt|tt] [w:h:x:y]`: full-resolution (optionally cropped) frame from a built cut,
