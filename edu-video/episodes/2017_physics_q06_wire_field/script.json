@@ -1,0 +1,174 @@
+{
+  "episode": "2017_physics_q06_wire_field",
+  "series": "2017_physics",
+  "question_no": 6,
+  "title_am": "2017 ማትሪክ ፊዚክስ · ጥያቄ 6 — Magnetic field of a long straight wire: concentric circles, B = μ₀I/(2πr)",
+  "source": "Grade 12 national (university entrance) exam, Physics, 2017 E.C., Question 6 — verbatim from the series manifest series/2017_physics.json (third-party archive; internal only).",
+  "question": {
+    "n": 6,
+    "stem": "The magnetic field created by a long straight current-carrying wire",
+    "options": {
+      "A": "is directed in the same direction as the current.",
+      "B": "forms a circular pattern around the wire.",
+      "C": "is directly proportional to the distance from the wire.",
+      "D": "is inversely proportional to the current in the wire."
+    },
+    "key": "B"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "current ያለበት ሽቦ፦ magnetic field ወደ ላይ ይሄዳል ወይስ ሽቦውን ይዞራል?",
+      "tts": "ከረንት ያለበት ሽቦ፣ ማግኔቲክ ፊልዱ ወደ ላይ ይሄዳል ወይስ ሽቦውን ይዞራል?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ፊዚክስ — ጥያቄ 6",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ፊዚክስ፣ ጥያቄ ቁጥር ስድስት።"
+    },
+    "q1": {
+      "sub": "ረጅምና ቀጥ ያለ current የሚያልፍበት ሽቦ የሚፈጥረው magnetic field…",
+      "tts": "ጥያቄው እንዲህ ይላል። ረጅምና ቀጥ ያለ፣ ከረንት የሚያልፍበት ሽቦ የሚፈጥረው ማግኔቲክ ፊልድ፣ ምን ዓይነት ነው?"
+    },
+    "opts": {
+      "sub": "A · በ current አቅጣጫ ይሄዳል   B · በሽቦው ዙሪያ ክብ ይሰራል",
+      "tts": "ኤ፣ በከረንቱ አቅጣጫ ይሄዳል። ቢ፣ በሽቦው ዙሪያ ክብ ቅርጽ ይሰራል።"
+    },
+    "opts2": {
+      "sub": "C · ከርቀቱ ጋር ቀጥተኛ ተመጣጣኝ   D · ከ current ጋር ተገላቢጦሽ ተመጣጣኝ",
+      "tts": "ሲ፣ ከርቀቱ ጋር ቀጥተኛ ተመጣጣኝ ነው። ዲ፣ ከከረንቱ ጋር ተገላቢጦሽ ተመጣጣኝ ነው።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች field እንደ current ወደ ላይ የሚሄድ ይመስላቸዋል (A)። ሌሎች ርቀትንና current ን ያምታታሉ (C፣ D)",
+      "tts": "ብዙዎች፣ ፊልዱ እንደ ከረንቱ ወደ ላይ የሚሄድ ይመስላቸዋል። ሌሎች ደግሞ፣ ርቀትንና ከረንትን ያምታታሉ።"
+    },
+    "filings": {
+      "sub": "ሽቦውን በካርድ መሃል እናሳልፍ። iron filings ስንበትን → ክብ ቀለበቶች!",
+      "tts": "ሽቦውን በካርድ መሃል እናሳልፈው። የብረት ብናኝ ስንበትን፣ ብናኙ ክብ ቀለበቶችን ይሰራል።"
+    },
+    "hand": {
+      "sub": "right-hand grip rule፦ አውራ ጣት → current I ፣ የታጠፉ ጣቶች → field B",
+      "tts": "ቀኝ እጃችሁ ሽቦውን ይጨብጥ። አውራ ጣት ከረንቱን፣ የታጠፉት ጣቶች ደግሞ ፊልዱን ያሳያሉ።"
+    },
+    "perp": {
+      "sub": "field በ current አቅጣጫ አይሄድም፦ በየነጥቡ B ⊥ I (90°)",
+      "tts": "ስለዚህ፣ ፊልዱ በከረንቱ አቅጣጫ አይሄድም። በየነጥቡ፣ ከከረንቱ ጋር ዘጠና ዲግሪ ይሰራል።"
+    },
+    "compass": {
+      "sub": "ከላይ ሲታይ፦ ⊙ = current ወደ እናንተ። compass needles ክቡን ተከትለው ይቆማሉ",
+      "tts": "አሁን ከላይ እንየው። ኮምፓሶችን ስናስቀምጥ፣ እያንዳንዱ መርፌ ክቡን ተከትሎ ይቆማል።"
+    },
+    "flip": {
+      "sub": "current ሲገለበጥ (⊙ → ⊗) ሁሉም needles ይዞራሉ፤ ቅርጹ ግን ክብ ነው",
+      "tts": "ከረንቱን ብንገለብጠው፣ ሁሉም መርፌዎች አብረው ይዞራሉ። ቅርጹ ግን ክብ ሆኖ ይቀራል።"
+    },
+    "formula": {
+      "sub": "መጠኑ፦ B = μ₀I / (2πr)። ለምሳሌ I = 10 A እንውሰድ",
+      "tts": "የፊልዱ መጠን፣ ሚው ኖት አይ፣ ለሁለት ፓይ አር ነው። ለምሳሌ፣ አስር አምፒር ከረንት እንውሰድ።"
+    },
+    "distance": {
+      "sub": "r = 2 cm → B = 100 μT · r እጥፍ (4 cm) → B ግማሽ (50 μT)",
+      "tts": "ሁለት ሴንቲ ሜትር ላይ፣ መቶ ማይክሮ ቴስላ ነው። ርቀቱን እጥፍ ስናደርግ፣ ፊልዱ ወደ ሃምሳ ይወርዳል።"
+    },
+    "current": {
+      "sub": "I እጥፍ (10 → 20 A) → B እጥፍ (100 → 200 μT)",
+      "tts": "ከረንቱን ወደ ሃያ አምፒር እጥፍ ስናደርግ፣ ፊልዱም ወደ ሁለት መቶ፣ እጥፍ ይሆናል።"
+    },
+    "whatif": {
+      "sub": "C እውነት ቢሆን? በራቅን ቁጥር field ይበረታ ነበር — ሩቅ ያሉ compasses ሁሉ ይሽከረከሩ ነበር!",
+      "tts": "ሲ እውነት ቢሆን፣ በራቅን ቁጥር ፊልዱ ይበረታ ነበር። ሩቅ ያሉ ኮምፓሶች ሁሉ ይሽከረከሩ ነበር!"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+    },
+    "why": {
+      "sub": "A · B ⊥ I   C · ስንርቅ B ይቀንሳል   D · I ሲጨምር B ይጨምራል",
+      "tts": "ኤ ፊልዱ ከከረንቱ ጋር ቀጥ ያለ ማዕዘን ይሰራል። ሲ ስንርቅ ፊልዱ ይቀንሳል። ዲ ከረንቱ ሲጨምር ፊልዱም ይጨምራል።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ ቀጥ ያለ ሽቦ → ክብ field · B ∝ I ፣ B ∝ 1/r",
+      "tts": "የፈተና ምክር። ቀጥ ያለ ሽቦ ክብ ፊልድ ይሰራል። ፊልዱ ከከረንቱ ጋር ይጨምራል፣ ከርቀቱ ጋር ይቀንሳል።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ ክብ field · right-hand rule · B ∝ I/r",
+      "tts": "ፊልዱ ሽቦውን ክብ ሆኖ ይዞራል። አቅጣጫው በቀኝ እጅ ደንብ ይገኛል። መጠኑ በከረንት ይጨምራል በርቀት ይቀንሳል።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 7",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሰባትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 6፦ ቀጥ ያለ current ያለበት ሽቦ የሚፈጥረው magnetic field…",
+      "tts": "ጥያቄ ስድስት። ቀጥ ያለ ሽቦ የሚፈጥረው ማግኔቲክ ፊልድ፣ የትኛው ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_rings": {
+      "sub": "iron filings → ክብ ቀለበቶች። ቀኝ እጅ፦ አውራ ጣት → I ፣ ጣቶች → B",
+      "tts": "የብረት ብናኝ ክብ ቀለበቶችን ይሰራል። አውራ ጣት ከረንቱን፣ ጣቶቹ ፊልዱን ያሳያሉ።"
+    },
+    "tt_law": {
+      "sub": "r እጥፍ → B ግማሽ፣ I እጥፍ → B እጥፍ",
+      "tts": "ርቀቱ እጥፍ ሲሆን፣ ፊልዱ ግማሽ ይሆናል። ከረንቱ እጥፍ ሲሆን፣ ፊልዱም እጥፍ ይሆናል።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 7 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሰባት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "opts2",
+      "pause",
+      "trap",
+      "filings",
+      "hand",
+      "perp",
+      "compass",
+      "flip",
+      "formula",
+      "distance",
+      "current",
+      "whatif",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_rings",
+      "tt_law",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 6 እና ወጥመዱ (Question & trap)",
+    "filings": "የብረት ብናኝ፦ ክብ ቀለበቶች (Iron filings)",
+    "hand": "የቀኝ እጅ ደንብ እና B ⊥ I (Right-hand rule)",
+    "compass": "ኮምፓሶች ከላይ፦ ⊙ እና ⊗ (Compasses)",
+    "formula": "B = μ₀I/(2πr)፦ ርቀትና current",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}

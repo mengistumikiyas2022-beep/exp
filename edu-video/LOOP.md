@@ -65,6 +65,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 - Backlog: `build_question(instruction=…, big_stem=True)` for one-word synonym stems (SAT Q5 override), plus a shared "closest in meaning" kit: SAT Q5's meter/tile/fly + English Q5's substitution machine.
 
+- Backlog: kit `regroup()` (parts added one by one via GrowArrow / LaggedStart / child Transform stay on stage after the parent group is faded — Physics Q6 fixed locally) and an `arc_arrow` helper.
+
 ## Upgrade log
 - 2026-11-22 · `beat_highlight_word` pulse ×1.1 instead of ×1.25: the bigger pulse swallowed the spaces next to the word
   for a moment ("aboutshort-run equilibriumin", "eatsonly", "haggardas" on contact sheets); the box + wiggle carry the emphasis.
