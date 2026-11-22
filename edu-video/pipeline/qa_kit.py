@@ -349,8 +349,8 @@ class QAScene(VoiceScene):
             lt = lat(letter, f_opt + 6, color=C_ACCENT, weight=BOLD)
             bw = W - (1.55 if PORTRAIT else 2.3)
             # \dfrac: inline \frac is typeset at script size and is unreadable as an answer option
-            short_frac = len(text.replace("$", "")) < 40 and text.strip().startswith("$")   # bare maths answer: big
-            body = (texwrap(text.replace("\\frac", "\\dfrac"), bw, f_opt * (1.8 if short_frac else 1.25), bold=False)
+            short_frac = len(text.replace("$", "")) < 40 and text.strip().startswith("$")   # bare maths answer: big (TeX at a given size is ~30 % smaller than Pango text: 1.8 only matched plain rows)
+            body = (texwrap(text.replace("\\frac", "\\dfrac"), bw, f_opt * (2.2 if short_frac else 1.4), bold=False)
                     if "$" in text else wrap(text, bw, f_opt))
             h = max(body.height + 0.36, 0.78)
             box = RoundedRectangle(corner_radius=0.14, width=W, height=h, stroke_color=DIM, stroke_width=2.5,

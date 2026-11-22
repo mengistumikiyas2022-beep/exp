@@ -58,7 +58,6 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 - Backlog: promote Biology Q5's nutrient meter (labelled bars, particles flying to a bar, per-row tick, "n / 4" counter) to the kit.
 
-- Backlog: `build_question` short-maths-option enlarging doesn't trigger in 16:9 for options like $3.4000$, $\sqrt{0.04}$ (Maths natural Q4 and Q5 each enlarge locally via `enlarge_opts`): find why and fix in the kit.
 - Backlog: promote Maths natural Q5's fraction machine (`build_machine`, `feed`, `shelve`, `beat_jam`) for number-classification questions.
 
 - Backlog: promote English Q5's substitution machine (sentence slot, option tags, live fit meter) and parametric `face(w)` (fresh→haggard) to the kit for every "closest in meaning / as used in ¶X" question (English + SAT).
@@ -72,6 +71,9 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: `build_question` highlight phrases should match across a line break ("small | intestine" in 9:16 found nothing; Biology Q6 used ("intestine",) for TikTok). Promote Biology Q6's `GutMap` / `villus()` (gut.py) for later digestion questions.
 
 ## Upgrade log
+- 2026-11-22 · `build_question`: found why short maths options stayed small (three episodes enlarged them locally): TeX
+  at a given font size draws ~30 % smaller than Pango text, so ×1.8 only matched a plain row (measured 0.39 vs 0.41).
+  Short bare-maths options now ×2.2 (×2.5 looked oversized beside the stem in a test still), longer maths options ×1.4 — they read as the big answers they are.
 - 2026-11-22 · Brief + playbook: figure questions (`[IMG:…]` stems, first one Maths natural Q6) — the orchestrator views the
   figure privately and describes it exactly; the author redraws it in Manim and strips the placeholder. No original image is
   ever shown or linked.

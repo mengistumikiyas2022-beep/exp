@@ -1,0 +1,163 @@
+{
+ "episode": "2017_maths_social_q06_linear_programming",
+ "series": "2017_maths_social",
+ "question_no": 6,
+ "title_am": "2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) · ጥያቄ 6 — Linear programming: max and min of z = 3x + y",
+ "source": "Grade 12 national (university entrance) exam, Mathematics (Social Science), 2017 E.C. (2025), Question 6 — verbatim from the series manifest series/2017_maths_social.json (internal only). No key published; answer worked out independently (A), see question.md.",
+ "question": {
+  "n": 6,
+  "stem": "What are the maximum and minimum values respectively of $z = 3x + y$ subject to constraints $\\begin{cases} 3x + 2y \\leq 20 \\\\ 2x - y \\geq 4 \\\\ x \\geq 0, y \\geq 0 \\end{cases}$?",
+  "options": {
+   "A": "$20$ and $6$",
+   "B": "$40$ and $6$",
+   "C": "$16$ and $6$",
+   "D": "$18$ and $8$"
+  },
+  "key": "A"
+ },
+ "voice_ref_cue": "intro",
+ "cues": {
+  "hook": {
+   "sub": "z = 3x + y — ከፍተኛው 16 ነው ወይስ 20?",
+   "tts": "የዜድ ከፍተኛው እሴት፣ አስራ ስድስት ነው ወይስ ሃያ?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) — ጥያቄ 6",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ሒሳብ፣ ጥያቄ ቁጥር ስድስት።"
+  },
+  "q1": {
+   "sub": "የ z = 3x + y maximum እና minimum እሴቶች በቅደም ተከተል ስንት ናቸው?",
+   "tts": "ጥያቄው እንዲህ ይላል። የዜድ እኩል ሶስት ኤክስ ሲደመር ዋይ፣ ከፍተኛውና ዝቅተኛው እሴት ስንት ነው?"
+  },
+  "q2": {
+   "sub": "Constraints፦ 3x + 2y ≤ 20 · 2x − y ≥ 4 · x ≥ 0, y ≥ 0",
+   "tts": "ገደቦቹ፣ ሶስት ኤክስ ሲደመር ሁለት ዋይ ከሃያ አይበልጥም። ሁለት ኤክስ ሲቀነስ ዋይ ደግሞ፣ ከአራት አያንስም።"
+  },
+  "opts1": {
+   "sub": "A 20 እና 6 · B 40 እና 6",
+   "tts": "ኤ፣ ሃያና ስድስት። ቢ፣ አርባና ስድስት።"
+  },
+  "opts2": {
+   "sub": "C 16 እና 6 · D 18 እና 8",
+   "tts": "ሲ፣ አስራ ስድስትና ስድስት። ዲ፣ አስራ ስምንትና ስምንት።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ብዙዎች C ይመርጣሉ፦ የሁለቱን መስመሮች መገናኛ (4, 4) ብቻ ይፈትሻሉ → z = 16",
+   "tts": "ብዙዎች ሲን ይመርጣሉ። የሁለቱን መስመሮች መገናኛ ብቻ ፈትሸው፣ አስራ ስድስትን ከፍተኛ ይሉታል።"
+  },
+  "lines": {
+   "sub": "እያንዳንዱ constraint አንድ መስመር ነው · የማይፈቀደው ጎን ይሰረዛል",
+   "tts": "እያንዳንዱ ገደብ፣ አንድ ቀጥተኛ መስመር ነው። የማይፈቀደውን ጎን፣ እንሰርዘዋለን።"
+  },
+  "region": {
+   "sub": "x ≥ 0, y ≥ 0 → first quadrant · የቀረው triangle = feasible region",
+   "tts": "ኤክስና ዋይ አሉታዊ ስላልሆኑ፣ የመጀመሪያው ሩብ ብቻ ይቀራል። የቀረው ትሪያንግል፣ የሚፈቀደው ክልል ነው።"
+  },
+  "corners": {
+   "sub": "Corners፦ (2, 0) · (20/3, 0) · መገናኛው (4, 4)",
+   "tts": "ጥጎቹ ሶስት ናቸው። ሁለት እና ዜሮ፣ ሃያ በሶስት እና ዜሮ፣ እንዲሁም አራት እና አራት።"
+  },
+  "slide_min": {
+   "sub": "3x + y = k መስመሩን እናንሸራትት · መጀመሪያ (2, 0) ን ይነካል → min = 6",
+   "tts": "አሁን፣ ዜድ እኩል ኬ የሆነውን መስመር እናንሸራትት። መጀመሪያ የሚነካው ሁለት ዜሮን ነው። ዝቅተኛው፣ ስድስት ነው።"
+  },
+  "slide_max": {
+   "sub": "k = 16 ላይ (4, 4) ን ያልፋል፣ region-ኡ ግን አላለቀም · መጨረሻ (20/3, 0) → max = 20",
+   "tts": "አስራ ስድስት ላይ መገናኛውን ያልፋል፣ ክልሉ ግን ገና አላለቀም። ሃያ ላይ ነው የሚለቀው። ከፍተኛው፣ ሃያ ነው።"
+  },
+  "table": {
+   "sub": "በየ corner-ኡ፦ z(2, 0) = 6 · z(4, 4) = 16 · z(20/3, 0) = 20",
+   "tts": "በየጥጉ እናረጋግጥ። ስድስት፣ አስራ ስድስት፣ ሃያ። ትልቁ ሃያ፣ ትንሹ ደግሞ ስድስት ነው።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ A · max = 20፣ min = 6",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+  },
+  "why": {
+   "sub": "B፦ z = 40 region-ኡን አይነካም · C፦ (20/3, 0) ተረስቷል · D፦ 18 እና 8 corner ላይ የሉም",
+   "tts": "ቢ አርባን የሚሰጥ ነጥብ የለውም። ሲ አንዱን ጥግ ረስቷል። ዲ በየትኛውም ጥግ ላይ የለም።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ max እና min ሁልጊዜ corner ላይ ናቸው · axis ላይ ያሉትን corners አትርሱ",
+   "tts": "የፈተና ምክር። ከፍተኛውና ዝቅተኛው ሁልጊዜ ጥግ ላይ ናቸው። ዘንጉ ላይ ያሉትን ጥጎችም አትርሱ።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ triangle region · 3 corners · max = 20፣ min = 6",
+   "tts": "ክልሉ ትሪያንግል ነው። ሶስቱንም ጥጎች ፈትሹ። ከፍተኛው ሃያ ዝቅተኛው ደግሞ ስድስት።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 7",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሰባትን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 6፦ z = 3x + y — maximum እና minimum ስንት ናቸው?",
+   "tts": "ጥያቄ ስድስት። በእነዚህ ገደቦች ውስጥ፣ የዜድ ከፍተኛውና ዝቅተኛው እሴት ስንት ነው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_region": {
+   "sub": "መስመሮቹን ሳሉ → feasible region = triangle · corners (2, 0) · (20/3, 0) · (4, 4)",
+   "tts": "መስመሮቹን ስንስል፣ ክልሉ ትሪያንግል ይሆናል። ጥጎቹ፣ ሁለት ዜሮ፣ ሃያ በሶስት ዜሮ፣ እና አራት አራት ናቸው።"
+  },
+  "tt_slide": {
+   "sub": "3x + y = k ይንሸራተታል · መጀመሪያ k = 6 · 16 ላይ ገና አላለቀም · መጨረሻ k = 20",
+   "tts": "መስመሩ ሲንሸራተት፣ መጀመሪያ ስድስት ላይ ይነካል። አስራ ስድስት ላይ ገና አላለቀም። መጨረሻ ሃያ ላይ ይለቃል።"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 7 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ ሰባት ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ },
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "q2",
+   "opts1",
+   "opts2",
+   "pause",
+   "trap",
+   "lines",
+   "region",
+   "corners",
+   "slide_min",
+   "slide_max",
+   "table",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "tt_region",
+   "tt_slide",
+   "answer",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 6 እና ወጥመዱ (Question & trap)",
+  "lines": "Constraints → መስመሮች → feasible region",
+  "corners": "የ triangle corners፦ (2, 0) · (20/3, 0) · (4, 4)",
+  "slide_min": "z = k መስመር ይንሸራተታል → min 6፣ max 20",
+  "table": "Corner table፦ 6 · 16 · 20",
+  "answer": "መልስ፣ ምክር እና ማጠቃለያ (Answer & recap)"
+ }
+}

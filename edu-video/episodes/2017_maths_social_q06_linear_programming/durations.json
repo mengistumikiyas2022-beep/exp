@@ -1,0 +1,32 @@
+{
+ "pause": {
+  "file": "pause.wav",
+  "dur": 7.59,
+  "hash": "3a4f8c8c75"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 3.63,
+  "hash": "fbed01e885"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.46,
+  "hash": "9ce9a089aa"
+ },
+ "outro": {
+  "file": "outro.wav",
+  "dur": 8.08,
+  "hash": "479e75cfd1"
+ },
+ "tt_pause": {
+  "file": "tt_pause.wav",
+  "dur": 2.1,
+  "hash": "67b1fb623d"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.02,
+  "hash": "352ad0ed2b"
+ }
+}

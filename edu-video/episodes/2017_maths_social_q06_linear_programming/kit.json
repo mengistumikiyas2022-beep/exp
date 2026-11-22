@@ -1,0 +1,87 @@
+{
+ "series": "2017_maths_social",
+ "n": 6,
+ "topic_title": "Linear programming: max and min at the corners",
+ "playlist_hook": "z = 3x + y፦ 16 ወይስ 20?",
+ "titles": [
+  "2017 ማትሪክ ሒሳብ ጥያቄ 6 | Linear Programming: Max & Min of z = 3x + y | Grade 12 Maths (Social)",
+  "16 ወይስ 20? 2017 ማትሪክ ሒሳብ (Social) Q6 · Linear programming በአማርኛ",
+  "Grade 12 Maths Entrance Exam 2017 E.C. Q6 in Amharic | Feasible Region and Corner Points"
+ ],
+ "desc_hook": "የ2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) ጥያቄ 6 — z = 3x + y በ constraints 3x + 2y ≤ 20፣ 2x − y ≥ 4፣ x, y ≥ 0 ውስጥ ከፍተኛውና ዝቅተኛው እሴት ስንት ነው? Constraints ወደ መስመሮች፣ feasible region ወደ triangle፣ z = k መስመር ደግሞ በ region ላይ ሲንሸራተት በአኒሜሽን እዩ። 16 ወይስ 20? ደረጃ በደረጃ በአማርኛ።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Social Science) · Question 6 — linear programming: graphing the constraints, the feasible region, its corner points and the sliding objective line 3x + y = k, explained step by step in Amharic.",
+ "learn": [
+  "እያንዳንዱ constraint መስመር ነው፤ የማይፈቀደው ጎን ይሰረዛል",
+  "Feasible region = triangle፦ corners (2, 0)፣ (20/3, 0)፣ (4, 4)",
+  "3x + y = k መስመር ሲንሸራተት፦ መጀመሪያ k = 6፣ መጨረሻ k = 20",
+  "Corner-point rule፦ max እና min ሁልጊዜ corner ላይ — axis ላይ ያሉትንም ፈትሹ"
+ ],
+ "next": "ጥያቄ 7",
+ "hashtags": [
+  "#ማትሪክ",
+  "#EntranceExam",
+  "#Maths",
+  "#Grade12",
+  "#Ethiopia",
+  "#ሒሳብ",
+  "#LinearProgramming",
+  "#EUEE"
+ ],
+ "tags": [
+  "2017 ማትሪክ",
+  "ማትሪክ ሒሳብ",
+  "2017 entrance exam",
+  "2017 entrance exam maths",
+  "grade 12 maths",
+  "grade 12 entrance exam",
+  "ethiopian entrance exam",
+  "ethiopian national exam",
+  "matric exam ethiopia",
+  "EUEE",
+  "social science maths",
+  "linear programming",
+  "feasible region",
+  "corner point method",
+  "maximum and minimum",
+  "maths in amharic",
+  "ሒሳብ በአማርኛ",
+  "የ12ኛ ክፍል ፈተና",
+  "entrance exam answers"
+ ],
+ "pinned": "🧠 ቪዲዮውን ከማየታችሁ በፊት የመረጣችሁት የትኛው ነበር? A፣ B፣ C ወይስ D? 👇\nትክክል የመለሳችሁ ❤️ ስጡ። C ያላችሁ — x-axis ላይ ያለውን corner ፈትሻችሁታል? 😉\nቀጣዩ፦ ጥያቄ 7 🔔",
+ "poll_text": "📝 2017 ማትሪክ ሒሳብ (Social) · ጥያቄ 6\nz = 3x + y፣ 3x + 2y ≤ 20፣ 2x − y ≥ 4፣ x, y ≥ 0 — ከፍተኛውና ዝቅተኛው እሴት ስንት ነው?\n16 ወይስ 20? ምረጡና መልሱን በቪዲዮው እዩ 👇",
+ "poll_opts": [
+  "A · 20 እና 6",
+  "B · 40 እና 6",
+  "C · 16 እና 6",
+  "D · 18 እና 8"
+ ],
+ "reply": "ጥሩ ሙከራ ነው! 💪 አስታውሱ፦ max እና min ሁልጊዜ የ feasible region corner ላይ ናቸው — ሁሉንም corners ፈትሹ፣ axis ላይ ያሉትንም ጭምር። ቪዲዮው ላይ z = k መስመሩ ሲንሸራተት እንደገና እዩ 😉",
+ "shorts_title": "16 ወይስ 20? 😳 2017 ማትሪክ ሒሳብ ጥያቄ 6 · Linear programming #Shorts",
+ "shorts_desc": "2017 ማትሪክ ሒሳብ (Social) ጥያቄ 6 — z = 3x + y ከፍተኛውና ዝቅተኛው? A 20 እና 6፣ B 40 እና 6፣ C 16 እና 6 ወይስ D 18 እና 8? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+ "tiktok": "z = 3x + y — max 16 ወይስ 20? 🤔 የ2017 ማትሪክ ሒሳብ ጥያቄ 6 — comment ላይ ጻፉ 👇 ጥያቄ 7 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok",
+ "telegram": "📚 የ2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) — ጥያቄ 6 ተፈታ!\n\n“What are the maximum and minimum values respectively of z = 3x + y subject to constraints 3x + 2y ≤ 20, 2x − y ≥ 4, x ≥ 0, y ≥ 0?”\nConstraints ወደ መስመሮች፣ feasible region ወደ triangle፣ z = k መስመሩ ደግሞ ይንሸራተታል 📐 በአኒሜሽን፣ በአማርኛ እዩ 👇\n▶️ [LINK]\n\n🔔 ሁሉንም የ2017 ሒሳብ ጥያቄዎች አንድ በአንድ እንፈታለን — ቻናሉን subscribe አድርጉ፣ ለጓደኞቻችሁም አጋሩ!",
+ "thumbs": [
+  {
+   "img": "thumb_A_trap.png",
+   "file": "thumb_A_trap.png",
+   "first": true,
+   "title": "A · MAX = ?",
+   "caption": "'MAX = ?' and z = 3x + y beside the feasible triangle with both constraint lines, a sliding yellow z-line and question marks on two corners; the answer is not shown.",
+   "alt": "Thumbnail A: exam banner '2017 ማትሪክ | ENTRANCE EXAM | ሒሳብ · MATHS SOCIAL | Q6', 'MAX = ?', 'z = 3x + y' and a teal triangle on axes with orange and blue lines, pink corner dots, a yellow line and two question marks"
+  },
+  {
+   "img": "thumb_B_versus.png",
+   "file": "thumb_B_versus.png",
+   "title": "B · 16 ወይስ 20?",
+   "caption": "The two tempting maxima 16 and 20 side by side with 'ወይስ' and 'MAX?', next to the triangle with question marks on both corners; neither is marked.",
+   "alt": "Thumbnail B: exam banner, big '16 ወይስ 20', 'MAX?' and the feasible triangle with two question marks"
+  },
+  {
+   "img": "thumb_C_grid.png",
+   "file": "thumb_C_grid.png",
+   "title": "C · የትኛው ልክ ነው?",
+   "caption": "Exam-paper feel: the feasible triangle and four option tiles (20, 6 · 40, 6 · 16, 6 · 18, 8) with a question mark, none highlighted.",
+   "alt": "Thumbnail C: exam banner, 'የትኛው ልክ ነው?', a small feasible triangle and four tiles A 20, 6, B 40, 6, C 16, 6, D 18, 8 with a question mark"
+  }
+ ]
+}
