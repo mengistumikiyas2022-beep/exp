@@ -39,6 +39,19 @@ the textbook the lysosome is an animal-cell organelle"). Confidence in B: high.
   states that volume works only through gas concentration. With "solid reactants" as the stem's condition, A is the
   intended and best answer. Confidence: high.
 
+## chemistry_q06_superoxide_mo — video answer **D** (not built yet)
+
+Published key gives A; A has 16 electrons (neutral O₂). For O₂⁻ (17 e⁻) the configuration is D. Video teaches D — teacher check.
+
+- Electron count: O₂⁻ = 8 + 8 + 1 = 17 electrons.
+- A: 2+2+2+2+2+(2+2)+(1+1) = **16** → this is neutral O₂ (paramagnetic, two unpaired π* electrons). The classic
+  slip: forgetting the extra electron of the negative charge, or recognising the famous O₂ picture.
+- B: 2+2+2+2+2+4+2 = **16**, and it also violates Hund's rule (pairs two electrons in π*2pz while the degenerate
+  π*2py is still empty).
+- C: 2+2+2+2+2+4+4 = **18** → O₂²⁻ (peroxide), bond order 1, diamagnetic.
+- D: 2+2+2+2+2+4+3 = **17** → O₂⁻ (superoxide). ✔
+- The video never mentions any key; it simply counts electrons and says A is neutral O₂ ("a very common slip").
+
 ## economics_q01_aggregate_demand — video answer **A**
 
 - The manifest has no key (social-science papers ship without one), so the answer is my own.
