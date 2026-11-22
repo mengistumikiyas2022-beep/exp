@@ -73,5 +73,10 @@
   "file": "machB.wav",
   "dur": 10.03,
   "hash": "435965c417"
+ },
+ "conveyor": {
+  "file": "conveyor.wav",
+  "dur": 7.96,
+  "hash": "df9e0a5a9e"
  }
 }

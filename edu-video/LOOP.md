@@ -61,6 +61,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: `build_question` short-maths-option enlarging doesn't trigger in 16:9 for options like $3.4000$, $\sqrt{0.04}$ (Maths natural Q4 and Q5 each enlarge locally via `enlarge_opts`): find why and fix in the kit.
 - Backlog: promote Maths natural Q5's fraction machine (`build_machine`, `feed`, `shelve`, `beat_jam`) for number-classification questions.
 
+- Backlog: promote English Q5's substitution machine (sentence slot, option tags, live fit meter) and parametric `face(w)` (fresh→haggard) to the kit for every "closest in meaning / as used in ¶X" question (English + SAT).
+
 ## Upgrade log
 - 2026-11-22 · `tools/status.sh`: building / queued / authored-but-NOT-queued at a glance. Maths natural Q5 sat authored
   but unqueued and the machine idled; run status.sh after every finish so that can't recur.

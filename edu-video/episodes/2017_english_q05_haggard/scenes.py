@@ -557,9 +557,8 @@ class Q05(QAScene):
                   Transform(chips[2], c2), FadeIn(plus[1]), run_time=0.7)
         self.remove(chips[1])
         hb = self.hbox
-        down = CurvedArrow(hb.get_bottom() + DOWN * 0.05, worn.get_top() + UP * 0.05, angle=0.4, color=C_WORD,
-                           stroke_width=4)
-        self.play(Create(down), run_time=0.45)
+        wbox = SurroundingRectangle(worn, color=C_WORD, buff=0.08, corner_radius=0.08, stroke_width=4)
+        self.play(TransformFromCopy(hb, wbox), run_time=0.45)
         c.until(self.at(c, "አንቀጹ"))
         self.play(GrowArrow(arr), run_time=0.35)
         self.sfx("ding", -10)
