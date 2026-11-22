@@ -1,0 +1,179 @@
+{
+ "episode": "2017_maths_social_q05_geometric_decimal",
+ "series": "2017_maths_social",
+ "question_no": 5,
+ "title_am": "2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) · ጥያቄ 5 — Recurring decimal as a geometric series",
+ "source": "Grade 12 national (university entrance) exam, Mathematics (Social Science), 2017 E.C. (2025), Question 5 — verbatim from the series manifest series/2017_maths_social.json (internal only). No key published; answer worked out independently (A), see question.md.",
+ "question": {
+  "n": 5,
+  "stem": "When converting the recurring decimal $0.\\overline{25}$ into a fraction using convergent geometric series, then what are the first term and the common ratio respectively?",
+  "options": {
+   "A": "$0.25$ and $0.01$",
+   "B": "$25$ and $0.01$",
+   "C": "$0.25$ and $0.1$",
+   "D": "$2.5$ and $0.1$"
+  },
+  "key": "A"
+ },
+ "voice_ref_cue": "intro",
+ "cues": {
+  "hook": {
+   "sub": "0.2525… — common ratio 0.1 ነው ወይስ 0.01?",
+   "tts": "ሬሾው ዜሮ ነጥብ አንድ ነው፣ ወይስ ዜሮ ነጥብ ዜሮ አንድ?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) — ጥያቄ 5",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ሒሳብ፣ ጥያቄ ቁጥር አምስት።"
+  },
+  "q1": {
+   "sub": "Recurring decimal 0.2525… ን በ geometric series ወደ fraction እንቀይር",
+   "tts": "ጥያቄው እንዲህ ይላል። የሚደጋገመውን ዴሲማል፣ በጂኦሜትሪክ ሲሪስ ወደ ክፍልፋይ እንቀይር።"
+  },
+  "q2": {
+   "sub": "የ series-ኡ first term እና common ratio በቅደም ተከተል ምንድን ናቸው?",
+   "tts": "የመጀመሪያው ተርምና ኮመን ሬሾው፣ በቅደም ተከተል ምንድን ናቸው?"
+  },
+  "opts1": {
+   "sub": "A 0.25 እና 0.01 · B 25 እና 0.01",
+   "tts": "ኤ፣ ዜሮ ነጥብ ሁለት አምስትና ዜሮ ነጥብ ዜሮ አንድ። ቢ፣ ሃያ አምስትና ዜሮ ነጥብ ዜሮ አንድ።"
+  },
+  "opts2": {
+   "sub": "C 0.25 እና 0.1 · D 2.5 እና 0.1",
+   "tts": "ሲ፣ ዜሮ ነጥብ ሁለት አምስትና ዜሮ ነጥብ አንድ። ዲ፣ ሁለት ነጥብ አምስትና ዜሮ ነጥብ አንድ።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ብዙዎች C ይመርጣሉ፦ እያንዳንዱ term አንድ ቦታ ብቻ የሚንሸራተት ይመስላቸዋል (r = 0.1)",
+   "tts": "ብዙዎች ሲን ይመርጣሉ። እያንዳንዱ ተርም፣ አንድ ቦታ ብቻ የሚንሸራተት ይመስላቸዋል።"
+  },
+  "split": {
+   "sub": "0.252525… ን በ 2-digit blocks እንቁረጠው · እያንዳንዱ block = 25",
+   "tts": "ዴሲማሉን፣ በሁለት አሃዝ ብሎኮች እንቁረጠው። እያንዳንዱ ብሎክ፣ ሁለት አምስት ነው።"
+  },
+  "terms": {
+   "sub": "Blocks ተለያይተው terms ይሆናሉ · first term a = 0.25",
+   "tts": "ብሎኮቹ ተለያይተው ተርሞች ይሆናሉ። የመጀመሪያው ተርም፣ ዜሮ ነጥብ ሁለት አምስት ነው።"
+  },
+  "jump": {
+   "sub": "ከአንዱ term ወደ ቀጣዩ፦ block ሁለት columns ወደ ቀኝ ይዘላል → ÷ 100",
+   "tts": "ከአንዱ ተርም ወደ ቀጣዩ፣ ብሎኩ ሁለት ቦታ ወደ ቀኝ ይዘላል። ይህ በመቶ ማካፈል ነው።"
+  },
+  "ratio": {
+   "sub": "common ratio r = 0.0025 ÷ 0.25 = 0.01 = 1/100",
+   "tts": "ስለዚህ ኮመን ሬሾው፣ ዜሮ ነጥብ ዜሮ አንድ ነው። ማለትም፣ አንድ መቶኛ።"
+  },
+  "whatif": {
+   "sub": "r = 0.1 ቢሆን፦ block አንድ column ብቻ ይዘላል → ድምሩ 0.2777… ይሆናል",
+   "tts": "ሬሾው ዜሮ ነጥብ አንድ ቢሆን፣ ብሎኩ አንድ ቦታ ብቻ ይዘላል። ድምሩም ዜሮ ነጥብ ሁለት ሰባት ሰባት ይሆናል።"
+  },
+  "stair": {
+   "sub": "Terms ሲደመሩ ድምሩ ወደ 0.2525… ይጠጋል · |r| < 1 → series-ኡ converge ያደርጋል",
+   "tts": "ተርሞቹን ስንደምር፣ ድምሩ ወደ ዴሲማላችን ይጠጋል። ሬሾው ከአንድ ስለሚያንስ፣ ሲሪሱ ኮንቨርጅ ያደርጋል።"
+  },
+  "formula": {
+   "sub": "S = a / (1 − r) = 0.25 / 0.99 = 25/99",
+   "tts": "ቀመሩ፣ ኤ በአንድ ሲቀነስ አር ነው። ድምሩ፣ ሃያ አምስት በዘጠና ዘጠኝ ይሆናል።"
+  },
+  "check": {
+   "sub": "ማረጋገጫ፦ 25 ÷ 99 = 0.2525… (25 ተመልሶ ይመጣል)",
+   "tts": "እናረጋግጥ። ሃያ አምስትን በዘጠና ዘጠኝ ስናካፍል፣ ሁለት አምስት፣ ሁለት አምስት፣ እያለ ይደጋገማል።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ A · a = 0.25፣ r = 0.01",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+  },
+  "why": {
+   "sub": "B፦ decimal point ጠፍቷል (25) · C፦ አንድ ቦታ ብቻ (r = 0.1) · D፦ a እና r ሁለቱም ተሳስተዋል",
+   "tts": "ቢ የዴሲማል ነጥቡን ረስቷል። ሲ አንድ ቦታ ብቻ ዘሏል። ዲ ተርሙም ሬሾውም ተሳስተዋል።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ የሚደጋገመውን block digits ቁጠሩ · 2 digits → r = 0.01",
+   "tts": "የፈተና ምክር። የሚደጋገመውን ብሎክ አሃዞች ቁጠሩ። ሁለት አሃዝ ከሆነ፣ ሬሾው ዜሮ ነጥብ ዜሮ አንድ ነው።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ a = 0.25 · r = 0.01 · S = 25/99",
+   "tts": "ተርሙ ዜሮ ነጥብ ሁለት አምስት። ሬሾው ዜሮ ነጥብ ዜሮ አንድ። ድምሩ ሃያ አምስት በዘጠና ዘጠኝ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 6",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ስድስትን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 5፦ 0.2525… በ geometric series — first term እና common ratio?",
+   "tts": "ጥያቄ አምስት። ይህን ዴሲማል በጂኦሜትሪክ ሲሪስ ስንጽፍ፣ ተርሙና ሬሾው ምንድን ናቸው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_terms": {
+   "sub": "በ 2-digit blocks ቁረጡ → 0.25 + 0.0025 + … · first term a = 0.25",
+   "tts": "በሁለት አሃዝ ብሎኮች ቁረጡ። የመጀመሪያው ተርም፣ ዜሮ ነጥብ ሁለት አምስት ነው።"
+  },
+  "tt_ratio": {
+   "sub": "Block ሁለት columns ይዘላል → r = 0.01",
+   "tts": "ቀጣዩ ብሎክ ሁለት ቦታ ይዘላል። ስለዚህ ሬሾው፣ ዜሮ ነጥብ ዜሮ አንድ ነው።"
+  },
+  "tt_sum": {
+   "sub": "S = 0.25 / 0.99 = 25/99 = 0.2525… ✓",
+   "tts": "ድምሩ፣ ሃያ አምስት በዘጠና ዘጠኝ ነው። ሲካፈል፣ ዴሲማላችንን ይሰጣል።"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 6 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ ስድስት ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ },
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "q2",
+   "opts1",
+   "opts2",
+   "pause",
+   "trap",
+   "split",
+   "terms",
+   "jump",
+   "ratio",
+   "whatif",
+   "stair",
+   "formula",
+   "check",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "tt_terms",
+   "tt_ratio",
+   "tt_sum",
+   "answer",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 5 እና ወጥመዱ (Question & trap)",
+  "split": "0.2525… → 2-digit blocks → terms (a = 0.25)",
+  "jump": "Block ሁለት ቦታ ይዘላል → r = 0.01",
+  "whatif": "ወጥመዱ C፦ r = 0.1 ቢሆን → 0.2777…",
+  "stair": "ድምሩ፦ S = a/(1 − r) = 25/99",
+  "check": "ማረጋገጫ፦ 25 ÷ 99 = 0.2525…",
+  "answer": "መልስ፣ ምክር እና ማጠቃለያ (Answer & recap)"
+ }
+}
