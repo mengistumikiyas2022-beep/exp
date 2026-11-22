@@ -64,6 +64,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: promote English Q5's substitution machine (sentence slot, option tags, live fit meter) and parametric `face(w)` (fresh→haggard) to the kit for every "closest in meaning / as used in ¶X" question (English + SAT).
 
 ## Upgrade log
+- 2026-11-22 · `finish_episode.sh` ends with `status.sh`, so every finish shows what is building/queued and flags any
+  authored episode not yet queued — the check now happens without having to remember it.
 - 2026-11-22 · `tools/status.sh`: building / queued / authored-but-NOT-queued at a glance. Maths natural Q5 sat authored
   but unqueued and the machine idled; run status.sh after every finish so that can't recur.
 - 2026-11-22 · `finish_episode.sh` ends by printing ready-to-paste KIT / FILES / SEND / SHEETS lines (absolute paths) for the
