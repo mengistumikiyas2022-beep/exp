@@ -1,0 +1,178 @@
+{
+  "episode": "2017_chemistry_q06_superoxide_mo",
+  "series": "2017_chemistry",
+  "question_no": 6,
+  "title_am": "2017 ማትሪክ ኬሚስትሪ · ጥያቄ 6 — Molecular orbital configuration of O₂⁻ (superoxide)",
+  "source": "Grade 12 national (university entrance) exam, Chemistry, 2017 E.C., Question 6 — verbatim from the series manifest series/2017_chemistry.json (internal only)",
+  "question": {
+    "n": 6,
+    "stem": "What is the electron configuration of $O_2^-$ molecule as per the molecular orbital model? (Atomic number of $O = 8$)",
+    "options": {
+      "A": "σ₁s² σ₁s*² σ₂s² σ₂s*² σ₂px² (π₂py² = π₂pz²) (π*₂py¹ = π*₂pz¹)",
+      "B": "σ₁s² σ₁s*² σ₂s² σ₂s*² σ₂px² (π₂py² = π₂pz²) (π*₂pz²)",
+      "C": "σ₁s² σ₁s*² σ₂s² σ₂s*² σ₂px² (π₂py² = π₂pz²) (π*₂py² = π*₂pz²)",
+      "D": "σ₁s² σ₁s*² σ₂s² σ₂s*² σ₂px² (π₂py² = π₂pz²) (π*₂py² = π*₂pz¹)"
+    },
+    "key": "D"
+  },
+  "voice_ref_cue": "intro",
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "tails",
+      "pause",
+      "trap",
+      "count",
+      "diagram",
+      "fill1",
+      "fill2",
+      "hund",
+      "o2",
+      "extra",
+      "bond",
+      "meter",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_fill",
+      "tt_extra",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 6 እና ወጥመዱ (Question & trap)",
+    "count": "ኤሌክትሮኖችን መቁጠር (Counting electrons: 17)",
+    "diagram": "MO diagram፦ Aufbau · Pauli · Hund",
+    "bond": "Bond order፦ O₂ · O₂⁻ · O₂²⁻",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  },
+  "cues": {
+    "hook": {
+      "sub": "O₂⁻ ፦ π* ውስጥ 2 electrons ወይስ 3?",
+      "tts": "ኦ ቱ ማይነስ፣ በፓይ ስታር ውስጥ፣ ሁለት ኤሌክትሮን ነው ያለው ወይስ ሶስት?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ኬሚስትሪ — ጥያቄ 6። Molecular orbitals!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ኬሚስትሪ፣ ጥያቄ ቁጥር ስድስት።"
+    },
+    "q1": {
+      "sub": "በ molecular orbital model መሰረት፣ የ O₂⁻ electron configuration የትኛው ነው? (O = 8)",
+      "tts": "የኦ ቱ ማይነስ ሞለኪውላር ኦርቢታል አደረጃጀት የትኛው ነው? አቶሚክ ቁጥሩ ስምንት ነው።"
+    },
+    "opts": {
+      "sub": "አራቱም እስከ (π2py² = π2pz²) አንድ ናቸው — ልዩነቱ π* ላይ ብቻ ነው",
+      "tts": "አራቱም ምርጫዎች፣ እስከ ፓይ ድረስ አንድ ናቸው። ልዩነቱ፣ በፓይ ስታር ላይ ብቻ ነው።"
+    },
+    "tails": {
+      "sub": "π* ውስጥ፦ A 1 + 1 · B 0 + 2 · C 2 + 2 · D 2 + 1",
+      "tts": "ኤ፣ አንድና አንድ። ቢ፣ ሁለት በአንዱ ብቻ። ሲ፣ ሁለትና ሁለት። ዲ፣ ሁለትና አንድ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች A ይመርጣሉ — ሁለት unpaired electrons የ O₂ የታወቀ ምስል ናቸው። ግን electrons ቆጥረናል?",
+      "tts": "ብዙዎች ኤን ይመርጣሉ። ሁለቱ ነጠላ ኤሌክትሮኖች፣ የኦክሲጅን የታወቀ ምስል ናቸው። ግን ቆጥረናል?"
+    },
+    "count": {
+      "sub": "O = 8 e⁻ → O₂ = 16 e⁻ · minus charge = +1 e⁻ → O₂⁻ = 17 e⁻",
+      "tts": "እያንዳንዱ ኦክሲጅን ስምንት ኤሌክትሮን አለው። ሁለቱ፣ አስራ ስድስት። ማይነሱ አንድ ይጨምራል። አስራ ሰባት!"
+    },
+    "diagram": {
+      "sub": "MO diagram፦ ሁለት O atoms → bonding (σ, π) እና antibonding (σ*, π*) orbitals",
+      "tts": "ሁለት አቶሞች ሲገናኙ፣ ቦንዲንግና አንቲቦንዲንግ ኦርቢታሎች ይፈጠራሉ። ስታር ያለው አንቲቦንዲንግ ነው።"
+    },
+    "fill1": {
+      "sub": "Aufbau፦ ከታች ወደ ላይ · Pauli፦ በአንድ orbital ቢበዛ 2 (↑↓) → σ1s σ*1s σ2s σ*2s = 8 e⁻",
+      "tts": "ኤሌክትሮኖች ከታች ጀምረው ይሞላሉ። አንድ ኦርቢታል፣ ቢበዛ ሁለት ይይዛል። እስካሁን ስምንት።"
+    },
+    "fill2": {
+      "sub": "σ2px² → π2py² π2pz² → 14 e⁻ (በ O₂ ውስጥ σ2p ከ π2p በታች ነው)",
+      "tts": "ቀጥሎ ሲግማ ሁለት ፒ፣ ከዚያ ሁለቱ ፓይ ኦርቢታሎች። አሁን አስራ አራት ደርሰናል።"
+    },
+    "hund": {
+      "sub": "Hund's rule፦ π*2py እና π*2pz እኩል energy — መጀመሪያ አንድ አንድ (↑ ↑) → 16 e⁻",
+      "tts": "ሁለቱ ፓይ ስታር ኦርቢታሎች እኩል ናቸው። በሁንድ ሕግ፣ መጀመሪያ አንድ አንድ ይገባል።"
+    },
+    "o2": {
+      "sub": "16 e⁻ ላይ ብናቆም = neutral O₂ (paramagnetic, 2 unpaired) = ምርጫ A",
+      "tts": "እዚህ ብናቆም፣ ይህ አስራ ስድስት ነው፤ ገለልተኛው ኦ ቱ። ምርጫ ኤ ይህ ነው!"
+    },
+    "extra": {
+      "sub": "የ minus charge 17ኛው electron → π*2py ውስጥ ይጣመራል → (π*2py² = π*2pz¹)",
+      "tts": "ማይነሱ ያመጣው አስራ ሰባተኛው ኤሌክትሮን ግን፣ ከአንዱ ጋር ይጣመራል። ሁለትና አንድ!"
+    },
+    "bond": {
+      "sub": "Bond order = (bonding − antibonding) / 2 = (10 − 7) / 2 = 1.5",
+      "tts": "ቦንድ ኦርደሩ፣ አስር ሲቀነስ ሰባት፣ ለሁለት ሲካፈል ነው። አንድ ነጥብ አምስት።"
+    },
+    "meter": {
+      "sub": "O₂ = 2 → O₂⁻ = 1.5 → O₂²⁻ = 1 · electron ወደ π* ሲገባ bond ይዳከማል፣ ይረዝማል",
+      "tts": "ኦ ቱ ሁለት ነው። ኦ ቱ ማይነስ አንድ ነጥብ አምስት። ፐርኦክሳይድ ደግሞ አንድ፣ ቦንዱ ይዳከማል።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ D · 17 electrons (π*2py² = π*2pz¹)",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ዲ ነው።"
+    },
+    "why": {
+      "sub": "A → 16 e⁻ (neutral O₂) · B → 16 e⁻ + Hund's rule ይጥሳል · C → 18 e⁻ (O₂²⁻ peroxide)",
+      "tts": "ኤ አስራ ስድስት ብቻ ነው። ቢ የሁንድን ሕግ ይጥሳል። ሲ አስራ ስምንት ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ መጀመሪያ electrons ቁጠሩ! anion (−) → +e⁻ · cation (+) → −e⁻",
+      "tts": "የፈተና ምክር። ምርጫዎቹን ከማየታችሁ በፊት፣ ኤሌክትሮኖቹን ቁጠሩ። ማይነስ ይጨምራል፣ ፕላስ ይቀንሳል።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ O₂⁻ = 17 e⁻ · π* ውስጥ 3 e⁻ (Hund) · bond order = 1.5",
+      "tts": "ድምሩ አስራ ሰባት ነው። ፓይ ስታር ሶስት ይይዛል። ቦንድ ኦርደሩ አንድ ነጥብ አምስት።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 7",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሰባትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 6፦ የ O₂⁻ molecular orbital electron configuration የትኛው ነው? (O = 8)",
+      "tts": "ጥያቄ ስድስት። የኦ ቱ ማይነስ ሞለኪውላር ኦርቢታል አደረጃጀት የትኛው ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_fill": {
+      "sub": "O₂⁻ = 8 + 8 + 1 = 17 e⁻ · ከታች ወደ ላይ እንሙላ · 16 e⁻ ላይ = neutral O₂ (A)",
+      "tts": "መጀመሪያ እንቁጠር፣ ድምሩ አስራ ሰባት። ከታች እንሙላ። አስራ ስድስት ላይ፣ ገለልተኛው ኦ ቱ ነው።"
+    },
+    "tt_extra": {
+      "sub": "17ኛው electron → π* ውስጥ ይጣመራል → (π*2py² = π*2pz¹) · bond order 1.5",
+      "tts": "አስራ ሰባተኛው ግን፣ በፓይ ስታር ውስጥ ይጣመራል። ሁለትና አንድ!"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ መጀመሪያ electrons ቁጠሩ!",
+      "tts": "አስታውሱ። መጀመሪያ ኤሌክትሮኖቹን ቁጠሩ!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 7 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሰባት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  }
+}

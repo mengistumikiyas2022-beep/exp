@@ -67,6 +67,9 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 - Backlog: kit `regroup()` (parts added one by one via GrowArrow / LaggedStart / child Transform stay on stage after the parent group is faded — Physics Q6 fixed locally) and an `arc_arrow` helper.
 
+- Backlog: texwrap leaves a space before a closing bracket after a maths span ("$O = 8$ )", Chemistry Q6 stem) — glue `)`/`]` like other lone punctuation.
+- Backlog: `beat_why_wrong` chips over the shared part of options when every row is full (Chemistry Q6 local `beat_why`); `readout` trailing-label alignment as digits change; Indicate on groups with a BackgroundRectangle recolours the plate.
+
 ## Upgrade log
 - 2026-11-22 · `tools/teacher_check.py` → `series/TEACHER_CHECK.md`: every episode's ⚠️ Answer check gathered in one
   review list (episode, the answer the video teaches, the nuance) so a teacher can confirm them in one sitting.
