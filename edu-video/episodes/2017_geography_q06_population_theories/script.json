@@ -1,0 +1,172 @@
+{
+  "episode": "2017_geography_q06_population_theories",
+  "series": "2017_geography",
+  "question_no": 6,
+  "title_am": "2017 ማትሪክ ጂኦግራፊ · ጥያቄ 6 — Radical theories of population growth",
+  "source": "Grade 12 national (university entrance) exam, Geography (social science), 2017 E.C., Question 6 — verbatim from the series manifest. No answer key published; answer determined independently (C, flagged for teacher check).",
+  "question": {
+    "n": 6,
+    "stem": "What is the central argument of radical theories on population growth and economic development?",
+    "options": {
+      "A": "Population growth has a neutral role in economic development.",
+      "B": "Population growth retards economic development.",
+      "C": "Population growth is a key to attaining balanced economy development.",
+      "D": "Population growth should be discouraged for better economic development."
+    },
+    "key": null
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "ሕዝብ ሲበዛ፦ ለልማት ሸክም ነው ወይስ ሀብት?",
+      "tts": "ሕዝብ ሲበዛ፣ ለልማት ሸክም ነው፣ ወይስ ሀብት?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ጂኦግራፊ — ጥያቄ 6። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ጂኦግራፊ፣ ጥያቄ ቁጥር ስድስት። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "Radical theories ስለ population growth እና economic development ዋና መከራከሪያቸው ምንድን ነው?",
+      "tts": "ራዲካል ንድፈ ሐሳቦች፣ ስለ ሕዝብ ዕድገትና ስለ ኢኮኖሚ ልማት፣ ዋና መከራከሪያቸው ምንድን ነው?"
+    },
+    "optAB": {
+      "sub": "A · የሕዝብ ዕድገት በልማት ላይ neutral (ገለልተኛ) ሚና አለው · B · የሕዝብ ዕድገት ልማትን ያጓትታል (retards)",
+      "tts": "ኤ፣ የሕዝብ ዕድገት በልማት ላይ ገለልተኛ ሚና አለው። ቢ፣ የሕዝብ ዕድገት ልማትን ያጓትታል።"
+    },
+    "optCD": {
+      "sub": "C · የሕዝብ ዕድገት balanced (ሚዛናዊ) ልማትን ለማምጣት key (ቁልፍ) ነው · D · ለተሻለ ልማት የሕዝብ ዕድገት መገታት አለበት (discouraged)",
+      "tts": "ሲ፣ የሕዝብ ዕድገት ሚዛናዊ ልማትን ለማምጣት ቁልፍ ነው። ዲ፣ ለተሻለ ልማት፣ የሕዝብ ዕድገት መገታት አለበት።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "B እና D የተለመደ ሐሳብ ይመስላሉ፦ ብዙ ሰው፣ ትንሽ ምግብ። ግን ጥያቄው ስለ radical theories ነው!",
+      "tts": "ቢና ዲ፣ የተለመደ ሐሳብ ይመስላሉ። ብዙ ሰው፣ ትንሽ ምግብ። ግን፣ ጥያቄው ስለ ራዲካል ንድፈ ሐሳቦች ነው።"
+    },
+    "map": {
+      "sub": "በዚህ ርዕስ ሶስት አመለካከቶች አሉ፦ pessimistic (ጨለምተኛ)፣ neutral (ገለልተኛ) እና radical",
+      "tts": "በዚህ ርዕስ ላይ፣ ሶስት አመለካከቶች አሉ። ጨለምተኛ፣ ገለልተኛ፣ እና ራዲካል።"
+    },
+    "pess": {
+      "sub": "Pessimistic (Malthus)፦ ሕዝብ ከምግብ በፍጥነት ያድጋል → ልማት ይጓተታል",
+      "tts": "ጨለምተኛው አመለካከት፣ እንደ ማልተስ፣ ሕዝብ ከምግብ በፍጥነት ያድጋል ይላል። ስለዚህ ልማት ይጓተታል።"
+    },
+    "twins": {
+      "sub": "B = የዚህ ካምፕ claim (ሐሳብ) · D = የዚሁ ሐሳብ policy (ፖሊሲ) → ሁለቱም ከአንድ ካምፕ!",
+      "tts": "ቢ የዚህ ካምፕ ሐሳብ ነው። ዲ ደግሞ፣ የዚሁ ሐሳብ ፖሊሲ ነው። ሁለቱም ከአንድ ካምፕ ናቸው።"
+    },
+    "neutral": {
+      "sub": "Neutral (ገለልተኛ) አመለካከት፦ የሕዝብ ዕድገት ብቻውን ልማትን አይወስንም → ይህ A ነው",
+      "tts": "ገለልተኛው አመለካከት ደግሞ፣ የሕዝብ ዕድገት ብቻውን፣ ልማትን አይወስንም ይላል። ይህ ኤ ነው።"
+    },
+    "rad1": {
+      "sub": "Radical (Marxist) አመለካከት፦ ድህነት የሚመጣው ከሰው ብዛት ሳይሆን ፍትሐዊ ካልሆነ ክፍፍል ነው",
+      "tts": "ራዲካል አመለካከት ግን፣ ድህነት የሚመጣው፣ ከሰው ብዛት ሳይሆን፣ ፍትሐዊ ካልሆነ ክፍፍል ነው ይላል።"
+    },
+    "rad2": {
+      "sub": "ጥቂቶች ብዙውን ሲወስዱ ብዙሃኑ ይደኸያሉ። ሀብቱ በፍትሐዊነት ሲከፋፈል ግን ለሁሉም ይበቃል",
+      "tts": "ጥቂቶች ብዙውን ሲወስዱ፣ ብዙሃኑ ይደኸያሉ። ሀብቱ በፍትሐዊነት ሲከፋፈል ግን፣ ለሁሉም ይበቃል።"
+    },
+    "rad3": {
+      "sub": "ብዙ ሰው = ብዙ ሠራተኛ፣ ብዙ አምራች → ሕዝብ ሸክም ሳይሆን ለልማት key (ቁልፍ) ሀብት ነው",
+      "tts": "ለራዲካሎች፣ ብዙ ሰው ማለት፣ ብዙ ሠራተኛና ብዙ አምራች ነው። ሕዝብ ሸክም ሳይሆን፣ ለልማት ቁልፍ ሀብት ነው።"
+    },
+    "snap": {
+      "sub": "ካርታው ተሟላ፦ A → neutral · B እና D → pessimistic · C → radical",
+      "tts": "አሁን ካርታው ተሟላ። ኤ ገለልተኛ፣ ቢና ዲ ጨለምተኛ ናቸው። ሲ ግን ራዲካል ነው።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ C — population growth is a key to attaining balanced development",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ ነው።"
+    },
+    "why": {
+      "sub": "A፦ neutral view ነው · B፦ pessimistic view ነው · D፦ የዚያው ፖሊሲ ነው",
+      "tts": "ኤ ገለልተኛው አመለካከት ነው። ቢ ጨለምተኛው አመለካከት ነው። ዲ የዚያው ፖሊሲ ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ ሁለት አማራጮች አንድ ሐሳብ ከያዙ፣ አንዳቸውም ብቸኛው መልስ አይሆኑም",
+      "tts": "የፈተና ምክር። ሁለት አማራጮች አንድ ሐሳብ ከያዙ፣ አንዳቸውም ብቸኛው መልስ አይሆኑም።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ pessimistic → ሕዝብ ሸክም ነው · neutral → ብዙም ለውጥ የለውም · radical → ሕዝብ ሀብት ነው",
+      "tts": "ጨለምተኞች ሕዝብን ሸክም ይሉታል። ገለልተኞች ብዙም ለውጥ የለውም ይላሉ። ራዲካሎች ግን ሕዝብን ሀብት ይሉታል።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 7",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሰባትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 6፦ radical theories ስለ population growth እና ልማት ምን ይላሉ?",
+      "tts": "ጥያቄ ስድስት። ራዲካል ንድፈ ሐሳቦች፣ ስለ ሕዝብ ዕድገትና ልማት ምን ይላሉ?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_camps": {
+      "sub": "B እና D፦ pessimistic (ሕዝብ ልማትን ያጓትታል) · A፦ neutral (ገለልተኛ)",
+      "tts": "ቢና ዲ የጨለምተኞች ሐሳብ ነው፣ ሕዝብ ልማትን ያጓትታል። ኤ ደግሞ ገለልተኛ ነው።"
+    },
+    "tt_rad": {
+      "sub": "Radical፦ ችግሩ የሰው ብዛት ሳይሆን ኢፍትሐዊ ክፍፍል ነው → ፍትሐዊ ሲሆን ለሁሉም ይበቃል",
+      "tts": "ራዲካሎች ግን፣ ችግሩ የሰው ብዛት ሳይሆን፣ ኢፍትሐዊ ክፍፍል ነው ይላሉ። ፍትሐዊ ሲሆን፣ ለሁሉም ይበቃል።"
+    },
+    "tt_rad3": {
+      "sub": "ሕዝብ = ሠራተኛ እና አምራች → ለልማት key (ቁልፍ) ሀብት!",
+      "tts": "ሕዝብ ሠራተኛና አምራች ነው። ለልማት ቁልፍ ሀብት ነው።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 7 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሰባት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "optAB",
+      "optCD",
+      "pause",
+      "trap",
+      "map",
+      "pess",
+      "twins",
+      "neutral",
+      "rad1",
+      "rad2",
+      "rad3",
+      "snap",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_camps",
+      "tt_rad",
+      "tt_rad3",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 6 እና ወጥመዱ (Question & trap)",
+    "map": "ሶስቱ አመለካከቶች (Three views)",
+    "rad1": "ራዲካል አመለካከት (The radical view)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}

@@ -72,6 +72,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 - Backlog: 2×2 rule grid with option tokens for two-part options (Economics Q6: claim ✓/✗ per cell, "half right breaks").
 
+- Re-render candidates (published, minor brief glitch where an episode scaled a stem word ×1.2, words touch for <1 s): Geography Q5, English Q6, Physics Q6. Re-render only if the user asks.
+
 ## Upgrade log
 - 2026-11-22 · Traced the last "words run together" glitch (English Q6 "wordcontentas") with full-res frames to an
   episode's own `Indicate(stem_word)` (default ×1.2). Brief rule: never scale a word that sits in a line — Circumscribe,

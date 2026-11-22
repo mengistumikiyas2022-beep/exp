@@ -162,7 +162,7 @@ C is the only option consistent with the paragraph's subject. The video says thi
 "wild-looking / unkempt" might have intended D "looks suspicious"; we judge D a trap because suspicion/danger comes
 from the writer's opinion sentence, not from the word. Please have an English teacher confirm C.
 
-## english_q06_content — video answer **?** (not built yet)
+## english_q06_content — video answer **?**
 
 No key in the manifest; answer determined from the passage. **Confidence: ~95 %.**
 Standard dictionary sense of adjective *content* (+ to-infinitive) = "willing to accept something; satisfied" —
@@ -224,6 +224,20 @@ dictionary gives "confident" as a synonym of *content*. Please have an English t
   contrast the question intends, not as a claim that state courts never bring peace.
 - Cultural details kept general and respectful: names only (Gadaa, Mada'a, Xeer, shimglina) plus the three shared
   ingredients; no invented rituals or specifics.
+
+## geography_q06_population_theories — video answer **?** (not built yet)
+
+- No key exists; answer determined independently. **Confidence ≈ 80 %. Flag for teacher check.**
+- Reasoning: B and D are one position (claim + its policy), so neither can be the unique answer; A is the named
+  neutralist view; the only option consistent with the radical rejection of Malthus ("the problem is distribution,
+  not numbers; people are producers") is C. The wording of A–D reads like the textbook's own headings for the three
+  views, with C as the heading for the radical / optimistic view.
+- Residual doubt: some treatments say Marxists see population as "neither good nor bad in itself — it depends on
+  the mode of production", which could be read as A. We rejected that because A's wording ("neutral role") is the
+  standard label of the separate neutralist / revisionist view, and because radical writers emphasise people as a
+  productive force rather than a neutral factor.
+- The video keeps theorist claims at textbook level: Malthus = population grows faster than food; radical = unequal
+  distribution, people as workers/producers. No quotes, no dates. "Marxist" appears only as a label in subtitles.
 
 ## history_q01_primary_source — video answer **C**
 
