@@ -65,6 +65,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 - Backlog: `build_question(instruction=…, big_stem=True)` for one-word synonym stems (SAT Q5 override), plus a shared "closest in meaning" kit: SAT Q5's meter/tile/fly + English Q5's substitution machine.
 
+- Backlog (next kit change): `beat_answer` border tag still clips the first line of a 2-line option in 9:16 (Economics Q5 "of aggregate"). Promote Economics Q5's override: tag beside the shorter last line when there is room, else a border tag capped at ~2× the row's text padding. Then dry-run queued episodes.
+
 ## Upgrade log
 - 2026-11-22 · `tools/frame.sh EP SECONDS [yt|tt] [w:h:x:y]`: full-resolution (optionally cropped) frame from a built cut,
   for details the contact sheet can't show (used to confirm Maths social Q5's 0.(25) overline survived in the stem).

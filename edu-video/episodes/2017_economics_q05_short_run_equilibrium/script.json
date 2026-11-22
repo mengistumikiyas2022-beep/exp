@@ -1,0 +1,142 @@
+{
+  "episode": "2017_economics_q05_short_run_equilibrium",
+  "series": "2017_economics",
+  "question_no": 5,
+  "title_am": "2017 ማትሪክ ኢኮኖሚክስ · ጥያቄ 5 — Short-run macroeconomic equilibrium",
+  "source": "Grade 12 national (university entrance) exam, Economics, 2017 E.C., Question 5 — verbatim from the series manifest (internal only, never cite publicly). No key in the source: answer determined independently (B).",
+  "question": {
+    "n": 5,
+    "stem": "Which one of the following is true about short-run equilibrium in the economy?",
+    "options": {
+      "A": "The occurrence of a shortage of goods leads to firms decrease output and consumption decrease consumption.",
+      "B": "It is the intersection of aggregate demand and aggregate supply.",
+      "C": "The occurrence of a surplus of goods leads to firms decrease output and consumption increase consumption.",
+      "D": "It is the intersection of long-run and short-run aggregate supply curves."
+    },
+    "key": "B"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "የአጭር ጊዜ ሚዛን (short-run equilibrium)፦ AD ከ SRAS ሲገናኝ ነው፣ ወይስ SRAS ከ LRAS ሲገናኝ?",
+      "tts": "የአጭር ጊዜ ሚዛን፣ ዲማንድ ከሰፕላይ ሲገናኝ ነው፣ ወይስ ሰፕላይ ከሰፕላይ ሲገናኝ?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ኢኮኖሚክስ — ጥያቄ 5",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኢኮኖሚክስ፣ ጥያቄ ቁጥር አምስት።"
+    },
+    "q1": {
+      "sub": "በኢኮኖሚው ውስጥ ስለ short-run equilibrium (የአጭር ጊዜ ሚዛን) ትክክለኛው አባባል የትኛው ነው?",
+      "tts": "በኢኮኖሚው ውስጥ፣ ስለ አጭር ጊዜ ኢኩሊብሪየም፣ ትክክለኛው አባባል የትኛው ነው?"
+    },
+    "optAB": {
+      "sub": "A፦ shortage ሲኖር ድርጅቶች ምርት ይቀንሳሉ · B፦ የ aggregate demand እና aggregate supply መገናኛ ነው",
+      "tts": "ኤ፣ እጥረት ሲኖር ድርጅቶች ምርት ይቀንሳሉ። ቢ፣ የአግሪጌት ዲማንድና ሰፕላይ መገናኛ ነው።"
+    },
+    "optCD": {
+      "sub": "C፦ surplus ሲኖር ምርት ይቀንሳል፣ ፍጆታ ይጨምራል · D፦ የ long-run እና short-run aggregate supply መገናኛ ነው",
+      "tts": "ሲ፣ ትርፍ ምርት ሲኖር ምርት ይቀንሳል፣ ፍጆታ ይጨምራል። ዲ፣ የረጅምና የአጭር ጊዜ ሰፕላይ መገናኛ ነው።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "B እና D ሁለቱም «መገናኛ ነጥብ» ይላሉ — የሚለያቸው የሚገናኙት መስመሮች ናቸው (AD ∩ AS / LRAS ∩ SRAS)",
+      "tts": "ቢና ዲ ሁለቱም መገናኛ ነጥብ ይላሉ። የሚለያቸው፣ የሚገናኙት መስመሮች ናቸው።"
+    },
+    "draw": {
+      "sub": "SRAS ወደ ላይ ይወጣል ↗ · AD ቁልቁል ይወርዳል ↘ · የሚገናኙበት ነጥብ (E) = short-run equilibrium",
+      "tts": "ሰፕላይ ወደ ላይ ይወጣል፣ ዲማንድ ቁልቁል ይወርዳል። ሁለቱ የሚገናኙበት ነጥብ፣ የአጭር ጊዜ ሚዛን ነው።"
+    },
+    "meet": {
+      "sub": "በ P* ላይ፦ የሚመረተው (Qs) = የሚገዛው (Qd) → ምንም አይተርፍም፣ ምንም አይጎድልም",
+      "tts": "በዚህ የዋጋ ደረጃ፣ የሚመረተውና የሚገዛው ምርት እኩል ነው።"
+    },
+    "above": {
+      "sub": "P ከ P* በላይ ቢሆን፦ ድርጅቶች ብዙ ያመርታሉ (Qs ↑)፣ ገዢዎች ግን ትንሽ ይገዛሉ (Qd ↓)",
+      "tts": "ዋጋው ከሚዛኑ በላይ ቢሆን፣ ድርጅቶች ብዙ ያመርታሉ፣ ገዢዎች ግን ትንሽ ይገዛሉ።"
+    },
+    "fall": {
+      "sub": "ያልተሸጠ ምርት ይከማቻል (surplus) → ድርጅቶች ምርት ይቀንሳሉ → P ወደ P* ይወርዳል",
+      "tts": "ያልተሸጠ ምርት ይከማቻል። ድርጅቶች ምርት ይቀንሳሉ፣ ዋጋውም ወደ ሚዛኑ ይወርዳል።"
+    },
+    "below": {
+      "sub": "P ከ P* በታች ቢሆን፦ ገዢዎች ብዙ ይፈልጋሉ፣ መደርደሪያው ግን ባዶ ነው → shortage",
+      "tts": "ዋጋው ከሚዛኑ በታች ቢሆን፣ ገዢዎች ብዙ ይፈልጋሉ፣ መደርደሪያው ግን ባዶ ይሆናል። ይህ እጥረት ነው።"
+    },
+    "rise": {
+      "sub": "shortage ሲኖር ድርጅቶች ምርት ይጨምራሉ እንጂ አይቀንሱም (A ✗) → P ወደ P* ይወጣል",
+      "tts": "እጥረት ሲኖር ድርጅቶች ምርት ይጨምራሉ እንጂ አይቀንሱም። ዋጋውም ወደ ሚዛኑ ይወጣል።"
+    },
+    "bowl": {
+      "sub": "ከላይም ከታችም ኢኮኖሚው ወደ E ይንከባለላል — ልክ ኳስ ወደ ሳህኑ ታች እንደምትገባ",
+      "tts": "ከላይም ከታችም፣ ኢኮኖሚው ልክ እንደ ኳስ ወደ ሳህኑ ታች፣ ወደዚህ ነጥብ ይንከባለላል።"
+    },
+    "lras": {
+      "sub": "D፦ ቀጥ ያለው LRAS ከ SRAS ጋር የሚገናኘው ነጥብ AD ላይ አይደለም → ሚዛን አይደለም",
+      "tts": "ዲ ቀጥ ያለውን የረጅም ጊዜ ሰፕላይ ያመጣል። ከአጭር ጊዜ ሰፕላይ ጋር የሚገናኘው፣ ዲማንድ ላይ አይደለም።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+    },
+    "why": {
+      "sub": "A፦ shortage → ምርት ↑ · C፦ ሂደቱን (adjustment) ይገልጻል እንጂ ሚዛኑን አይደለም · D፦ AD የለበትም",
+      "tts": "ኤ ላይ እጥረት ምርትን ይጨምራል። ሲ ሂደቱን ይገልጻል እንጂ ሚዛኑን አይደለም። ዲ ዲማንድ የለበትም።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ short-run equilibrium = AD ∩ SRAS · long-run equilibrium = AD ∩ SRAS ∩ LRAS",
+      "tts": "የፈተና ምክር። የአጭር ጊዜ ሚዛን የዲማንድና የሰፕላይ መገናኛ ነው። የረጅም ጊዜ ሚዛን ደግሞ ሶስቱም ሲገናኙ ነው።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ equilibrium = AD ∩ SRAS · surplus → P ↓ · shortage → P ↑",
+      "tts": "ሚዛን ዲማንድና ሰፕላይ የሚገናኙበት ነው። ትርፍ ምርት ዋጋን ያወርዳል። እጥረት ዋጋን ያወጣል።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 6",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ስድስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 5፦ short-run equilibrium — የትኛው ትክክል ነው?",
+      "tts": "ጥያቄ አምስት። ስለ አጭር ጊዜ ሚዛን፣ የትኛው ትክክል ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_adjust": {
+      "sub": "P ከ P* በላይ → surplus → P ↓ · P ከ P* በታች → shortage → ምርት ↑፣ P ↑",
+      "tts": "ከሚዛኑ በላይ ትርፍ ምርት ይኖራል፣ ዋጋው ይወርዳል። ከታች እጥረት ይኖራል፣ ምርት ይጨምራል።"
+    },
+    "tt_lras": {
+      "sub": "SRAS ከ LRAS ጋር የሚገናኝበት ነጥብ ግን AD ላይ የለም → ሚዛን አይደለም",
+      "tts": "ሰፕላይ ከሰፕላይ የሚገናኝበት ነጥብ ግን፣ ዲማንድ ላይ የለም።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 6 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ስድስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": ["hook", "intro", "q1", "optAB", "optCD", "pause", "trap", "draw", "meet", "above", "fall", "below",
+                "rise", "bowl", "lras", "answer", "why", "tip", "recap", "next", "outro"],
+    "tiktok": ["hook", "tt_q", "tt_pause", "draw", "tt_adjust", "tt_lras", "answer", "tt_cta"]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 5 (Question)",
+    "trap": "ወጥመዱ፦ የትኞቹ መስመሮች ይገናኛሉ?",
+    "draw": "AD ∩ SRAS = equilibrium (E)",
+    "above": "ከ P* በላይ፦ surplus → P ↓",
+    "below": "ከ P* በታች፦ shortage → P ↑",
+    "bowl": "ኳሱ ወደ ሳህኑ ታች",
+    "lras": "D፦ LRAS ∩ SRAS",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}
