@@ -63,5 +63,50 @@
   "file": "count.wav",
   "dur": 11.46,
   "hash": "0df21378bc"
+ },
+ "diagram": {
+  "file": "diagram.wav",
+  "dur": 11.38,
+  "hash": "d84f8a16c1"
+ },
+ "fill1": {
+  "file": "fill1.wav",
+  "dur": 9.8,
+  "hash": "4ee38ea638"
+ },
+ "fill2": {
+  "file": "fill2.wav",
+  "dur": 8.38,
+  "hash": "2cfdfa8ad8"
+ },
+ "hund": {
+  "file": "hund.wav",
+  "dur": 9.02,
+  "hash": "d24f49ea11"
+ },
+ "o2": {
+  "file": "o2.wav",
+  "dur": 7.57,
+  "hash": "493b6f303a"
+ },
+ "extra": {
+  "file": "extra.wav",
+  "dur": 9.24,
+  "hash": "7b564eef07"
+ },
+ "bond": {
+  "file": "bond.wav",
+  "dur": 8.2,
+  "hash": "2b1d9034c5"
+ },
+ "meter": {
+  "file": "meter.wav",
+  "dur": 9.74,
+  "hash": "e6480f500f"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 7.52,
+  "hash": "0815265ece"
  }
 }
