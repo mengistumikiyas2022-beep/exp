@@ -83,5 +83,55 @@
   "file": "rad1.wav",
   "dur": 10.58,
   "hash": "fdda0c5c6b"
+ },
+ "rad2": {
+  "file": "rad2.wav",
+  "dur": 10.09,
+  "hash": "8fe2a2526a"
+ },
+ "rad3": {
+  "file": "rad3.wav",
+  "dur": 11.05,
+  "hash": "9ab9bcccdf"
+ },
+ "snap": {
+  "file": "snap.wav",
+  "dur": 8.01,
+  "hash": "4dced8ac5d"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 8.81,
+  "hash": "8a38b1219f"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.2,
+  "hash": "1b5295e750"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 11.77,
+  "hash": "32d8220d9a"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 7.97,
+  "hash": "f2306a646d"
+ },
+ "tt_camps": {
+  "file": "tt_camps.wav",
+  "dur": 8.37,
+  "hash": "1667bbbb9f"
+ },
+ "tt_rad": {
+  "file": "tt_rad.wav",
+  "dur": 10.83,
+  "hash": "bc7b1d1e1a"
+ },
+ "tt_rad3": {
+  "file": "tt_rad3.wav",
+  "dur": 5.69,
+  "hash": "a19970ff12"
  }
 }
