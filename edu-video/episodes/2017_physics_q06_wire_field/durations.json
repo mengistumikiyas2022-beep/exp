@@ -88,5 +88,50 @@
   "file": "current.wav",
   "dur": 8.54,
   "hash": "3d4132fef7"
+ },
+ "whatif": {
+  "file": "whatif.wav",
+  "dur": 9.89,
+  "hash": "de51095997"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 11.81,
+  "hash": "06d1d2b6bf"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 10.58,
+  "hash": "ecb6c53ce3"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 11.81,
+  "hash": "dc21a52f76"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.46,
+  "hash": "9ce9a089aa"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 7.29,
+  "hash": "cf126dcbe4"
+ },
+ "tt_rings": {
+  "file": "tt_rings.wav",
+  "dur": 8.81,
+  "hash": "0651b962fd"
+ },
+ "tt_law": {
+  "file": "tt_law.wav",
+  "dur": 8.82,
+  "hash": "4f14bd2784"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.02,
+  "hash": "352ad0ed2b"
  }
 }

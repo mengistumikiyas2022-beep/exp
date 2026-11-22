@@ -72,6 +72,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: `build_question` highlight phrases should match across a line break ("small | intestine" in 9:16 found nothing; Biology Q6 used ("intestine",) for TikTok). Promote Biology Q6's `GutMap` / `villus()` (gut.py) for later digestion questions.
 
 ## Upgrade log
+- 2026-11-22 · `beat_highlight_word`: no size pulse at all (×1.1 still ran "magnetic field" into its neighbours in Physics
+  Q6); the box draws on and wiggles, the word itself stays put.
 - 2026-11-22 · `texwrap`: a closing bracket (or !) after a maths span glues to it, so "(Atomic number of $O = 8$)" no
   longer renders with a stray space before ")" — and never wraps onto a line of its own.
 - 2026-11-22 · `tools/teacher_check.py` → `series/TEACHER_CHECK.md`: every episode's ⚠️ Answer check gathered in one
