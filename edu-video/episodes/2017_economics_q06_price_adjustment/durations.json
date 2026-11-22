@@ -1,0 +1,57 @@
+{
+ "pause": {
+  "file": "pause.wav",
+  "dur": 7.59,
+  "hash": "3a4f8c8c75"
+ },
+ "draw": {
+  "file": "draw.wav",
+  "dur": 10.83,
+  "hash": "a2e687b899"
+ },
+ "meet": {
+  "file": "meet.wav",
+  "dur": 6.37,
+  "hash": "462fdb08c7"
+ },
+ "below": {
+  "file": "below.wav",
+  "dur": 10.37,
+  "hash": "febf924e79"
+ },
+ "above": {
+  "file": "above.wav",
+  "dur": 8.39,
+  "hash": "5056c77388"
+ },
+ "fall": {
+  "file": "fall.wav",
+  "dur": 8.25,
+  "hash": "f1893089dd"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 3.63,
+  "hash": "bf001689ed"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.46,
+  "hash": "9ce9a089aa"
+ },
+ "outro": {
+  "file": "outro.wav",
+  "dur": 8.08,
+  "hash": "479e75cfd1"
+ },
+ "tt_pause": {
+  "file": "tt_pause.wav",
+  "dur": 2.1,
+  "hash": "67b1fb623d"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.02,
+  "hash": "352ad0ed2b"
+ }
+}

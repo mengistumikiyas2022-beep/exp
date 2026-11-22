@@ -110,6 +110,15 @@ Published key gives A; A has 16 electrons (neutral O₂). For O₂⁻ (17 e⁻) 
   100 %. The video says so honestly: "C describes the process, not the equilibrium".
 - D is a deliberate trap (long-run vs short-run supply curves; no AD). A is wrong in direction.
 
+## economics_q06_price_adjustment — video answer **C** (not built yet)
+
+- The manifest has no key (social-science papers ship without one), so the answer is my own: **C**.
+- Confidence: ~95 %. C is the standard textbook adjustment (below equilibrium → excess demand → price level rises).
+- Nuance: the stem says the price level "changed from the equilibrium", and the options describe both the gap and the
+  subsequent movement. D is half right (surplus above P*) and is the deliberate trap; A and B reverse both halves.
+  The only conceivable quibble is that the price-level "rises" describes the adjustment back toward P*, not a further
+  departure — that reading is exactly what C means, so no real ambiguity.
+
 ## english_q01_find_the_evidence — video answer **A**
 
 No key in the manifest; answer determined independently from paragraph 4. Confidence: high (A is the only option
@@ -275,7 +284,7 @@ dictionary gives "confident" as a synonym of *content*. Please have an English t
 - Kept historical claims modest: only the well-known c. 3200 BCE date for Sumerian cuneiform (in a subtitle only);
   "China's large royal tombs" is said without dates.
 
-## maths_natural_q06_sine_graph — video answer **?** (not built yet)
+## maths_natural_q06_sine_graph — video answer **?**
 
 No key in the manifest, so the answer is my own. Confidence ≈ 99 %.
 - The graph passes through the origin: sin 0 = 0 ✓, while cos 0 = 1 ✗ (D would start the wave at (0, 1)).
@@ -345,7 +354,7 @@ Element-by-element:
   offered. No option is defensible except A.
 - `question.key` in script.json is set to "A" (my answer), as the earlier social-science episodes did; the manifest key stays null.
 
-## maths_social_q06_linear_programming — video answer **A** (not built yet)
+## maths_social_q06_linear_programming — video answer **A**
 
 - No published key, so the answer is my own. Confidence: very high (≈ 98 %).
 - Feasible region = triangle with corners (2, 0), (20/3, 0), (4, 4); z = 6, 20, 16 there → max 20, min 6. Only A has both.

@@ -70,7 +70,11 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 - Backlog: promote Biology Q6's `GutMap` / `villus()` (gut.py) for later digestion questions.
 
+- Backlog: 2×2 rule grid with option tokens for two-part options (Economics Q6: claim ✓/✗ per cell, "half right breaks").
+
 ## Upgrade log
+- 2026-11-22 · Brief: two more Manim pitfalls from Economics Q6 (Indicate on always_redraw children leaves ghosts;
+  `.animate` stroke changes lift boxes over un-indexed labels), so the next author avoids both without a wasted render.
 - 2026-11-22 · `status.sh` shows how long the current build has run and which step it is in (tts / asr / render YouTube|TikTok /
   mix), so a stuck step is visible at a glance instead of inferred from ps.
 - 2026-11-22 · `build_question`: one-word ALL-CAPS stems (SAT synonym items: PHONEY, THEFT) get the section instruction

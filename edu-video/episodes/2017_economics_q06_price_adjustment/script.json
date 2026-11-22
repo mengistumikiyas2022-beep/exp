@@ -1,0 +1,145 @@
+{
+  "episode": "2017_economics_q06_price_adjustment",
+  "series": "2017_economics",
+  "question_no": 6,
+  "title_am": "2017 ማትሪክ ኢኮኖሚክስ · ጥያቄ 6 — Price level adjustment: surplus or shortage?",
+  "source": "Grade 12 national (university entrance) exam, Economics, 2017 E.C., Question 6 — verbatim from the series manifest (internal only, never cite publicly). No key in the source: answer determined independently (C).",
+  "question": {
+    "n": 6,
+    "stem": "Suppose the price level changed from the equilibrium of aggregate demand and short run aggregate supply in an economy. Which of the following is true about the result?",
+    "options": {
+      "A": "At a lower price level, there will be surplus, and the price level decreases.",
+      "B": "At a higher price level there will be shortage, and the price level increases.",
+      "C": "At a lower price level, there will be shortage and the price level rises.",
+      "D": "At a higher price level there will be surplus, and the price level increases"
+    },
+    "key": "C"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "P ከሚዛኑ (P*) በታች ሲወርድ፦ surplus ይሆናል ወይስ shortage? P ይወጣል ወይስ ይወርዳል?",
+      "tts": "ዋጋው ከሚዛኑ በታች ሲወርድ፣ ትርፍ ይሆናል ወይስ እጥረት? ዋጋውስ ይወጣል ወይስ ይወርዳል?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ኢኮኖሚክስ — ጥያቄ 6",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኢኮኖሚክስ፣ ጥያቄ ቁጥር ስድስት።"
+    },
+    "q1": {
+      "sub": "የዋጋ ደረጃው (price level) ከ AD እና SRAS ሚዛን ቢቀየር፣ ስለ ውጤቱ ትክክለኛው አባባል የትኛው ነው?",
+      "tts": "የዋጋ ደረጃው፣ ዲማንድና ሰፕላይ ከሚገናኙበት ሚዛን ቢቀየር፣ ስለ ውጤቱ ትክክለኛው የትኛው ነው?"
+    },
+    "optAB": {
+      "sub": "A፦ ዝቅ ሲል surplus፣ P ይወርዳል · B፦ ከፍ ሲል shortage፣ P ይጨምራል",
+      "tts": "ኤ፣ ዋጋው ዝቅ ሲል ትርፍ ምርት፣ ዋጋውም ይወርዳል። ቢ፣ ከፍ ሲል እጥረት፣ ዋጋውም ይጨምራል።"
+    },
+    "optCD": {
+      "sub": "C፦ ዝቅ ሲል shortage፣ P ይወጣል · D፦ ከፍ ሲል surplus፣ P ይጨምራል",
+      "tts": "ሲ፣ ዋጋው ዝቅ ሲል እጥረት፣ ዋጋውም ይወጣል። ዲ፣ ከፍ ሲል ትርፍ ምርት፣ ዋጋውም ይጨምራል።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "እያንዳንዱ አማራጭ ሁለት ግማሽ አለው፦ ① surplus ወይስ shortage? ② P ↑ ወይስ P ↓? — ሁለቱም ትክክል መሆን አለባቸው",
+      "tts": "እያንዳንዱ አማራጭ ሁለት ግማሽ አለው። ትርፍ ወይስ እጥረት፣ እና የዋጋው አቅጣጫ። ሁለቱም ትክክል መሆን አለባቸው።"
+    },
+    "draw": {
+      "sub": "SRAS ወደ ላይ ይወጣል ↗ · AD ቁልቁል ይወርዳል ↘ · የሚገናኙበት ነጥብ (E) = short-run equilibrium",
+      "tts": "ሰፕላይ ወደ ላይ ይወጣል፣ ዲማንድ ቁልቁል ይወርዳል። ሁለቱ የሚገናኙበት ነጥብ፣ የአጭር ጊዜ ሚዛን ነው።"
+    },
+    "meet": {
+      "sub": "በ P* ላይ፦ የሚመረተው (Qs) = የሚገዛው (Qd) → ምንም አይተርፍም፣ ምንም አይጎድልም",
+      "tts": "በዚህ የዋጋ ደረጃ፣ የሚመረተውና የሚገዛው ምርት እኩል ነው።"
+    },
+    "below": {
+      "sub": "P ከ P* በታች ቢሆን፦ ገዢዎች ብዙ ይፈልጋሉ (Qd ↑)፣ መደርደሪያው ግን ባዶ ነው → shortage",
+      "tts": "ዋጋው ከሚዛኑ በታች ቢሆን፣ ገዢዎች ብዙ ይፈልጋሉ፣ መደርደሪያው ግን ባዶ ይሆናል። ይህ እጥረት ነው።"
+    },
+    "bid": {
+      "sub": "ገዢዎች ይሰለፋሉ፣ ለማግኘት ይሽቀዳደማሉ → P ወደ P* ይወጣል (shortage → P ↑)",
+      "tts": "ገዢዎች ይሰለፋሉ፣ ለማግኘትም ይሽቀዳደማሉ። ስለዚህ ዋጋው ወደ ሚዛኑ ይወጣል።"
+    },
+    "above": {
+      "sub": "P ከ P* በላይ ቢሆን፦ ድርጅቶች ብዙ ያመርታሉ (Qs ↑)፣ ገዢዎች ግን ትንሽ ይገዛሉ (Qd ↓)",
+      "tts": "ዋጋው ከሚዛኑ በላይ ቢሆን፣ ድርጅቶች ብዙ ያመርታሉ፣ ገዢዎች ግን ትንሽ ይገዛሉ።"
+    },
+    "fall": {
+      "sub": "ያልተሸጠ ምርት ይከማቻል (surplus) → ድርጅቶች ምርት ይቀንሳሉ → P ወደ P* ይወርዳል",
+      "tts": "ያልተሸጠ ምርት ይከማቻል። ድርጅቶች ምርት ይቀንሳሉ፣ ዋጋውም ወደ ሚዛኑ ይወርዳል።"
+    },
+    "rule": {
+      "sub": "ደንቡ፦ P < P* → shortage → P ↑ · P > P* → surplus → P ↓",
+      "tts": "ደንቡ ይሄ ነው። ከሚዛኑ በታች፣ እጥረትና የዋጋ መጨመር። ከሚዛኑ በላይ፣ ትርፍ ምርትና የዋጋ መቀነስ።"
+    },
+    "trapD": {
+      "sub": "D፦ ከፍ ሲል surplus ✓ … ግን P ይወርዳል እንጂ አይጨምርም ✗ → ግማሹ ብቻ ትክክል",
+      "tts": "ዲ ግማሹ ትክክል ነው። ከላይ ትርፍ ምርት ይኖራል። ዋጋው ግን ይወርዳል እንጂ አይጨምርም።"
+    },
+    "checkC": {
+      "sub": "C፦ ዝቅ ሲል shortage ✓ · P ይወጣል ✓ → ሁለቱም ግማሾች ትክክል",
+      "tts": "ሲ ደግሞ፣ ከታች እጥረት ይኖራል፣ ዋጋውም ይወጣል። ሁለቱም ግማሾች ትክክል ናቸው።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ C",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ ነው።"
+    },
+    "why": {
+      "sub": "A፦ surplus ✗ P ↓ ✗ · B፦ shortage ✗ P ↑ ✗ · D፦ surplus ✓ P ↑ ✗ (ግማሽ ብቻ)",
+      "tts": "ኤ ሁለቱንም ግማሾች ይስታል። ቢ ሁለቱንም ይገለብጣል። ዲ ግማሹ ብቻ ትክክል ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ ሁለት ክፍል ያለውን አማራጭ ግማሽ በግማሽ ፈትሹ — ግማሽ ትክክል = ሙሉ ስህተት",
+      "tts": "የፈተና ምክር። ሁለት ክፍል ያለውን አማራጭ፣ ግማሽ በግማሽ ፈትሹ። ግማሽ ትክክል፣ ሙሉ ስህተት ነው።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ P < P* → shortage → P ↑ · P > P* → surplus → P ↓ · P ሁልጊዜ ወደ P* ይመለሳል",
+      "tts": "ከሚዛኑ በታች እጥረት ዋጋን ያወጣል። ከሚዛኑ በላይ ትርፍ ምርት ዋጋን ያወርዳል። ዋጋው ሁልጊዜ ወደ ሚዛኑ ይመለሳል።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 7",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሰባትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 6፦ P ከሚዛኑ ሲቀየር ምን ይሆናል?",
+      "tts": "ጥያቄ ስድስት። ዋጋው ከሚዛኑ ሲቀየር፣ ምን ይሆናል?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_below": {
+      "sub": "P < P* → ገዢዎች ብዙ ይፈልጋሉ (Qd > Qs) → shortage → P ↑",
+      "tts": "ከሚዛኑ በታች ገዢዎች ብዙ ይፈልጋሉ። እጥረት ይፈጠራል፣ ዋጋውም ይወጣል።"
+    },
+    "tt_above": {
+      "sub": "P > P* → ያልተሸጠ ምርት (surplus) → P ↓",
+      "tts": "ከሚዛኑ በላይ ደግሞ ትርፍ ምርት ይከማቻል፣ ዋጋውም ይወርዳል።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 7 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሰባት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": ["hook", "intro", "q1", "optAB", "optCD", "pause", "trap", "draw", "meet", "below", "bid", "above",
+                "fall", "rule", "trapD", "checkC", "answer", "why", "tip", "recap", "next", "outro"],
+    "tiktok": ["hook", "tt_q", "tt_pause", "tt_below", "tt_above", "trapD", "answer", "tt_cta"]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 6 (Question)",
+    "trap": "ሁለት ግማሾች፦ surplus/shortage + P ↑/↓",
+    "draw": "AD ∩ SRAS = equilibrium (E)",
+    "below": "ከ P* በታች፦ shortage → P ↑",
+    "above": "ከ P* በላይ፦ surplus → P ↓",
+    "rule": "ደንቡ እና ወጥመዱ (D)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}

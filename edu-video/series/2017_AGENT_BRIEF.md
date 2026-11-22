@@ -96,6 +96,9 @@ Grade 12 (matric / EUEE) students. The pipeline lives in `/home/user/exp/edu-vid
 - **Shell pitfall (twice now):** a shell variable is NOT kept between your Bash calls. Define it in the same command that
   uses it, e.g. `D=/tmp/q05_$$; mkdir -p $D; manim ... --media_dir $D/m > $D/tt1.log 2>&1`. An unset `$D` writes to `/tt1.log` at the
   filesystem root, which you then cannot delete. Prefer literal /tmp paths.
+- **Manim pitfalls (each cost an agent a render):** `Indicate`/`LaggedStart` over the children of an `always_redraw` group
+  leaves stale copies on stage — indicate the whole group inside `self.frozen(...)`. Animating a box's stroke with `.animate`
+  lifts it above text that has no z-index — give labels drawn on boxes `set_z_index(5)`.
 - **Manim pitfall:** never assign `.color = …` on a VGroup/group (it silently recolours every child, e.g. labels vanish into
   their pillar). Call `set_color` on the exact parts you mean, or keep the colour in your own variable.
 - **Do not edit shared files:** `pipeline/*`, `series/*.json`, other episodes, the reference episode. Put any helpers inside your own `scenes.py` / `thumbnails.py`. If you think the shared kit needs a change, say so in your report.
