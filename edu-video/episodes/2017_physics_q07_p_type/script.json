@@ -1,0 +1,175 @@
+{
+  "episode": "2017_physics_q07_p_type",
+  "series": "2017_physics",
+  "question_no": 7,
+  "title_am": "2017 ማትሪክ ፊዚክስ · ጥያቄ 7 — Doping with a group III element: holes, acceptors and P-type semiconductors",
+  "source": "Grade 12 national (university entrance) exam, Physics, 2017 E.C., Question 7 — verbatim from the series manifest series/2017_physics.json (third-party archive; internal only).",
+  "question": {
+    "n": 7,
+    "stem": "What will happen to a pure semiconductor when it is doped by a group III element?",
+    "options": {
+      "A": "It becomes P-type semiconductor.",
+      "B": "It gets extra free electrons.",
+      "C": "It becomes intrinsic semiconductor.",
+      "D": "It becomes N-type semiconductor."
+    },
+    "key": "A"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "ሲሊከን ውስጥ group III አቶም ብንጨምር፦ P-type ይሆናል ወይስ N-type?",
+      "tts": "ሲሊከን ውስጥ፣ የቡድን ሶስት አቶም ብንጨምር፣ ፒ ታይፕ ይሆናል ወይስ ኤን ታይፕ?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ፊዚክስ — ጥያቄ 7",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ፊዚክስ፣ ጥያቄ ቁጥር ሰባት።"
+    },
+    "q1": {
+      "sub": "ንጹህ semiconductor በ group III element dope ሲደረግ ምን ይሆናል?",
+      "tts": "ጥያቄው እንዲህ ይላል። ንጹህ ሴሚኮንዳክተር፣ በቡድን ሶስት ንጥረ ነገር ዶፕ ሲደረግ፣ ምን ይሆናል?"
+    },
+    "opts": {
+      "sub": "A · P-type ይሆናል   B · ተጨማሪ free electrons ያገኛል",
+      "tts": "ኤ፣ ፒ ታይፕ ሴሚኮንዳክተር ይሆናል። ቢ፣ ተጨማሪ ነጻ ኤሌክትሮኖች ያገኛል።"
+    },
+    "opts2": {
+      "sub": "C · intrinsic ይሆናል   D · N-type ይሆናል",
+      "tts": "ሲ፣ ኢንትሪንሲክ ሴሚኮንዳክተር ይሆናል። ዲ፣ ኤን ታይፕ ሴሚኮንዳክተር ይሆናል።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች doping ማለት electrons መጨመር ይመስላቸዋል → B ወይም D",
+      "tts": "ብዙዎች፣ ዶፒንግ ማለት ኤሌክትሮን መጨመር ይመስላቸዋል። ስለዚህ ቢን ወይም ዲን ይመርጣሉ።"
+    },
+    "lattice": {
+      "sub": "ንጹህ Si፦ እያንዳንዱ አቶም 4 valence electrons → ከጎረቤቶቹ ጋር 4 bonds",
+      "tts": "ንጹህ ሲሊከንን እንይ። እያንዳንዱ አቶም አራት ኤሌክትሮኖች አሉት። ከጎረቤቶቹ ጋር አራት ቦንዶችን ይሰራል።"
+    },
+    "boron": {
+      "sub": "አንድ Si በ boron (B) እንተካ። B group III ነው → 3 electrons ብቻ",
+      "tts": "አሁን አንድ ሲሊከንን፣ በቦሮን እንተካው። ቦሮን የቡድን ሶስት አቶም ነው። ሶስት ኤሌክትሮኖች ብቻ አሉት።"
+    },
+    "hole": {
+      "sub": "3 bonds ይሞላሉ፤ 4ኛው bond አንድ electron ይጎድለዋል → hole (+)",
+      "tts": "ሶስቱ ቦንዶች ይሞላሉ። አራተኛው ቦንድ ግን፣ አንድ ኤሌክትሮን ይጎድለዋል። ይህ ባዶ ቦታ፣ ሆል ይባላል።"
+    },
+    "hop": {
+      "sub": "ጎረቤት electron ወደ hole ይዘላል → hole ወደ ተቃራኒው ይንቀሳቀሳል",
+      "tts": "ጎረቤት ኤሌክትሮን፣ ወደ ሆሉ ይዘላል። ሆሉ ደግሞ፣ ወደ ተቃራኒው አቅጣጫ ይንቀሳቀሳል።"
+    },
+    "drift": {
+      "sub": "voltage ስንሰጥ holes ወደ − ጎን ይጓዛሉ → current (ምሳሌ)",
+      "tts": "ቮልቴጅ ስንሰጥ፣ ሆሎቹ ወደ ኔጌቲቭ ጎን ይጓዛሉ። እንደ ፖዘቲቭ ቻርጅ፣ ከረንት ያስተላልፋሉ።"
+    },
+    "ptype": {
+      "sub": "majority carriers = holes (+) → P-type (P = Positive)። B = acceptor",
+      "tts": "ብዙዎቹ ቻርጅ ተሸካሚዎች ሆሎች ናቸው። ሆል ፖዘቲቭ ስለሆነ፣ ፒ ታይፕ ይባላል። ቦሮንም አክሰፕተር ይባላል።"
+    },
+    "ntype": {
+      "sub": "group V (phosphorus, P) ቢሆን? 5 electrons → 5ኛው free electron ይሆናል",
+      "tts": "የቡድን አምስት ፎስፈረስ ቢሆን ግን፣ አምስት ኤሌክትሮኖች አሉት። አምስተኛው ኤሌክትሮን፣ ነጻ ሆኖ ይንከራተታል።"
+    },
+    "ntype2": {
+      "sub": "ያ N-type ነው (donor)። B እና D የሚገልጹት group V doping ን ነው",
+      "tts": "ያ ኤን ታይፕ ነው፣ ፎስፈረሱም ዶነር ይባላል። ቢና ዲ የሚገልጹት፣ የቡድን አምስትን ዶፒንግ ነው።"
+    },
+    "intrinsic": {
+      "sub": "intrinsic = ንጹህ (undoped)። dope ሲደረግ → extrinsic",
+      "tts": "ኢንትሪንሲክ ማለት፣ ንጹህና ያልተደፕ ማለት ነው። ዶፕ ሲደረግ ግን፣ ኤክስትሪንሲክ ይሆናል።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+    },
+    "why": {
+      "sub": "B · ተጨማሪ electrons ከ group V   C · doped → extrinsic   D · N-type ከ group V",
+      "tts": "ቢ ተጨማሪ ኤሌክትሮን የቡድን አምስት ነው። ሲ ዶፕ ሲደረግ ኢንትሪንሲክ አይሆንም። ዲ ኤን ታይፕም እንደዚያው ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ group III → hole → P-type · group V → free electron → N-type",
+      "tts": "የፈተና ምክር። ቡድን ሶስት ሆል ይፈጥራል፣ ፒ ታይፕ። ቡድን አምስት ነጻ ኤሌክትሮን ይሰጣል፣ ኤን ታይፕ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ 3 bonds ብቻ · ባዶው ቦታ hole · holes ይበዛሉ → P-type",
+      "tts": "ቦሮን ሶስት ቦንዶችን ብቻ ይሞላል። የጎደለው ቦታ ሆል ነው። ሆሎች ስለሚበዙ ፒ ታይፕ ይሆናል።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 8",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ስምንትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 7፦ ንጹህ semiconductor በ group III dope ሲደረግ ምን ይሆናል?",
+      "tts": "ጥያቄ ሰባት። ንጹህ ሴሚኮንዳክተር በቡድን ሶስት ዶፕ ሲደረግ፣ ምን ይሆናል?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_hole": {
+      "sub": "Si 4 bonds ይሰራል። B 3 electrons ብቻ አሉት → የጎደለው ቦታ hole (+)",
+      "tts": "ሲሊከን አራት ቦንዶችን ይሰራል። ቦሮን ግን ሶስት ኤሌክትሮኖች ብቻ አሉት። የጎደለው ቦታ ሆል ይባላል።"
+    },
+    "tt_drift": {
+      "sub": "holes ወደ − ጎን ይጓዛሉ። holes ስለሚበዙ → P-type",
+      "tts": "ቮልቴጅ ስንሰጥ፣ ሆሎቹ ይጓዛሉ። ሆሎች ስለሚበዙ፣ ፒ ታይፕ ይሆናል።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 8 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ስምንት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "opts2",
+      "pause",
+      "trap",
+      "lattice",
+      "boron",
+      "hole",
+      "hop",
+      "drift",
+      "ptype",
+      "ntype",
+      "ntype2",
+      "intrinsic",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_hole",
+      "tt_drift",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 7 እና ወጥመዱ (Question & trap)",
+    "lattice": "ንጹህ ሲሊከን፦ 4 bonds (Pure silicon)",
+    "boron": "ቦሮን እና hole (Boron makes a hole)",
+    "hop": "hole እንዴት ይንቀሳቀሳል? (Hole motion & current)",
+    "ptype": "P-type እና acceptor",
+    "ntype": "N-type ቢሆን? እና intrinsic (Contrast)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}

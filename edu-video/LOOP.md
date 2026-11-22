@@ -76,6 +76,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 - Backlog: promote HornMap (4th copy of map code) and a numberless `meter()` progress bar to the kit.
 
+- Backlog: `readout(label_font="sans")` (labels are serif MathTex; Physics Q7 worked around it). Promote Physics Q7's `Lattice` / `Slab` (semiconductor lattice, drifting carriers) for Q8 onward.
+
 ## Upgrade log
 - 2026-11-22 · `tools/thumb_check.py`: measures the bottom-right duration-stamp corner of each thumbnail. Found the grid
   thumbnail (ThumbGrid, copied across episodes) covered there in 50 of 58 episodes; fixed the template rule in the brief,

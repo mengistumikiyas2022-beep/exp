@@ -33,5 +33,35 @@
   "file": "hook.wav",
   "dur": 4.71,
   "hash": "9273799b11"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 9.92,
+  "hash": "5788570685"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 10.1,
+  "hash": "de9d0a600f"
+ },
+ "optAB": {
+  "file": "optAB.wav",
+  "dur": 9.51,
+  "hash": "242652b94e"
+ },
+ "optCD": {
+  "file": "optCD.wav",
+  "dur": 11.26,
+  "hash": "dedacd9463"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 10.45,
+  "hash": "6f86ebf7b3"
+ },
+ "map": {
+  "file": "map.wav",
+  "dur": 8.0,
+  "hash": "af5af2afe7"
  }
 }
