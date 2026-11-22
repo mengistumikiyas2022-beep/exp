@@ -19,5 +19,6 @@ for ep, st, mins in rows[-n:]:
 ok = [m for _, s, m in rows[-n:] if s == "ok"]
 if ok:
     med = statistics.median(ok)
-    queued = subprocess.run("pgrep -fc 'q.sh episodes/'", shell=True, capture_output=True, text=True).stdout.strip() or "0"
+    st = subprocess.run(["bash", "tools/status.sh"], capture_output=True, text=True).stdout.splitlines()
+    queued = str(sum(1 for l in st if l.startswith(("BUILDING  2017", "QUEUED"))))   # (pgrep matched its own shell)
     print(f"median {med:.0f} min/episode · {queued} build(s) running+queued → queue clear in ≈{med * int(queued):.0f} min")
