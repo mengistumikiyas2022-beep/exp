@@ -42,9 +42,9 @@ _vs.SUB_COLOURS += [(r"common ratio|\br\b", C_R), (r"first term|\ba\b", C_A), (r
 VERDICT = {"A": True, "B": False, "C": False, "D": False}
 
 if PORTRAIT:
-    G = dict(cw=0.56, x0=L["cx"] - 2.2, fs=44, ys=[3.55, 2.6, 1.75, 0.9], more=0.2,
-             head=(L["cx"], 4.65), head_size=34, panel=(L["cx"], -1.05), pfs=44,
-             wy=[3.55, 2.7, 1.95, 1.2], wmore=0.6, wline=0.22, wsum=-0.3, verdict=(L["cx"], -1.45))
+    G = dict(cw=0.58, x0=L["cx"] - 2.15, fs=48, ys=[3.75, 2.55, 1.45, 0.35], more=-0.55,
+             head=(L["cx"], 4.75), head_size=34, panel=(L["cx"], -1.6), pfs=54,
+             wy=[3.75, 2.75, 1.85, 0.95], wmore=0.3, wline=-0.05, wsum=-0.6, verdict=(L["cx"], -1.6))
 else:
     G = dict(cw=0.95, x0=-5.6, fs=68, ys=[2.2, 1.0, -0.1, -1.2], more=-2.0,
              head=(0.0, 3.25), head_size=44, panel=(4.85, 0.3), pfs=60,
@@ -178,9 +178,9 @@ class Q05(QAScene):
         for k in range(3):
             big[k + 1].set_color(BC[k])
         if PORTRAIT:
-            big.move_to([L["cx"], 3.9, 0])
-            p1 = self.hop_panel(1, [L["cx"], 1.85, 0], 0.62)
-            p2 = self.hop_panel(2, [L["cx"], -0.65, 0], 0.62)
+            big.move_to([L["cx"], 3.7, 0])
+            p1 = self.hop_panel(1, [L["cx"], 1.45, 0], 0.76)
+            p2 = self.hop_panel(2, [L["cx"], -1.05, 0], 0.76)
         else:
             big.move_to([0, 2.0, 0])
             p1 = self.hop_panel(1, [-3.5, -0.3, 0], 0.86)
@@ -480,7 +480,7 @@ class Q05(QAScene):
 
     # ------------------------------------------------------------------ the sum formula
     def beat_formula(self, c, t_res, short=False):
-        s = G["pfs"] + (6 if not PORTRAIT else 2)
+        s = G["pfs"] + (6 if not PORTRAIT else 4)
         eq = lambda: mtx("=", INK, s)  # noqa: E731
         f1 = VGroup(mtx("S", C_S, s + 4), eq(), frac(mtx("a", C_A, s), one_minus("r", C_R, s)))
         f2 = VGroup(eq(), frac(mtx("0.25", C_A, s), one_minus("0.01", C_R, s)))
@@ -490,7 +490,7 @@ class Q05(QAScene):
             f.arrange(RIGHT, buff=0.2)
         if short:
             lines = VGroup(VGroup(f1[0], f1[1], f3[1]).arrange(RIGHT, buff=0.2), f4).arrange(RIGHT, buff=0.2)
-            lines.move_to([L["cx"], 2.7 if PORTRAIT else 0.8, 0])
+            lines.move_to([L["cx"], 1.9 if PORTRAIT else 0.8, 0])
         elif PORTRAIT:
             lines = VGroup(f1, VGroup(f2, f3).arrange(RIGHT, buff=0.2), f4).arrange(DOWN, buff=0.4)
             lines.move_to([L["cx"], 1.9, 0])
@@ -704,8 +704,8 @@ class TikTok(Q05):
         with self.cue("tt_sum") as c:
             self.clear(0.3)
             self.beat_formula(c, self.at(c, "ሲካፈል") - 1.3, short=True)
-            dec = VGroup(mtx("=", INK, 46), mtx(r"0.2525\ldots", C_S, 50), check_mark(r=0.22)).arrange(RIGHT, buff=0.2)
-            dec.next_to(self.formula[0], DOWN, buff=0.6).set_x(L["cx"])
+            dec = VGroup(mtx("=", INK, 60), mtx(r"0.2525\ldots", C_S, 66), check_mark(r=0.28)).arrange(RIGHT, buff=0.2)
+            dec.next_to(self.formula[0], DOWN, buff=0.8).set_x(L["cx"])
             self.sfx("ding", -10)
             self.play(FadeIn(dec, shift=UP * 0.2), run_time=max(0.3, min(0.7, c.left(0.6))))
             self.tail(c)

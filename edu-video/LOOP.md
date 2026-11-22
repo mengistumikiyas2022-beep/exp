@@ -62,6 +62,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: promote Maths natural Q5's fraction machine (`build_machine`, `feed`, `shelve`, `beat_jam`) for number-classification questions.
 
 ## Upgrade log
+- 2026-11-22 · `tools/status.sh`: building / queued / authored-but-NOT-queued at a glance. Maths natural Q5 sat authored
+  but unqueued and the machine idled; run status.sh after every finish so that can't recur.
 - 2026-11-22 · `finish_episode.sh` ends by printing ready-to-paste KIT / FILES / SEND / SHEETS lines (absolute paths) for the
   kit publish and the file delivery, so no path is retyped (and none mistyped) per episode.
 - 2026-11-21 · `tools/record_kit.py EP URL`: records the published kit URL and rebuilds the catalogue in one step
