@@ -68,6 +68,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: kit `regroup()` (parts added one by one via GrowArrow / LaggedStart / child Transform stay on stage after the parent group is faded — Physics Q6 fixed locally) and an `arc_arrow` helper.
 
 ## Upgrade log
+- 2026-11-22 · `tools/teacher_check.py` → `series/TEACHER_CHECK.md`: every episode's ⚠️ Answer check gathered in one
+  review list (episode, the answer the video teaches, the nuance) so a teacher can confirm them in one sitting.
 - 2026-11-22 · `beat_highlight_word` pulse ×1.1 instead of ×1.25: the bigger pulse swallowed the spaces next to the word
   for a moment ("aboutshort-run equilibriumin", "eatsonly", "haggardas" on contact sheets); the box + wiggle carry the emphasis.
 - 2026-11-22 · `beat_highlight_word` draws one box per stem line the highlight sits on, so a wrapped phrase
