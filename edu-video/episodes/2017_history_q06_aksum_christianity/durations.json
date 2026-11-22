@@ -63,5 +63,60 @@
   "file": "voyage.wav",
   "dur": 10.76,
   "hash": "063af2a7ad"
+ },
+ "court": {
+  "file": "court.wav",
+  "dur": 9.48,
+  "hash": "a1318f5726"
+ },
+ "ezana": {
+  "file": "ezana.wav",
+  "dur": 7.73,
+  "hash": "7b787a3512"
+ },
+ "salama": {
+  "file": "salama.wav",
+  "dur": 9.2,
+  "hash": "073562f700"
+ },
+ "spread": {
+  "file": "spread.wav",
+  "dur": 8.67,
+  "hash": "2263e9872d"
+ },
+ "saints": {
+  "file": "saints.wav",
+  "dur": 11.19,
+  "hash": "2e87a5558a"
+ },
+ "curve": {
+  "file": "curve.wav",
+  "dur": 12.29,
+  "hash": "f97d6e5cb5"
+ },
+ "persecute": {
+  "file": "persecute.wav",
+  "dur": 8.81,
+  "hash": "d148af2390"
+ },
+ "egypt": {
+  "file": "egypt.wav",
+  "dur": 9.51,
+  "hash": "76a9c86831"
+ },
+ "kings": {
+  "file": "kings.wav",
+  "dur": 9.45,
+  "hash": "86540270f5"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 8.11,
+  "hash": "f3f46ac5f6"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.51,
+  "hash": "1bef05d52b"
  }
 }
