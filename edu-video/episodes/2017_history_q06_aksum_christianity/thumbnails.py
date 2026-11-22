@@ -349,8 +349,9 @@ class ThumbGrid(Scene):
                                   fill_color=WHITE, fill_opacity=0.94)
             tiles.add(VGroup(sq, Text(L, font=LAT, font_size=110, color=BLK, weight=HEAVY).move_to(sq)))
         tiles.arrange_in_grid(2, 2, buff=0.28)
-        tiles.scale_to_fit_height(top - (-config.frame_height / 2) - 0.9).to_edge(RIGHT, buff=0.6)
-        tiles.set_y((top + (-config.frame_height / 2)) / 2)
+        # keep the bottom-right ~20 % x 16 % clear: YouTube stamps the video length there
+        tiles.scale_to_fit_height(top - (-config.frame_height / 2) - 1.75).to_edge(RIGHT, buff=0.6)
+        tiles.align_to(UP * (top - 0.3), UP)
         mark = bold("?", 190, YEL, stroke=16).move_to(tiles)
         self.add(glow(mark, YEL, w=30), tiles, mark, block, band)
 

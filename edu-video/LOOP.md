@@ -74,9 +74,12 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 - Re-render candidates (published, minor brief glitch where an episode scaled a stem word ×1.2, words touch for <1 s): Geography Q5, English Q6, Physics Q6. Re-render only if the user asks.
 
-- Backlog: ThumbGrid template (copied across episodes) puts tile D bottom-right where YouTube's duration stamp sits — shift the grid left/up in the template. Promote HornMap (4th copy of map code) and a numberless `meter()` progress bar to the kit.
+- Backlog: promote HornMap (4th copy of map code) and a numberless `meter()` progress bar to the kit.
 
 ## Upgrade log
+- 2026-11-22 · `tools/thumb_check.py`: measures the bottom-right duration-stamp corner of each thumbnail. Found the grid
+  thumbnail (ThumbGrid, copied across episodes) covered there in 50 of 58 episodes; fixed the template rule in the brief,
+  patched History Q6 before its build, and `finish_episode.sh` now warns. (Grid is thumbnail C — A is the default upload.)
 - 2026-11-22 · `tools/scene_lint.py`: static checks on an episode's scenes.py (growing a stem word via Indicate/scale,
   `.color =` on groups). Run by `check_queued.sh` and required in the brief before an author reports. First sweep found the
   pattern in many built episodes (History Q2–Q5 …) — explains the occasional "words touch" frame; new episodes are clean.

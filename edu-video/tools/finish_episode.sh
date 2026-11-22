@@ -42,4 +42,5 @@ echo "KIT  $A/upload_kit.html"
 echo "FILES {\"img/thumb_A_trap.png\": \"$A/img/thumb_A_trap.png\", \"img/thumb_B_versus.png\": \"$A/img/thumb_B_versus.png\", \"img/thumb_C_grid.png\": \"$A/img/thumb_C_grid.png\", \"img/shorts_cover.png\": \"$A/img/shorts_cover.png\"}"
 echo "SEND [\"$A/${EP}_youtube_16x9.mp4\", \"$A/${EP}_tiktok_9x16.mp4\", \"$A/${EP}_youtube_am.srt\", \"$A/${EP}_thumb_A_trap.png\", \"$A/${EP}_shorts_cover_9x16.png\", \"$(cd series && pwd)/${SID}_playlist_cover.png\"]"
 echo "SHEETS $SHEETS/${EP}_yt.png $SHEETS/${EP}_tt.png"
+python3 tools/thumb_check.py $O/${EP}_thumb_*.png || echo "(thumbnail corner warning: not fatal — fix in the next episode's template)"
 echo "--- queue ---"; "$(dirname "$0")/status.sh" || true
