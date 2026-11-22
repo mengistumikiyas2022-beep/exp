@@ -68,5 +68,45 @@
   "file": "scene.wav",
   "dur": 9.51,
   "hash": "357dee4bcc"
+ },
+ "core": {
+  "file": "core.wav",
+  "dur": 8.46,
+  "hash": "5f1b63529a"
+ },
+ "test": {
+  "file": "test.wav",
+  "dur": 8.49,
+  "hash": "c00e0f2acf"
+ },
+ "suspicion": {
+  "file": "suspicion.wav",
+  "dur": 10.71,
+  "hash": "58bf87cd23"
+ },
+ "gossip": {
+  "file": "gossip.wav",
+  "dur": 8.66,
+  "hash": "cd862d9d90"
+ },
+ "hypocrisy": {
+  "file": "hypocrisy.wav",
+  "dur": 11.06,
+  "hash": "a7dd821239"
+ },
+ "burglary": {
+  "file": "burglary.wav",
+  "dur": 9.51,
+  "hash": "338a4507ec"
+ },
+ "fits": {
+  "file": "fits.wav",
+  "dur": 7.56,
+  "hash": "0bdb82167a"
+ },
+ "whynot": {
+  "file": "whynot.wav",
+  "dur": 7.33,
+  "hash": "25ae6010f2"
  }
 }
