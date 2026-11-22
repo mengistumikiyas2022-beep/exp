@@ -62,7 +62,7 @@ Next n per subject = smallest question without `"status": "done"` and without an
 
 - Backlog: promote English Q5's substitution machine (sentence slot, option tags, live fit meter) and parametric `face(w)` (fresh→haggard) to the kit for every "closest in meaning / as used in ¶X" question (English + SAT).
 
-- Backlog: `build_question(instruction=…, big_stem=True)` for one-word synonym stems (SAT Q5 override), plus a shared "closest in meaning" kit: SAT Q5's meter/tile/fly + English Q5's substitution machine.
+- Backlog: a shared "closest in meaning" kit: SAT Q5's meter/tile/fly + English Q5's substitution machine + parametric face.
 
 - Backlog: kit `regroup()` (parts added one by one via GrowArrow / LaggedStart / child Transform stay on stage after the parent group is faded — Physics Q6 fixed locally) and an `arc_arrow` helper.
 
@@ -71,6 +71,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - Backlog: promote Biology Q6's `GutMap` / `villus()` (gut.py) for later digestion questions.
 
 ## Upgrade log
+- 2026-11-22 · `build_question`: one-word ALL-CAPS stems (SAT synonym items: PHONEY, THEFT) get the section instruction
+  natively — a SYNONYM chip, "Choose the word closest in meaning to:" and the word big — instead of a bare word card.
 - 2026-11-22 · `build_question`: a highlight phrase that wraps over a line break ("small | intestine" in 9:16) falls back to
   word-by-word matching instead of silently highlighting nothing; with the per-line boxes each piece gets its own box.
 - 2026-11-22 · `build_question`: found why short maths options stayed small (three episodes enlarged them locally): TeX

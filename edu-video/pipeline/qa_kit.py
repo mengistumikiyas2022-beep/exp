@@ -335,6 +335,14 @@ class QAScene(VoiceScene):
             stem = VGroup(*blocks).arrange(DOWN, aligned_edge=LEFT, buff=0.18)
             stem.hl = VGroup(*[b.hl for b in blocks])
             self.q_hl = VGroup(*[g for b in blocks for g in b.hl if len(g)])
+        elif q["stem"].strip().isalpha() and q["stem"].strip().isupper():
+            # one-word synonym item ("PHONEY", "THEFT"): the paper's section instruction + the word, big
+            chip = self.badge("SYNONYM", color=C_ACC, size=max(18, f_body - 10))
+            ins = lat("Choose the word closest in meaning to:", f_body - 6, color=INK)
+            word = lat(q["stem"].strip(), round(f_body * 2.1), color="#E879F9", weight=BOLD)
+            stem = VGroup(VGroup(chip, ins).arrange(RIGHT, buff=0.25), word).arrange(DOWN, buff=0.22)
+            fit(stem, W)
+            self.q_hl = VGroup(word)
         else:
             stem = wrap(q["stem"], W, f_body, weight=BOLD, break_at=";")
             self.q_hl = VGroup()
