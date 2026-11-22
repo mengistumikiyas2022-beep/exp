@@ -43,5 +43,35 @@
   "file": "q1.wav",
   "dur": 7.4,
   "hash": "838627f3d9"
+ },
+ "opts1": {
+  "file": "opts1.wav",
+  "dur": 7.4,
+  "hash": "fc9e3ad07d"
+ },
+ "opts2": {
+  "file": "opts2.wav",
+  "dur": 8.91,
+  "hash": "2796cd5a37"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 8.18,
+  "hash": "9d0176e8a2"
+ },
+ "rule": {
+  "file": "rule.wav",
+  "dur": 8.37,
+  "hash": "e3f25af2b8"
+ },
+ "machA": {
+  "file": "machA.wav",
+  "dur": 10.59,
+  "hash": "6beec20887"
+ },
+ "machB": {
+  "file": "machB.wav",
+  "dur": 10.03,
+  "hash": "435965c417"
  }
 }

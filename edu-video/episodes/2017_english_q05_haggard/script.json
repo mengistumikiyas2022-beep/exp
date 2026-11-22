@@ -1,0 +1,173 @@
+{
+  "episode": "2017_english_q05_haggard",
+  "series": "2017_english",
+  "question_no": 5,
+  "title_am": "2017 ማትሪክ እንግሊዝኛ · ጥያቄ 5 — 'haggard' በአንቀጽ 1 ያለው ትርጉም (word meaning in context)",
+  "source": "Grade 12 national exam, English, 2017 E.C. (June/July 2025), booklet 214, Question 5 (Reading Passage I, homelessness) — verbatim from a third-party archive (internal only; see series manifest). Passage text in passage.txt.",
+  "question": {
+    "n": 5,
+    "stem": "Which of the following words is closest in meaning to haggard as used in paragraph 1?",
+    "options": {
+      "A": "a person who looks trustful",
+      "B": "a person who commits crime",
+      "C": "a person with no home",
+      "D": "a person who looks suspicious"
+    },
+    "key": null
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "'haggard' ማለት suspicious (አጠራጣሪ) ሰው ነው ወይስ no home (ቤት የሌለው)?",
+      "tts": "ሃገርድ ማለት፣ አጠራጣሪ ሰው ነው፣ ወይስ ቤት የሌለው ሰው?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ እንግሊዝኛ — ጥያቄ 5",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ እንግሊዝኛ፣ ጥያቄ ቁጥር አምስት።"
+    },
+    "q1": {
+      "sub": "ያው የ homeless ምንባብ። ¶1 ላይ 'haggard' ለሚለው ቃል በትርጉም የሚቀርበው የትኛው ነው?",
+      "tts": "ያው የቤት አልባዎቹ ምንባብ። በአንቀጽ አንድ፣ ሃገርድ ለሚለው ቃል፣ በትርጉም የሚቀርበው የትኛው ነው?"
+    },
+    "optAB": {
+      "sub": "A · a person who looks trustful  ·  B · a person who commits crime",
+      "tts": "ኤ፣ እምነት የሚጣልበት የሚመስል ሰው። ቢ፣ ወንጀል የሚፈጽም ሰው።"
+    },
+    "optCD": {
+      "sub": "C · a person with no home  ·  D · a person who looks suspicious",
+      "tts": "ሲ፣ ቤት የሌለው ሰው። ዲ፣ አጠራጣሪ የሚመስል ሰው።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች D ወይም B ይመርጣሉ — ¶1 'a danger to public safety' ይላልና። ግን ይህ የቃሉ ትርጉም ነው?",
+      "tts": "ብዙዎች ዲ ወይም ቢን ይመርጣሉ፤ አንቀጹ፣ አደጋ ናቸው ይላልና። ግን፣ ይህ የቃሉ ትርጉም ነው?"
+    },
+    "dict": {
+      "sub": "መዝገበ ቃላት፦ haggard = looking exhausted, worn and unwell — በችግር የደከመ፣ የተጎሳቆለ",
+      "tts": "በመዝገበ ቃላት፣ ሃገርድ ማለት፣ በችግር የደከመ፣ የተጎሳቆለ መልክ ያለው ማለት ነው።"
+    },
+    "nomatch": {
+      "sub": "ግን 'exhausted, worn' የሚል ምርጫ የለም! 'as used in paragraph 1' → context ተጠቀሙ",
+      "tts": "ግን፣ ከአራቱ ምርጫዎች፣ ይህን ትርጉም የሚሰጥ የለም። ስለዚህ፣ አውዱን መጠቀም አለብን።"
+    },
+    "para": {
+      "sub": "¶1 ርዕሱ፦ 'Homeless people are everywhere' — ቤት አልባ ሰዎች በየቦታው",
+      "tts": "አንቀጽ አንድን እናንብብ። ርዕሱ፣ ቤት አልባ ሰዎች ናቸው፤ በየመንገዱ ይገኛሉ ይላል።"
+    },
+    "clues": {
+      "sub": "clues፦ 'asks you for a cigarette' · 'begs for a little change' → በመንገድ የሚለምን ሰው",
+      "tts": "ሃገርድ ካራክተሩ፣ ሲጋራ ይጠይቃል፣ ትንሽ ሳንቲም ይለምናል። በመንገድ ላይ የሚለምን ሰው ነው።"
+    },
+    "link": {
+      "sub": "የደከመ + የሚለምን + on the street = ከ Homeless people አንዱ",
+      "tts": "ይህ የደከመና የሚለምን ሰው፣ አንቀጹ ከሚያወራላቸው ቤት አልባዎች አንዱ ነው።"
+    },
+    "testA": {
+      "sub": "ዘዴው፦ ምርጫውን በ 'haggard' ቦታ አስገቡ። A · trustful? — ተቃራኒ ቃና",
+      "tts": "ዘዴው፣ ምርጫውን በቃሉ ቦታ ማስገባት ነው። ኤ፣ እምነት የሚጣልበት? ይህ፣ ተቃራኒ ቃና ነው።"
+    },
+    "testBD": {
+      "sub": "B crime? D suspicious? — ከ 'a danger to public safety' የመጡ ናቸው፦ የጸሐፊው opinion እንጂ meaning አይደሉም",
+      "tts": "ቢና ዲ፣ አደጋ ናቸው ከሚለው የመጡ ናቸው። ይህ የጸሐፊው አስተያየት ነው፤ የቃሉ ትርጉም አይደለም።"
+    },
+    "testC": {
+      "sub": "C · a person with no home — ከ ¶1 ርዕስ (Homeless people) ጋር በትክክል ይገጥማል!",
+      "tts": "ሲ፣ ቤት የሌለው ሰው። ከአንቀጹ ርዕስ ጋር፣ በትክክል ይገጥማል!"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ C",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ ነው።"
+    },
+    "why": {
+      "sub": "A ተቃራኒ ቃና · B opinion እንጂ meaning አይደለም · D ይህም opinion ነው",
+      "tts": "ኤ ተቃራኒ ቃና ነው። ቢ የጸሐፊው አስተያየት ነው። ዲ ይህም አስተያየት ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ 'as used in paragraph X' — ምርጫውን በቃሉ ቦታ አስገቡ፤ ከአንቀጹ ርዕስ ጋር ይገጥማል?",
+      "tts": "የፈተና ምክር። ምርጫውን በቃሉ ቦታ አስገቡ። ከአንቀጹ ርዕስ ጋር የሚገጥመውን ምረጡ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ haggard = የደከመ · ¶1 ላይ = homeless · opinion ≠ meaning",
+      "tts": "ሃገርድ ማለት የደከመ ማለት ነው። በአንቀጽ አንድ ቤት አልባውን ያመለክታል። አስተያየትን ከትርጉም ለዩ።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 6",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ስድስትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 5፦ ¶1 ላይ 'haggard' ማለት? A፣ B፣ C ወይስ D?",
+      "tts": "ጥያቄ አምስት። ሃገርድ፣ በአንቀጽ አንድ ምን ማለት ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_ctx": {
+      "sub": "haggard = የደከመ · ¶1 = Homeless people · 'begs for a little change'",
+      "tts": "ሃገርድ፣ የደከመ ማለት ነው። አንቀጹ፣ ስለ ቤት አልባዎች ነው። ሰውየውም ይለምናል።"
+    },
+    "tt_test": {
+      "sub": "trustful? ተቃራኒ · crime / suspicious? opinion ብቻ · no home → ይገጥማል!",
+      "tts": "እምነት የሚጣልበት፣ ተቃራኒ ነው። ወንጀልና ጥርጣሬ፣ አስተያየት ናቸው። ቤት የሌለው ግን ይገጥማል!"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ ምርጫውን በቃሉ ቦታ አስገብታችሁ ፈትሹ!",
+      "tts": "አስታውሱ። ምርጫውን በቃሉ ቦታ አስገብታችሁ ፈትሹ!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 6 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ስድስት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "optAB",
+      "optCD",
+      "pause",
+      "trap",
+      "dict",
+      "nomatch",
+      "para",
+      "clues",
+      "link",
+      "testA",
+      "testBD",
+      "testC",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_ctx",
+      "tt_test",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 5 እና ወጥመዱ (Question & trap)",
+    "dict": "የመዝገበ ቃላት ትርጉም (Dictionary meaning)",
+    "para": "የአንቀጽ 1 ፍንጮች (Context clues)",
+    "testA": "ምርጫውን በቦታው ማስገባት (Substitution test)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}
