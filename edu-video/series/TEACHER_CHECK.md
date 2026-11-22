@@ -19,7 +19,7 @@ lysosome = animal cell, and B has no such caveat at all (mitochondria and ER are
 best and intended answer. The video says this honestly in the `note` cue ("plants also have digesting vacuoles, but in
 the textbook the lysosome is an animal-cell organelle"). Confidence in B: high.
 
-## biology_q06_bile_emulsify — video answer **B** (not built yet)
+## biology_q06_bile_emulsify — video answer **B**
 
 Physiologically most water (≈ 80–90 %) is in fact absorbed in the small intestine. The video therefore does NOT claim
 "the small intestine absorbs no water"; it says "reabsorbing water is the large intestine's main job" (textbook framing)
@@ -46,7 +46,7 @@ Fat absorption is kept at textbook level: "fatty acids and glycerol → lacteal"
   states that volume works only through gas concentration. With "solid reactants" as the stem's condition, A is the
   intended and best answer. Confidence: high.
 
-## chemistry_q06_superoxide_mo — video answer **D** (not built yet)
+## chemistry_q06_superoxide_mo — video answer **D**
 
 Published key gives A; A has 16 electrons (neutral O₂). For O₂⁻ (17 e⁻) the configuration is D. Video teaches D — teacher check.
 
@@ -152,6 +152,13 @@ C is the only option consistent with the paragraph's subject. The video says thi
 "none of the four options gives this meaning", then the context). Residual risk: a setter who thought of "haggard" as
 "wild-looking / unkempt" might have intended D "looks suspicious"; we judge D a trap because suspicion/danger comes
 from the writer's opinion sentence, not from the word. Please have an English teacher confirm C.
+
+## english_q06_content — video answer **?** (not built yet)
+
+No key in the manifest; answer determined from the passage. **Confidence: ~95 %.**
+Standard dictionary sense of adjective *content* (+ to-infinitive) = "willing to accept something; satisfied" —
+the textbook synonym is *satisfied*. Only residual risk: a setter could argue *confident* loosely, but no
+dictionary gives "confident" as a synonym of *content*. Please have an English teacher confirm A.
 
 ## geography_q01_sdg_progress — video answer **?**
 
@@ -268,6 +275,16 @@ from the writer's opinion sentence, not from the word. Please have an English te
 - Kept historical claims modest: only the well-known c. 3200 BCE date for Sumerian cuneiform (in a subtitle only);
   "China's large royal tombs" is said without dates.
 
+## maths_natural_q06_sine_graph — video answer **?** (not built yet)
+
+No key in the manifest, so the answer is my own. Confidence ≈ 99 %.
+- The graph passes through the origin: sin 0 = 0 ✓, while cos 0 = 1 ✗ (D would start the wave at (0, 1)).
+- Every listed point fits sin: sin(−π/2) = −1, sin(π/2) = 1, sin π = 0, sin(3π/2) = −1, sin 2π = 0, sin(5π/2) = 1.
+- sec x = 1/cos x and csc x = 1/sin x have vertical asymptotes (sec at odd multiples of π/2, csc at multiples of π,
+  including x = 0) and |sec|, |csc| ≥ 1 everywhere, so they never take values between −1 and 1 and can't be a
+  continuous wave through (0, 0). A and C fail.
+- The remaining 1 % is only the usual risk of an exam figure differing from the description I was given.
+
 ## maths_social_q01_secant_angle — video answer **C**
 
 - No published key; my answer is C, 60°.
@@ -326,6 +343,15 @@ Element-by-element:
 - Check: $|r| = 0.01 < 1$, so the series converges to $S = a/(1-r) = 0.25/0.99 = 25/99$, and $25 \div 99 = 0.2525\ldots$ ✓.
 - The only other reading would be $0.\overline{25} = 25\cdot(0.01 + 0.0001 + \dots)$, i.e. first term $0.01$ — not
   offered. No option is defensible except A.
+- `question.key` in script.json is set to "A" (my answer), as the earlier social-science episodes did; the manifest key stays null.
+
+## maths_social_q06_linear_programming — video answer **A** (not built yet)
+
+- No published key, so the answer is my own. Confidence: very high (≈ 98 %).
+- Feasible region = triangle with corners (2, 0), (20/3, 0), (4, 4); z = 6, 20, 16 there → max 20, min 6. Only A has both.
+- Numerical check: brute-force grid over 0 ≤ x ≤ 8 (step 0.002), 0 ≤ y ≤ 12 (step 0.02) of all feasible points gives
+  max z = 19.998 (→ 20 at x = 20/3, y = 0) and min z = 6.000 (at (2, 0)). ✓
+- The region is bounded (closed triangle), so both extremes exist; no ambiguity in the wording.
 - `question.key` in script.json is set to "A" (my answer), as the earlier social-science episodes did; the manifest key stays null.
 
 ## physics_q05_block_collision — video answer **D**

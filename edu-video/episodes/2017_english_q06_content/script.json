@@ -1,0 +1,173 @@
+{
+  "episode": "2017_english_q06_content",
+  "series": "2017_english",
+  "question_no": 6,
+  "title_am": "2017 ማትሪክ እንግሊዝኛ · ጥያቄ 6 — 'content' በአንቀጽ 6 ያለው ትርጉም (synonym in context)",
+  "source": "Grade 12 national exam, English, 2017 E.C. (June/July 2025), booklet 214, Question 6 (Reading Passage I, homelessness) — verbatim from a third-party archive (internal only; see series manifest). Passage text in passage.txt.",
+  "question": {
+    "n": 6,
+    "stem": "Which of the following words can be synonymous with the word content as used in paragraph 6?",
+    "options": {
+      "A": "satisfied",
+      "B": "outrageous",
+      "C": "naked",
+      "D": "confident"
+    },
+    "key": null
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "'content' ማለት confident ነው ወይስ satisfied?",
+      "tts": "ኮንቴንት ማለት፣ ኮንፊደንት ነው፣ ወይስ ሳቲስፋይድ?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ እንግሊዝኛ — ጥያቄ 6",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ እንግሊዝኛ፣ ጥያቄ ቁጥር ስድስት።"
+    },
+    "q1": {
+      "sub": "ያው የ homeless ምንባብ። ¶6 ላይ 'content' ለሚለው ቃል ተመሳሳይ (synonym) የሆነው የትኛው ነው?",
+      "tts": "ያው የቤት አልባዎቹ ምንባብ። በአንቀጽ ስድስት፣ ኮንቴንት ለሚለው ቃል፣ ተመሳሳይ ትርጉም ያለው የትኛው ነው?"
+    },
+    "optAB": {
+      "sub": "A · satisfied  ·  B · outrageous",
+      "tts": "ኤ፣ ሳቲስፋይድ። ቢ፣ አውትሬጀስ።"
+    },
+    "optCD": {
+      "sub": "C · naked  ·  D · confident",
+      "tts": "ሲ፣ ኔክድ። ዲ፣ ኮንፊደንት።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች D ይመርጣሉ — CONtent እና CONfident በድምጽ ይመሳሰላሉ። ግን sound ≠ meaning!",
+      "tts": "ብዙዎች ዲን ይመርጣሉ። ሁለቱም ቃላት፣ በኮን ይጀምራሉና። ግን፣ ድምጽ ትርጉም አይደለም።"
+    },
+    "two": {
+      "sub": "'content' ሁለት አነባበብ፣ ሁለት ትርጉም አለው፦ CON·tent እና con·TENT",
+      "tts": "ኮንቴንት የሚለው ቃል፣ ሁለት አነባበብ አለው። ሁለት ትርጉምም አለው።"
+    },
+    "noun": {
+      "sub": "CON·tent (noun) = በውስጡ ያለው ነገር፣ ይዘት — the contents of a box, of a book",
+      "tts": "አጽንዖቱ በኮን ላይ ሲሆን፣ ስም ነው። ትርጉሙ፣ በውስጡ ያለው ነገር፣ ይዘት ማለት ነው።"
+    },
+    "adj": {
+      "sub": "con·TENT (adjective) = የረካ፣ ባለው ነገር ደስተኛ (happy enough)",
+      "tts": "አጽንዖቱ በቴንት ላይ ሲሆን፣ ቅጽል ነው። ትርጉሙ፣ የረካ፣ ባለው ነገር ደስተኛ ማለት ነው።"
+    },
+    "gram": {
+      "sub": "¶6፦ 'these homeless are content to remain' — are + ___ + to → adjective (እንደ happy to)",
+      "tts": "በአንቀጽ ስድስት፣ ቃሉ ከአር በኋላ ይመጣል። ስለዚህ፣ ሰዎቹን የሚገልጽ ቅጽል ነው።"
+    },
+    "clues": {
+      "sub": "clues፦ 'they choose the streets' · 'enjoy the freedom' · 'begging a minor inconvenience' → ረክተዋል",
+      "tts": "ፍንጮቹም ይህንኑ ያሳያሉ። መንገዱን ይመርጣሉ፣ ነጻነቱን ይወዳሉ፣ ልመናን አይጠሉም።"
+    },
+    "testD": {
+      "sub": "ምርጫውን በቃሉ ቦታ አስገቡ። D · confident = በራሱ የሚተማመን — እዚህ አይገጥምም",
+      "tts": "ዘዴው፣ ምርጫውን በቃሉ ቦታ ማስገባት ነው። ዲ፣ ኮንፊደንት፣ በራሱ የሚተማመን ማለት ነው። እዚህ አይገጥምም።"
+    },
+    "testBC": {
+      "sub": "B · outrageous = አስደንጋጭ (የአንባቢው ስሜት) · C · naked = እርቃን (ትርጉም አይሰጥም)",
+      "tts": "ቢ፣ አውትሬጀስ፣ አስደንጋጭ ማለት ነው፤ የአንባቢው ስሜት ነው። ሲ፣ ኔክድ፣ እርቃን ማለት ነው፤ ትርጉም አይሰጥም።"
+    },
+    "testA": {
+      "sub": "A · satisfied = የረካ — 'satisfied to remain as they are' በትክክል ይገጥማል!",
+      "tts": "ኤ፣ ሳቲስፋይድ፣ የረካ ማለት ነው። ባሉበት ለመቆየት ረክተዋል። በትክክል ይገጥማል!"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+    },
+    "why": {
+      "sub": "B የአንባቢው ስሜት · C ትርጉም አይሰጥም · D በድምጽ ብቻ ይመሳሰላል",
+      "tts": "ቢ የአንባቢው ስሜት ነው። ሲ ትርጉም አይሰጥም። ዲ በድምጽ ብቻ ይመሳሰላል።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ ቃሉ ሁለት ትርጉም ካለው፣ በአውዱ (context) የሚገጥመውን ምረጡ። በድምጽ አትታለሉ!",
+      "tts": "የፈተና ምክር። ቃሉ ሁለት ትርጉም ካለው፣ በአውዱ የሚገጥመውን ምረጡ። በድምጽ አትታለሉ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ CON·tent = ይዘት · con·TENT = የረካ · ¶6 ላይ = satisfied",
+      "tts": "ስም ሲሆን ይዘት ማለት ነው። ቅጽል ሲሆን የረካ ማለት ነው። በአንቀጽ ስድስት ሳቲስፋይድ ማለት ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 7",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ሰባትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 6፦ ¶6 ላይ 'content' ማለት? A፣ B፣ C ወይስ D?",
+      "tts": "ጥያቄ ስድስት። ኮንቴንት፣ በአንቀጽ ስድስት ምን ማለት ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_two": {
+      "sub": "CON·tent = ይዘት · con·TENT = የረካ · ¶6፦ 'are content to remain' → adjective",
+      "tts": "ቃሉ ሁለት ትርጉም አለው፤ ይዘት፣ እና የረካ። እዚህ፣ ሰዎቹን ስለሚገልጽ፣ የረካ ማለት ነው።"
+    },
+    "tt_test": {
+      "sub": "confident? በድምጽ ብቻ · outrageous? naked? አይገጥሙም · satisfied → ይገጥማል!",
+      "tts": "ኮንፊደንት፣ በድምጽ ብቻ ይመሳሰላል። ሌሎቹም አይገጥሙም። ሳቲስፋይድ ግን ይገጥማል!"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ ምርጫውን በቃሉ ቦታ አስገብታችሁ ፈትሹ!",
+      "tts": "አስታውሱ። ምርጫውን በቃሉ ቦታ አስገብታችሁ ፈትሹ!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 7 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ሰባት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "optAB",
+      "optCD",
+      "pause",
+      "trap",
+      "two",
+      "noun",
+      "adj",
+      "gram",
+      "clues",
+      "testD",
+      "testBC",
+      "testA",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_two",
+      "tt_test",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 6 እና ወጥመዱ (Question & trap)",
+    "two": "ሁለቱ 'content'ዎች (Two meanings)",
+    "gram": "የአንቀጽ 6 ፍንጮች (Context clues)",
+    "testD": "ምርጫውን በቦታው ማስገባት (Substitution test)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}
