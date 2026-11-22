@@ -36,3 +36,9 @@ for f in sys.argv[1:]:
 PY
 grep -E "\[mix\]" $LOG | sed 's/.*_\(youtube\|tiktok\)/\1/' | cut -c1-90
 echo "TikTok ${TT}s · sheets in $SHEETS · OK"
+# Ready-to-paste publish/send lists (absolute paths) for the kit artifact and the file delivery.
+A=$(cd $O && pwd)
+echo "KIT  $A/upload_kit.html"
+echo "FILES {\"img/thumb_A_trap.png\": \"$A/img/thumb_A_trap.png\", \"img/thumb_B_versus.png\": \"$A/img/thumb_B_versus.png\", \"img/thumb_C_grid.png\": \"$A/img/thumb_C_grid.png\", \"img/shorts_cover.png\": \"$A/img/shorts_cover.png\"}"
+echo "SEND [\"$A/${EP}_youtube_16x9.mp4\", \"$A/${EP}_tiktok_9x16.mp4\", \"$A/${EP}_youtube_am.srt\", \"$A/${EP}_thumb_A_trap.png\", \"$A/${EP}_shorts_cover_9x16.png\", \"$(cd series && pwd)/${SID}_playlist_cover.png\"]"
+echo "SHEETS $SHEETS/${EP}_yt.png $SHEETS/${EP}_tt.png"
