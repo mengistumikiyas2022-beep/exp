@@ -88,5 +88,25 @@
   "file": "bid.wav",
   "dur": 8.23,
   "hash": "04a4ae9c87"
+ },
+ "rule": {
+  "file": "rule.wav",
+  "dur": 10.37,
+  "hash": "4f4e98abe1"
+ },
+ "trapD": {
+  "file": "trapD.wav",
+  "dur": 9.23,
+  "hash": "d5e845233e"
+ },
+ "checkC": {
+  "file": "checkC.wav",
+  "dur": 8.41,
+  "hash": "5976026784"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 8.35,
+  "hash": "65e436f6a1"
  }
 }
