@@ -1,0 +1,7 @@
+0:00 መግቢያ (Intro)
+0:14 ጥያቄ 6 እና ወጥመዱ (Question & trap)
+1:05 Constraints → መስመሮች → feasible region
+1:26 የ triangle corners፦ (2, 0) · (20/3, 0) · (4, 4)
+1:35 z = k መስመር ይንሸራተታል → min 6፣ max 20
+1:58 Corner table፦ 6 · 16 · 20
+2:08 መልስ፣ ምክር እና ማጠቃለያ (Answer & recap)

@@ -113,5 +113,15 @@
   "file": "tt_q.wav",
   "dur": 9.03,
   "hash": "4b0e4d4985"
+ },
+ "tt_region": {
+  "file": "tt_region.wav",
+  "dur": 11.1,
+  "hash": "24b73677a4"
+ },
+ "tt_slide": {
+  "file": "tt_slide.wav",
+  "dur": 11.65,
+  "hash": "3da9c0c7d7"
  }
 }
