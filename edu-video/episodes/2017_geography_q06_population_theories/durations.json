@@ -63,5 +63,25 @@
   "file": "map.wav",
   "dur": 8.0,
   "hash": "af5af2afe7"
+ },
+ "pess": {
+  "file": "pess.wav",
+  "dur": 10.97,
+  "hash": "099e0fad3d"
+ },
+ "twins": {
+  "file": "twins.wav",
+  "dur": 9.09,
+  "hash": "cdedaa374a"
+ },
+ "neutral": {
+  "file": "neutral.wav",
+  "dur": 9.95,
+  "hash": "0d7e711549"
+ },
+ "rad1": {
+  "file": "rad1.wav",
+  "dur": 10.58,
+  "hash": "fdda0c5c6b"
  }
 }
