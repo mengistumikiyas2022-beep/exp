@@ -118,5 +118,25 @@
   "file": "recap.wav",
   "dur": 9.71,
   "hash": "03732fb673"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 9.2,
+  "hash": "ad20412f1a"
+ },
+ "tt_terms": {
+  "file": "tt_terms.wav",
+  "dur": 8.38,
+  "hash": "8e8aa370c8"
+ },
+ "tt_ratio": {
+  "file": "tt_ratio.wav",
+  "dur": 7.53,
+  "hash": "ad98af57b2"
+ },
+ "tt_sum": {
+  "file": "tt_sum.wav",
+  "dur": 7.35,
+  "hash": "63055f8cdc"
  }
 }
