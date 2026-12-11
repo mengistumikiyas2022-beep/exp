@@ -15,6 +15,8 @@ After this, a post goes up only when you say yes to it, and the record of your y
    `python3 publish/youtube.py auth ~/Downloads/client_secret_XXXX.json`
    Sign in with the account that owns ማትሪክ በዓይን. It prints three values.
 5. GitHub repo > Settings > Secrets and variables > Actions: add `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`.
+6. Optional check: with those three set in Terminal, `python3 publish/youtube.py list` shows every video on the channel.
+   Chombe Kids needs its own sign-in later (pick that channel at step 4); its videos count against its own daily limit.
 
 Uploads through the API can be kept private until YouTube audits the project. The first test upload shows
 whether that applies to yours. If it does, YouTube's API audit form is free; until it passes you can
@@ -40,7 +42,8 @@ List their episode folder names, one per line, in `publish/already_posted.txt` s
 
 ## Day to day
 
-- `python3 publish/plan.py --count 3` proposes the next three, one a day at 18:00 Addis Ababa time.
+- `python3 publish/plan.py --days 7` proposes the next week: each day a Short at 12:30, a long video at 17:00,
+  a Short at 19:00 and a long video at 20:30 (Addis Ababa time). Each Short follows its long video by a day.
 - After your yes, the request file is committed and the workflow uploads them as private videos
   scheduled to go public at those times. `publish/published.jsonl` keeps the record.
 - `python3 publish/run.py --dry-run --ep <episode>` checks an episode and shows exactly what would be sent.
