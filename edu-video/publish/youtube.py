@@ -1,0 +1,156 @@
+#!/usr/bin/env python3
+"""YouTube uploader for ማትሪክ በዓይን. Standard library only, so nothing to install.
+
+One-time, on Mike's Mac (he types every secret himself; nothing is pasted into chat):
+    python3 publish/youtube.py auth path/to/client_secret.json
+        -> opens Google sign-in in his browser, then prints the refresh token to put in GitHub secrets.
+
+Used by run.py:
+    upload(meta_part, privacy="private", publish_at=None, dry_run=True)
+
+Env (GitHub secrets): YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.
+"""
+import base64
+import hashlib
+import http.server
+import json
+import os
+import secrets
+import sys
+import threading
+import urllib.parse
+import urllib.request
+import webbrowser
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl"
+TOKEN_URL = "https://oauth2.googleapis.com/token"
+API = "https://www.googleapis.com/youtube/v3"
+UPLOAD = "https://www.googleapis.com/upload/youtube/v3"
+
+
+def _post_form(url, data):
+    req = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode(), method="POST")
+    with urllib.request.urlopen(req) as r:
+        return json.load(r)
+
+
+def _call(method, url, token, body=None, ctype="application/json", headers=None):
+    h = {"Authorization": f"Bearer {token}"}
+    if body is not None:
+        h["Content-Type"] = ctype
+    h.update(headers or {})
+    data = json.dumps(body).encode() if isinstance(body, (dict, list)) else body
+    req = urllib.request.Request(url, data=data, method=method, headers=h)
+    try:
+        with urllib.request.urlopen(req) as r:
+            raw = r.read()
+            return (json.loads(raw) if raw else {}), dict(r.headers)
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"YouTube API {method} {url.split('?')[0]} -> {e.code}: {e.read()[:600].decode(errors='replace')}")
+
+
+# ---------- one-time auth on the Mac ----------
+def auth(client_secret_path):
+    c = json.loads(Path(client_secret_path).read_text())
+    c = c.get("installed") or c.get("web")
+    verifier = secrets.token_urlsafe(64)
+    challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).rstrip(b"=").decode()
+    got = {}
+
+    class H(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            got.update(urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query))
+            self.send_response(200)
+            self.send_header("Content-Type", "text/plain; charset=utf-8")
+            self.end_headers()
+            self.wfile.write("Done. You can close this tab and go back to the terminal.".encode())
+
+        def log_message(self, *a):
+            pass
+
+    srv = http.server.HTTPServer(("127.0.0.1", 0), H)
+    redirect = f"http://127.0.0.1:{srv.server_address[1]}"
+    url = "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode(dict(
+        client_id=c["client_id"], redirect_uri=redirect, response_type="code", scope=SCOPES,
+        access_type="offline", prompt="consent", code_challenge=challenge, code_challenge_method="S256"))
+    t = threading.Thread(target=srv.handle_request)
+    t.start()
+    print("Opening Google sign-in. Pick the ማትሪክ በዓይን channel's account.")
+    webbrowser.open(url)
+    t.join()
+    if "code" not in got:
+        raise SystemExit(f"No code came back: {got}")
+    tok = _post_form(TOKEN_URL, dict(code=got["code"][0], client_id=c["client_id"], client_secret=c["client_secret"],
+                                     redirect_uri=redirect, grant_type="authorization_code", code_verifier=verifier))
+    print("\nAdd these three as GitHub repository secrets (Settings > Secrets and variables > Actions):")
+    print("  YT_CLIENT_ID      =", c["client_id"])
+    print("  YT_CLIENT_SECRET  = (the client_secret in your JSON file)")
+    print("  YT_REFRESH_TOKEN  =", tok["refresh_token"])
+
+
+def access_token():
+    return _post_form(TOKEN_URL, dict(client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
+                                      refresh_token=os.environ["YT_REFRESH_TOKEN"], grant_type="refresh_token"))["access_token"]
+
+
+# ---------- upload ----------
+def video_body(part, privacy, publish_at):
+    status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True,
+              "embeddable": True, "license": "youtube"}
+    if publish_at:  # YouTube only schedules private videos
+        status.update(privacyStatus="private", publishAt=publish_at)
+    return {"snippet": {"title": part["title"], "description": part["description"], "tags": part["tags"],
+                        "categoryId": part["category_id"], "defaultLanguage": part["language"],
+                        "defaultAudioLanguage": part["language"]},
+            "status": status}
+
+
+def upload(part, privacy="private", publish_at=None, dry_run=True):
+    """Upload one video (main or Short). Returns {"video_id", "url"} or, in a dry run, the request it would send."""
+    body = video_body(part, privacy, publish_at)
+    f = ROOT / part["file"]
+    plan = {"POST": f"{UPLOAD}/videos?uploadType=resumable&part=snippet,status", "body": body,
+            "file": part["file"], "bytes": f.stat().st_size}
+    extras = []
+    if part.get("thumbnail"):
+        extras.append(f"thumbnails.set <- {part['thumbnail']}")
+    if part.get("captions"):
+        extras.append(f"captions.insert (am) <- {part['captions']}")
+    if part.get("playlist"):
+        extras.append(f"playlistItems.insert -> {part['playlist']}")
+    plan["then"] = extras
+    if dry_run:
+        return {"dry_run": plan}
+
+    tok = access_token()
+    _, hdr = _call("POST", plan["POST"], tok, body, "application/json; charset=UTF-8",
+                   {"X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(plan["bytes"])})
+    loc = hdr.get("Location") or hdr.get("location")
+    res, _ = _call("PUT", loc, tok, f.read_bytes(), "video/mp4")
+    vid = res["id"]
+    out = {"video_id": vid, "url": f"https://youtu.be/{vid}", "privacy": res["status"]["privacyStatus"],
+           "upload_status": res["status"].get("uploadStatus")}
+    if part.get("thumbnail"):
+        _call("POST", f"{UPLOAD}/thumbnails/set?videoId={vid}&uploadType=media", tok,
+              (ROOT / part["thumbnail"]).read_bytes(), "image/png")
+    if part.get("captions"):
+        boundary = "matric" + secrets.token_hex(8)
+        meta = json.dumps({"snippet": {"videoId": vid, "language": "am", "name": "አማርኛ", "isDraft": False}})
+        payload = (f"--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{meta}\r\n"
+                   f"--{boundary}\r\nContent-Type: application/octet-stream\r\n\r\n").encode() + \
+            (ROOT / part["captions"]).read_bytes() + f"\r\n--{boundary}--".encode()
+        _call("POST", f"{UPLOAD}/captions?part=snippet&uploadType=multipart", tok, payload,
+              f"multipart/related; boundary={boundary}")
+    if part.get("playlist"):
+        _call("POST", f"{API}/playlistItems?part=snippet", tok,
+              {"snippet": {"playlistId": part["playlist"], "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+    return out
+
+
+if __name__ == "__main__":
+    if len(sys.argv) == 3 and sys.argv[1] == "auth":
+        auth(sys.argv[2])
+    else:
+        sys.exit(__doc__)
