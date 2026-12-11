@@ -5,6 +5,9 @@ One-time, on Mike's Mac (he types every secret himself; nothing is pasted into c
     python3 publish/youtube.py auth path/to/client_secret.json
         -> opens Google sign-in in his browser, then prints the refresh token to put in GitHub secrets.
 
+Check what's already on the channel (read-only):
+    python3 publish/youtube.py list
+
 Used by run.py:
     upload(meta_part, privacy="private", publish_at=None, dry_run=True)
 
@@ -149,8 +152,27 @@ def upload(part, privacy="private", publish_at=None, dry_run=True):
     return out
 
 
+def list_uploads():
+    """Read-only: every video on the signed-in channel, to fill already_posted.txt."""
+    tok = access_token()
+    ch, _ = _call("GET", f"{API}/channels?part=snippet,contentDetails&mine=true", tok)
+    c = ch["items"][0]
+    print("Channel:", c["snippet"]["title"])
+    pl, page = c["contentDetails"]["relatedPlaylists"]["uploads"], ""
+    while True:
+        r, _ = _call("GET", f"{API}/playlistItems?part=snippet,status&maxResults=50&playlistId={pl}{page}", tok)
+        for it in r["items"]:
+            sn = it["snippet"]
+            print(sn["publishedAt"][:10], it["status"]["privacyStatus"], sn["resourceId"]["videoId"], sn["title"])
+        if not r.get("nextPageToken"):
+            break
+        page = "&pageToken=" + r["nextPageToken"]
+
+
 if __name__ == "__main__":
     if len(sys.argv) == 3 and sys.argv[1] == "auth":
         auth(sys.argv[2])
+    elif sys.argv[1:] == ["list"]:
+        list_uploads()
     else:
         sys.exit(__doc__)

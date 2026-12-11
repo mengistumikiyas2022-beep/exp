@@ -35,10 +35,20 @@ LEDGER = HERE / "published.jsonl"
 TARGETS = ("youtube_main", "youtube_short", "tiktok")
 
 
+def by_hand():
+    """already_posted.txt: '<episode>' (everything is up) or '<episode> <target>' per line."""
+    f, out = HERE / "already_posted.txt", set()
+    if f.exists():
+        for line in f.read_text().splitlines():
+            parts = line.split("#")[0].split()
+            if parts:
+                out |= {(parts[0], t) for t in (parts[1:] or TARGETS)}
+    return out
+
+
 def done():
-    if not LEDGER.exists():
-        return set()
-    return {(r["ep"], r["target"]) for r in map(json.loads, LEDGER.read_text().splitlines()) if r.get("ok")}
+    rows = map(json.loads, LEDGER.read_text().splitlines()) if LEDGER.exists() else []
+    return {(r["ep"], r["target"]) for r in rows if r.get("ok")} | by_hand()
 
 
 def record(row):

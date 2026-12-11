@@ -1,0 +1,7 @@
+# Videos already on @Matricexamqa, put up by hand. '<episode>' = everything posted, '<episode> <target>' = just that.
+# From Mike's screenshots on Dec 11; `python3 publish/youtube.py list` checks the channel itself once connected.
+2017_history_q01_primary_source youtube_main
+2017_biology_q01_gene_bank youtube_main youtube_short
+2018v1_q01_uniform_motion youtube_main
+2018v1_q02_distance_displacement youtube_main youtube_short
+2017_geography_q01_sdg_progress youtube_short
