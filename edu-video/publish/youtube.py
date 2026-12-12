@@ -2,6 +2,8 @@
 """YouTube uploader for ማትሪክ በዓይን. Standard library only, so nothing to install.
 
 One-time, on Mike's Mac (he types every secret himself; nothing is pasted into chat):
+    python3 publish/youtube.py auth CLIENT_ID.apps.googleusercontent.com mengistumikiyas2022-beep/exp
+        -> asks for the client secret (hidden), opens Google sign-in, saves the three secrets with gh.
     python3 publish/youtube.py auth path/to/client_secret.json
         -> opens Google sign-in in his browser, then prints the refresh token to put in GitHub secrets.
     python3 publish/youtube.py auth path/to/client_secret.json mengistumikiyas2022-beep/exp
@@ -63,8 +65,14 @@ def _gh_secret(name, value, repo):
 
 
 def auth(client_secret_path, repo=None):
-    c = json.loads(Path(client_secret_path).read_text())
-    c = c.get("installed") or c.get("web")
+    if client_secret_path.endswith(".apps.googleusercontent.com"):
+        # A client ID instead of a JSON file: the secret is typed (hidden) at the prompt, never on the command line.
+        import getpass
+        c = dict(client_id=client_secret_path,
+                 client_secret=getpass.getpass("Paste the client secret (it stays hidden), then press Return: ").strip())
+    else:
+        c = json.loads(Path(client_secret_path).read_text())
+        c = c.get("installed") or c.get("web")
     verifier = secrets.token_urlsafe(64)
     challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).rstrip(b"=").decode()
     got = {}
@@ -102,7 +110,7 @@ def auth(client_secret_path, repo=None):
         return
     print("\nAdd these three as GitHub repository secrets (Settings > Secrets and variables > Actions):")
     print("  YT_CLIENT_ID      =", c["client_id"])
-    print("  YT_CLIENT_SECRET  = (the client_secret in your JSON file)")
+    print("  YT_CLIENT_SECRET  = (the client secret you used above)")
     print("  YT_REFRESH_TOKEN  =", tok["refresh_token"])
 
 

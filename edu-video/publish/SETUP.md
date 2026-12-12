@@ -4,19 +4,26 @@ Everything here is free. You do each step yourself; no password or secret goes i
 After this, a post goes up only when you say yes to it, and the record of your yes is a small file in
 `publish/requests/`. The workflow `.github/workflows/matric-publish.yml` uploads exactly what that file names.
 
-## 1. YouTube (about 15 minutes, on your Mac)
+## 1. YouTube (about 5 minutes, on your Mac)
 
-1. In Google Cloud Console, make a project (any name), turn on **YouTube Data API v3**.
-2. OAuth consent screen: External, add your own Google account as a test user.
-   Test-mode tokens stop working after 7 days, so once it works, press **Publish app** on that screen
-   (Google may show an "unverified app" warning when you sign in; that's expected for your own app).
-3. Credentials > Create OAuth client ID > **Desktop app**. Download the JSON.
-4. In Terminal, from the repo's `edu-video` folder:
-   `python3 publish/youtube.py auth ~/Downloads/client_secret_XXXX.json`
-   Sign in with the account that owns ማትሪክ በዓይን. It prints three values.
-5. GitHub repo > Settings > Secrets and variables > Actions: add `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`.
-6. Optional check: with those three set in Terminal, `python3 publish/youtube.py list` shows every video on the channel.
-   Chombe Kids needs its own sign-in later (pick that channel at step 4); its videos count against its own daily limit.
+Already done in Google Cloud (project "My Project 11792"): YouTube Data API v3 is on, your account is a
+test user, and there is a Desktop client named **Matric uploader**. Its client ID is
+`217776188149-82or3149mgg6sq265183avaguhsuudmk.apps.googleusercontent.com` (not secret).
+
+1. On your Mac, open Google Cloud > Google Auth Platform > Clients > **Matric uploader**, press the
+   information button at the top right, then **Add secret**. Copy the new secret. Then **disable** the
+   first secret (the one ending in O_Vm), because it was shown in Claude's browser when the client was made.
+2. In Terminal, from the repo's `edu-video` folder (needs `gh`, signed in with `gh auth login`):
+   `python3 publish/youtube.py auth 217776188149-82or3149mgg6sq265183avaguhsuudmk.apps.googleusercontent.com mengistumikiyas2022-beep/exp`
+   Paste the secret when it asks (it stays hidden), then sign in with the account that owns ማትሪክ በዓይን.
+   It saves `YT_CLIENT_ID`, `YT_CLIENT_SECRET` and `YT_REFRESH_TOKEN` as repo secrets.
+   Without `gh`, leave off the repo name; it prints the values for Settings > Secrets and variables > Actions.
+3. Optional check: with those three set in Terminal, `python3 publish/youtube.py list` shows every video on the channel.
+   Chombe Kids needs its own sign-in later (pick that channel at step 2); its videos count against its own daily limit.
+
+The project is in Testing mode, so Google ends the sign-in after 7 days. Until the app is switched to
+production (Google Auth Platform > Audience > Publish app, which first needs the Branding page finished),
+step 2 has to be run again once a week.
 
 Uploads through the API can be kept private until YouTube audits the project. The first test upload shows
 whether that applies to yours. If it does, YouTube's API audit form is free; until it passes you can
