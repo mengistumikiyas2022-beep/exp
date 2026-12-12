@@ -4,6 +4,8 @@
 One-time, on Mike's Mac (he types every secret himself; nothing is pasted into chat):
     python3 publish/youtube.py auth path/to/client_secret.json
         -> opens Google sign-in in his browser, then prints the refresh token to put in GitHub secrets.
+    python3 publish/youtube.py auth path/to/client_secret.json mengistumikiyas2022-beep/exp
+        -> same, but saves the three secrets straight into the repo with the gh CLI (gh auth login first).
 
 Check what's already on the channel (read-only):
     python3 publish/youtube.py list
@@ -55,7 +57,12 @@ def _call(method, url, token, body=None, ctype="application/json", headers=None)
 
 
 # ---------- one-time auth on the Mac ----------
-def auth(client_secret_path):
+def _gh_secret(name, value, repo):
+    import subprocess
+    subprocess.run(["gh", "secret", "set", name, "--repo", repo], input=value.encode(), check=True)
+
+
+def auth(client_secret_path, repo=None):
     c = json.loads(Path(client_secret_path).read_text())
     c = c.get("installed") or c.get("web")
     verifier = secrets.token_urlsafe(64)
@@ -87,6 +94,12 @@ def auth(client_secret_path):
         raise SystemExit(f"No code came back: {got}")
     tok = _post_form(TOKEN_URL, dict(code=got["code"][0], client_id=c["client_id"], client_secret=c["client_secret"],
                                      redirect_uri=redirect, grant_type="authorization_code", code_verifier=verifier))
+    if repo:  # save straight into GitHub with the gh CLI, so nothing has to be copied by hand
+        for k, v in (("YT_CLIENT_ID", c["client_id"]), ("YT_CLIENT_SECRET", c["client_secret"]),
+                     ("YT_REFRESH_TOKEN", tok["refresh_token"])):
+            _gh_secret(k, v, repo)
+        print(f"Saved YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN as secrets of {repo}.")
+        return
     print("\nAdd these three as GitHub repository secrets (Settings > Secrets and variables > Actions):")
     print("  YT_CLIENT_ID      =", c["client_id"])
     print("  YT_CLIENT_SECRET  = (the client_secret in your JSON file)")
@@ -170,8 +183,8 @@ def list_uploads():
 
 
 if __name__ == "__main__":
-    if len(sys.argv) == 3 and sys.argv[1] == "auth":
-        auth(sys.argv[2])
+    if len(sys.argv) in (3, 4) and sys.argv[1] == "auth":
+        auth(sys.argv[2], sys.argv[3] if len(sys.argv) == 4 else None)
     elif sys.argv[1:] == ["list"]:
         list_uploads()
     else:
