@@ -1,7 +1,8 @@
 # One episode folder per line; pushing this file makes their narration.
-# Production restart: the three lessons not yet narrated in full (history Q6 after review fixes, chemistry Q7, physics Q7).
+# Promo 2 first (airs Dec 15, 6 PM Addis), then the lessons not yet narrated in full.
+promo_002_injera
 2017_chemistry_q06_superoxide_mo
 2017_history_q06_aksum_christianity
 2017_chemistry_q07_kc_direction
 2017_physics_q07_p_type
-# 2026-12-14T16:05Z
+# 2026-12-14T16:15Z
