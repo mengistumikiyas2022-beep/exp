@@ -3,13 +3,21 @@
   "by": "Mike",
   "message_id": "cmsg_017ib68MFWSjVKM38VLZKwWPGYwzqeHbHQbr5nvnrHFpNp",
   "at": "2026-12-14T09:27:55Z",
-  "what": "Post the daily promo publicly at 18:00 Addis, starting today. Uploaded private first; its go-public time is added after Mike sees its title and description."
+  "what": "Post the daily promo publicly at 18:00 Addis, starting today. Uploaded private first; its go-public time is added after Mike sees its title and description.",
+  "text_ok": {
+   "by": "Mike",
+   "message_id": "cmsg_017ib68MFWSjVKM38VLZKwWPKaqoNCyVDq4zW52w4zBwL2",
+   "at": "2026-12-14T15:18:59Z",
+   "what": "Post it at 6 PM with the title and description shown (6 PM had passed, so it goes public as soon as possible)."
+  }
  },
  "items": [
   {
    "ep": "promo_001_see_it",
    "youtube_short": {
-    "privacy": "private"
+    "privacy": "private",
+    "video_id": "F6tjY-Bodv4",
+    "publish_at": "2026-12-14T15:30:00Z"
    }
   }
  ]
