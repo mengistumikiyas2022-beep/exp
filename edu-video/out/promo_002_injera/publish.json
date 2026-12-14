@@ -1,0 +1,32 @@
+{
+ "ep": "promo_002_injera",
+ "youtube_short": {
+  "file": "out/promo_002_injera/promo_002_injera_9x16.mp4",
+  "captions": "out/promo_002_injera/promo_002_injera_am.srt",
+  "seconds": 64.3,
+  "title": "ግማሽ እንጀራ + ሲሶ እንጀራ = ስንት? 🤔 ማትሪክ በዓይን #Shorts",
+  "description": "½ + ⅓ = 2/5? ብዙዎች እዚህ ይሳሳታሉ፤ በዓይን ስታዩት ግን አትረሱትም።\nበማትሪክ በዓይን በየቀኑ አንድ የማትሪክ ጥያቄ እንፈታለን፤ መልሱን ብቻ ሳይሆን ለምን እንደሆነ በምስል ታያላችሁ።\n\nፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English፣ SAT፣ ኢኮኖሚክስ፣ ጂኦግራፊ፣ ታሪክ።\n\nማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ይህንን ላኩላቸው 👇\n🔔 Subscribe አድርጉ።\n\n#ማትሪክ #EntranceExam #EUEE #Grade12 #Ethiopia #Shorts",
+  "tags": [
+   "ማትሪክ",
+   "ማትሪክ በዓይን",
+   "ማትሪክ ጥያቄና መልስ",
+   "entrance exam",
+   "ethiopian entrance exam",
+   "grade 12 entrance exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "grade 12",
+   "ethiopia"
+  ],
+  "category_id": "27",
+  "language": "am"
+ },
+ "checks": [
+  "Short is 3 min or less",
+  "Short is vertical",
+  "Short title length",
+  "description length",
+  "public-copy rule (shorts_desc)",
+  "public-copy rule (shorts_title)"
+ ]
+}
