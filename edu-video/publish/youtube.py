@@ -167,7 +167,7 @@ def upload(part, privacy="private", publish_at=None, dry_run=True):
     res, _ = _call("PUT", loc, tok, f.read_bytes(), "video/mp4")
     vid = res["id"]
     out = {"video_id": vid, "url": f"https://youtu.be/{vid}", "privacy": res["status"]["privacyStatus"],
-           "upload_status": res["status"].get("uploadStatus")}
+           "upload_status": res["status"].get("uploadStatus"), "publish_at": res["status"].get("publishAt")}
     if part.get("thumbnail"):
         _call("POST", f"{UPLOAD}/thumbnails/set?videoId={vid}&uploadType=media", tok,
               (ROOT / part["thumbnail"]).read_bytes(), "image/png")
@@ -191,15 +191,22 @@ def list_uploads():
     ch, _ = _call("GET", f"{API}/channels?part=snippet,contentDetails&mine=true", tok)
     c = ch["items"][0]
     print("Channel:", c["snippet"]["title"])
-    pl, page = c["contentDetails"]["relatedPlaylists"]["uploads"], ""
+    pl, page, private = c["contentDetails"]["relatedPlaylists"]["uploads"], "", []
     while True:
         r, _ = _call("GET", f"{API}/playlistItems?part=snippet,status&maxResults=50&playlistId={pl}{page}", tok)
         for it in r["items"]:
             sn = it["snippet"]
             print(sn["publishedAt"][:10], it["status"]["privacyStatus"], sn["resourceId"]["videoId"], sn["title"])
+            if it["status"]["privacyStatus"] == "private":
+                private.append(sn["resourceId"]["videoId"])
         if not r.get("nextPageToken"):
             break
         page = "&pageToken=" + r["nextPageToken"]
+    print("\nScheduled (private until):")
+    for i in range(0, len(private), 50):
+        r, _ = _call("GET", f"{API}/videos?part=status,snippet&id={','.join(private[i:i+50])}", tok)
+        for v in r["items"]:
+            print(v["status"].get("publishAt") or "not scheduled", v["id"], v["snippet"]["title"][:60])
 
 
 def ensure_playlists(series_names, dry_run=True):
