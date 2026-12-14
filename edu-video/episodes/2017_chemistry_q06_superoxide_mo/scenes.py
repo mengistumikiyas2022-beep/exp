@@ -740,6 +740,8 @@ class YouTube(Q06):
             self.beat_answer(c, "D", VERDICT)
         with self.cue("why") as c:
             self.beat_why(c, why_chips())
+        with self.cue("keynote") as c:  # the published key says A; say plainly why D is right
+            pass
         with self.cue("tip") as c:
             self.clear(c.t(0.06))
             self.beat_tip(c)
