@@ -119,21 +119,20 @@ def card_icon(s=1.0):
     return VGroup(card, stripe, chip).scale(s)
 
 
-# ---------------------------------------------------------------- variant A: credit eases — then what?
+# ---------------------------------------------------------------- variant A: what moves demand? (no option singled out)
 class ThumbTrap(Scene):
     def construct(self):
         background(self)
         band = exam_band()
         top = band.get_bottom()[1]
-        h1 = amb("ብድር ሲቀል", 100)
-        h2 = amb("ምን ይሆናል?", 96, YEL)
+        h1 = amb("DEMAND-ን", 100)
+        h2 = amb("የሚቀይረው?", 96, YEL)
         head = VGroup(h1, h2).arrange(DOWN, aligned_edge=LEFT, buff=0.05).to_edge(LEFT, buff=0.55)
         head.set_y(top - 0.35 - head.height / 2)
         sub = bold("AGGREGATE DEMAND", 36, C_D, stroke=8).next_to(head, DOWN, buff=0.35, aligned_edge=LEFT)
-        card = card_icon(1.0).rotate(-12 * DEGREES).next_to(sub, DOWN, buff=0.35).align_to(sub, LEFT).shift(RIGHT * 0.4)
         m = mini_adas(4.2, 3.4).to_edge(RIGHT, buff=0.6)
         m.set_y((top - config.frame_height / 2) / 2 + 0.25)
-        self.add(m, card, head, sub, band)
+        self.add(m, head, sub, band)
 
 
 # ---------------------------------------------------------------- variant B: demand or supply?
@@ -148,9 +147,8 @@ class ThumbVersus(Scene):
         row = VGroup(left, vs, right).arrange(RIGHT, buff=0.45).scale_to_fit_width(11.6).set_x(0)
         row.set_y(top - 0.45 - row.height / 2)
         m = mini_adas(3.6, 2.7, q=False).to_edge(LEFT, buff=1.0).to_edge(DOWN, buff=0.4)
-        card = card_icon(1.15).next_to(m, RIGHT, buff=0.7).shift(UP * 0.2)
-        q = bold("?", 200, YEL, stroke=14).next_to(card, RIGHT, buff=0.5).shift(UP * 0.1)
-        self.add(m, card, q, row, band)
+        q = bold("?", 200, YEL, stroke=14).next_to(m, RIGHT, buff=0.9).shift(UP * 0.1)
+        self.add(m, q, row, band)
 
 
 # ---------------------------------------------------------------- variant C: which option? (exam grid)
@@ -181,8 +179,8 @@ class ShortsCover(Scene):
     def construct(self):
         background(self)
         band = exam_band(portrait=True).move_to(UP * 4.15 + LEFT * 0.3)
-        h1 = amb("ብድር ሲቀል", 110)
-        h2 = amb("ምን ይሆናል?", 104, YEL)
+        h1 = amb("DEMAND ወይስ", 110)
+        h2 = amb("SUPPLY?", 104, YEL)
         head = VGroup(h1, h2).arrange(DOWN, buff=0.05).scale_to_fit_width(6.2).next_to(band, DOWN, buff=0.4).set_x(-0.3)
         m = mini_adas(4.6, 3.6).next_to(head, DOWN, buff=0.5).set_x(-0.3)
         topic = bold("AGGREGATE DEMAND", 48, C_D, stroke=8).scale_to_fit_width(6.0).next_to(m, DOWN, buff=0.35).set_x(-0.3)
