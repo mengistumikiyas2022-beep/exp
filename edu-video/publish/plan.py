@@ -3,7 +3,9 @@
 
     python publish/plan.py --days 7 --start 2026-12-13
 
-Each day (Addis Ababa time): long videos at 17:00 and 20:30, each one's Short (that day's highlight) at 19:00 and 21:30.
+Each day (Addis Ababa time): four long videos, at 12:30, 16:30, 19:00 and 21:00 (Mike, Dec 14: 4 long a day).
+Per-lesson Shorts are off: the daily promo is the day's Short (18:00, added once he approves the promo).
+Raise LONG_SLOTS as the channel's upload allowance grows (check uploadLimitExceeded in published.jsonl).
 All subjects move forward together: question 1 of every subject in turn, then question 2, and so on. Skips what's in published.jsonl and already_posted.txt.
 Prints a draft request that a conversation commits only after his yes.
 """
@@ -21,8 +23,8 @@ from run import done, private_unscheduled  # noqa: E402
 ADDIS = dt.timezone(dt.timedelta(hours=3))
 ROTATION = ["physics", "chemistry", "biology", "maths_natural", "maths_social", "english", "sat", "economics",
             "geography", "history"]
-# (long video, its Short the same evening): the Short is that day's highlight and points to a video already public.
-SLOTS = [((17, 0), (19, 0)), ((20, 30), (21, 30))]
+LONG_SLOTS = [(12, 30), (16, 30), (19, 0), (21, 0)]
+PROMO_SLOT = (18, 0)
 
 def subject(series):
     for i, s in enumerate(ROTATION):
@@ -60,7 +62,7 @@ def main():
     items, schedule = {}, []
     for d in range(a.days):
         day = first + dt.timedelta(days=d)
-        for long_hm, short_hm in SLOTS:
+        for long_hm in LONG_SLOTS:
             if not longs:
                 break
             ep, title = longs.pop(0)
@@ -71,10 +73,6 @@ def main():
             it = items.setdefault(ep, {"ep": ep})
             it["youtube_main"] = main
             schedule.append((utc, f"{local}  long   {title}"))
-            if (ep, "youtube_short") not in skip:
-                utc, local = at(day, short_hm)
-                it["youtube_short"] = {"privacy": "private", "publish_at": utc}
-                schedule.append((utc, f"{local}  Short  {ep}"))
             if (ep, "tiktok") not in skip and not a.no_tiktok:
                 it["tiktok"] = True
     print("\n".join(line for _, line in sorted(schedule)), file=sys.stderr)

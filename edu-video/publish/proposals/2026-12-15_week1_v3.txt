@@ -1,0 +1,28 @@
+Tue Dec 15 12:30  long   2017 ማትሪክ ፊዚክስ ጥያቄ 1 | Effort or Load? · Simple Machines
+Tue Dec 15 16:30  long   2017 ማትሪክ ኬሚስትሪ ጥያቄ 1 | የትኛው መስታወት? | Types of Glass
+Tue Dec 15 19:00  long   2017 ማትሪክ ሒሳብ ጥያቄ 1 | Power Function ያልሆነው የትኛው? | Grade 12
+Tue Dec 15 21:00  long   2017 ማትሪክ ሒሳብ ጥያቄ 1 | Arc BXE ስንት ነው? | Grade 12 Maths (Social)
+Wed Dec 16 12:30  long   2017 ማትሪክ እንግሊዝኛ ጥያቄ 1 | Reading — ማስረጃውን ፈልጉ! | Grade 12 English
+Wed Dec 16 16:30  long   2017 ማትሪክ SAT ጥያቄ 1 | KEY : LOCK ; ? : Computer — Analogy | Grade 12 Entrance Exam
+Wed Dec 16 19:00  long   2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 1 | Aggregate Demand — ብድር ሲቀል ምን ይሆናል? | Grade 12 Entrance Exam
+Wed Dec 16 21:00  long   2017 ማትሪክ ጂኦግራፊ ጥያቄ 1 | Ethiopia & SDGs — ድህነት ጠፋ? | Grade 12 Entrance Exam
+Thu Dec 17 12:30  long   2017 ማትሪክ ፊዚክስ ጥያቄ 2 | Transverse or Longitudinal? ⊥ vs ∥ · Waves
+Thu Dec 17 16:30  long   2017 ማትሪክ ኬሚስትሪ ጥያቄ 2 | E°cell ደምር ወይስ ቀንስ? | Galvanic Cell
+Thu Dec 17 19:00  long   2017 ማትሪክ ባዮሎጂ ጥያቄ 2 | Resolution ወይስ Magnification? | Grade 12
+Thu Dec 17 21:00  long   2017 ማትሪክ ሒሳብ ጥያቄ 2 | የ √(1 − 2x) Derivative · Chain Rule | Grade 12
+Fri Dec 18 12:30  long   2017 ማትሪክ ሒሳብ ጥያቄ 2 | Factor Theorem የቱ ነው? | Grade 12 Maths (Social)
+Fri Dec 18 16:30  long   2017 ማትሪክ እንግሊዝኛ ጥያቄ 2 | የጸሐፊው Tone — ያደንቃል ወይስ ይተቻል? | Grade 12 English
+Fri Dec 18 19:00  long   2017 ማትሪክ SAT ጥያቄ 2 | PHYSICIAN : HOSPITAL ; ? : School Analogy
+Fri Dec 18 21:00  long   2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 2 | የመንግስት ወጪ ሲጨምር ዋጋ ምን ይሆናል? | AD–AS Model
+Sat Dec 19 12:30  long   2017 ማትሪክ ጂኦግራፊ ጥያቄ 2 | Non-renewable Resource — የቱ ነው? | Grade 12 Entrance Exam
+Sat Dec 19 16:30  long   2017 ማትሪክ ታሪክ ጥያቄ 2 | Genus Homo የት ተገኘ? Awash፣ Omo ወይስ Aksum? | Grade 12 History
+Sat Dec 19 19:00  long   2017 ማትሪክ ፊዚክስ ጥያቄ 3 | Apparent Weight = W − F_B · Buoyant Force
+Sat Dec 19 21:00  long   2017 ማትሪክ ኬሚስትሪ ጥያቄ 3 | ገመድ፣ ልብስ፣ ካልሲ — የትኛው Polymer? · Nylon
+Sun Dec 20 12:30  long   2017 ማትሪክ ባዮሎጂ ጥያቄ 3 | Animal vs Plant Cell · የጋራ Organelles
+Sun Dec 20 16:30  long   2017 ማትሪክ ሒሳብ ጥያቄ 3 | Scalar vs Vector — Magnitude እና Direction | Grade 12
+Sun Dec 20 19:00  long   2017 ማትሪክ ሒሳብ ጥያቄ 3 | Cartesian product A × B | Grade 12 Maths (Social)
+Sun Dec 20 21:00  long   2017 ማትሪክ እንግሊዝኛ ጥያቄ 3 | 'I would rather report otherwise' ምን ማለት ነው? | Grade 12 English
+Mon Dec 21 12:30  long   2017 ማትሪክ SAT ጥያቄ 3 | NEST : BIRD ; ? : Lion Analogy
+Mon Dec 21 16:30  long   2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 3 | aggregate supply-ን ምን ይቀይረዋል? | AD–AS በአማርኛ
+Mon Dec 21 19:00  long   2017 ማትሪክ ጂኦግራፊ ጥያቄ 3 | Structural, Supply ወይስ Demand? | Grade 12
+Mon Dec 21 21:00  long   2017 ማትሪክ ታሪክ ጥያቄ 3 | በግብፅ ምንጮች የሚገኘው የትኛው ነው? Punt፣ Adulis ወይስ Damat? | Grade 12 History
