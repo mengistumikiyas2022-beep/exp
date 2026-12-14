@@ -131,6 +131,18 @@ def video_body(part, privacy, publish_at):
             "status": status}
 
 
+def schedule(video_id, publish_at, dry_run=True):
+    """Set when an already-uploaded private video goes public (videos.update, part=status)."""
+    body = {"id": video_id, "status": {"privacyStatus": "private", "publishAt": publish_at,
+                                       "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True,
+                                       "embeddable": True, "license": "youtube"}}
+    if dry_run:
+        return {"PUT": f"{API}/videos?part=status", "body": body}
+    r, _ = _call("PUT", f"{API}/videos?part=status", access_token(), body)
+    return {"video_id": video_id, "url": f"https://youtu.be/{video_id}", "publish_at": r["status"].get("publishAt"),
+            "privacy": r["status"].get("privacyStatus")}
+
+
 def upload(part, privacy="private", publish_at=None, dry_run=True):
     """Upload one video (main or Short). Returns {"video_id", "url"} or, in a dry run, the request it would send."""
     body = video_body(part, privacy, publish_at)

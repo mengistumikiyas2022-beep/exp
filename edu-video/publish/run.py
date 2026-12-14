@@ -46,14 +46,63 @@ def by_hand():
     return out
 
 
+def rows():
+    return [json.loads(x) for x in LEDGER.read_text().splitlines()] if LEDGER.exists() else []
+
+
 def done():
-    rows = map(json.loads, LEDGER.read_text().splitlines()) if LEDGER.exists() else []
-    return {(r["ep"], r["target"]) for r in rows if r.get("ok")} | by_hand()
+    return {(r["ep"], r["target"]) for r in rows() if r.get("ok")} | by_hand()
+
+
+def private_unscheduled():
+    """{(ep, target): video_id} for uploads that are private with no go-public time yet (like a private test)."""
+    out = {}
+    for r in rows():
+        res = r.get("result") or {}
+        if r.get("ok") and res.get("video_id") and r["target"] != "tiktok":
+            if res.get("privacy") == "private" and not res.get("publish_at"):
+                out[(r["ep"], r["target"])] = res["video_id"]
+            else:
+                out.pop((r["ep"], r["target"]), None)
+    return out
 
 
 def record(row):
     with LEDGER.open("a") as f:
         f.write(json.dumps(row, ensure_ascii=False) + "\n")
+
+
+REQUESTS = HERE / "requests"
+MAX_PER_RUN = 8  # YouTube stopped Chombe Kids at 13 uploads in a day; stay well under that
+
+
+def pending(hours, now=None):
+    """Targets from every approved request that go public within `hours` and aren't done yet.
+    A week's yes is one request file; this uploads it a day or so ahead, a few at a time."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    soon, skip, out = now + dt.timedelta(hours=hours), done(), []
+    for f in sorted(REQUESTS.glob("*.json")):
+        req = json.loads(f.read_text())
+        if not req.get("approved", {}).get("by"):
+            continue
+        for it in req["items"]:
+            for target in TARGETS:
+                o = it.get(target)
+                if not o:
+                    continue
+                o = o if isinstance(o, dict) else {}
+                if (it["ep"], target) in skip and not o.get("video_id"):
+                    continue
+                if o.get("video_id") and (it["ep"], target) not in private_unscheduled():
+                    continue  # its go-public time is already set
+                when = o.get("publish_at")
+                if when and dt.datetime.fromisoformat(when.replace("Z", "+00:00")) > soon:
+                    continue
+                if when and dt.datetime.fromisoformat(when.replace("Z", "+00:00")) < now + dt.timedelta(minutes=20):
+                    o = dict(o, publish_at=(now + dt.timedelta(minutes=20)).strftime("%Y-%m-%dT%H:%M:%SZ"))
+                out.append(({"ep": it["ep"], target: o or True}, f.name, when or ""))
+    out.sort(key=lambda x: x[2])
+    return out[:MAX_PER_RUN]
 
 
 def run(items, dry_run, request_name):
@@ -64,14 +113,16 @@ def run(items, dry_run, request_name):
             opts = it.get(target)
             if not opts:
                 continue
-            if (it["ep"], target) in already:
+            o = opts if isinstance(opts, dict) else {}
+            if (it["ep"], target) in already and not o.get("video_id"):
                 results.append((it["ep"], target, "skipped: already published"))
                 continue
             try:
-                if target == "tiktok":
+                if o.get("video_id"):  # already uploaded privately: only set when it goes public
+                    res = youtube.schedule(o["video_id"], o["publish_at"], dry_run=dry_run)
+                elif target == "tiktok":
                     res = tiktok.send(m["tiktok"], dry_run=dry_run)
                 else:
-                    o = opts if isinstance(opts, dict) else {}
                     res = youtube.upload(m[target], privacy=o.get("privacy", "private"),
                                          publish_at=o.get("publish_at"), dry_run=dry_run)
                 ok = True
@@ -89,7 +140,20 @@ def main():
     ap.add_argument("request", nargs="?")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--ep", action="append", help="dry run only: episodes to check without a request file")
+    ap.add_argument("--pending", type=float, metavar="HOURS",
+                    help="upload whatever approved requests have going public in the next HOURS (the daily run)")
     a = ap.parse_args()
+    if a.pending is not None:
+        todo, failed = pending(a.pending), False
+        if not todo:
+            print("Nothing due.")
+        for item, name, _ in todo:
+            results, f = run([item], a.dry_run, name)
+            failed |= f
+            for ep, target, res in results:
+                print(f"\n== {ep} / {target}  ({name})")
+                print(json.dumps(res, ensure_ascii=False, indent=1)[:4000])
+        sys.exit(1 if failed else 0)
     if a.request:
         req = json.loads(Path(a.request).read_text())
         if not req.get("approved", {}).get("by"):

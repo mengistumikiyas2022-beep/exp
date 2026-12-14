@@ -1,0 +1,28 @@
+Tue Dec 15 12:30  Short  2017_history_q01_primary_source
+Tue Dec 15 17:00  long   2017 ማትሪክ ፊዚክስ ጥያቄ 6 | Magnetic Field of a Straight Wire
+Tue Dec 15 19:00  Short  2018v1_q01_uniform_motion
+Tue Dec 15 20:30  long   2017 ማትሪክ ፊዚክስ ጥያቄ 1 | Effort or Load? · Simple Machines
+Wed Dec 16 12:30  Short  2017_physics_q06_wire_field
+Wed Dec 16 17:00  long   2017 ማትሪክ ኬሚስትሪ ጥያቄ 1 | የትኛው መስታወት? | Types of Glass
+Wed Dec 16 19:00  Short  2017_physics_q01_effort
+Wed Dec 16 20:30  long   2017 ማትሪክ ሒሳብ ጥያቄ 1 | Power Function ያልሆነው የትኛው? | Grade 12
+Thu Dec 17 12:30  Short  2017_chemistry_q01_soda_lime_glass
+Thu Dec 17 17:00  long   2017 ማትሪክ ሒሳብ ጥያቄ 1 | Arc BXE ስንት ነው? | Grade 12 Maths (Social)
+Thu Dec 17 19:00  Short  2017_maths_natural_q01_power_function
+Thu Dec 17 20:30  long   2017 ማትሪክ እንግሊዝኛ ጥያቄ 1 | Reading — ማስረጃውን ፈልጉ! | Grade 12 English
+Fri Dec 18 12:30  Short  2017_maths_social_q01_secant_angle
+Fri Dec 18 17:00  long   2017 ማትሪክ SAT ጥያቄ 1 | KEY : LOCK ; ? : Computer — Analogy | Grade 12 Entrance Exam
+Fri Dec 18 19:00  Short  2017_english_q01_find_the_evidence
+Fri Dec 18 20:30  long   2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 1 | Aggregate Demand — ብድር ሲቀል ምን ይሆናል? | Grade 12 Entrance Exam
+Sat Dec 19 12:30  Short  2017_sat_q01_analogy_password
+Sat Dec 19 17:00  long   2017 ማትሪክ ጂኦግራፊ ጥያቄ 1 | Ethiopia & SDGs — ድህነት ጠፋ? | Grade 12 Entrance Exam
+Sat Dec 19 19:00  Short  2017_economics_q01_aggregate_demand
+Sat Dec 19 20:30  long   2017 ማትሪክ ፊዚክስ ጥያቄ 2 | Transverse or Longitudinal? ⊥ vs ∥ · Waves
+Sun Dec 20 12:30  Short  2017_physics_q02_wave_types
+Sun Dec 20 17:00  long   2017 ማትሪክ ኬሚስትሪ ጥያቄ 2 | E°cell ደምር ወይስ ቀንስ? | Galvanic Cell
+Sun Dec 20 19:00  Short  2017_chemistry_q02_galvanic_cell
+Sun Dec 20 20:30  long   2017 ማትሪክ ባዮሎጂ ጥያቄ 2 | Resolution ወይስ Magnification? | Grade 12
+Mon Dec 21 12:30  Short  2017_biology_q02_resolution
+Mon Dec 21 17:00  long   2017 ማትሪክ ሒሳብ ጥያቄ 2 | የ √(1 − 2x) Derivative · Chain Rule | Grade 12
+Mon Dec 21 19:00  Short  2017_maths_natural_q02_chain_rule
+Mon Dec 21 20:30  long   2017 ማትሪክ ሒሳብ ጥያቄ 2 | Factor Theorem የቱ ነው? | Grade 12 Maths (Social)

@@ -1,11 +1,19 @@
-# Publishes ማትሪክ በዓይን episodes, but only those named in a request file under edu-video/publish/requests/.
-# A request file is committed only after Mike says yes to those exact posts. Nothing else starts this workflow.
+# Publishes ማትሪክ በዓይን episodes, but only those named in an approved request file under
+# edu-video/publish/requests/ (one file per week, committed only after Mike says yes to those exact posts).
+# Each run uploads what goes public in the next 36 hours, at most 8 videos, scheduled with YouTube's publish time.
+# The daily run only carries out requests already approved; it never writes one.
+# GitHub runs the daily schedule only from the repo's default branch, so this same file also lives there;
+# it always works from the claude/matric-publisher branch.
 name: matric-publish
 
 on:
   push:
+    branches: [claude/matric-publisher]
     paths:
       - "edu-video/publish/requests/**.json"
+  schedule:
+    - cron: "0 4 * * *"   # 07:00 in Addis Ababa
+  workflow_dispatch:
 
 concurrency:
   group: matric-publish
@@ -17,36 +25,35 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          ref: claude/matric-publisher
           filter: blob:none
           sparse-checkout: |
             edu-video/publish
             edu-video/pipeline
             edu-video/series
 
-      - name: Find the request files this push added
-        id: req
+      - name: Find what's due
+        id: due
+        working-directory: edu-video
         run: |
-          files=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'edu-video/publish/requests/*.json' | tr '\n' ' ')
-          echo "files=$files" >> "$GITHUB_OUTPUT"
-          [ -n "$files" ] || echo "No new request file in this push; nothing to do."
+          eps=$(python3 -c "import sys;sys.path.insert(0,'publish');import run;print(' '.join(sorted({i[0]['ep'] for i in run.pending(36)})))")
+          echo "eps=$eps" >> "$GITHUB_OUTPUT"
+          [ -n "$eps" ] && echo "Due: $eps" || echo "Nothing due in the next 36 hours."
 
-      - name: Fetch only the requested episodes
-        if: steps.req.outputs.files != ''
+      - name: Fetch only those episodes
+        if: steps.due.outputs.eps != ''
         run: |
-          for f in ${{ steps.req.outputs.files }}; do
-            for ep in $(python3 -c "import json,sys;[print(i['ep']) for i in json.load(open(sys.argv[1]))['items']]" "$f"); do
-              git sparse-checkout add "edu-video/episodes/$ep" "edu-video/out/$ep"
-            done
+          for ep in ${{ steps.due.outputs.eps }}; do
+            git sparse-checkout add "edu-video/episodes/$ep" "edu-video/out/$ep"
           done
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
       - name: Upload
-        if: steps.req.outputs.files != ''
+        if: steps.due.outputs.eps != ''
         working-directory: edu-video
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -55,15 +62,10 @@ jobs:
           TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
           TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
           TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
-        run: |
-          status=0
-          for f in ${{ steps.req.outputs.files }}; do
-            python3 publish/run.py "../$f" || status=1
-          done
-          exit $status
+        run: python3 publish/run.py --pending 36
 
       - name: List the channel's videos (read-only)
-        if: always() && steps.req.outputs.files != ''
+        if: always() && steps.due.outputs.eps != ''
         continue-on-error: true
         working-directory: edu-video
         env:
@@ -73,9 +75,12 @@ jobs:
         run: python3 publish/youtube.py list
 
       - name: Save the record of what went up
-        if: always() && steps.req.outputs.files != ''
+        if: always() && steps.due.outputs.eps != ''
         run: |
           git config user.name "matric-publish"
           git config user.email "actions@users.noreply.github.com"
           git add edu-video/publish/published.jsonl 2>/dev/null || true
-          git diff --cached --quiet || { git commit -m "Record published episodes"; git push; }
+          if ! git diff --cached --quiet; then
+            git commit -m "Record published episodes"
+            for i in 1 2 3; do git pull --rebase -q origin claude/matric-publisher && git push origin HEAD:claude/matric-publisher && break; sleep 5; done
+          fi

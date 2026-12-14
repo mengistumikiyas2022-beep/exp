@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
-from run import done  # noqa: E402
+from run import done, private_unscheduled  # noqa: E402
 
 ADDIS = dt.timezone(dt.timedelta(hours=3))
 ROTATION = ["physics", "chemistry", "biology", "maths_natural", "maths_social", "english", "sat", "economics",
@@ -52,12 +52,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=7)
     ap.add_argument("--start", default=None, help="first day, YYYY-MM-DD (default tomorrow)")
+    ap.add_argument("--no-tiktok", action="store_true", help="leave TikTok out (until it's connected)")
     a = ap.parse_args()
     skip = done()
     first = dt.date.fromisoformat(a.start) if a.start else dt.date.today() + dt.timedelta(days=1)
-    longs = [(ep, t) for ep, t in finished() if (ep, "youtube_main") not in skip]
+    waiting = private_unscheduled()  # uploaded privately (e.g. the test), still needs a go-public time
+    longs = [(ep, t) for ep, t in finished() if (ep, "youtube_main") in waiting] + \
+            [(ep, t) for ep, t in finished() if (ep, "youtube_main") not in skip]
     # Shorts whose long is already public go first, then each new long's Short the next day.
-    shorts = [ep for ep, _ in finished() if (ep, "youtube_main") in skip and (ep, "youtube_short") not in skip]
+    shorts = [ep for ep, _ in finished() if (ep, "youtube_main") in skip and (ep, "youtube_main") not in waiting
+              and (ep, "youtube_short") not in skip]
     items, schedule = {}, []
     for d in range(a.days):
         day = first + dt.timedelta(days=d)
@@ -66,14 +70,17 @@ def main():
             if longs:
                 ep, title = longs.pop(0)
                 utc, local = at(day, hm)
-                items.setdefault(ep, {"ep": ep})["youtube_main"] = {"privacy": "private", "publish_at": utc}
+                main = {"privacy": "private", "publish_at": utc}
+                if (ep, "youtube_main") in waiting:
+                    main["video_id"] = waiting[(ep, "youtube_main")]
+                items.setdefault(ep, {"ep": ep})["youtube_main"] = main
                 schedule.append((utc, f"{local}  long   {title}"))
                 today.append((hm, ep))
         for hm in SHORT_SLOTS:
             if shorts:
                 ep = shorts.pop(0)
             else:  # nothing waiting: use today's long if it's already public by this slot
-                early = [e for t, e in today if t < hm]
+                early = [e for t, e in today if t < hm and (e, "youtube_short") not in skip]
                 if not early:
                     continue
                 ep = early[0]
@@ -81,10 +88,10 @@ def main():
             utc, local = at(day, hm)
             it = items.setdefault(ep, {"ep": ep})
             it["youtube_short"] = {"privacy": "private", "publish_at": utc}
-            if (ep, "tiktok") not in skip:
+            if (ep, "tiktok") not in skip and not a.no_tiktok:
                 it["tiktok"] = True
             schedule.append((utc, f"{local}  Short  {ep}"))
-        shorts += [e for _, e in today]
+        shorts += [e for _, e in today if (e, "youtube_short") not in skip]
     print("\n".join(line for _, line in sorted(schedule)), file=sys.stderr)
     print(json.dumps({"approved": {"by": None, "message_id": None, "at": None}, "items": list(items.values())},
                      ensure_ascii=False, indent=1))
