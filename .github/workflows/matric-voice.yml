@@ -1,0 +1,86 @@
+# Makes the Amharic narration for the episodes listed in edu-video/publish/voice_queue.txt
+# (one episode folder name per line), checks it with the automatic listener, and commits
+# audio/*.wav + durations.json + qa_asr.json back to this branch. Rendering happens elsewhere.
+# Runs on GitHub's machines because they can download the free voice model.
+name: matric-voice
+
+on:
+  push:
+    branches: [claude/matric-publisher]
+    paths:
+      - "edu-video/publish/voice_queue.txt"
+  workflow_dispatch:
+
+concurrency:
+  group: matric-voice
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/matric-publisher
+          filter: blob:none
+          sparse-checkout: |
+            edu-video/publish
+            edu-video/pipeline
+            edu-video/assets/voice
+
+      - name: Fetch the queued episodes
+        id: q
+        run: |
+          eps=$(grep -v '^\s*#' edu-video/publish/voice_queue.txt | tr -s ' \n' ' ' | xargs)
+          echo "eps=$eps" >> "$GITHUB_OUTPUT"
+          for ep in $eps; do git sparse-checkout add "edu-video/episodes/$ep"; done
+          echo "Queued: $eps"
+
+      - uses: actions/setup-python@v5
+        if: steps.q.outputs.eps != ''
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install the voice model's tools (CPU)
+        if: steps.q.outputs.eps != ''
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q omnivoice soundfile librosa transformers accelerate
+
+      - uses: actions/cache@v4
+        if: steps.q.outputs.eps != ''
+        with:
+          path: ~/.cache/huggingface
+          key: hf-voice-v1
+
+      - name: Narrate and check
+        if: steps.q.outputs.eps != ''
+        working-directory: edu-video
+        env:
+          HF_HUB_DISABLE_XET: "1"
+        run: |
+          for ep in ${{ steps.q.outputs.eps }}; do
+            echo "::group::$ep"
+            python pipeline/tts_amharic.py "episodes/$ep"
+            python pipeline/qa_asr.py "episodes/$ep" || echo "QA flagged cues in $ep (see qa_asr.json)"
+            echo "::endgroup::"
+          done
+
+      - name: Save the narration
+        if: always() && steps.q.outputs.eps != ''
+        run: |
+          git config user.name "matric-voice"
+          git config user.email "actions@users.noreply.github.com"
+          for ep in ${{ steps.q.outputs.eps }}; do
+            git add "edu-video/episodes/$ep/audio" "edu-video/episodes/$ep/durations.json" 2>/dev/null || true
+            git add "edu-video/episodes/$ep/qa_asr.json" 2>/dev/null || true
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m "Narration for: ${{ steps.q.outputs.eps }}"
+            for i in 1 2 3; do git pull --rebase -q origin claude/matric-publisher && git push origin HEAD:claude/matric-publisher && break; sleep 5; done
+          fi

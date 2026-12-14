@@ -1,0 +1,44 @@
+{
+ "episode": "promo_001_see_it",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 1 — memorizing vs understanding",
+ "source": "Channel promo, no exam item. Physics demo (ball at the top of its flight: v = 0, a = g downward) is standard mechanics.",
+ "voice_ref_cue": "brand",
+ "timelines": {
+  "tiktok": ["hook", "forget", "brand", "demo_q", "demo_a", "subjects", "family", "cta"]
+ },
+ "cues": {
+  "hook": {
+   "sub": "ሌሊቱን ሙሉ ሸምድዳችሁ… ፈተና ላይ ጥያቄው ትንሽ ቢቀየርስ?",
+   "tts": "ሌሊቱን ሙሉ ሸምድዳችሁ፣ ፈተና ላይ ጥያቄው ትንሽ ቢቀየርስ?"
+  },
+  "forget": {
+   "sub": "ሸምደዳ ይረሳል። የገባችሁ ነገር ግን አይረሳም።",
+   "tts": "ሸምደዳ ይረሳል። የገባችሁ ነገር ግን፣ አይረሳም።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "demo_q": {
+   "sub": "ወደ ላይ የተወረወረች ኳስ ጫፍ ላይ velocity 0 ነው። acceleration-ኑስ?",
+   "tts": "ወደ ላይ የተወረወረች ኳስ፣ ጫፍ ላይ ስትደርስ፣ ቬሎሲቲዋ ዜሮ ነው። አክስለሬሽኗስ?"
+  },
+  "demo_a": {
+   "sub": "ብዙዎች 0 ይላሉ። ግን ተመልከቱ፦ g ሁሌም ወደ ታች ይጎትታል!",
+   "tts": "ብዙዎች ዜሮ ይላሉ። ግን ተመልከቱ፣ ግራቪቲ፣ ሁሌም ወደ ታች ይጎትታል።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ }
+}
