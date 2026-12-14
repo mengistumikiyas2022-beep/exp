@@ -67,6 +67,23 @@ def private_unscheduled():
     return out
 
 
+def set_times():
+    """{video_id: the go-public time last recorded for it}"""
+    out = {}
+    for r in rows():
+        res = r.get("result") or {}
+        if r.get("ok") and res.get("video_id"):
+            out[res["video_id"]] = res.get("publish_at")
+    return out
+
+
+def same_time(a, b):
+    if not a or not b:
+        return a == b
+    f = lambda x: dt.datetime.fromisoformat(x.replace("Z", "+00:00"))  # noqa: E731
+    return f(a) == f(b)
+
+
 def record(row):
     with LEDGER.open("a") as f:
         f.write(json.dumps(row, ensure_ascii=False) + "\n")
@@ -94,7 +111,8 @@ def pending(hours, now=None):
                 if (it["ep"], target) in skip and not o.get("video_id"):
                     continue
                 if o.get("video_id") and (it["ep"], target) not in private_unscheduled():
-                    continue  # its go-public time is already set
+                    if same_time(set_times().get(o["video_id"]), o.get("publish_at")):
+                        continue  # its go-public time is already set to this
                 when = o.get("publish_at")
                 if when and dt.datetime.fromisoformat(when.replace("Z", "+00:00")) > soon:
                     continue
@@ -108,7 +126,7 @@ def pending(hours, now=None):
 def run(items, dry_run, request_name):
     already, results, failed = done(), [], False
     for it in items:
-        m = meta.build(it["ep"])
+        m = None  # built only when something is uploaded; a time change needs no files
         for target in TARGETS:
             opts = it.get(target)
             if not opts:
@@ -120,11 +138,13 @@ def run(items, dry_run, request_name):
             try:
                 if o.get("video_id"):  # already uploaded privately: only set when it goes public
                     res = youtube.schedule(o["video_id"], o["publish_at"], dry_run=dry_run)
-                elif target == "tiktok":
-                    res = tiktok.send(m["tiktok"], dry_run=dry_run)
                 else:
-                    res = youtube.upload(m[target], privacy=o.get("privacy", "private"),
-                                         publish_at=o.get("publish_at"), dry_run=dry_run)
+                    m = m or meta.build(it["ep"])
+                    if target == "tiktok":
+                        res = tiktok.send(m["tiktok"], dry_run=dry_run)
+                    else:
+                        res = youtube.upload(m[target], privacy=o.get("privacy", "private"),
+                                             publish_at=o.get("publish_at"), dry_run=dry_run)
                 ok = True
             except SystemExit as e:  # an API refusal: record it, carry on with the next one
                 res, ok, failed = {"error": str(e)}, False, True

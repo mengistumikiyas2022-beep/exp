@@ -66,9 +66,36 @@ def tags_fit(tags):
     return kept
 
 
+def build_promo(ep_name, kit, out):
+    """A daily promo is one vertical Short: out/<ep>/<ep>_9x16.mp4 with its Amharic captions."""
+    mp4, srt = out / f"{ep_name}_9x16.mp4", out / f"{ep_name}_am.srt"
+    missing = [str(p.relative_to(ROOT)) for p in (mp4, srt) if not p.exists()]
+    if missing:
+        raise SystemExit(f"{ep_name}: missing " + ", ".join(missing))
+    secs, (w, h) = duration(mp4), size_wh(mp4)
+    checks = {"Short title length": len(kit["shorts_title"]) <= YT_TITLE_MAX,
+              "description length": len(kit["shorts_desc"]) <= YT_DESC_MAX,
+              "Short is vertical": h > w, "Short is 3 min or less": secs <= SHORT_MAX_S}
+    for name in ("shorts_title", "shorts_desc"):
+        checks[f"public-copy rule ({name})"] = BANNED.search(kit[name]) is None
+    failed = [k for k, ok in checks.items() if not ok]
+    if failed:
+        raise SystemExit(f"{ep_name}: failed checks: {', '.join(failed)}")
+    rel = lambda p: str(p.relative_to(ROOT))  # noqa: E731
+    meta = {"ep": ep_name,
+            "youtube_short": {"file": rel(mp4), "captions": rel(srt), "seconds": round(secs, 1),
+                              "title": kit["shorts_title"], "description": kit["shorts_desc"],
+                              "tags": tags_fit(kit["tags"]), "category_id": "27", "language": "am"},
+            "checks": sorted(checks)}
+    (out / "publish.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
+    return meta
+
+
 def build(ep_name: str) -> dict:
     ep, out = ROOT / "episodes" / ep_name, ROOT / "out" / ep_name
     kit = json.loads((ep / "kit.json").read_text())
+    if kit.get("kind") == "promo":
+        return build_promo(ep_name, kit, out)
     q = json.loads((ep / "script.json").read_text())["question"]
     yt_mp4, tt_mp4 = out / f"{ep_name}_youtube_16x9.mp4", out / f"{ep_name}_tiktok_9x16.mp4"
     srt, chapters_txt = out / f"{ep_name}_youtube_am.srt", out / f"{ep_name}_youtube_chapters.txt"
@@ -123,4 +150,5 @@ def build(ep_name: str) -> dict:
 if __name__ == "__main__":
     for name in sys.argv[1:]:
         m = build(Path(name).name)
-        print(f"{m['ep']}: ok ({len(m['checks'])} checks) main {m['youtube_main']['seconds']} s, short {m['youtube_short']['seconds']} s")
+        parts = ", ".join(f"{k} {m[k]['seconds']} s" for k in ("youtube_main", "youtube_short") if k in m)
+        print(f"{m['ep']}: ok ({len(m['checks'])} checks) {parts}")

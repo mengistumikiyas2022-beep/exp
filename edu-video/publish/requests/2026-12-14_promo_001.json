@@ -1,0 +1,16 @@
+{
+ "approved": {
+  "by": "Mike",
+  "message_id": "cmsg_017ib68MFWSjVKM38VLZKwWPGYwzqeHbHQbr5nvnrHFpNp",
+  "at": "2026-12-14T09:27:55Z",
+  "what": "Post the daily promo publicly at 18:00 Addis, starting today. Uploaded private first; its go-public time is added after Mike sees its title and description."
+ },
+ "items": [
+  {
+   "ep": "promo_001_see_it",
+   "youtube_short": {
+    "privacy": "private"
+   }
+  }
+ ]
+}

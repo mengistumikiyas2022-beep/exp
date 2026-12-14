@@ -3,203 +3,215 @@
   "by": "Mike",
   "message_id": "cmsg_017ib68MFWSjVKM38VLZKwWPXPCKR6jMbZ1yAfmS2kMvEb",
   "at": "2026-12-14T07:57:56Z",
-  "what": "Schedule week 1 as proposed: 28 long videos Dec 15-21 at 12:30, 16:30, 19:00, 21:00 Addis, and the 8 new public subject playlists."
+  "what": "Schedule week 1 as proposed: 28 long videos Dec 15-21 at 12:30, 16:30, 19:00, 21:00 Addis, and the 8 new public subject playlists.",
+  "changed": [
+   {
+    "by": "Mike",
+    "message_id": "cmsg_017ib68MFWSjVKM38VLZKwWPGYwzqeHbHQbr5nvnrHFpNp",
+    "at": "2026-12-14T09:27:55Z",
+    "what": "Start everything today: week 1 moves one day earlier (Dec 14-20); today's 4 at 14:00, 16:30, 19:00, 21:00 Addis."
+   }
+  ]
  },
  "items": [
   {
    "ep": "2017_physics_q01_effort",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-15T09:30:00Z"
+    "publish_at": "2026-12-14T11:00:00Z",
+    "video_id": "E9gTXRtaz-4"
    }
   },
   {
    "ep": "2017_chemistry_q01_soda_lime_glass",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-15T13:30:00Z"
+    "publish_at": "2026-12-14T13:30:00Z",
+    "video_id": "2mszTBPAPzI"
    }
   },
   {
    "ep": "2017_maths_natural_q01_power_function",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-15T16:00:00Z"
+    "publish_at": "2026-12-14T16:00:00Z",
+    "video_id": "GnAk1Amwks0"
    }
   },
   {
    "ep": "2017_maths_social_q01_secant_angle",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-15T18:00:00Z"
+    "publish_at": "2026-12-14T18:00:00Z",
+    "video_id": "6c4LUKRIGcU"
    }
   },
   {
    "ep": "2017_english_q01_find_the_evidence",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-16T09:30:00Z"
+    "publish_at": "2026-12-15T09:30:00Z"
    }
   },
   {
    "ep": "2017_sat_q01_analogy_password",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-16T13:30:00Z"
+    "publish_at": "2026-12-15T13:30:00Z"
    }
   },
   {
    "ep": "2017_economics_q01_aggregate_demand",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-16T16:00:00Z"
+    "publish_at": "2026-12-15T16:00:00Z"
    }
   },
   {
    "ep": "2017_geography_q01_sdg_progress",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-16T18:00:00Z"
+    "publish_at": "2026-12-15T18:00:00Z"
    }
   },
   {
    "ep": "2017_physics_q02_wave_types",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-17T09:30:00Z"
+    "publish_at": "2026-12-16T09:30:00Z"
    }
   },
   {
    "ep": "2017_chemistry_q02_galvanic_cell",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-17T13:30:00Z"
+    "publish_at": "2026-12-16T13:30:00Z"
    }
   },
   {
    "ep": "2017_biology_q02_resolution",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-17T16:00:00Z"
+    "publish_at": "2026-12-16T16:00:00Z"
    }
   },
   {
    "ep": "2017_maths_natural_q02_chain_rule",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-17T18:00:00Z"
+    "publish_at": "2026-12-16T18:00:00Z"
    }
   },
   {
    "ep": "2017_maths_social_q02_factor_theorem",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-18T09:30:00Z"
+    "publish_at": "2026-12-17T09:30:00Z"
    }
   },
   {
    "ep": "2017_english_q02_writer_tone",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-18T13:30:00Z"
+    "publish_at": "2026-12-17T13:30:00Z"
    }
   },
   {
    "ep": "2017_sat_q02_analogy_teacher",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-18T16:00:00Z"
+    "publish_at": "2026-12-17T16:00:00Z"
    }
   },
   {
    "ep": "2017_economics_q02_government_spending",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-18T18:00:00Z"
+    "publish_at": "2026-12-17T18:00:00Z"
    }
   },
   {
    "ep": "2017_geography_q02_mineral_refill",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-19T09:30:00Z"
+    "publish_at": "2026-12-18T09:30:00Z"
    }
   },
   {
    "ep": "2017_history_q02_homo_valleys",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-19T13:30:00Z"
+    "publish_at": "2026-12-18T13:30:00Z"
    }
   },
   {
    "ep": "2017_physics_q03_apparent_weight",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-19T16:00:00Z"
+    "publish_at": "2026-12-18T16:00:00Z"
    }
   },
   {
    "ep": "2017_chemistry_q03_nylon_fibre",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-19T18:00:00Z"
+    "publish_at": "2026-12-18T18:00:00Z"
    }
   },
   {
    "ep": "2017_biology_q03_common_organelles",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-20T09:30:00Z"
+    "publish_at": "2026-12-19T09:30:00Z"
    }
   },
   {
    "ep": "2017_maths_natural_q03_scalar_vector",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-20T13:30:00Z"
+    "publish_at": "2026-12-19T13:30:00Z"
    }
   },
   {
    "ep": "2017_maths_social_q03_cartesian_product",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-20T16:00:00Z"
+    "publish_at": "2026-12-19T16:00:00Z"
    }
   },
   {
    "ep": "2017_english_q03_would_rather",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-20T18:00:00Z"
+    "publish_at": "2026-12-19T18:00:00Z"
    }
   },
   {
    "ep": "2017_sat_q03_analogy_den",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-21T09:30:00Z"
+    "publish_at": "2026-12-20T09:30:00Z"
    }
   },
   {
    "ep": "2017_economics_q03_aggregate_supply",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-21T13:30:00Z"
+    "publish_at": "2026-12-20T13:30:00Z"
    }
   },
   {
    "ep": "2017_geography_q03_gold_fence",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-21T16:00:00Z"
+    "publish_at": "2026-12-20T16:00:00Z"
    }
   },
   {
    "ep": "2017_history_q03_punt_egypt",
    "youtube_main": {
     "privacy": "private",
-    "publish_at": "2026-12-21T18:00:00Z"
+    "publish_at": "2026-12-20T18:00:00Z"
    }
   }
  ]

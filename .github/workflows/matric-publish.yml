@@ -40,10 +40,15 @@ jobs:
       - name: Find what's due
         id: due
         working-directory: edu-video
+        env:
+          # a push (a changed request) only handles the next 14 hours, so a day's uploads stay small;
+          # the daily run looks 36 hours ahead
+          HOURS: ${{ github.event_name == 'push' && '14' || '36' }}
         run: |
-          eps=$(python3 -c "import sys;sys.path.insert(0,'publish');import run;print(' '.join(sorted({i[0]['ep'] for i in run.pending(36)})))")
+          echo "hours=$HOURS" >> "$GITHUB_OUTPUT"
+          eps=$(python3 -c "import sys;sys.path.insert(0,'publish');import run;print(' '.join(sorted({i[0]['ep'] for i in run.pending($HOURS)})))")
           echo "eps=$eps" >> "$GITHUB_OUTPUT"
-          [ -n "$eps" ] && echo "Due: $eps" || echo "Nothing due in the next 36 hours."
+          [ -n "$eps" ] && echo "Due: $eps" || echo "Nothing due in the next $HOURS hours."
 
       - name: Fetch only those episodes
         if: steps.due.outputs.eps != ''
@@ -66,7 +71,7 @@ jobs:
         run: |
           series=$(for ep in ${{ steps.due.outputs.eps }}; do python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('series') or '')" "episodes/$ep/kit.json"; done | sort -u | tr '\n' ' ')
           [ -n "${series// }" ] && python3 publish/youtube.py ensure-playlists $series
-          python3 publish/run.py --pending 36
+          python3 publish/run.py --pending ${{ steps.due.outputs.hours }}
 
       - name: List the channel's videos and playlists (read-only)
         if: always()
