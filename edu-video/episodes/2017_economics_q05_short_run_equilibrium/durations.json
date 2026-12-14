@@ -96,13 +96,13 @@
  },
  "lras": {
   "file": "lras.wav",
-  "dur": 10.97,
-  "hash": "7f4f72af52"
+  "dur": 15.1,
+  "hash": "bdc0908b56"
  },
  "why": {
   "file": "why.wav",
-  "dur": 10.48,
-  "hash": "8985f5177b"
+  "dur": 12.79,
+  "hash": "67d81186d7"
  },
  "tip": {
   "file": "tip.wav",
@@ -126,7 +126,7 @@
  },
  "tt_lras": {
   "file": "tt_lras.wav",
-  "dur": 6.59,
-  "hash": "0177f5d49c"
+  "dur": 8.53,
+  "hash": "1368fc16f2"
  }
 }

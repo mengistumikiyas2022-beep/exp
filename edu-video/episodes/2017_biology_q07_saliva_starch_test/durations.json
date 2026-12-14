@@ -18,5 +18,55 @@
   "file": "tt_pause.wav",
   "dur": 2.1,
   "hash": "67b1fb623d"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 8.51,
+  "hash": "8559d24a4c"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 8.83,
+  "hash": "ed6526c38d"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 11.44,
+  "hash": "685b585cac"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 10.23,
+  "hash": "5d376001ad"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 11.04,
+  "hash": "8ffe4f96a4"
+ },
+ "saliva": {
+  "file": "saliva.wav",
+  "dur": 9.51,
+  "hash": "11418aadec"
+ },
+ "mouth": {
+  "file": "mouth.wav",
+  "dur": 9.24,
+  "hash": "25458aa0c4"
+ },
+ "food": {
+  "file": "food.wav",
+  "dur": 9.51,
+  "hash": "6fff1e3e24"
+ },
+ "reagents": {
+  "file": "reagents.wav",
+  "dur": 6.62,
+  "hash": "de4ed275e0"
+ },
+ "biuret": {
+  "file": "biuret.wav",
+  "dur": 11.03,
+  "hash": "c769a8a035"
  }
 }
