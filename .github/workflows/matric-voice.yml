@@ -44,7 +44,6 @@ jobs:
         if: steps.q.outputs.eps != ''
         with:
           python-version: "3.11"
-          cache: pip
 
       - name: Install the voice model's tools (CPU)
         if: steps.q.outputs.eps != ''
