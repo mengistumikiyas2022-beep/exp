@@ -21,8 +21,8 @@
  },
  "hook2": {
   "file": "hook2.wav",
-  "dur": 9.04,
-  "hash": "e3158d096a"
+  "dur": 9.7,
+  "hash": "2800bc3ca3"
  },
  "intro": {
   "file": "intro.wav",
@@ -66,8 +66,8 @@
  },
  "as_def": {
   "file": "as_def.wav",
-  "dur": 10.28,
-  "hash": "ce5e5bf3dd"
+  "dur": 12.07,
+  "hash": "83a75d0686"
  },
  "sort": {
   "file": "sort.wav",

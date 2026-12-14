@@ -66,8 +66,8 @@
  },
  "house": {
   "file": "house.wav",
-  "dur": 10.08,
-  "hash": "0349e9d008"
+  "dur": 10.77,
+  "hash": "bf3d19f791"
  },
  "knock_b": {
   "file": "knock_b.wav",
@@ -111,8 +111,8 @@
  },
  "recap": {
   "file": "recap.wav",
-  "dur": 11.62,
-  "hash": "960c9e32b4"
+  "dur": 10.94,
+  "hash": "6fec6eef08"
  },
  "tt_q": {
   "file": "tt_q.wav",
