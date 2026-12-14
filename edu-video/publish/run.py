@@ -77,11 +77,19 @@ def set_times():
     return out
 
 
-def same_time(a, b):
+def same_time(a, b, now=None):
+    """True when the recorded go-public time `a` already honours the requested time `b`.
+    A requested time that was too close (or past) gets pushed to now+20 min when it is set,
+    so a recorded time at or after a requested time that has already passed counts as done.
+    Without this, every later run would move it again, and a video already public would be
+    set back to private."""
     if not a or not b:
         return a == b
     f = lambda x: dt.datetime.fromisoformat(x.replace("Z", "+00:00"))  # noqa: E731
-    return f(a) == f(b)
+    now = now or dt.datetime.now(dt.timezone.utc)
+    if f(a) == f(b):
+        return True
+    return f(b) < now + dt.timedelta(minutes=20) and f(a) >= f(b)
 
 
 def record(row):
@@ -113,7 +121,7 @@ def pending(hours, now=None):
                 if (it["ep"], target) in skip and not o.get("video_id"):
                     continue
                 if o.get("video_id") and (it["ep"], target) not in private_unscheduled():
-                    if same_time(set_times().get(o["video_id"]), o.get("publish_at")):
+                    if same_time(set_times().get(o["video_id"]), o.get("publish_at"), now):
                         continue  # its go-public time is already set to this
                 when = o.get("publish_at")
                 if when and dt.datetime.fromisoformat(when.replace("Z", "+00:00")) > soon:
