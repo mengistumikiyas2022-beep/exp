@@ -1,4 +1,7 @@
 # One episode folder per line; pushing this file makes their narration.
-# Review round 1 (2): new keynote cue saying plainly why D is right.
+# Production restart: the three lessons not yet narrated in full (history Q6 after review fixes, chemistry Q7, physics Q7).
 2017_chemistry_q06_superoxide_mo
-# 2026-12-14T15:55Z
+2017_history_q06_aksum_christianity
+2017_chemistry_q07_kc_direction
+2017_physics_q07_p_type
+# 2026-12-14T16:05Z
