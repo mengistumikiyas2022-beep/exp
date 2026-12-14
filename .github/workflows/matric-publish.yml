@@ -62,6 +62,16 @@ jobs:
           done
           exit $status
 
+      - name: List the channel's videos (read-only)
+        if: always() && steps.req.outputs.files != ''
+        continue-on-error: true
+        working-directory: edu-video
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 publish/youtube.py list
+
       - name: Save the record of what went up
         if: always() && steps.req.outputs.files != ''
         run: |

@@ -1,0 +1,7 @@
+{
+  "approved": {"by": "Mike", "message_id": "cmsg_017ib68MFWSjVKM38VLZKwWP81pSfvWv5z8y697GBfV9DB", "at": "2026-12-14T06:54:24Z",
+               "what": "Private test upload only (go on with the posting automation). Not public, not scheduled."},
+  "items": [
+    {"ep": "2017_physics_q06_wire_field", "youtube_main": {"privacy": "private"}}
+  ]
+}
