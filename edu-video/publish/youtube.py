@@ -202,6 +202,30 @@ def list_uploads():
         page = "&pageToken=" + r["nextPageToken"]
 
 
+def ensure_playlists(series_names, dry_run=True):
+    """Create a public playlist for each series that has none in publish/config.json yet, then record its id.
+    Title and description come from series/<series>_playlist.json."""
+    cfg_path = Path(__file__).with_name("config.json")
+    cfg = json.loads(cfg_path.read_text()) if cfg_path.exists() else {}
+    have, made = cfg.setdefault("playlists", {}), {}
+    for s in sorted(set(series_names)):
+        if have.get(s):
+            continue
+        src = ROOT / "series" / f"{s}_playlist.json"
+        if not src.exists():
+            continue
+        info = json.loads(src.read_text())
+        body = {"snippet": {"title": info["title"][:150], "description": info.get("intro", "")[:5000],
+                            "defaultLanguage": "am"}, "status": {"privacyStatus": "public"}}
+        if dry_run:
+            made[s] = {"POST": f"{API}/playlists?part=snippet,status", "body": body}
+            continue
+        r, _ = _call("POST", f"{API}/playlists?part=snippet,status", access_token(), body)
+        have[s] = made[s] = r["id"]
+        cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=1) + "\n")
+    return made
+
+
 def list_playlists():
     """Read-only: the channel's playlists with their ids and video counts."""
     tok, page = access_token(), ""
@@ -217,6 +241,8 @@ def list_playlists():
 if __name__ == "__main__":
     if len(sys.argv) in (3, 4) and sys.argv[1] == "auth":
         auth(sys.argv[2], sys.argv[3] if len(sys.argv) == 4 else None)
+    elif len(sys.argv) > 2 and sys.argv[1] == "ensure-playlists":
+        print(json.dumps(ensure_playlists(sys.argv[2:], dry_run=False), ensure_ascii=False, indent=1))
     elif sys.argv[1:] == ["list"]:
         list_uploads()
         print("\nPlaylists:")
