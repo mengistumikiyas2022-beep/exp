@@ -34,14 +34,24 @@ def cer(ref, hyp):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("episode"); ap.add_argument("--max-cer", type=float, default=0.35)
+    ap.add_argument("--all", action="store_true", help="re-check every cue, not only changed ones")
     a = ap.parse_args()
     ep = Path(a.episode)
     cues = json.loads((ep / "script.json").read_text())["cues"]
     durs = json.loads((ep / "durations.json").read_text())
     from transformers import pipeline
     asr = pipeline("automatic-speech-recognition", model=ASR, device="cpu", torch_dtype=torch.float32)
+    old = {}
+    if (ep / "qa_asr.json").exists():  # cues whose audio is unchanged since the last check keep their result
+        old = {r["cue"]: r for r in json.loads((ep / "qa_asr.json").read_text()) if r.get("hash")}
     rows, bad = [], []
     for cid, info in durs.items():
+        prev = old.get(cid)
+        if prev and prev["hash"] == info.get("hash") and not a.all:
+            rows.append(prev)
+            if prev["cer"] > a.max_cer:
+                bad.append(cid)
+            continue
         y, sr = sf.read(ep / "audio" / info["file"])
         if sr != 16000:
             import librosa
@@ -57,7 +67,7 @@ def main():
             c2 = cer(cues[cid]["tts"], hyp2)
             if c2 < c:
                 hyp, c = hyp2, c2
-        rows.append({"cue": cid, "cer": round(c, 3), "heard": hyp.strip()})
+        rows.append({"cue": cid, "cer": round(c, 3), "heard": hyp.strip(), "hash": info.get("hash")})
         flag = "  <-- REGENERATE" if c > a.max_cer else ""
         if flag:
             bad.append(cid)
