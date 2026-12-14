@@ -1,0 +1,130 @@
+{
+  "episode": "2017_geography_q07_antinatalist_success",
+  "series": "2017_geography",
+  "question_no": 7,
+  "title_am": "2017 ማትሪክ ጂኦግራፊ · ጥያቄ 7 — Anti-natalist population policy",
+  "source": "Grade 12 national (university entrance) exam, Geography (social science), 2017 E.C., Question 7 — verbatim from the series manifest. No answer key published; answer determined independently (B).",
+  "question": {
+    "n": 7,
+    "stem": "What is the success story of most developing countries that adopted anti-natalist population policy?",
+    "options": {
+      "A": "Restricting the provision of family planning services",
+      "B": "Lowering the rate of fertility and population growth",
+      "C": "Providing incentives for females who give birth",
+      "D": "Attracting immigrants from all over the world"
+    },
+    "key": "B"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "Anti-natalist ፖሊሲ፦ ወሊድን ያበዛል ወይስ ይቀንሳል?",
+      "tts": "አንቲ ናታሊስት ፖሊሲ፣ ወሊድን ያበዛል፣ ወይስ ይቀንሳል?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ጂኦግራፊ — ጥያቄ 7። ጥያቄ በጥያቄ እንቀጥላለን!",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ጂኦግራፊ፣ ጥያቄ ቁጥር ሰባት። ጥያቄ በጥያቄ እንቀጥላለን።"
+    },
+    "q1": {
+      "sub": "Anti-natalist population policy የተከተሉ አብዛኞቹ ታዳጊ አገሮች የስኬት ታሪካቸው (success story) ምንድን ነው?",
+      "tts": "አንቲ ናታሊስት የሕዝብ ፖሊሲን የተከተሉ፣ አብዛኞቹ ታዳጊ አገሮች፣ የስኬት ታሪካቸው ምንድን ነው?"
+    },
+    "optAB": {
+      "sub": "A · የቤተሰብ ምጣኔ (family planning) አገልግሎትን መገደብ · B · የወሊድ መጠንንና (fertility) የሕዝብ ዕድገትን መቀነስ",
+      "tts": "ኤ፣ የቤተሰብ ምጣኔ አገልግሎትን መገደብ። ቢ፣ የወሊድ መጠንንና የሕዝብ ዕድገትን መቀነስ።"
+    },
+    "optCD": {
+      "sub": "C · ለሚወልዱ ሴቶች ማበረታቻ (incentives) መስጠት · D · ከመላው ዓለም ስደተኞችን (immigrants) መሳብ",
+      "tts": "ሲ፣ ለሚወልዱ ሴቶች ማበረታቻ መስጠት። ዲ፣ ከመላው ዓለም ስደተኞችን መሳብ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች A ን ይመርጣሉ፦ 'Restricting' (መገደብ) ከፖሊሲው ጋር የሚሄድ ይመስላል። ግን የሚገደበው ምንድን ነው?",
+      "tts": "ብዙዎች ኤን ይመርጣሉ። መገደብ የሚለው ቃል፣ ከፖሊሲው ጋር የሚሄድ ይመስላል። ግን፣ የሚገደበው ምንድን ነው?"
+    },
+    "word": {
+      "sub": "ቃሉን እንስበረው፦ anti = ፀረ (against) · natal = ወሊድ (birth)",
+      "tts": "ቃሉን እንስበረው። አንቲ ማለት፣ ፀረ ወይም ተቃራኒ ነው። ናታል ማለት ደግሞ፣ ወሊድ ነው።"
+    },
+    "word2": {
+      "sub": "Anti-natalist = ወሊድን ለመቀነስ ያለመ ፖሊሲ · ተቃራኒው pro-natalist = ወሊድን ያበረታታል",
+      "tts": "ስለዚህ፣ አንቲ ናታሊስት ፖሊሲ፣ ወሊድን ለመቀነስ ያለመ ነው። ተቃራኒው፣ ፕሮ ናታሊስት፣ ወሊድን ያበረታታል።"
+    },
+    "tools": {
+      "sub": "መሣሪያዎቹ፦ family planning አገልግሎትን ማስፋፋት · የሴቶችን ትምህርት ማሳደግ · የትንሽ ቤተሰብ ዘመቻ",
+      "tts": "መሣሪያዎቹ፣ የቤተሰብ ምጣኔ አገልግሎትን ማስፋፋት፣ የሴቶችን ትምህርት ማሳደግ፣ እና የትንሽ ቤተሰብ ዘመቻ ናቸው።"
+    },
+    "flip": {
+      "sub": "A ግን ይህንኑ family planning አገልግሎት ይገድባል → ወሊድ ይጨምራል። ይህ ተቃራኒው ነው!",
+      "tts": "ኤ ግን፣ ይህንኑ አገልግሎት ይገድባል። ውጤቱ፣ ወሊድ መጨመር ነው። ይህ ተቃራኒው ነው።"
+    },
+    "fall": {
+      "sub": "ውጤቱ (ምሳሌ)፦ አንዲት እናት በአማካይ የምትወልዳቸው ልጆች (fertility rate) ከ6 ወደ 3 ገደማ ይወርዳሉ",
+      "tts": "ውጤቱን እንየው። ለምሳሌ፣ አንዲት እናት በአማካይ የምትወልዳቸው ልጆች፣ ከስድስት ወደ ሶስት ገደማ ይወርዳሉ።"
+    },
+    "growth": {
+      "sub": "ወሊድ ሲቀንስ የሕዝብ ዕድገት (population growth) ፍጥነትም ይቀንሳል — ይህ ነው ስኬቱ!",
+      "tts": "ወሊድ ሲቀንስ፣ የሕዝብ ዕድገት ፍጥነትም ይቀንሳል። ይህ ነው፣ የፖሊሲው የስኬት ታሪክ።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ B — lowering the rate of fertility and population growth",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+    },
+    "why": {
+      "sub": "A፦ ተቃራኒው (pro-natalist) · C፦ ወሊድን ያበረታታል (pro-natalist) · D፦ የስደት (migration) ጉዳይ እንጂ የወሊድ አይደለም",
+      "tts": "ኤ ተቃራኒው ነው። ሲ ወሊድን ያበረታታል። ዲ የስደት ጉዳይ ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ ረጅም ቃል ሲያጋጥማችሁ ሰብሩት — anti = ፀረ · pro = ደጋፊ · natal = ወሊድ",
+      "tts": "የፈተና ምክር። ረጅም ቃል ሲያጋጥማችሁ፣ ሰብሩት። አንቲ ፀረ ነው፣ ፕሮ ደጋፊ ነው፣ ናታል ደግሞ ወሊድ ነው።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ anti-natalist → ወሊድን መቀነስ · መሣሪያው → family planning · ስኬቱ → fertility እና growth ↓",
+      "tts": "አንቲ ናታሊስት ወሊድን መቀነስ ነው። መሣሪያው የቤተሰብ ምጣኔ ነው። ስኬቱ የወሊድና የሕዝብ ዕድገት መቀነስ ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 8",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ስምንትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 7፦ anti-natalist ፖሊሲ የተከተሉ ታዳጊ አገሮች የስኬት ታሪካቸው ምንድን ነው?",
+      "tts": "ጥያቄ ሰባት። አንቲ ናታሊስት ፖሊሲ የተከተሉ ታዳጊ አገሮች፣ የስኬት ታሪካቸው ምንድን ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_word": {
+      "sub": "anti = ፀረ · natal = ወሊድ → ወሊድን የሚቀንስ ፖሊሲ። ዋናው መሣሪያ፦ family planning",
+      "tts": "አንቲ ማለት ፀረ፣ ናታል ማለት ወሊድ ነው። ስለዚህ ፖሊሲው ወሊድን ይቀንሳል። ዋናው መሣሪያ፣ የቤተሰብ ምጣኔ ነው።"
+    },
+    "tt_fall": {
+      "sub": "ውጤቱ (ምሳሌ)፦ ልጆች በእናት 6 → 3 ገደማ · የሕዝብ ዕድገትም ይቀንሳል",
+      "tts": "ውጤቱ፣ ለምሳሌ፣ ልጆች በእናት ከስድስት ወደ ሶስት ገደማ ይወርዳሉ። የሕዝብ ዕድገትም ይቀንሳል።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 8 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ስምንት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": ["hook", "intro", "q1", "optAB", "optCD", "pause", "trap", "word", "word2", "tools", "flip",
+                "fall", "growth", "answer", "why", "tip", "recap", "next", "outro"],
+    "tiktok": ["hook", "tt_q", "tt_pause", "tt_word", "tt_fall", "answer", "tt_cta"]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 7 እና ወጥመዱ (Question & trap)",
+    "word": "ቃሉን እንስበረው (Break the word)",
+    "fall": "ውጤቱ (The result)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}

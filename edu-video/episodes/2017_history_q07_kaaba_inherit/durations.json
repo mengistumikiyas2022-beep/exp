@@ -1,0 +1,17 @@
+{
+ "pause": {
+  "file": "pause.wav",
+  "dur": 7.59,
+  "hash": "3a4f8c8c75"
+ },
+ "outro": {
+  "file": "outro.wav",
+  "dur": 8.08,
+  "hash": "479e75cfd1"
+ },
+ "tt_pause": {
+  "file": "tt_pause.wav",
+  "dur": 2.1,
+  "hash": "67b1fb623d"
+ }
+}

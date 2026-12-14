@@ -1,0 +1,164 @@
+{
+  "episode": "2017_sat_q07_humorous",
+  "series": "2017_sat",
+  "question_no": 7,
+  "title_am": "2017 ማትሪክ SAT · ጥያቄ 7 — HUMOROUS synonym (closest in meaning)",
+  "source": "Grade 12 national (university entrance) exam, Scholastic Aptitude Test, 2017 E.C., Question 7 (synonym section) — verbatim from the series manifest (internal only)",
+  "question": {
+    "n": 7,
+    "stem": "HUMOROUS",
+    "options": {
+      "A": "Amusing",
+      "B": "Doubting",
+      "C": "Satiating",
+      "D": "Satisfying"
+    },
+    "key": "A"
+  },
+  "voice_ref_cue": "intro",
+  "timelines": {
+    "youtube": [
+      "hook1",
+      "hook2",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "lab",
+      "split",
+      "ous",
+      "meter",
+      "doubting",
+      "twins",
+      "amusing",
+      "answer",
+      "whynot",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook2",
+      "tt_q",
+      "opts",
+      "tt_pause",
+      "tt_split",
+      "tt_test",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook1": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 7 (Question)",
+    "trap": "ወጥመዱ (The trap)",
+    "split": "ቃሉን መክፈል (HUMOR + -OUS)",
+    "meter": "የሳቅ መለኪያ (The laugh meter)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+  },
+  "cues": {
+    "hook1": {
+      "sub": "HUMOROUS ማለት Amusing ነው ወይስ Satisfying?",
+      "tts": "ሂዩመረስ ማለት፣ አሚዩዚንግ ማለት ነው፣ ወይስ ሳቲስፋይንግ ማለት ነው?"
+    },
+    "hook2": {
+      "sub": "ጥሩ ቀልድ ስትሰሙ ትስቃላችሁ፣ ትረካላችሁም — ግን HUMOROUS የሚለው ቃል ትርጉሙ የትኛው ነው?",
+      "tts": "ጥሩ ቀልድ ስትሰሙ፣ ትስቃላችሁ፣ ትረካላችሁም። ግን፣ ሂዩመረስ የሚለው ቃል፣ ትርጉሙ የትኛው ነው?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ SAT — ጥያቄ 7። ጥያቄ በጥያቄ እንፈታለን!",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኤስ ኤ ቲ፣ ጥያቄ ቁጥር ሰባት። ጥያቄ በጥያቄ እንፈታለን።"
+    },
+    "q1": {
+      "sub": "Synonym ክፍል፦ ለ HUMOROUS በትርጉም በጣም የሚቀርበውን ቃል (closest in meaning) ምረጡ",
+      "tts": "ይህ፣ የሲኖኒም ክፍል ነው። ሂዩመረስ ለሚለው ቃል፣ በትርጉም በጣም የሚቀርበውን ቃል ምረጡ።"
+    },
+    "opts": {
+      "sub": "A Amusing · B Doubting · C Satiating · D Satisfying",
+      "tts": "ኤ፣ አሚዩዚንግ። ቢ፣ ዳውቲንግ። ሲ፣ ሴሺዬቲንግ። ዲ፣ ሳቲስፋይንግ።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች D ይመርጣሉ፦ ጥሩ ቀልድ ያረካል። ግን HUMOROUS ማለት “የሚያረካ” ነው?",
+      "tts": "ብዙዎች ዲን ይመርጣሉ። ጥሩ ቀልድ ያረካልና። ግን፣ ሂዩመረስ ማለት፣ የሚያረካ ማለት ነው?"
+    },
+    "lab": {
+      "sub": "እስኪ እያንዳንዱን ምርጫ በአኒሜሽን እንፈትሸው!",
+      "tts": "እስኪ እያንዳንዱን ምርጫ፣ በአኒሜሽን እንፈትሸው!"
+    },
+    "split": {
+      "sub": "ቃሉን ለሁለት እንክፈለው፦ HUMOR = ቀልድ (humour) · -OUS = የተሞላ (full of)",
+      "tts": "ቃሉን ለሁለት እንክፈለው። ሂዩመር ማለት ቀልድ ነው። መጨረሻው ኦ ዩ ኤስ ደግሞ፣ የተሞላ ማለት ነው።"
+    },
+    "ous": {
+      "sub": "dangerous = አደጋ የተሞላ · famous = ዝና የተሞላ · HUMOROUS = ቀልድ የተሞላ = አስቂኝ (funny)",
+      "tts": "ዴንጀረስ፣ አደጋ የተሞላ ነው። ፌመስ፣ ዝና የተሞላ ነው። ሂዩመረስ ደግሞ፣ ቀልድ የተሞላ፣ ማለትም አስቂኝ ነው።"
+    },
+    "meter": {
+      "sub": "የሳቅ መለኪያ (laugh meter)፦ HUMOROUS መርፌውን ወደ ላይ ይገፋል · እያንዳንዱን ምርጫ እንለካ",
+      "tts": "አሁን፣ የሳቅ መለኪያ እንሥራ። ሂዩመረስ፣ መርፌውን ወደ ላይ ይገፋዋል። እያንዳንዱን ምርጫ፣ በዚህ መለኪያ እንለካ።"
+    },
+    "doubting": {
+      "sub": "Doubting = መጠራጠር (ጥርጣሬ) · ሀሳብ እንጂ ሳቅ አይደለም · መርፌው አይንቀሳቀስም",
+      "tts": "ዳውቲንግ ማለት፣ መጠራጠር ነው። ሀሳብ እንጂ፣ ሳቅ አይደለም። መርፌው፣ አይንቀሳቀስም።"
+    },
+    "twins": {
+      "sub": "Satiating = በምግብ ማጥገብ · Satisfying = ማርካት · C ≈ D መንታ ናቸው (full · enough) → ሁለቱም ይወጣሉ",
+      "tts": "ሴሺዬቲንግ ማለት፣ በምግብ ማጥገብ ነው። ሳቲስፋይንግ ማለት፣ ማርካት ነው። ሁለቱ መንታ ስለሆኑ፣ ሁለቱም ይወጣሉ።"
+    },
+    "amusing": {
+      "sub": "Amusing = የሚያስቅ፣ የሚያዝናና → መርፌው ልክ HUMOROUS ያለበት ይደርሳል — ገጠመ!",
+      "tts": "አሚዩዚንግ ግን፣ የሚያስቅና የሚያዝናና ማለት ነው። መርፌው፣ ልክ ሂዩመረስ ያለበት ይደርሳል። ገጠመ!"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A · Amusing",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+    },
+    "whynot": {
+      "sub": "B Doubting ጥርጣሬ · C Satiating ማጥገብ · D Satisfying ማርካት",
+      "tts": "ዳውቲንግ ጥርጣሬ ነው። ሴሺዬቲንግ ማጥገብ ነው። ሳቲስፋይንግ ማርካት ነው።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ የማታውቁት ቃል ሲገጥማችሁ ስሩንና መጨረሻውን ለዩ (root + suffix) · -OUS = የተሞላ · መንታ ምርጫዎችን አስወጡ",
+      "tts": "የፈተና ምክር። የማታውቁት ቃል ሲገጥማችሁ፣ ስሩንና መጨረሻውን ለዩ። መንታ ምርጫዎችንም፣ አስወጡ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ HUMOROUS = Amusing (አስቂኝ) · -OUS = የተሞላ (full of) · Satiating ≈ Satisfying መንታ",
+      "tts": "ሂዩመረስ ማለት አስቂኝ ነው። ኦ ዩ ኤስ የተሞላ ማለት ነው። ሴሺዬቲንግና ሳቲስፋይንግ መንታ ናቸው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 8",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ስምንትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ SAT ጥያቄ 7፦ HUMOROUS — በትርጉም የሚቀርበው (synonym)?",
+      "tts": "ጥያቄ ሰባት። ለሂዩመረስ፣ በትርጉም የሚቀርበው የትኛው ነው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_split": {
+      "sub": "HUMOR (ቀልድ) + -OUS (የተሞላ) = ቀልድ የተሞላ = አስቂኝ",
+      "tts": "ሂዩመር ቀልድ ነው። ኦ ዩ ኤስ፣ የተሞላ ማለት ነው። ቀልድ የተሞላ፣ ማለትም አስቂኝ!"
+    },
+    "tt_test": {
+      "sub": "Doubting ጥርጣሬ ✗ · Satiating ≈ Satisfying መንታ ✗ · Amusing የሚያስቅ ✓",
+      "tts": "ዳውቲንግ ጥርጣሬ ነው። ሴሺዬቲንግና ሳቲስፋይንግ፣ መንታ ናቸው። አሚዩዚንግ ግን፣ የሚያስቅ ነው!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 8 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ስምንት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  }
+}

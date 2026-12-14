@@ -1,0 +1,132 @@
+{
+  "episode": "2017_economics_q07_pollution_tax",
+  "series": "2017_economics",
+  "question_no": 7,
+  "title_am": "2017 ማትሪክ ኢኮኖሚክስ · ጥያቄ 7 — River pollution: tax or subsidy?",
+  "source": "Grade 12 national (university entrance) exam, Economics, 2017 E.C., Question 7 — verbatim from the series manifest (internal only, never cite publicly). No key in the source: answer determined independently (A).",
+  "question": {
+    "n": 7,
+    "stem": "Which one of the following is a solution for the market failure caused by a firm that pollutes a river?",
+    "options": {
+      "A": "Taxing the polluting firm",
+      "B": "Subsidizing the polluting firm",
+      "C": "Encouraging the polluting firm",
+      "D": "Renting the polluted river"
+    },
+    "key": "A"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "ወንዙን የሚበክል ፋብሪካ፦ tax ይጣልበት ወይስ subsidy ይሰጠው?",
+      "tts": "ወንዙን የሚበክል ፋብሪካ፣ ግብር ይጣልበት ወይስ ድጎማ ይሰጠው?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ኢኮኖሚክስ — ጥያቄ 7",
+      "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኢኮኖሚክስ፣ ጥያቄ ቁጥር ሰባት።"
+    },
+    "q1": {
+      "sub": "ወንዝ በሚበክል ድርጅት (firm) ለሚፈጠረው market failure መፍትሄው የትኛው ነው?",
+      "tts": "ወንዝ በሚበክል ድርጅት ለሚፈጠረው የገበያ ውድቀት፣ መፍትሄው የትኛው ነው?"
+    },
+    "optAB": {
+      "sub": "A፦ በሚበክለው ድርጅት ላይ tax መጣል · B፦ ለሚበክለው ድርጅት subsidy መስጠት",
+      "tts": "ኤ፣ በሚበክለው ድርጅት ላይ ግብር መጣል። ቢ፣ ለሚበክለው ድርጅት ድጎማ መስጠት።"
+    },
+    "optCD": {
+      "sub": "C፦ የሚበክለውን ድርጅት ማበረታታት · D፦ የተበከለውን ወንዝ ማከራየት",
+      "tts": "ሲ፣ የሚበክለውን ድርጅት ማበረታታት። ዲ፣ የተበከለውን ወንዝ ማከራየት።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች subsidy ይመርጣሉ፦ «መንግስት ሲረዳ ችግሩ ይፈታል» ይመስላቸዋል። ግን እውነት ነው?",
+      "tts": "ብዙዎች ድጎማን ይመርጣሉ፣ መንግስት ሲረዳ ችግሩ የሚፈታ ይመስላቸዋል። ግን እውነት ነው?"
+    },
+    "river": {
+      "sub": "ፋብሪካው ምርት (Q) ሲጨምር ቆሻሻው ወደ ወንዙ ይፈሳል → ከታች ያሉ አሳ አጥማጆችና ገበሬዎች ይጎዳሉ",
+      "tts": "ፋብሪካው ምርት ሲጨምር፣ ቆሻሻው ወደ ወንዙ ይፈሳል። ከታች ያሉ አሳ አጥማጆችና ገበሬዎች ይጎዳሉ።"
+    },
+    "cost": {
+      "sub": "ይህ ጉዳት በፋብሪካው ወጪ ውስጥ አይቆጠርም → negative externality (external cost)",
+      "tts": "ይህ ጉዳት፣ በፋብሪካው ወጪ ውስጥ አይቆጠርም። ኢኮኖሚስቶች፣ ኤክስተርናሊቲ ይሉታል።"
+    },
+    "graph": {
+      "sub": "ፋብሪካው የራሱን ወጪ (MPC) ብቻ ያያል · ማህበረሰቡ የወንዙንም ጉዳት ይከፍላል → MSC = MPC + external cost",
+      "tts": "በግራፉ ላይ፣ ፋብሪካው የራሱን ወጪ ብቻ ያያል። ማህበረሰቡ ግን፣ የወንዙንም ጉዳት ይከፍላል።"
+    },
+    "gap": {
+      "sub": "ገበያው Q = 40 ያመርታል · ለማህበረሰቡ Q* = 30 ይበቃል → ትርፍ ምርትና ብክለት = market failure",
+      "tts": "ገበያው አርባ ክፍል ያመርታል። ለማህበረሰቡ ግን፣ ሰላሳ ብቻ ይበቃል። ይህ ትርፍ ብክለት፣ የገበያ ውድቀት ነው።"
+    },
+    "tax": {
+      "sub": "መፍትሄ፦ ከጉዳቱ ጋር እኩል tax (በእያንዳንዱ ክፍል) → ወጪው ይጨምራል → Q ወደ 30 ይወርዳል",
+      "tts": "መፍትሄው፣ ከጉዳቱ ጋር እኩል ግብር መጣል ነው። ወጪው ይጨምራል፣ ምርቱም ወደ ሰላሳ ይወርዳል።"
+    },
+    "subsidy": {
+      "sub": "subsidy ቢሰጥስ? ወጪው ይቀንሳል → Q ወደ 50 ይጨምራል → ብክለቱ ይባባሳል",
+      "tts": "ድጎማ ቢሰጥስ? ወጪው ይቀንሳል፣ ምርቱ ወደ ሃምሳ ይጨምራል፣ ብክለቱም ይባባሳል።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+    },
+    "why": {
+      "sub": "B፦ subsidy → Q ↑ ብክለት ↑ · C፦ ማበረታታት → ብክለት ↑ · D፦ ማከራየት ብክለቱን አያስቆምም",
+      "tts": "ቢ ብክለቱን ይጨምራል። ሲ ችግሩን ያባብሳል። ዲ ብክለቱን አያስቆምም።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ negative externality (ብክለት) → tax · positive externality (ትምህርት፣ ክትባት) → subsidy",
+      "tts": "የፈተና ምክር። ጎጂ ኤክስተርናሊቲ ሲኖር፣ ግብር ይጣላል። ጠቃሚ ኤክስተርናሊቲ ሲኖር፣ ድጎማ ይሰጣል።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ ብክለት = external cost · ገበያው ከልክ በላይ ያመርታል · tax → Q ↓ → ብክለት ↓",
+      "tts": "ብክለት የውጭ ወጪ ነው። ገበያው ከልክ በላይ ያመርታል። ግብር ምርቱን ወደ ትክክለኛው ደረጃ ይመልሳል።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 8",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ስምንትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 7፦ ወንዝ የሚበክል ፋብሪካ — መፍትሄው?",
+      "tts": "ጥያቄ ሰባት። ወንዝ የሚበክልን ፋብሪካ፣ እንዴት እናስተካክለው?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_cost": {
+      "sub": "ፋብሪካው የወንዙን ጉዳት አይከፍልም (external cost) → ከልክ በላይ ያመርታል",
+      "tts": "ፋብሪካው የወንዙን ጉዳት አይከፍልም። ስለዚህ፣ ከልክ በላይ ያመርታል።"
+    },
+    "tt_tax": {
+      "sub": "ከጉዳቱ ጋር እኩል tax → Q ↓ ብክለት ↓ · subsidy ግን → Q ↑ ብክለት ↑",
+      "tts": "ከጉዳቱ ጋር እኩል ግብር ሲጣል፣ ምርቱና ብክለቱ ይቀንሳሉ። ድጎማ ግን፣ ብክለቱን ይጨምራል።"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 8 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ስምንት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": ["hook", "intro", "q1", "optAB", "optCD", "pause", "trap", "river", "cost", "graph", "gap", "tax",
+                "subsidy", "answer", "why", "tip", "recap", "next", "outro"],
+    "tiktok": ["hook", "tt_q", "tt_pause", "tt_cost", "tt_tax", "answer", "tt_cta"]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 7 (Question)",
+    "trap": "ወጥመዱ፦ subsidy መፍትሄ ይመስላል",
+    "river": "ፋብሪካውና ወንዙ፦ external cost",
+    "graph": "MPC vs MSC፦ ትርፍ ምርት (market failure)",
+    "tax": "Tax ሲጣል · subsidy ሲሰጥ",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}
