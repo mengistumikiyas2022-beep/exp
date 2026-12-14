@@ -1,0 +1,163 @@
+{
+  "episode": "2017_biology_q07_saliva_starch_test",
+  "series": "2017_biology",
+  "question_no": 7,
+  "title_am": "2017 ማትሪክ ባዮሎጂ · ጥያቄ 7 — Digestion begins in the mouth: potato + iodine",
+  "source": "Grade 12 national (university entrance) exam, Biology, 2017 E.C., Question 7 — verbatim from the series manifest series/2017_biology.json (internal only)",
+  "question": {
+    "n": 7,
+    "stem": "In an experiment, students wanted to prove that enzymatic digestion begins in the mouth using certain chewed food coated with their own saliva. In order to get a positive result for their experiment, what type of food sample and testing solution should the students use?",
+    "options": {
+      "A": "Potato and iodine solution",
+      "B": "Meat and Benedict's solution",
+      "C": "Fish and sodium hydroxide solution",
+      "D": "Bread and copper sulphate solution"
+    },
+    "key": "A"
+  },
+  "voice_ref_cue": "intro",
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "saliva",
+      "mouth",
+      "food",
+      "reagents",
+      "biuret",
+      "lab",
+      "control",
+      "result",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_saliva",
+      "tt_lab",
+      "answer",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 7 እና ወጥመዱ (Question & trap)",
+    "saliva": "Salivary amylase · በአፍ የሚፈጨው starch ብቻ",
+    "food": "ምግቡ እና መመርመሪያው (Food & test solution)",
+    "lab": "ሙከራው · potato + iodine",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  },
+  "cues": {
+    "hook": {
+      "sub": "ምራቅ ምግብ መፍጨቱን ለማሳየት — potato + iodine? ወይስ bread + copper sulphate?",
+      "tts": "ምራቅ ምግብ መፍጨቱን ለማሳየት፣ ድንችና አዮዲን ነው፣ ወይስ ዳቦና ኮፐር ሰልፌት?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ ባዮሎጂ — ጥያቄ 7። የምራቅ ሙከራ በአኒሜሽን!",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ባዮሎጂ፣ ጥያቄ ቁጥር ሰባት።"
+    },
+    "q1": {
+      "sub": "ተማሪዎች በራሳቸው saliva፣ digestion በአፍ እንደሚጀምር ማረጋገጥ ፈለጉ — የትኛው food እና test solution?",
+      "tts": "ተማሪዎች፣ በራሳቸው ምራቅ፣ ፍጨት በአፍ እንደሚጀምር ማረጋገጥ ፈለጉ። የትኛው ምግብና መመርመሪያ ይሻላል?"
+    },
+    "opts": {
+      "sub": "A potato + iodine · B meat + Benedict's · C fish + NaOH · D bread + copper sulphate",
+      "tts": "ኤ፣ ድንችና አዮዲን። ቢ፣ ስጋና ቤኔዲክትስ። ሲ፣ አሳና ሶዲየም ሃይድሮክሳይድ። ዲ፣ ዳቦና ኮፐር ሰልፌት።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች D ይመርጣሉ — bread starch አለው ✓፣ ግን copper sulphate ብቻውን sugar አይለይም!",
+      "tts": "ብዙዎች ዲን ይመርጣሉ። ዳቦ ስታርች አለው፣ ይህ እውነት ነው። ግን ኮፐር ሰልፌት ብቻውን፣ ስኳርን አይለይም!"
+    },
+    "saliva": {
+      "sub": "saliva ኢንዛይም አለው፦ salivary amylase — starch ን ወደ maltose ይቆርጣል",
+      "tts": "ምራቅ፣ ሳላይቫሪ አሚሌዝ የሚባል ኢንዛይም አለው። ስታርችን፣ ወደ ማልቶዝ ስኳር ይቆርጣል።"
+    },
+    "mouth": {
+      "sub": "በአፍ ውስጥ የሚጀምረው የ starch ፍጨት ብቻ ነው — protein እና fat በአፍ አይፈጩም",
+      "tts": "በአፍ ውስጥ የሚጀምረው፣ የስታርች ፍጨት ብቻ ነው። ፕሮቲንና ስብ፣ በአፍ ውስጥ አይፈጩም።"
+    },
+    "food": {
+      "sub": "ምግቡ starch ሊኖረው ይገባል፦ potato ✓ bread ✓ · meat እና fish = protein ✗",
+      "tts": "ስለዚህ ምግቡ ስታርች ሊኖረው ይገባል። ድንችና ዳቦ አላቸው። ስጋና አሳ ግን፣ ፕሮቲን ናቸው።"
+    },
+    "reagents": {
+      "sub": "test solution፦ iodine → starch (blue-black) · Benedict's → sugar (brick-red)",
+      "tts": "አዮዲን፣ ስታርችን ይለያል። ቤኔዲክትስ ደግሞ፣ ስኳርን ይለያል።"
+    },
+    "biuret": {
+      "sub": "NaOH + copper sulphate አብረው = Biuret test → protein · C እና D ግማሹን ብቻ!",
+      "tts": "ሶዲየም ሃይድሮክሳይድና ኮፐር ሰልፌት፣ አብረው ፕሮቲንን ይለያሉ። ሲና ዲ፣ የዚህን ሙከራ ግማሽ ብቻ ሰጡ።"
+    },
+    "lab": {
+      "sub": "ሙከራው፦ የታኘከ potato + saliva → ጥቂት ደቂቃ ይቆያል",
+      "tts": "አሁን ሙከራውን እንየው። የታኘከ ድንች ከምራቅ ጋር፣ ለጥቂት ደቂቃዎች ይቆያል።"
+    },
+    "control": {
+      "sub": "saliva ያልነካው potato + iodine → blue-black = starch አለ",
+      "tts": "ምራቅ ያልነካው ድንች ላይ፣ አዮዲን ስናደርግ፣ ጥቁር ሰማያዊ ይሆናል። ስታርች አለ ማለት ነው።"
+    },
+    "result": {
+      "sub": "በ saliva የታኘከው potato + iodine → brown ይቀራል → starch ተፈጭቷል = positive result!",
+      "tts": "በምራቅ የታኘከው ድንች ግን፣ ቡናማ ሆኖ ይቀራል። ስታርቹ ተፈጭቷል! ይህ ነው የምንፈልገው ውጤት።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ A · potato and iodine solution",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+    },
+    "why": {
+      "sub": "B meat → protein · C fish → protein · D copper sulphate ብቻውን sugar አይለይም",
+      "tts": "ቢ ስጋ ስታርች የለውም። ሲ አሳም ፕሮቲን ነው። ዲ ኮፐር ሰልፌት ብቻውን ስኳር አይለይም።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ አፍ = starch ብቻ · starch → iodine · sugar → Benedict's",
+      "tts": "የፈተና ምክር። በአፍ የሚፈጨው ስታርች ብቻ ነው። ስታርችን በአዮዲን፣ ስኳርን በቤኔዲክትስ እንመረምራለን።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ saliva starch ን ይፈጫል · ምግቡ potato · መመርመሪያው iodine",
+      "tts": "ምራቅ ስታርችን ይፈጫል። ምግቡ ድንች ነው። መመርመሪያው አዮዲን ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 8",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ስምንትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 7፦ digestion በአፍ እንደሚጀምር ለማረጋገጥ — የትኛው food እና test solution?",
+      "tts": "ጥያቄ ሰባት። ምራቅ ምግብ መፍጨቱን ለማረጋገጥ፣ የትኛው ምግብና መመርመሪያ ይሻላል?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_saliva": {
+      "sub": "saliva → salivary amylase · በአፍ የሚፈጨው starch ብቻ ነው",
+      "tts": "ምራቅ አሚሌዝ አለው። በአፍ የሚፈጨው፣ ስታርች ብቻ ነው።"
+    },
+    "tt_lab": {
+      "sub": "saliva የሌለው potato + iodine → blue-black · የታኘከው → brown = starch ተፈጭቷል!",
+      "tts": "ምራቅ ያልነካው ድንች፣ በአዮዲን ጥቁር ሰማያዊ ይሆናል። የታኘከው ግን ቡናማ ይቀራል። ስታርቹ ተፈጭቷል!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 8 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ስምንት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  }
+}

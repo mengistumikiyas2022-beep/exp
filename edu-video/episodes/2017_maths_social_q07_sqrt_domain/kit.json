@@ -1,0 +1,87 @@
+{
+ "series": "2017_maths_social",
+ "n": 7,
+ "topic_title": "Domain of a square-root function",
+ "playlist_hook": "√(3 − x²)፦ √3 ወይስ 3?",
+ "titles": [
+  "2017 ማትሪክ ሒሳብ ጥያቄ 7 | Domain of √(3 − x²) | Grade 12 Maths (Social)",
+  "√3 ወይስ 3? 2017 ማትሪክ ሒሳብ (Social) Q7 · Domain በአማርኛ",
+  "Grade 12 Maths Exam 2017 E.C. Q7 in Amharic | Domain of a Square Root"
+ ],
+ "desc_hook": "የ2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) ጥያቄ 7 — የ f(x) = √(3 − x²) domain ምንድነው? √ ውስጥ ያለው negative መሆን አይችልም፦ 3 − x² ≥ 0። የ y = 3 − x² parabola ከ x-axis በላይ ያለውን ክፍል፣ ሁለቱን roots ±√3 እና ግማሽ ክቡን በአኒሜሽን እዩ። [−√3, √3] ወይስ [−3, 3]? ደረጃ በደረጃ በአማርኛ።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Social Science) · Question 7 — domain of a square-root function: the radicand must be non-negative, 3 − x² ≥ 0, x² ≤ 3, shown with a sliding test value, the parabola y = 3 − x² and the semicircle x² + y² = 3, explained step by step in Amharic.",
+ "learn": [
+  "የ √ ህግ፦ ውስጡ ያለው ከዜሮ አያንስም → 3 − x² ≥ 0",
+  "x ን ስንሞክር፦ x = 0 → 3 · x = 1 → 2 · x = 2 → −1 (አይፈቀድም)",
+  "y = 3 − x² parabola x-axis ን በ ±√3 ያቋርጣል",
+  "x² ≤ 3 ማለት x ≤ 3 አይደለም — ሩቱን አትርሱ፤ ጥርጣሬ ካለ ቁጥር አስገብታችሁ ፈትሹ"
+ ],
+ "next": "ጥያቄ 8",
+ "hashtags": [
+  "#ማትሪክ",
+  "#EntranceExam",
+  "#Maths",
+  "#Grade12",
+  "#Ethiopia",
+  "#ሒሳብ",
+  "#Domain",
+  "#EUEE"
+ ],
+ "tags": [
+  "2017 ማትሪክ",
+  "ማትሪክ ሒሳብ",
+  "2017 entrance exam",
+  "2017 entrance exam maths",
+  "grade 12 maths",
+  "grade 12 entrance exam",
+  "ethiopian entrance exam",
+  "ethiopian national exam",
+  "matric exam ethiopia",
+  "EUEE",
+  "social science maths",
+  "domain of a function",
+  "square root function",
+  "domain and range",
+  "inequalities",
+  "maths in amharic",
+  "ሒሳብ በአማርኛ",
+  "የ12ኛ ክፍል ፈተና",
+  "entrance exam answers"
+ ],
+ "pinned": "🧠 ቪዲዮውን ከማየታችሁ በፊት የመረጣችሁት የትኛው ነበር? A፣ B፣ C ወይስ D? 👇\nትክክል የመለሳችሁ ❤️ ስጡ። C ያላችሁ — x = 3 ን አስገብታችሁ ሞክራችሁታል? 😉\nቀጣዩ፦ ጥያቄ 8 🔔",
+ "poll_text": "📝 2017 ማትሪክ ሒሳብ (Social) · ጥያቄ 7\nየ f(x) = √(3 − x²) domain ምንድነው?\n√3 ወይስ 3? ምረጡና መልሱን በቪዲዮው እዩ 👇",
+ "poll_opts": [
+  "A · [√3, ∞)",
+  "B · [−√3, √3]",
+  "C · [−3, 3]",
+  "D · (−∞, √3] ∪ [√3, ∞)"
+ ],
+ "reply": "ጥሩ ሙከራ ነው! 💪 አስታውሱ፦ √ ውስጥ ያለው negative መሆን አይችልም፣ ስለዚህ 3 − x² ≥ 0፣ ማለትም x² ≤ 3። ሩቱን መውሰድ አትርሱ — ቪዲዮው ላይ parabola-ው ከ x-axis በላይ የሚሆነው የት እንደሆነ እንደገና እዩ 😉",
+ "shorts_title": "√3 ወይስ 3? 😳 2017 ማትሪክ ሒሳብ ጥያቄ 7 · Domain #Shorts",
+ "shorts_desc": "2017 ማትሪክ ሒሳብ (Social) ጥያቄ 7 — የ f(x) = √(3 − x²) domain? A [√3, ∞)፣ B [−√3, √3]፣ C [−3, 3] ወይስ D (−∞, √3] ∪ [√3, ∞)? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+ "tiktok": "f(x) = √(3 − x²) — domain √3 ወይስ 3? 🤔 የ2017 ማትሪክ ሒሳብ ጥያቄ 7 — comment ላይ ጻፉ 👇 ጥያቄ 8 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok",
+ "telegram": "📚 የ2017 ማትሪክ ሒሳብ (ማህበራዊ ሳይንስ) — ጥያቄ 7 ተፈታ!\n\n“What is the domain of the function f(x) = √(3 − x²)?”\n√ ውስጥ negative አይፈቀድም፣ parabola-ው ከ x-axis በላይ የት ነው፣ ፋንክሽኑ ራሱ ደግሞ ግማሽ ክብ ነው 📐 በአኒሜሽን፣ በአማርኛ እዩ 👇\n▶️ [LINK]\n\n🔔 ሁሉንም የ2017 ሒሳብ ጥያቄዎች አንድ በአንድ እንፈታለን — ቻናሉን subscribe አድርጉ፣ ለጓደኞቻችሁም አጋሩ!",
+ "thumbs": [
+  {
+   "img": "thumb_A_trap.png",
+   "file": "thumb_A_trap.png",
+   "first": true,
+   "title": "A · DOMAIN = ?",
+   "caption": "'DOMAIN = ?' and f(x) = √(3 − x²) above a number line with two neutral white brackets, [−√3, √3] and [−3, 3], each with a yellow question mark; neither is marked.",
+   "alt": "Thumbnail A: exam banner '2017 ማትሪክ | ENTRANCE EXAM | ሒሳብ · MATHS SOCIAL | Q7', 'DOMAIN = ?', 'f(x) = √(3 − x²)' and a number line from −3 to 3 with two white brackets and question marks"
+  },
+  {
+   "img": "thumb_B_versus.png",
+   "file": "thumb_B_versus.png",
+   "title": "B · √3 ወይስ 3?",
+   "caption": "The two tempting endpoints √3 and 3 side by side with 'ወይስ' and 'DOMAIN?', next to a plain white parabola with question marks at both x-intercepts; neither is marked.",
+   "alt": "Thumbnail B: exam banner, big '√3 ወይስ 3', 'DOMAIN?' and a white parabola with two question marks"
+  },
+  {
+   "img": "thumb_C_grid.png",
+   "file": "thumb_C_grid.png",
+   "title": "C · የትኛው ልክ ነው?",
+   "caption": "Exam-paper feel: f(x) = √(3 − x²) and four option tiles ([√3, ∞) · [−√3, √3] · [−3, 3] · (−∞, √3] ∪ [√3, ∞)) with a question mark, none highlighted.",
+   "alt": "Thumbnail C: exam banner, 'የትኛው ልክ ነው?', the formula and four tiles A to D with a question mark"
+  }
+ ]
+}

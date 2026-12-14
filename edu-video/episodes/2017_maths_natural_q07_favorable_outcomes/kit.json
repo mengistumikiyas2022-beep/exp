@@ -1,0 +1,88 @@
+{
+ "series": "2017_maths_natural",
+ "n": 7,
+ "topic_title": "Favorable outcomes in probability",
+ "playlist_hook": "ተስማሚ ውጤቶች ማለት እኩል ዕድል ያላቸው ናቸው? አንድ die ወርውረን እንለየው",
+ "titles": [
+  "2017 ማትሪክ ሒሳብ ጥያቄ 7 | Favorable Outcomes ማለት ምን? | Probability",
+  "Favorable Outcome ምንድን ነው? 2017 ማትሪክ ሒሳብ Q7 · ፕሮባቢሊቲ በአማርኛ",
+  "Grade 12 Maths Entrance Exam 2017 Q7 | Favorable Outcomes in Amharic"
+ ],
+ "desc_hook": "የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) ጥያቄ 7 — በrandom experiment ውስጥ favorable outcomes የሚባሉት የትኞቹ ናቸው? እኩል ዕድል ያላቸው (equally likely)? ሁሉንም sample elements የያዙ? ወይስ ሌላ? ብዙዎች 'equal chance' የሚለውን ይመርጣሉ… አንድ die ወርውረን፣ በsample space፣ በevent «ጥንድ ቁጥር» እና በP(E) = 3/6 አኒሜሽን በአማርኛ እንፈታዋለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Natural Science) · Question 7 — the definition of favorable outcomes, compared with the sample space, a simple event and equally likely outcomes, explained step by step in Amharic.",
+ "learn": [
+  "favorable outcomes = አንድን event መፈጸሙን የሚያረጋግጡ ውጤቶች (ለምሳሌ ጥንድ ቁጥር → {2, 4, 6})",
+  "sample space S = የሙከራው ሁሉም ሊሆኑ የሚችሉ ውጤቶች (die → {1, 2, 3, 4, 5, 6})",
+  "P(E) = n(E) ÷ n(S)፦ favorable ውጤቶች በጠቅላላ ውጤቶች — 3/6 = 1/2",
+  "equally likely የሁሉም ውጤቶች ባህሪ ነው (እያንዳንዱ 1/6) — favorable ማለት አይደለም",
+  "አንድ ውጤት ብቻ የያዘ event = simple event፣ ለምሳሌ {5}"
+ ],
+ "next": "ጥያቄ 8",
+ "hashtags": [
+  "#ማትሪክ",
+  "#EntranceExam",
+  "#Maths",
+  "#Grade12",
+  "#Ethiopia",
+  "#ሒሳብ",
+  "#Probability",
+  "#EUEE"
+ ],
+ "tags": [
+  "2017 ማትሪክ",
+  "ማትሪክ ሒሳብ",
+  "2017 entrance exam",
+  "2017 entrance exam maths",
+  "grade 12 maths",
+  "grade 12 entrance exam",
+  "ethiopian entrance exam",
+  "ethiopian national exam",
+  "matric exam ethiopia",
+  "EUEE",
+  "favorable outcomes",
+  "probability",
+  "sample space",
+  "simple event",
+  "equally likely outcomes",
+  "ፕሮባቢሊቲ በአማርኛ",
+  "ሒሳብ በአማርኛ",
+  "የ12ኛ ክፍል ፈተና",
+  "natural science maths"
+ ],
+ "pinned": "🧠 ቪዲዮውን ከማየታችሁ በፊት የመረጣችሁት የትኛው ነበር? A፣ B፣ C ወይስ D? 👇\nትክክል የመለሳችሁ ❤️ ስጡ። የተሳሳታችሁም አትጨነቁ — «favorable = event-ን የሚያረጋግጡ ውጤቶች፤ equally likely የሁሉም ባህሪ ነው» የሚለውን አስታውሱ!\nቀጣዩ፦ ጥያቄ 8 🔔",
+ "poll_text": "📝 2017 ማትሪክ ሒሳብ (Natural) · ጥያቄ 7\nበrandom experiment ውስጥ favorable outcomes የሚባሉት የትኞቹ ናቸው? 🤔 ምረጡና መልሱን በቪዲዮው እዩ 👇",
+ "poll_opts": [
+  "A · የተወሰነ ውጤትን መከሰት የሚያረጋግጡ",
+  "B · ሁሉንም sample elements የያዙ",
+  "C · አንድ sample element ብቻ የያዙ",
+  "D · የመመረጥ እኩል ዕድል ያላቸው"
+ ],
+ "reply": "ጥሩ ሙከራ ነው! 💪 ቪዲዮው ላይ die ሲወረወር ተከታተሉ — event-ን የሚያበሩት የትኞቹ ቁጥሮች ናቸው? 😉",
+ "shorts_title": "Favorable outcome ማለት ምን? 🎲 2017 ማትሪክ ሒሳብ ጥያቄ 7 · Probability #Shorts",
+ "shorts_desc": "2017 ማትሪክ ሒሳብ ጥያቄ 7 — favorable outcomes የሚባሉት የትኞቹ ናቸው? A፣ B፣ C ወይስ D? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+ "tiktok": "እኩል ዕድል ወይስ event-ን የሚያረጋግጡ? 🎲 የ2017 ማትሪክ ሒሳብ ጥያቄ 7 — favorable outcomes የሚባሉት የትኞቹ ናቸው? A፣ B፣ C ወይስ D? comment ላይ ጻፉ 👇 ጥያቄ 8 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok",
+ "telegram": "📚 የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) — ጥያቄ 7 ተፈታ!\n\n“Which one of the following statements defines favorable outcomes in a random experiment?”\nA. The outcomes that insure the occurrence of a particular result.\nB. The outcomes containing all sample elements.\nC. The outcomes containing only one sample element.\nD. The outcomes that have equal chance of being chosen.\nእኩል ዕድል ወይስ ሌላ? 🤔 አንድ die ወርውረን፣ በsample space፣ በevent እና በP(E) = 3/6 አኒሜሽን፣ በአማርኛ እዩ 👇\n▶️ [LINK]\n\n🔔 ሁሉንም የ2017 ሒሳብ ጥያቄዎች አንድ በአንድ እንፈታለን — ቻናሉን subscribe አድርጉ፣ ለጓደኞቻችሁም አጋሩ!",
+ "thumbs": [
+  {
+   "img": "thumb_A_trap.png",
+   "file": "thumb_A_trap.png",
+   "first": true,
+   "title": "A · ተስማሚ ውጤት ማለት ምን?",
+   "caption": "The tempting option D with 'equal chance' circled in red, two dice and a question mark. The answer is not shown.",
+   "alt": "Thumbnail A: exam banner '2017 ማትሪክ | ENTRANCE EXAM | ሒሳብ · MATHS NATURAL | Q7', 'ተስማሚ ውጤት ማለት ምን?', FAVORABLE OUTCOMES, option D with 'equal chance' circled, two dice and a question mark"
+  },
+  {
+   "img": "thumb_B_versus.png",
+   "file": "thumb_B_versus.png",
+   "title": "B · EQUAL CHANCE ? ENSURE",
+   "caption": "EQUAL CHANCE ? ENSURE, huge, with 'FAVORABLE = ?' and two dice; which one it is stays open.",
+   "alt": "Thumbnail B: exam banner, 'EQUAL CHANCE ? ENSURE' tiles, 'FAVORABLE = ?' and two dice"
+  },
+  {
+   "img": "thumb_C_grid.png",
+   "file": "thumb_C_grid.png",
+   "title": "C · የትኛው ትርጉም ነው?",
+   "caption": "Exam-paper feel: four answer tiles with a question mark, none highlighted.",
+   "alt": "Thumbnail C: exam banner, 'የትኛው ትርጉም ነው?', FAVORABLE OUTCOMES and A B C D tiles with a question mark"
+  }
+ ]
+}

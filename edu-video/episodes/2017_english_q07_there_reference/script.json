@@ -1,0 +1,163 @@
+{
+  "episode": "2017_english_q07_there_reference",
+  "series": "2017_english",
+  "question_no": 7,
+  "title_am": "2017 ማትሪክ እንግሊዝኛ · ጥያቄ 7 — 'there' በአንቀጽ 4 ምንን ያመለክታል? (reference word)",
+  "source": "Grade 12 national exam, English, 2017 E.C. (June/July 2025), booklet 214, Question 7 (Reading Passage I, homelessness) — verbatim from a third-party archive (internal only; see series manifest). Passage text in passage.txt.",
+  "question": {
+    "n": 7,
+    "stem": "What does the word there in paragraph 4, refer to?",
+    "options": {
+      "A": "at a soup kitchen",
+      "B": "at the Salvation Army",
+      "C": "in the street",
+      "D": "in the court"
+    },
+    "key": "C"
+  },
+  "voice_ref_cue": "intro",
+  "cues": {
+    "hook": {
+      "sub": "'there' የትኛውን ቦታ ያመለክታል? the Salvation Army ወይስ the street?",
+      "tts": "ዜር የሚለው ቃል፣ የትኛውን ቦታ ያመለክታል? ሳልቬሽን አርሚን ነው፣ ወይስ ጎዳናውን?"
+    },
+    "intro": {
+      "sub": "የ2017 ማትሪክ እንግሊዝኛ — ጥያቄ 7",
+      "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ እንግሊዝኛ፣ ጥያቄ ቁጥር ሰባት።"
+    },
+    "q1": {
+      "sub": "ያው የ homeless ምንባብ። ¶4 ላይ ያለው 'there' የሚለው ቃል ምንን ያመለክታል (refer to)?",
+      "tts": "ያው የቤት አልባዎቹ ምንባብ። በአንቀጽ አራት፣ ዜር የሚለው ቃል፣ ምንን ያመለክታል?"
+    },
+    "optAB": {
+      "sub": "A · at a soup kitchen  ·  B · at the Salvation Army",
+      "tts": "ኤ፣ ምግብ በሚታደልበት ቦታ። ቢ፣ በሳልቬሽን አርሚ።"
+    },
+    "optCD": {
+      "sub": "C · in the street  ·  D · in the court",
+      "tts": "ሲ፣ በጎዳና ላይ። ዲ፣ በፍርድ ቤት።"
+    },
+    "pause": {
+      "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+      "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "trap": {
+      "sub": "ብዙዎች A ወይም B ይመርጣሉ — ¶3 ላይ የተጠቀሱ ቦታዎች ናቸውና። ግን 'there' ወደ እነሱ ይጠቁማል?",
+      "tts": "ብዙዎች ኤ ወይም ቢን ይመርጣሉ፤ በአንቀጽ ሶስት የተጠቀሱ ቦታዎች ናቸውና። ግን፣ ዜር ወደ እነሱ ይጠቁማል?"
+    },
+    "rule": {
+      "sub": "'there' የተነገረን ቦታ ይጠቁማል — 'The keys are on the table. Leave them there.' → there = on the table",
+      "tts": "ዜር፣ የተነገረን ቦታ ይጠቁማል። ቁልፉ ጠረጴዛ ላይ ነው፤ እዚያው ተወው ብንል፣ እዚያው፣ ጠረጴዛው ላይ ነው።"
+    },
+    "scan": {
+      "sub": "¶4፦ ከ 'there' ወደ ኋላ እናንብብ — በዚያው ዓረፍተ ነገር፣ 4 ቃል ብቻ ወደ ኋላ፦ 'in the street' (በጎዳና ላይ)",
+      "tts": "ከዜር ወደ ኋላ እናንብብ። በዚያው ዓረፍተ ነገር፣ አራት ቃል ብቻ ወደ ኋላ፣ ኢን ዘ ስትሪት አለ፤ በጎዳና ላይ።"
+    },
+    "far": {
+      "sub": "soup kitchen እና Salvation Army ግን ¶3 ላይ ናቸው — ከ80 ቃላት በላይ ወደ ኋላ፤ ጸሐፊው (I) የሰራባቸው ቦታዎች",
+      "tts": "ኤ እና ቢ ግን፣ በአንቀጽ ሶስት ናቸው፤ ከሰማንያ ቃላት በላይ ወደ ኋላ። ጸሐፊው ራሱ የሰራባቸው ቦታዎች ናቸው።"
+    },
+    "swapAB": {
+      "sub": "ምርጫውን በ 'there' ቦታ እናስገባ፦ '…in the street is at the Salvation Army…' — ከጎዳና ወደ ሌላ ቦታ ይዘላል ✗",
+      "tts": "ምርጫውን በዜር ቦታ እናስገባ። ኤ ወይም ቢ ሲገባ፣ ዓረፍተ ነገሩ ከጎዳና፣ ወደ ሌላ ቦታ ይዘላል። አይገጥምም።"
+    },
+    "swapD": {
+      "sub": "D · in the court? ¶2 ላይ ብቻ — 'the courts blame…' የሚወቅሱ ተቋማት እንጂ ሰዎቹ ያሉበት ቦታ አይደለም ✗",
+      "tts": "ዲ፣ ፍርድ ቤት፣ በአንቀጽ ሁለት ብቻ ነው ያለው። እዚያም፣ የሚወቅሱ ተቋማት እንጂ፣ ሰዎቹ ያሉበት ቦታ አይደለም።"
+    },
+    "swapC": {
+      "sub": "C · in the street → '…in the street is in the street because he/she wants to be' — ትርጉሙ አይቀየርም ✓",
+      "tts": "ሲን ስናስገባ ግን፣ ትርጉሙ አይቀየርም። ጎዳና ላይ ያለ ሁሉ፣ ጎዳና ላይ የሆነው ፈልጎ አይደለም።"
+    },
+    "answer": {
+      "sub": "ትክክለኛው መልስ፦ C",
+      "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ ነው።"
+    },
+    "why": {
+      "sub": "A · B ¶3 ላይ — የጸሐፊው ቦታዎች · D ¶4 ውስጥ የለም",
+      "tts": "ኤ የጸሐፊው የስራ ቦታ ነው። ቢም የጸሐፊው የስራ ቦታ ነው። ዲ በአንቀጽ አራት ውስጥ የለም።"
+    },
+    "tip": {
+      "sub": "የፈተና ምክር፦ there · it · they · this → በዚያው ዓረፍተ ነገር ወደ ኋላ ፈልጉ፣ ከዚያ በቦታው አስገብታችሁ ፈትሹ",
+      "tts": "የፈተና ምክር። እንደ ዜር ላለ ቃል፣ በዚያው ዓረፍተ ነገር ወደ ኋላ ፈልጉ። ከዚያ፣ በቦታው አስገብታችሁ ፈትሹ።"
+    },
+    "recap": {
+      "sub": "ማጠቃለያ፦ there = የተነገረ ቦታ · በዚያው ዓረፍተ ነገር ወደ ኋላ ፈልጉ · ¶4 ላይ = in the street",
+      "tts": "ዜር የተነገረን ቦታ ይጠቁማል። በዚያው ዓረፍተ ነገር ወደ ኋላ ፈልጉ። በአንቀጽ አራት ጎዳና ላይ ማለት ነው።"
+    },
+    "next": {
+      "sub": "ቀጣይ ክፍል፦ ጥያቄ 8",
+      "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ስምንትን እንፈታለን። እንዳያመልጣችሁ!"
+    },
+    "outro": {
+      "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+      "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+    },
+    "tt_q": {
+      "sub": "ጥያቄ 7፦ ¶4 ላይ 'there' ምንን ያመለክታል? A፣ B፣ C ወይስ D?",
+      "tts": "ጥያቄ ሰባት። በአንቀጽ አራት፣ ዜር ምንን ያመለክታል?"
+    },
+    "tt_pause": {
+      "sub": "3… 2… 1…",
+      "tts": "ሶስት፣ ሁለት፣ አንድ።"
+    },
+    "tt_scan": {
+      "sub": "ከ 'there' ወደ ኋላ፦ 4 ቃል ብቻ → 'in the street' · ሌሎቹ ¶3 ላይ ናቸው",
+      "tts": "ከዜር ወደ ኋላ እናንብብ። አራት ቃል ብቻ ወደ ኋላ፣ በጎዳና ላይ የሚል ቦታ አለ። ሌሎቹ፣ በሩቅ አንቀጽ ናቸው።"
+    },
+    "tt_test": {
+      "sub": "soup kitchen? Salvation Army? court? ✗ · in the street ✓",
+      "tts": "በቦታው ስናስገባ፣ ሌሎቹ ትርጉሙን ይቀይራሉ። በጎዳና ላይ ግን፣ በትክክል ይገጥማል!"
+    },
+    "tt_tip": {
+      "sub": "አስታውሱ፦ በዚያው ዓረፍተ ነገር ወደ ኋላ ፈልጉ!",
+      "tts": "አስታውሱ። በዚያው ዓረፍተ ነገር፣ ወደ ኋላ ፈልጉ!"
+    },
+    "tt_cta": {
+      "sub": "ጥያቄ 8 ይቀጥላል — follow አድርጉ!",
+      "tts": "ጥያቄ ስምንት ይቀጥላል። ፎሎው አድርጉ!"
+    }
+  },
+  "timelines": {
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "optAB",
+      "optCD",
+      "pause",
+      "trap",
+      "rule",
+      "scan",
+      "far",
+      "swapAB",
+      "swapD",
+      "swapC",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_scan",
+      "tt_test",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
+  },
+  "chapters": {
+    "hook": "መግቢያ (Intro)",
+    "q1": "ጥያቄ 7 እና ወጥመዱ (Question & trap)",
+    "rule": "'there' የሚጠቁመው (Reference words)",
+    "scan": "ወደ ኋላ ማንበብ (Look back in the sentence)",
+    "swapAB": "ምርጫውን በቦታው ማስገባት (Substitution test)",
+    "answer": "መልስ (Answer)",
+    "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+  }
+}
