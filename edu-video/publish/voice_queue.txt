@@ -2,6 +2,8 @@
 # Round 1 fixes not reached before the last run's time limit, then the new Question 7 lessons in airing order.
 2017_geography_q04_resource_governance
 2017_economics_q05_short_run_equilibrium
+2017_chemistry_q07_kc_direction
+2017_physics_q07_p_type
 2017_biology_q07_saliva_starch_test
 2017_maths_natural_q07_favorable_outcomes
 2017_maths_social_q07_sqrt_domain
@@ -10,4 +12,4 @@
 2017_economics_q07_pollution_tax
 2017_geography_q07_antinatalist_success
 2017_history_q07_kaaba_inherit
-# 2026-12-14T18:40Z
+# 2026-12-14T21:25Z
