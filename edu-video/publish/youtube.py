@@ -202,10 +202,24 @@ def list_uploads():
         page = "&pageToken=" + r["nextPageToken"]
 
 
+def list_playlists():
+    """Read-only: the channel's playlists with their ids and video counts."""
+    tok, page = access_token(), ""
+    while True:
+        r, _ = _call("GET", f"{API}/playlists?part=snippet,contentDetails,status&mine=true&maxResults=50{page}", tok)
+        for p in r["items"]:
+            print(p["id"], p["status"]["privacyStatus"], p["contentDetails"]["itemCount"], p["snippet"]["title"])
+        if not r.get("nextPageToken"):
+            break
+        page = "&pageToken=" + r["nextPageToken"]
+
+
 if __name__ == "__main__":
     if len(sys.argv) in (3, 4) and sys.argv[1] == "auth":
         auth(sys.argv[2], sys.argv[3] if len(sys.argv) == 4 else None)
     elif sys.argv[1:] == ["list"]:
         list_uploads()
+        print("\nPlaylists:")
+        list_playlists()
     else:
         sys.exit(__doc__)

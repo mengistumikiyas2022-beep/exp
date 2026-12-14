@@ -11,6 +11,7 @@ on:
     branches: [claude/matric-publisher]
     paths:
       - "edu-video/publish/requests/**.json"
+      - "edu-video/publish/check.txt"   # touch to run a read-only channel listing
   schedule:
     - cron: "0 4 * * *"   # 07:00 in Addis Ababa
   workflow_dispatch:
@@ -64,8 +65,8 @@ jobs:
           TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
         run: python3 publish/run.py --pending 36
 
-      - name: List the channel's videos (read-only)
-        if: always() && steps.due.outputs.eps != ''
+      - name: List the channel's videos and playlists (read-only)
+        if: always()
         continue-on-error: true
         working-directory: edu-video
         env:
