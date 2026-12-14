@@ -208,6 +208,7 @@ def ensure_playlists(series_names, dry_run=True):
     cfg_path = Path(__file__).with_name("config.json")
     cfg = json.loads(cfg_path.read_text()) if cfg_path.exists() else {}
     have, made = cfg.setdefault("playlists", {}), {}
+    existing = None  # the channel's playlists, read once, so nothing already there is made twice
     for s in sorted(set(series_names)):
         if have.get(s):
             continue
@@ -215,6 +216,15 @@ def ensure_playlists(series_names, dry_run=True):
         if not src.exists():
             continue
         info = json.loads(src.read_text())
+        if existing is None:
+            existing = channel_playlists() if not dry_run or _has_token() else []
+        key = info["title"].split("—")[0].split("|")[0].strip()  # e.g. "2017 ማትሪክ ታሪክ"
+        match = next((pid for pid, t in existing if t.split("—")[0].split("|")[0].strip() == key), None)
+        if match:
+            have[s] = made[s] = match
+            if not dry_run:
+                cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=1) + "\n")
+            continue
         body = {"snippet": {"title": info["title"][:150], "description": info.get("intro", "")[:5000],
                             "defaultLanguage": "am"}, "status": {"privacyStatus": "public"}}
         if dry_run:
@@ -224,6 +234,21 @@ def ensure_playlists(series_names, dry_run=True):
         have[s] = made[s] = r["id"]
         cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=1) + "\n")
     return made
+
+
+def _has_token():
+    return bool(os.environ.get("YT_REFRESH_TOKEN"))
+
+
+def channel_playlists():
+    """[(id, title)] of every playlist on the channel, private ones included."""
+    tok, page, out = access_token(), "", []
+    while True:
+        r, _ = _call("GET", f"{API}/playlists?part=snippet&mine=true&maxResults=50{page}", tok)
+        out += [(p["id"], p["snippet"]["title"]) for p in r["items"]]
+        if not r.get("nextPageToken"):
+            return out
+        page = "&pageToken=" + r["nextPageToken"]
 
 
 def list_playlists():

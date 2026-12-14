@@ -36,6 +36,13 @@ Next n per subject = smallest question without `"status": "done"` and without an
 - **Explanation**: why the tempting answer is tempting, why each wrong option fails, a one-line exam rule to remember.
 - **Public-copy rule**: nothing public mentions sources/websites, the Ministry/EAES/NEAEA, AI/TTS, or how videos are made.
 
+- **Right answer, always** (Mike, 2026-12-14): every video teaches the answer that is actually correct, checked
+  against reliable references (textbook, worked reasoning), never just the published key. Where the published key
+  differs, the video and description say so plainly ("some answer keys say X, but…"), without naming the source.
+- **Never-ending review** (Mike, 2026-12-14): each cycle re-reviews and improves what is already made and what is
+  scheduled (answers, explanations, thumbnails, titles, descriptions, playlists, schedule, ads) and logs the fixes
+  here. Nothing is ever "final".
+
 ## Upgrade backlog (top = next)
 1. Shared pronunciation lexicon (`pipeline/lexicon.md` + automatic respelling in tts_amharic.py) built from ASR mishears.
 3. Mascot reactions: the brand dial logo blinks/nods on correct reveal and shakes on the trap (playfulness, consistent identity).
