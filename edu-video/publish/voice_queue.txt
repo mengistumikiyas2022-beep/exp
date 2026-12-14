@@ -1,3 +1,11 @@
 # One episode folder per line; pushing this file makes their narration.
-promo_001_see_it
-# 2026-12-14T08:17:37Z
+# Review round 1: only the cues whose text changed are re-voiced.
+2017_economics_q01_aggregate_demand
+2017_english_q02_writer_tone
+2017_history_q02_homo_valleys
+2017_physics_q03_apparent_weight
+2017_history_q04_hwang_ho
+2017_geography_q06_population_theories
+2017_geography_q04_resource_governance
+2017_economics_q05_short_run_equilibrium
+# 2026-12-14T15:35Z

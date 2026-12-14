@@ -74,16 +74,16 @@
       "tts": "ከላይም ከታችም፣ ኢኮኖሚው ልክ እንደ ኳስ ወደ ሳህኑ ታች፣ ወደዚህ ነጥብ ይንከባለላል።"
     },
     "lras": {
-      "sub": "D፦ ቀጥ ያለው LRAS ከ SRAS ጋር የሚገናኘው ነጥብ AD ላይ አይደለም → ሚዛን አይደለም",
-      "tts": "ዲ ቀጥ ያለውን የረጅም ጊዜ ሰፕላይ ያመጣል። ከአጭር ጊዜ ሰፕላይ ጋር የሚገናኘው፣ ዲማንድ ላይ አይደለም።"
+      "sub": "D፦ ቀጥ ያለው LRAS ያመጣል — እሱ የረጅም ጊዜ ጉዳይ ነው፤ የአጭር ጊዜ ሚዛን ትርጉም AD ∩ SRAS ነው",
+      "tts": "ዲ ቀጥ ያለውን የረጅም ጊዜ ሰፕላይ ያመጣል። እሱ የረጅም ጊዜ ጉዳይ ነው። የአጭር ጊዜ ሚዛን ግን፣ ዲማንድና የአጭር ጊዜ ሰፕላይ የሚገናኙበት ነው።"
     },
     "answer": {
       "sub": "ትክክለኛው መልስ፦ B",
       "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
     },
     "why": {
-      "sub": "A፦ shortage → ምርት ↑ · C፦ ሂደቱን (adjustment) ይገልጻል እንጂ ሚዛኑን አይደለም · D፦ AD የለበትም",
-      "tts": "ኤ ላይ እጥረት ምርትን ይጨምራል። ሲ ሂደቱን ይገልጻል እንጂ ሚዛኑን አይደለም። ዲ ዲማንድ የለበትም።"
+      "sub": "A፦ shortage → ምርት ↑ · C፦ እውነት ነው፣ ግን ሂደቱን (adjustment) ይገልጻል እንጂ ሚዛኑን አይደለም · D፦ የረጅም ጊዜ ጉዳይ",
+      "tts": "ኤ ላይ እጥረት ምርትን ይጨምራል። ሲ እውነት ነው፣ ግን ሂደቱን ይገልጻል እንጂ ሚዛኑን አይደለም። ዲ የረጅም ጊዜ ጉዳይ ነው።"
     },
     "tip": {
       "sub": "የፈተና ምክር፦ short-run equilibrium = AD ∩ SRAS · long-run equilibrium = AD ∩ SRAS ∩ LRAS",
@@ -114,8 +114,8 @@
       "tts": "ከሚዛኑ በላይ ትርፍ ምርት ይኖራል፣ ዋጋው ይወርዳል። ከታች እጥረት ይኖራል፣ ምርት ይጨምራል።"
     },
     "tt_lras": {
-      "sub": "SRAS ከ LRAS ጋር የሚገናኝበት ነጥብ ግን AD ላይ የለም → ሚዛን አይደለም",
-      "tts": "ሰፕላይ ከሰፕላይ የሚገናኝበት ነጥብ ግን፣ ዲማንድ ላይ የለም።"
+      "sub": "LRAS የረጅም ጊዜ ጉዳይ ነው → የአጭር ጊዜ ሚዛን ትርጉም አይደለም",
+      "tts": "የረጅም ጊዜ ሰፕላይ የረጅም ጊዜ ጉዳይ ነው። የአጭር ጊዜ ሚዛን ትርጉም አይደለም።"
     },
     "tt_cta": {
       "sub": "ጥያቄ 6 ይቀጥላል — follow አድርጉ!",
@@ -123,9 +123,39 @@
     }
   },
   "timelines": {
-    "youtube": ["hook", "intro", "q1", "optAB", "optCD", "pause", "trap", "draw", "meet", "above", "fall", "below",
-                "rise", "bowl", "lras", "answer", "why", "tip", "recap", "next", "outro"],
-    "tiktok": ["hook", "tt_q", "tt_pause", "draw", "tt_adjust", "tt_lras", "answer", "tt_cta"]
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "optAB",
+      "optCD",
+      "pause",
+      "trap",
+      "draw",
+      "meet",
+      "above",
+      "fall",
+      "below",
+      "rise",
+      "bowl",
+      "lras",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "draw",
+      "tt_adjust",
+      "tt_lras",
+      "answer",
+      "tt_cta"
+    ]
   },
   "chapters": {
     "hook": "መግቢያ (Intro)",

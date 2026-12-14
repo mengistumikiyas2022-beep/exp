@@ -13,7 +13,7 @@
       "C": "Structural-induced scarcity",
       "D": "Supply-induced scarcity"
     },
-    "key": null
+    "key": "C"
   },
   "voice_ref_cue": "intro",
   "cues": {
@@ -115,9 +115,36 @@
     }
   },
   "timelines": {
-    "youtube": ["hook", "intro", "q1", "optAB", "optCD", "pause", "trap", "pie", "supply", "demand", "structural",
-                "conflict", "match", "answer", "why", "tip", "recap", "next", "outro"],
-    "tiktok": ["hook", "tt_q", "tt_pause", "tt_types", "tt_fence", "answer", "tt_cta"]
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "optAB",
+      "optCD",
+      "pause",
+      "trap",
+      "pie",
+      "supply",
+      "demand",
+      "structural",
+      "conflict",
+      "match",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_types",
+      "tt_fence",
+      "answer",
+      "tt_cta"
+    ]
   },
   "chapters": {
     "hook": "መግቢያ (Intro)",

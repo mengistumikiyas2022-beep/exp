@@ -13,7 +13,7 @@
       "C": "By guaranteeing the dominance of influential minority groups",
       "D": "By prohibiting the practice of environmental impact assessments"
     },
-    "key": null
+    "key": "A"
   },
   "voice_ref_cue": "intro",
   "cues": {
@@ -54,8 +54,8 @@
       "tts": "ይህን ግምገማ መከልከል ግን፣ በሩን መንቀል ነው። ፕሮጀክቱ ሳይፈተሽ፣ ደኑን ያወድማል።"
     },
     "house": {
-      "sub": "Good governance = ጣሪያ፤ ምሰሶዎቹ፦ ተሳትፎ፣ ግልጽነት፣ ተጠያቂነት እና ፍትሐዊነት",
-      "tts": "መልካም አስተዳደር ጣሪያ ነው፣ ምሰሶዎቹም ተሳትፎ፣ ግልጽነት፣ ተጠያቂነትና ፍትሐዊነት ናቸው።"
+      "sub": "Good governance = ጣሪያ፤ ከምሰሶዎቹ አራቱ፦ ተሳትፎ፣ ግልጽነት፣ ተጠያቂነት እና ፍትሐዊነት",
+      "tts": "መልካም አስተዳደር ጣሪያ ነው። ከምሰሶዎቹ አራቱ፣ ተሳትፎ፣ ግልጽነት፣ ተጠያቂነትና ፍትሐዊነት ናቸው።"
     },
     "knock_b": {
       "sub": "B · participation ሲቀንስ → የ 'ተሳትፎ' ምሰሶ ይወድቃል፣ ጣሪያው ያዘነብላል",
@@ -90,8 +90,8 @@
       "tts": "የፈተና ምክር። መልካም አስተዳደር ሲጠየቅ፣ ሰውን የሚያሳትፈውንና ግልጽ የሆነውን ምረጡ።"
     },
     "recap": {
-      "sub": "ማጠቃለያ፦ Good governance = 4 ምሰሶዎች · B፣ C፣ D ያፈርሳሉ · Collaborative management ያቆማል",
-      "tts": "መልካም አስተዳደር በአራት ምሰሶዎች ይቆማል። ሶስቱ ስህተቶች ምሰሶ ያፈርሳሉ። በጋራ ስንሠራ ሁሉም ይቆማሉ።"
+      "sub": "ማጠቃለያ፦ Good governance በምሰሶዎች ይቆማል · B፣ C፣ D ያፈርሳሉ · Collaborative management ያቆማል",
+      "tts": "መልካም አስተዳደር በምሰሶዎች ይቆማል። ሶስቱ ስህተቶች ምሰሶ ያፈርሳሉ። በጋራ ስንሠራ ሁሉም ይቆማሉ።"
     },
     "next": {
       "sub": "ቀጣይ ክፍል፦ ጥያቄ 5",

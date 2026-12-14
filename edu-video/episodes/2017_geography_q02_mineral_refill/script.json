@@ -13,7 +13,7 @@
       "C": "Air",
       "D": "Water"
     },
-    "key": null
+    "key": "B"
   },
   "voice_ref_cue": "intro",
   "cues": {
@@ -115,9 +115,36 @@
     }
   },
   "timelines": {
-    "youtube": ["hook", "intro", "q1", "opts", "pause", "trap", "meters", "water", "air", "soil", "minerals",
-                "ethiopia", "answer", "why", "honest", "tip", "recap", "next", "outro"],
-    "tiktok": ["hook", "tt_q", "tt_pause", "tt_clock", "answer", "tt_tip", "tt_cta"]
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "pause",
+      "trap",
+      "meters",
+      "water",
+      "air",
+      "soil",
+      "minerals",
+      "ethiopia",
+      "answer",
+      "why",
+      "honest",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_clock",
+      "answer",
+      "tt_tip",
+      "tt_cta"
+    ]
   },
   "chapters": {
     "hook": "መግቢያ (Intro)",

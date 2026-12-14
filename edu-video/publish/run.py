@@ -108,6 +108,8 @@ def pending(hours, now=None):
                 if not o:
                     continue
                 o = o if isinstance(o, dict) else {}
+                if o.get("hold"):
+                    continue  # being fixed; released by clearing "hold" once the new render is in
                 if (it["ep"], target) in skip and not o.get("video_id"):
                     continue
                 if o.get("video_id") and (it["ep"], target) not in private_unscheduled():

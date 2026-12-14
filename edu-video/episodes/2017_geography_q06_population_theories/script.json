@@ -13,7 +13,7 @@
       "C": "Population growth is a key to attaining balanced economy development.",
       "D": "Population growth should be discouraged for better economic development."
     },
-    "key": null
+    "key": "C"
   },
   "voice_ref_cue": "intro",
   "cues": {
@@ -46,8 +46,8 @@
       "tts": "ቢና ዲ፣ የተለመደ ሐሳብ ይመስላሉ። ብዙ ሰው፣ ትንሽ ምግብ። ግን፣ ጥያቄው ስለ ራዲካል ንድፈ ሐሳቦች ነው።"
     },
     "map": {
-      "sub": "በዚህ ርዕስ ሶስት አመለካከቶች አሉ፦ pessimistic (ጨለምተኛ)፣ neutral (ገለልተኛ) እና radical",
-      "tts": "በዚህ ርዕስ ላይ፣ ሶስት አመለካከቶች አሉ። ጨለምተኛ፣ ገለልተኛ፣ እና ራዲካል።"
+      "sub": "በዚህ ርዕስ ከሚነሱት አመለካከቶች ሶስቱ፦ pessimistic (ጨለምተኛ)፣ neutral (ገለልተኛ) እና radical",
+      "tts": "በዚህ ርዕስ ላይ ከሚነሱት አመለካከቶች ሶስቱ፣ ጨለምተኛ፣ ገለልተኛ፣ እና ራዲካል ናቸው።"
     },
     "pess": {
       "sub": "Pessimistic (Malthus)፦ ሕዝብ ከምግብ በፍጥነት ያድጋል → ልማት ይጓተታል",

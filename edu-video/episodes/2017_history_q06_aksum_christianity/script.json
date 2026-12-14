@@ -13,7 +13,7 @@
       "C": "It was introduced by Egyptian missionaries and monks.",
       "D": "It led to the weakening of the power of the kings."
     },
-    "key": null
+    "key": "A"
   },
   "voice_ref_cue": "intro",
   "cues": {
@@ -70,8 +70,8 @@
       "tts": "በአምስተኛው ክፍለ ዘመን መጨረሻ፣ ዘጠኙ ቅዱሳን መጡ። መጻሕፍትን ወደ ግዕዝ ተረጎሙ፣ ገዳማትንም መሠረቱ።"
     },
     "curve": {
-      "sub": "ከዚህ በፊት ክርስቲያኖቹ ጥቂት የውጭ ነጋዴዎች ነበሩ · state religion ከሆነ በኋላ በፍጥነት ተስፋፋ",
-      "tts": "ከዚህ በፊት፣ ጥቂት የውጭ ነጋዴዎች ብቻ ክርስቲያን ነበሩ። የመንግሥት ሃይማኖት ከሆነ በኋላ ግን፣ በፍጥነት ተስፋፋ።"
+      "sub": "ከዚህ በፊት ክርስቲያኖቹ ጥቂት የውጭ ነጋዴዎች ነበሩ · state religion ከሆነ በኋላ ከበፊቱ በፍጥነት ተስፋፋ — መጀመሪያ በቤተ መንግሥትና በከተሞች፣ በዘጠኙ ቅዱሳን ደግሞ ወደ ገጠር",
+      "tts": "ከዚህ በፊት፣ ጥቂት የውጭ ነጋዴዎች ብቻ ክርስቲያን ነበሩ። የመንግሥት ሃይማኖት ከሆነ በኋላ ግን፣ ከበፊቱ በፍጥነት ተስፋፋ። መጀመሪያ በቤተ መንግሥትና በከተሞች፣ በዘጠኙ ቅዱሳን ደግሞ ወደ ገጠር።"
     },
     "persecute": {
       "sub": "B? ክርስትና የነገሥታቱ ሃይማኖት ነበር — መንግሥቱ ጠበቀው እንጂ አላሳደደውም",
@@ -122,8 +122,8 @@
       "tts": "ሶርያዊው ፍሬምናጦስ፣ ወደ ቤተ መንግሥት መጣ። ንጉሥ ኢዛናም፣ ክርስትናን የመንግሥት ሃይማኖት አደረገ።"
     },
     "tt_spread": {
-      "sub": "ከዚያ፦ ቤተ መንግሥት → መኳንንት → ከተሞች → ገጠር · በፍጥነት ተስፋፋ",
-      "tts": "ከዚያ፣ ከቤተ መንግሥት ወደ መኳንንት፣ ወደ ከተሞችና ወደ ገጠር በፍጥነት ተስፋፋ።"
+      "sub": "ከዚያ፦ ቤተ መንግሥት → መኳንንት → ከተሞች → ገጠር (በዘጠኙ ቅዱሳን)",
+      "tts": "ከዚያ፣ ከቤተ መንግሥት ወደ መኳንንት፣ ወደ ከተሞች፣ በዘጠኙ ቅዱሳን ደግሞ ወደ ገጠር ተስፋፋ።"
     },
     "tt_others": {
       "sub": "B → መንግሥቱ አላሳደደውም · C → ግብፅ ጳጳሱን ብቻ ሾመች · D → ሥልጣኑን አጠናከረ",
@@ -135,10 +135,41 @@
     }
   },
   "timelines": {
-    "youtube": ["hook", "intro", "q1", "opts", "opts2", "pause", "trap", "voyage", "court", "ezana", "salama",
-                "spread", "saints", "curve", "persecute", "egypt", "kings", "answer", "why", "tip", "recap",
-                "next", "outro"],
-    "tiktok": ["hook", "tt_q", "tt_pause", "tt_story", "tt_spread", "tt_others", "answer", "tt_cta"]
+    "youtube": [
+      "hook",
+      "intro",
+      "q1",
+      "opts",
+      "opts2",
+      "pause",
+      "trap",
+      "voyage",
+      "court",
+      "ezana",
+      "salama",
+      "spread",
+      "saints",
+      "curve",
+      "persecute",
+      "egypt",
+      "kings",
+      "answer",
+      "why",
+      "tip",
+      "recap",
+      "next",
+      "outro"
+    ],
+    "tiktok": [
+      "hook",
+      "tt_q",
+      "tt_pause",
+      "tt_story",
+      "tt_spread",
+      "tt_others",
+      "answer",
+      "tt_cta"
+    ]
   },
   "chapters": {
     "hook": "መግቢያ (Intro)",
