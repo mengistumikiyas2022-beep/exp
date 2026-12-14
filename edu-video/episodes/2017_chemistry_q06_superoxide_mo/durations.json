@@ -138,5 +138,10 @@
   "file": "tt_tip.wav",
   "dur": 4.5,
   "hash": "2c2e0781db"
+ },
+ "keynote": {
+  "file": "keynote.wav",
+  "dur": 18.0,
+  "hash": "62c5ae8a90"
  }
 }

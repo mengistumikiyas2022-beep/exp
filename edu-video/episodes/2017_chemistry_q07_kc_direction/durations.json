@@ -18,5 +18,70 @@
   "file": "tt_pause.wav",
   "dur": 2.1,
   "hash": "67b1fb623d"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 9.38,
+  "hash": "eb639e3555"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 9.03,
+  "hash": "e3b255b7b3"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 11.05,
+  "hash": "49a617757b"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 10.28,
+  "hash": "3fda2cf447"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 8.16,
+  "hash": "d9066d4852"
+ },
+ "k_means": {
+  "file": "k_means.wav",
+  "dur": 7.9,
+  "hash": "481600ddce"
+ },
+ "k_end": {
+  "file": "k_end.wav",
+  "dur": 9.03,
+  "hash": "2fbcfb42c5"
+ },
+ "qc": {
+  "file": "qc.wav",
+  "dur": 10.47,
+  "hash": "02afd19aef"
+ },
+ "rule": {
+  "file": "rule.wav",
+  "dur": 8.62,
+  "hash": "c63d54e1bf"
+ },
+ "missing": {
+  "file": "missing.wav",
+  "dur": 9.02,
+  "hash": "bf365072a0"
+ },
+ "mix1": {
+  "file": "mix1.wav",
+  "dur": 8.86,
+  "hash": "ef5c1c20bb"
+ },
+ "mix2": {
+  "file": "mix2.wav",
+  "dur": 9.25,
+  "hash": "dcb7fb3257"
+ },
+ "mix3": {
+  "file": "mix3.wav",
+  "dur": 8.38,
+  "hash": "2fb5eaa8d6"
  }
 }

@@ -91,8 +91,8 @@
  },
  "curve": {
   "file": "curve.wav",
-  "dur": 12.29,
-  "hash": "f97d6e5cb5"
+  "dur": 20.83,
+  "hash": "2b013615b6"
  },
  "persecute": {
   "file": "persecute.wav",
@@ -136,7 +136,12 @@
  },
  "tt_spread": {
   "file": "tt_spread.wav",
+  "dur": 9.74,
+  "hash": "dbc6803417"
+ },
+ "tt_others": {
+  "file": "tt_others.wav",
   "dur": 8.51,
-  "hash": "47b31b9c67"
+  "hash": "fd446607cd"
  }
 }
