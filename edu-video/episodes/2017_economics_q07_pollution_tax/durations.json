@@ -43,5 +43,80 @@
   "file": "optCD.wav",
   "dur": 7.55,
   "hash": "1af3f3cd9b"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.38,
+  "hash": "8d5ecc3afb"
+ },
+ "river": {
+  "file": "river.wav",
+  "dur": 10.34,
+  "hash": "376ed63a6e"
+ },
+ "cost": {
+  "file": "cost.wav",
+  "dur": 9.02,
+  "hash": "da60f3f960"
+ },
+ "graph": {
+  "file": "graph.wav",
+  "dur": 9.63,
+  "hash": "0ab1d1634b"
+ },
+ "gap": {
+  "file": "gap.wav",
+  "dur": 11.49,
+  "hash": "5dfb297bb9"
+ },
+ "tax": {
+  "file": "tax.wav",
+  "dur": 9.76,
+  "hash": "c4cc7808b6"
+ },
+ "subsidy": {
+  "file": "subsidy.wav",
+  "dur": 8.41,
+  "hash": "46ceddadee"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 7.31,
+  "hash": "449194c964"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 10.57,
+  "hash": "e7c28049d1"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 10.78,
+  "hash": "3bbb368624"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.56,
+  "hash": "13455c41f4"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 6.69,
+  "hash": "55358daa24"
+ },
+ "tt_cost": {
+  "file": "tt_cost.wav",
+  "dur": 7.49,
+  "hash": "8b0da927b5"
+ },
+ "tt_tax": {
+  "file": "tt_tax.wav",
+  "dur": 9.51,
+  "hash": "86ef05e25a"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.19,
+  "hash": "90d2f17ecc"
  }
 }
