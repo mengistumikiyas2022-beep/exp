@@ -118,5 +118,10 @@
   "file": "tt_lab.wav",
   "dur": 10.96,
   "hash": "c7b29b2bb4"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.19,
+  "hash": "90d2f17ecc"
  }
 }
