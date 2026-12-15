@@ -118,5 +118,10 @@
   "file": "tt_tip.wav",
   "dur": 5.14,
   "hash": "8ea434e0a1"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.19,
+  "hash": "90d2f17ecc"
  }
 }

@@ -18,5 +18,30 @@
   "file": "tt_pause.wav",
   "dur": 2.1,
   "hash": "67b1fb623d"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 6.68,
+  "hash": "90e2a69a12"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 6.85,
+  "hash": "5532e580f5"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 8.09,
+  "hash": "fa2ed1b9a2"
+ },
+ "optAB": {
+  "file": "optAB.wav",
+  "dur": 8.23,
+  "hash": "56227b3f8e"
+ },
+ "optCD": {
+  "file": "optCD.wav",
+  "dur": 7.55,
+  "hash": "1af3f3cd9b"
  }
 }
