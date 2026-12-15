@@ -1,11 +1,9 @@
 # One episode folder per line; pushing this file makes their narration.
 # Round 1 fixes not reached before the last run's time limit, then the new Question 7 lessons in airing order.
-2017_biology_q07_saliva_starch_test
-2017_maths_natural_q07_favorable_outcomes
 2017_maths_social_q07_sqrt_domain
 2017_english_q07_there_reference
 2017_sat_q07_humorous
 2017_economics_q07_pollution_tax
 2017_geography_q07_antinatalist_success
 2017_history_q07_kaaba_inherit
-# 2026-12-15T05:30Z (continue after the time limit)
+# 2026-12-15T07:25Z (continue after the time limit)
