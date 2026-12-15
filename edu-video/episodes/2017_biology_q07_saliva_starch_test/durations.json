@@ -68,5 +68,55 @@
   "file": "biuret.wav",
   "dur": 11.03,
   "hash": "c769a8a035"
+ },
+ "lab": {
+  "file": "lab.wav",
+  "dur": 8.35,
+  "hash": "81a0b39036"
+ },
+ "control": {
+  "file": "control.wav",
+  "dur": 9.73,
+  "hash": "1402a3fd52"
+ },
+ "result": {
+  "file": "result.wav",
+  "dur": 10.13,
+  "hash": "19536a5eb0"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 9.07,
+  "hash": "bfd0241e0a"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 11.41,
+  "hash": "dd32e8ad2e"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 7.32,
+  "hash": "def54d3d2e"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.56,
+  "hash": "13455c41f4"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 9.02,
+  "hash": "1c5d80b886"
+ },
+ "tt_saliva": {
+  "file": "tt_saliva.wav",
+  "dur": 5.77,
+  "hash": "21f158a015"
+ },
+ "tt_lab": {
+  "file": "tt_lab.wav",
+  "dur": 10.96,
+  "hash": "c7b29b2bb4"
  }
 }

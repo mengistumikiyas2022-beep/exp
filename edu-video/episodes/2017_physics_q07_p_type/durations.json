@@ -103,5 +103,35 @@
   "file": "tip.wav",
   "dur": 10.59,
   "hash": "4e429957c4"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 9.7,
+  "hash": "54373f706f"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.56,
+  "hash": "13455c41f4"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 7.96,
+  "hash": "bc1da42201"
+ },
+ "tt_hole": {
+  "file": "tt_hole.wav",
+  "dur": 10.78,
+  "hash": "f75990fd0f"
+ },
+ "tt_drift": {
+  "file": "tt_drift.wav",
+  "dur": 6.82,
+  "hash": "b4b90087a7"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.19,
+  "hash": "90d2f17ecc"
  }
 }
