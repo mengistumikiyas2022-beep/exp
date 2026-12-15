@@ -13,5 +13,110 @@
   "file": "tt_pause.wav",
   "dur": 2.1,
   "hash": "67b1fb623d"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 10.78,
+  "hash": "e96c3c64b3"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 8.61,
+  "hash": "6489d4e804"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 9.02,
+  "hash": "b28bc2bbf2"
+ },
+ "opts1": {
+  "file": "opts1.wav",
+  "dur": 7.49,
+  "hash": "239d2b885b"
+ },
+ "opts2": {
+  "file": "opts2.wav",
+  "dur": 9.27,
+  "hash": "fa18271446"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.02,
+  "hash": "7ef36d0b69"
+ },
+ "rule": {
+  "file": "rule.wav",
+  "dur": 10.59,
+  "hash": "9f5d4b0832"
+ },
+ "slider": {
+  "file": "slider.wav",
+  "dur": 9.81,
+  "hash": "1c28479a98"
+ },
+ "parabola": {
+  "file": "parabola.wav",
+  "dur": 9.43,
+  "hash": "9f306e7080"
+ },
+ "roots": {
+  "file": "roots.wav",
+  "dur": 11.27,
+  "hash": "c9618dfcbd"
+ },
+ "algebra": {
+  "file": "algebra.wav",
+  "dur": 11.15,
+  "hash": "6eb224c806"
+ },
+ "semicircle": {
+  "file": "semicircle.wav",
+  "dur": 9.53,
+  "hash": "1253522cc7"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 3.63,
+  "hash": "b980430482"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 6.64,
+  "hash": "61662d30db"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 11.9,
+  "hash": "0321aea128"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 12.03,
+  "hash": "e5fae0a6da"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.56,
+  "hash": "13455c41f4"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 5.07,
+  "hash": "0b99afc2a6"
+ },
+ "tt_rule": {
+  "file": "tt_rule.wav",
+  "dur": 7.94,
+  "hash": "86d05717c2"
+ },
+ "tt_graph": {
+  "file": "tt_graph.wav",
+  "dur": 6.61,
+  "hash": "a30481ad4a"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.19,
+  "hash": "90d2f17ecc"
  }
 }
