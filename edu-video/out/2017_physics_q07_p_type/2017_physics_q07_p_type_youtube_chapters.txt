@@ -1,0 +1,9 @@
+0:00 መግቢያ (Intro)
+0:15 ጥያቄ 7 እና ወጥመዱ (Question & trap)
+1:00 ንጹህ ሲሊከን፦ 4 bonds (Pure silicon)
+1:12 ቦሮን እና hole (Boron makes a hole)
+1:34 hole እንዴት ይንቀሳቀሳል? (Hole motion & current)
+1:53 P-type እና acceptor
+2:05 N-type ቢሆን? እና intrinsic (Contrast)
+2:37 መልስ (Answer)
+2:53 የፈተና ምክር እና ማጠቃለያ (Tip & recap)
