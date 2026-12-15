@@ -18,5 +18,90 @@
   "file": "tt_pause.wav",
   "dur": 2.1,
   "hash": "67b1fb623d"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 8.36,
+  "hash": "b1e1550f3c"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 6.39,
+  "hash": "a5f397eb53"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 10.38,
+  "hash": "f1176d21d5"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 7.77,
+  "hash": "1164cc9499"
+ },
+ "opts2": {
+  "file": "opts2.wav",
+  "dur": 8.38,
+  "hash": "0e93180017"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.66,
+  "hash": "f49e5f4015"
+ },
+ "lattice": {
+  "file": "lattice.wav",
+  "dur": 11.54,
+  "hash": "42cf1a7615"
+ },
+ "boron": {
+  "file": "boron.wav",
+  "dur": 11.03,
+  "hash": "ead7d3d3a4"
+ },
+ "hole": {
+  "file": "hole.wav",
+  "dur": 10.6,
+  "hash": "1d2efd202a"
+ },
+ "hop": {
+  "file": "hop.wav",
+  "dur": 9.05,
+  "hash": "7809e30f6a"
+ },
+ "drift": {
+  "file": "drift.wav",
+  "dur": 9.68,
+  "hash": "0cba2375f0"
+ },
+ "ptype": {
+  "file": "ptype.wav",
+  "dur": 11.21,
+  "hash": "319bfce931"
+ },
+ "ntype": {
+  "file": "ntype.wav",
+  "dur": 12.05,
+  "hash": "6a4d70c780"
+ },
+ "ntype2": {
+  "file": "ntype2.wav",
+  "dur": 9.93,
+  "hash": "43acd2212b"
+ },
+ "intrinsic": {
+  "file": "intrinsic.wav",
+  "dur": 9.7,
+  "hash": "f29368fc09"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 12.04,
+  "hash": "51c4bd79dd"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 10.59,
+  "hash": "4e429957c4"
  }
 }

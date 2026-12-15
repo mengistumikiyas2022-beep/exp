@@ -83,5 +83,45 @@
   "file": "mix3.wav",
   "dur": 8.38,
   "hash": "2fb5eaa8d6"
+ },
+ "same": {
+  "file": "same.wav",
+  "dur": 8.35,
+  "hash": "696b6f70ce"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 10.59,
+  "hash": "46331b0138"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.71,
+  "hash": "865a856205"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 8.38,
+  "hash": "452bffb1ef"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.56,
+  "hash": "13455c41f4"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 6.04,
+  "hash": "d1241a587c"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 3.83,
+  "hash": "9e99ccc3b8"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.19,
+  "hash": "90d2f17ecc"
  }
 }
