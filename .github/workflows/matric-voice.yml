@@ -17,6 +17,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write   # to start the next narration run and the upload check below
 
 jobs:
   voice:
@@ -71,6 +72,7 @@ jobs:
           done
 
       - name: Save the narration
+        id: save
         if: always() && steps.q.outputs.eps != ''
         run: |
           git config user.name "matric-voice"
@@ -80,6 +82,44 @@ jobs:
             git add "edu-video/episodes/$ep/qa_asr.json" 2>/dev/null || true
           done
           if ! git diff --cached --quiet; then
+            echo "saved=1" >> "$GITHUB_OUTPUT"
             git commit -m "Narration for: ${{ steps.q.outputs.eps }}"
             for i in 1 2 3; do git pull --rebase -q origin claude/matric-publisher && git push origin HEAD:claude/matric-publisher && break; sleep 5; done
           fi
+
+      # The 150-minute limit stops a run partway, so a run that saved new narration starts the
+      # next one itself while queued episodes are still unfinished (a run that saved nothing
+      # stops here, so a broken run can't loop). Each run also starts the upload check, so the
+      # day's lessons go up even when GitHub skips the daily scheduled upload run.
+      - name: Keep going
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh workflow run matric-publish.yml --ref "${{ github.event.repository.default_branch }}" || echo "Couldn't start the upload check"
+          [ "${{ steps.save.outputs.saved }}" = "1" ] || { echo "Nothing new saved; not starting another run."; exit 0; }
+          left=$(cd edu-video && python3 - <<'PY'
+          import json, pathlib
+          left = []
+          for line in open("publish/voice_queue.txt"):
+              ep = line.strip()
+              if not ep or ep.startswith("#"):
+                  continue
+              d = pathlib.Path("episodes") / ep
+              try:
+                  cues = json.loads((d / "script.json").read_text())["cues"]
+              except Exception:
+                  continue
+              if not (d / "qa_asr.json").exists() or any(not (d / "audio" / f"{c}.wav").exists() for c in cues):
+                  left.append(ep)
+          print(" ".join(left))
+          PY
+          )
+          if [ -n "$left" ]; then
+            echo "Still to narrate: $left"
+            gh workflow run matric-voice.yml --ref claude/matric-publisher
+          else
+            echo "Every queued episode is narrated."
+          fi
+
