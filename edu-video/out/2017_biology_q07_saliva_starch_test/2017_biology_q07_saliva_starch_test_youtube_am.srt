@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:08,509
+ምራቅ ምግብ መፍጨቱን ለማሳየት — potato + iodine? ወይስ bread + copper sulphate?
+
+2
+00:00:08,766 --> 00:00:17,596
+የ2017 ማትሪክ ባዮሎጂ — ጥያቄ 7። የምራቅ ሙከራ በአኒሜሽን!
+
+3
+00:00:17,833 --> 00:00:29,273
+ተማሪዎች በራሳቸው saliva፣ digestion በአፍ እንደሚጀምር ማረጋገጥ ፈለጉ — የትኛው food እና test solution?
+
+4
+00:00:29,533 --> 00:00:39,763
+A potato + iodine · B meat + Benedict's · C fish + NaOH · D bread + copper sulphate
+
+5
+00:00:40,000 --> 00:00:47,590
+ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…
+
+6
+00:00:47,833 --> 00:00:58,873
+ብዙዎች D ይመርጣሉ — bread starch አለው ፣ ግን copper sulphate ብቻውን sugar አይለይም!
+
+7
+00:00:59,133 --> 00:01:08,643
+saliva ኢንዛይም አለው፦ salivary amylase — starch ን ወደ maltose ይቆርጣል
+
+8
+00:01:08,899 --> 00:01:18,139
+በአፍ ውስጥ የሚጀምረው የ starch ፍጨት ብቻ ነው — protein እና fat በአፍ አይፈጩም
+
+9
+00:01:18,399 --> 00:01:27,909
+ምግቡ starch ሊኖረው ይገባል፦ potato  bread  · meat እና fish = protein
+
+10
+00:01:28,166 --> 00:01:34,786
+test solution፦ iodine → starch (blue-black) · Benedict's → sugar (brick-red)
+
+11
+00:01:35,033 --> 00:01:46,063
+NaOH + copper sulphate አብረው = Biuret test → protein · C እና D ግማሹን ብቻ!
+
+12
+00:01:46,299 --> 00:01:54,649
+ሙከራው፦ የታኘከ potato + saliva → ጥቂት ደቂቃ ይቆያል
+
+13
+00:01:54,899 --> 00:02:04,629
+saliva ያልነካው potato + iodine → blue-black = starch አለ
+
+14
+00:02:04,873 --> 00:02:15,003
+በ saliva የታኘከው potato + iodine → brown ይቀራል → starch ተፈጭቷል = positive result!
+
+15
+00:02:15,246 --> 00:02:18,876
+ትክክለኛው መልስ፦ A · potato and iodine solution
+
+16
+00:02:19,113 --> 00:02:28,183
+B meat → protein · C fish → protein · D copper sulphate ብቻውን sugar አይለይም
+
+17
+00:02:28,446 --> 00:02:39,856
+የፈተና ምክር፦ አፍ = starch ብቻ · starch → iodine · sugar → Benedict's
+
+18
+00:02:40,113 --> 00:02:47,433
+ማጠቃለያ፦ saliva starch ን ይፈጫል · ምግቡ potato · መመርመሪያው iodine
+
+19
+00:02:47,679 --> 00:02:55,239
+ቀጣይ ክፍል፦ ጥያቄ 8
+
+20
+00:02:55,479 --> 00:03:03,559
+መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!

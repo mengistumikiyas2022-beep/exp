@@ -1,0 +1,7 @@
+0:00 መግቢያ (Intro)
+0:17 ጥያቄ 7 እና ወጥመዱ (Question & trap)
+1:07 ሙከራ፦ die · sample space · event
+1:34 Favorable outcomes እና P(E) = 3/6
+1:53 Equally likely · sample space · simple event
+2:15 መልስ (Answer)
+2:25 የፈተና ምክር እና ማጠቃለያ (Tip & recap)
