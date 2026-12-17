@@ -43,9 +43,47 @@ def playlist_for(series):
     return None
 
 
+import re  # noqa: E402
+
+_SUP = str.maketrans("0123456789+-−()n", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁽⁾ⁿ")
+
+
+def _sup(m):
+    t = m.group(1)
+    return t.translate(_SUP) if all(c in "0123456789+-−()n" for c in t) else "^(" + t + ")"
+
+
+_TEX = [(r"\[IMG:[^\]]*\]", "(ስዕሉ በቪዲዮው ውስጥ አለ)"), ("\ufeff", ""),
+        (r"\\mathbb\{R\}", "ℝ"), (r"\\mathbb\{Z\}", "ℤ"), (r"\\mathbb\{N\}", "ℕ"), (r"\\in\b", "∈"),
+        (r"\\le(q)?\b", "≤"), (r"\\ge(q)?\b", "≥"), (r"\\neq?\b", "≠"), (r"\\times\b", "×"), (r"\\cdot\b", "·"),
+        (r"\\pi\b", "π"), (r"\\sqrt\{([^{}]*)\}", r"√(\1)"), (r"\\frac\{([^{}]*)\}\{([^{}]*)\}", r"(\1)/(\2)"),
+        (r"\\left|\\right", ""), (r"\\,|\\;|\\!|\\quad", " "),
+        (r"\\(mathrm|text|mathbf|operatorname|widehat|hat)\{([^{}]*)\}", r"\2"),
+        (r"\\overline\{([^{}]*)\}", lambda m: "".join(c + "\u0305" for c in m.group(1))),
+        (r"\^\{?\\circ\}?", "°"), (r"\\circ\b", "°"), (r"\\angle\b", "∠"), (r"\\cup\b", "∪"), (r"\\cap\b", "∩"),
+        (r"\\infty\b", "∞"), (r"\\(sin|cos|tan|csc|sec|cot|log|ln)\b", r"\1"),
+        (r"\\begin\{[a-z]*matrix\}(.*?)\\end\{[a-z]*matrix\}",
+         lambda m: "[ " + re.sub(r"\s*&\s*", "  ", m.group(1)).replace("\\\\", " ; ").strip() + " ]"),
+        (r"\\begin\{cases\}(.*?)\\end\{cases\}",
+         lambda m: re.sub(r"\s*&\s*", " ", m.group(1)).replace("\\\\", ";").strip()),
+        (r"\^\{([^{}]*)\}", _sup), (r"\^([0-9n])", _sup), (r"_\{([^{}]*)\}", r"(\1)"), (r"\\([{}%&])", r"\1")]
+
+
+def plain(text):
+    """Exam wording as readable text for YouTube: no LaTeX marks, no picture links, no < or >."""
+    for pat, rep in _TEX:
+        text = re.sub(pat, rep, text, flags=re.S)
+    return safe(text.replace("$", ""))
+
+
+def safe(text):
+    """YouTube refuses < and > anywhere in a title or description."""
+    return text.replace("<", "＜").replace(">", "＞")
+
+
 def description(kit, q, chapters, playlist=None):
-    opts = "\n".join(f"{L}. {t}" for L, t in q["options"].items())
-    return (kit["desc_hook"] + "\n\n📌 ጥያቄው (exact exam wording)\n" + q["stem"] + "\n" + opts +
+    opts = "\n".join(f"{L}. {plain(t)}" for L, t in q["options"].items())
+    return safe(kit["desc_hook"] + "\n\n📌 ጥያቄው (exact exam wording)\n" + plain(q["stem"]) + "\n" + opts +
             "\n\n⏸️ መልሱን ከማየታችሁ በፊት ቪዲዮውን አቁሙና ገምቱ — መልሳችሁን comment ላይ ጻፉ 👇"
             "\n\n⏱️ Chapters\n" + chapters +
             "\n\n🧠 በዚህ ቪዲዮ የምትማሩት\n" + "\n".join("• " + b for b in kit["learn"]) +
@@ -108,7 +146,7 @@ def build(ep_name: str) -> dict:
     if problems:
         raise SystemExit(f"{ep_name}: " + "; ".join(problems))
 
-    title = kit["titles"][0]
+    title = safe(kit["titles"][0])
     playlist = playlist_for(kit.get("series"))
     desc = description(kit, q, chapters_txt.read_text().strip(), playlist)
     short_title, short_desc = kit["shorts_title"], kit["shorts_desc"]
