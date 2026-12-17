@@ -1,1 +1,1 @@
-set 2017_physics:_sq.png
+set 2017_chemistry:_sq.png 2017_maths_natural:_sq.png 2017_maths_social:_sq.png 2017_english:_sq.png 2017_sat:_sq.png 2017_economics:_sq.png 2017_geography:_sq.png
