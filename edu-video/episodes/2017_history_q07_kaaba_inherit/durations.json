@@ -13,5 +13,70 @@
   "file": "tt_pause.wav",
   "dur": 2.1,
   "hash": "67b1fb623d"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 9.02,
+  "hash": "e59b648dad"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 11.63,
+  "hash": "601d73f19f"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 10.97,
+  "hash": "39e89af86e"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 8.09,
+  "hash": "e9a44a5a55"
+ },
+ "opts2": {
+  "file": "opts2.wav",
+  "dur": 5.17,
+  "hash": "dda8c9fd55"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.71,
+  "hash": "2812679ed8"
+ },
+ "kaaba": {
+  "file": "kaaba.wav",
+  "dur": 11.07,
+  "hash": "62ffaf2e42"
+ },
+ "conquest": {
+  "file": "conquest.wav",
+  "dur": 11.94,
+  "hash": "75fe9f7f29"
+ },
+ "qibla": {
+  "file": "qibla.wav",
+  "dur": 11.26,
+  "hash": "90c20483bd"
+ },
+ "calendar": {
+  "file": "calendar.wav",
+  "dur": 10.61,
+  "hash": "e11772d054"
+ },
+ "state": {
+  "file": "state.wav",
+  "dur": 11.93,
+  "hash": "37f5755d83"
+ },
+ "raids": {
+  "file": "raids.wav",
+  "dur": 12.55,
+  "hash": "54eefa7dbf"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 3.63,
+  "hash": "bf001689ed"
  }
 }
