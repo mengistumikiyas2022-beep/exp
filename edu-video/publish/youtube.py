@@ -292,23 +292,28 @@ def covers(action, series_names=()):
         print(s, pid, "covers:", json.dumps([{"id": i.get("id"), **i.get("snippet", {})} for i in have], ensure_ascii=False))
         if action != "set":
             continue
-        img = ROOT / "series" / f"{s}_playlist_cover.png"
-        if not img.exists():
-            print("  no cover file", img.name)
+        imgs = [ROOT / "series" / f"{s}_playlist_cover{x}" for x in (".png", ".jpg", "_1080.jpg", "_716.png", "_sq.png")]
+        imgs = [i for i in imgs if i.exists()]
+        if not imgs:
+            print("  no cover file")
             continue
         hero = next((i for i in have if i.get("snippet", {}).get("type") == "hero"), None)
         meta = {"snippet": {"playlistId": pid, "type": "hero"}}
         if hero:
             meta["id"] = hero["id"]
-        boundary = "matric" + secrets.token_hex(8)
-        payload = (f"--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{json.dumps(meta)}\r\n"
-                   f"--{boundary}\r\nContent-Type: image/png\r\n\r\n").encode() + img.read_bytes() + f"\r\n--{boundary}--".encode()
-        try:
-            r, _ = _call("PUT" if hero else "POST", f"{UPLOAD}/playlistImages?part=snippet&uploadType=multipart", tok, payload,
-                         f"multipart/related; boundary={boundary}")
-            print("  set:", "updated" if hero else "added", json.dumps(r.get("snippet", r), ensure_ascii=False))
-        except SystemExit as e:
-            print("  refused:", e)
+        for img in imgs:
+            ctype = "image/jpeg" if img.suffix == ".jpg" else "image/png"
+            boundary = "matric" + secrets.token_hex(8)
+            payload = (f"--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{json.dumps(meta)}\r\n"
+                       f"--{boundary}\r\nContent-Type: {ctype}\r\n\r\n").encode() + img.read_bytes() + f"\r\n--{boundary}--".encode()
+            try:
+                r, _ = _call("PUT" if hero else "POST", f"{UPLOAD}/playlistImages?part=snippet&uploadType=multipart", tok, payload,
+                             f"multipart/related; boundary={boundary}")
+                print("  set:", img.name, "updated" if hero else "added", json.dumps(r.get("snippet", r), ensure_ascii=False))
+                break
+            except SystemExit as e:
+                msg = str(e)
+                print("  refused:", img.name, msg[msg.find('"message"'):][:160].replace("\n", " "))
 
 
 if __name__ == "__main__":
