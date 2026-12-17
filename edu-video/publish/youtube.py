@@ -303,9 +303,13 @@ def covers(action, series_names=()):
             meta["id"] = hero["id"]
         for img in imgs:
             ctype = "image/jpeg" if img.suffix == ".jpg" else "image/png"
+            raw = img.read_bytes()
+            if img.suffix == ".png":   # YouTube judges the shape from width/height given with the image
+                meta["snippet"]["width"] = int.from_bytes(raw[16:20], "big")
+                meta["snippet"]["height"] = int.from_bytes(raw[20:24], "big")
             boundary = "matric" + secrets.token_hex(8)
             payload = (f"--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{json.dumps(meta)}\r\n"
-                       f"--{boundary}\r\nContent-Type: {ctype}\r\n\r\n").encode() + img.read_bytes() + f"\r\n--{boundary}--".encode()
+                       f"--{boundary}\r\nContent-Type: {ctype}\r\n\r\n").encode() + raw + f"\r\n--{boundary}--".encode()
             try:
                 r, _ = _call("PUT" if hero else "POST", f"{UPLOAD}/playlistImages?part=snippet&uploadType=multipart", tok, payload,
                              f"multipart/related; boundary={boundary}")
