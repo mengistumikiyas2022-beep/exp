@@ -278,7 +278,7 @@ def playlist_images(pid, tok):
 
 def covers(action, series_names=()):
     """list: show each playlist's custom cover image (if any).
-    set: upload series/<series>_playlist_cover_sq.png as the cover of that series' playlist
+    set: upload series/<series>_playlist_cover.png (1280x720) as the cover of that series' playlist
     (insert, or update the one already there)."""
     cfg = json.loads(Path(__file__).with_name("config.json").read_text())["playlists"]
     tok = access_token()
@@ -292,9 +292,9 @@ def covers(action, series_names=()):
         print(s, pid, "covers:", json.dumps([{"id": i.get("id"), **i.get("snippet", {})} for i in have], ensure_ascii=False))
         if action != "set":
             continue
-        img = ROOT / "series" / f"{s}_playlist_cover_sq.png"
+        img = ROOT / "series" / f"{s}_playlist_cover.png"
         if not img.exists():
-            print("  no square cover file", img.name)
+            print("  no cover file", img.name)
             continue
         hero = next((i for i in have if i.get("snippet", {}).get("type") == "hero"), None)
         meta = {"snippet": {"playlistId": pid, "type": "hero"}}

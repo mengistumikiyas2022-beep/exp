@@ -19,6 +19,26 @@ _PL = json.loads((_HERE / f"{SID}_playlist.json").read_text())
 _MAN = json.loads((_HERE / f"{SID}.json").read_text())
 YEAR, SUBJ_AM, SUBJ_EN, TOTAL = _PL["year"], _PL["subj_am"], _PL["subj_en"], _PL["total"]
 DONE = {q["n"] for q in _MAN["questions"] if q.get("status") == "done"}
+# Prefer ticking only the questions already public (or scheduled to go public by now) on YouTube.
+_PUB = _HERE.parent / "publish" / "published.jsonl"
+if _PUB.exists():
+    import re
+    from datetime import datetime, timezone
+    _now = datetime.now(timezone.utc).isoformat()
+    _live = set()
+    for _line in _PUB.read_text().splitlines():
+        try:
+            _r = json.loads(_line)
+        except ValueError:
+            continue
+        _m = re.match(rf"{re.escape(SID)}_q(\d+)_", _r.get("ep", ""))
+        _at = (_r.get("result") or {}).get("publish_at") or ""
+        if _m and _r.get("ok") and _r.get("target") == "youtube_main" and _at and _at <= _now:
+            _live.add(int(_m.group(1)))
+    if _live:
+        DONE = _live
+if config.pixel_height >= config.pixel_width * 0.95:   # square render: square frame too
+    config.frame_height = config.frame_width * config.pixel_height / config.pixel_width
 YEL, BLK, LAT, GRN = "#FFD60A", "#05040A", "Noto Sans", "#22C55E"
 
 
@@ -73,4 +93,12 @@ class PlaylistCover(Scene):
             tiles.scale_to_fit_width(w * 0.42)
         tiles.to_edge(RIGHT, buff=0.55)
         tiles.set_y((top - h / 2) / 2)
+        if h >= w * 0.95:   # square cover (YouTube's playlist image is 1:1)
+            left.arrange(DOWN, aligned_edge=ORIGIN, buff=0.2)
+            left.scale_to_fit_width(min(w * 0.86, left.width * 1.55))
+            left.set_x(0).next_to(band, DOWN, buff=0.55)
+            tiles.scale_to_fit_width(w * 0.82)
+            if tiles.height > left.get_bottom()[1] + h / 2 - 0.9:
+                tiles.scale_to_fit_height(left.get_bottom()[1] + h / 2 - 0.9)
+            tiles.set_x(0).set_y((left.get_bottom()[1] - h / 2) / 2)
         self.add(tiles, left, band)
