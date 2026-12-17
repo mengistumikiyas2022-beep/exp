@@ -1,0 +1,33 @@
+# Lists or sets the custom cover image of the ማትሪክ በዓይን playlists.
+# Edit edu-video/publish/covers.txt to run it:  "list"  or  "set <series> <series> ...".
+name: matric-covers
+
+on:
+  push:
+    branches: [claude/matric-publisher]
+    paths:
+      - "edu-video/publish/covers.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/matric-publisher
+          filter: blob:none
+          sparse-checkout: |
+            edu-video/publish
+            edu-video/series
+      - name: Playlist covers
+        working-directory: edu-video
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 publish/youtube.py covers $(grep -v '^\s*#' publish/covers.txt | xargs)

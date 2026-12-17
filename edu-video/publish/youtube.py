@@ -270,11 +270,54 @@ def list_playlists():
         page = "&pageToken=" + r["nextPageToken"]
 
 
+# ---------- playlist covers ----------
+def playlist_images(pid, tok):
+    r, _ = _call("GET", f"{API}/playlistImages?part=snippet&parent={pid}", tok)
+    return r.get("items", [])
+
+
+def covers(action, series_names=()):
+    """list: show each playlist's custom cover image (if any).
+    set: upload series/<series>_playlist_cover_sq.png as the cover of that series' playlist
+    (insert, or update the one already there)."""
+    cfg = json.loads(Path(__file__).with_name("config.json").read_text())["playlists"]
+    tok = access_token()
+    names = list(series_names) or sorted(cfg)
+    for s in names:
+        pid = cfg.get(s)
+        if not pid:
+            print(s, "no playlist yet")
+            continue
+        have = playlist_images(pid, tok)
+        print(s, pid, "covers:", json.dumps([{"id": i.get("id"), **i.get("snippet", {})} for i in have], ensure_ascii=False))
+        if action != "set":
+            continue
+        img = ROOT / "series" / f"{s}_playlist_cover_sq.png"
+        if not img.exists():
+            print("  no square cover file", img.name)
+            continue
+        hero = next((i for i in have if i.get("snippet", {}).get("type") == "hero"), None)
+        meta = {"snippet": {"playlistId": pid, "type": "hero"}}
+        if hero:
+            meta["id"] = hero["id"]
+        boundary = "matric" + secrets.token_hex(8)
+        payload = (f"--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{json.dumps(meta)}\r\n"
+                   f"--{boundary}\r\nContent-Type: image/png\r\n\r\n").encode() + img.read_bytes() + f"\r\n--{boundary}--".encode()
+        try:
+            r, _ = _call("PUT" if hero else "POST", f"{UPLOAD}/playlistImages?part=snippet&uploadType=multipart", tok, payload,
+                         f"multipart/related; boundary={boundary}")
+            print("  set:", "updated" if hero else "added", json.dumps(r.get("snippet", r), ensure_ascii=False))
+        except SystemExit as e:
+            print("  refused:", e)
+
+
 if __name__ == "__main__":
     if len(sys.argv) in (3, 4) and sys.argv[1] == "auth":
         auth(sys.argv[2], sys.argv[3] if len(sys.argv) == 4 else None)
     elif len(sys.argv) > 2 and sys.argv[1] == "ensure-playlists":
         print(json.dumps(ensure_playlists(sys.argv[2:], dry_run=False), ensure_ascii=False, indent=1))
+    elif len(sys.argv) > 2 and sys.argv[1] == "covers":
+        covers(sys.argv[2], sys.argv[3:])
     elif sys.argv[1:] == ["list"]:
         list_uploads()
         print("\nPlaylists:")
