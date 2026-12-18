@@ -64,6 +64,8 @@ def access_token():
                     grant_type="refresh_token", refresh_token=os.environ["TT_REFRESH_TOKEN"]))
     if t.get("refresh_token") and t["refresh_token"] != os.environ["TT_REFRESH_TOKEN"]:
         print("::warning::TikTok issued a new refresh token; update the TT_REFRESH_TOKEN secret before it expires.")
+    if "access_token" not in t:
+        raise SystemExit(f"TikTok didn't accept the keys: {t.get('error_description') or t.get('error') or t}")
     return t["access_token"]
 
 
