@@ -25,6 +25,7 @@ AUTH = "https://www.tiktok.com/v2/auth/authorize/"
 TOKEN = "https://open.tiktokapis.com/v2/oauth/token/"
 INIT = "https://open.tiktokapis.com/v2/post/publish/inbox/video/init/"
 STATUS = "https://open.tiktokapis.com/v2/post/publish/status/fetch/"
+USER = "https://open.tiktokapis.com/v2/user/info/?fields=open_id,display_name"
 CHUNK = 10_000_000  # TikTok: 5-64 MB chunks; a file under 64 MB may go as one chunk
 
 
@@ -66,6 +67,15 @@ def access_token():
     return t["access_token"]
 
 
+def whoami():
+    """Checks the keys: prints the TikTok account they post to, or what TikTok refused."""
+    r = _req("GET", USER, headers={"Authorization": f"Bearer {access_token()}"})
+    u = r.get("data", {}).get("user", {})
+    if not u:
+        raise SystemExit(f"TikTok said: {r.get('error')}")
+    print("Connected to TikTok account:", u.get("display_name"))
+
+
 def chunks(size):
     if size <= 64_000_000:
         return size, 1
@@ -102,6 +112,8 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if a == ["auth-url"]:
         auth_url()
+    elif a == ["whoami"]:
+        whoami()
     elif len(a) == 2 and a[0] == "exchange":
         exchange(a[1])
     else:

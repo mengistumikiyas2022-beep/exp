@@ -1,0 +1,31 @@
+# Checks that the TikTok keys work: prints the TikTok account name they post to. Nothing is uploaded.
+# Run it by pushing a change to edu-video/publish/tiktok_check.txt.
+name: matric-tiktok-check
+
+on:
+  push:
+    branches: [claude/matric-publisher]
+    paths:
+      - "edu-video/publish/tiktok_check.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/matric-publisher
+          filter: blob:none
+          sparse-checkout: edu-video/publish
+      - name: TikTok keys
+        working-directory: edu-video
+        env:
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+        run: python3 publish/tiktok.py whoami

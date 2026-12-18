@@ -1,0 +1,2 @@
+# Any push of this file checks the TikTok keys (prints the account name only).
+check 1
