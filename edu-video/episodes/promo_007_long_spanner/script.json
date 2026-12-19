@@ -1,53 +1,53 @@
 {
-  "episode": "promo_007_long_spanner",
-  "series": "promo",
-  "title_am": "ማትሪክ በዓይን · Daily promo 7 — why a long spanner loosens a tight nut (torque)",
-  "source": "Channel promo, no exam item. Physics: turning effect (moment, torque) = force x perpendicular distance from the pivot. For the same turning effect, doubling the distance halves the force needed. The longer spanner isn't stronger; the hand is further from the nut.",
-  "voice_ref_cue": "brand",
-  "cues": {
-    "hook": {
-      "sub": "የጠበቀ ብሎን በአጭር መፍቻ አልፈታ አለ? 🔧",
-      "tts": "የጠበቀ ብሎን፣ በአጭር መፍቻ አልፈታ አለ?"
-    },
-    "ask": {
-      "sub": "ረጅም መፍቻ ለምን በቀላሉ ይፈታዋል?",
-      "tts": "ረጅም መፍቻ፣ ለምን በቀላሉ ይፈታዋል?"
-    },
-    "wrong": {
-      "sub": "ብዙዎች፦ ረጅሙ መፍቻ ጠንካራ ስለሆነ ነው ይላሉ… አይደለም!",
-      "tts": "ብዙዎች፣ ረጅሙ መፍቻ ጠንካራ ስለሆነ ነው ይላሉ። አይደለም!"
-    },
-    "see": {
-      "sub": "በዓይን እንየው፦ የሚያዞረው ኃይል = ኃይል × ርቀት → ርቀቱ በእጥፍ ሲጨምር የሚያስፈልገው ኃይል በግማሽ ይቀንሳል",
-      "tts": "በዓይን እንየው። የሚያዞረው ኃይል፣ ኃይል ጊዜ ርቀት ነው። ርቀቱ በእጥፍ ሲጨምር፣ የሚያስፈልገው ኃይል በግማሽ ይቀንሳል።"
-    },
-    "brand": {
-      "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
-      "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
-    },
-    "subjects": {
-      "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
-      "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
-    },
-    "family": {
-      "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
-      "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
-    },
-    "cta": {
-      "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
-      "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
-    }
+ "episode": "promo_007_long_spanner",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 7 — why a long spanner loosens a tight nut (torque)",
+ "source": "Channel promo, no exam item. Physics: turning effect (moment, torque) = force x perpendicular distance from the pivot. For the same turning effect, doubling the distance halves the force needed. The longer spanner isn't stronger; the hand is further from the nut.",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "የጠበቀ ብሎን በአጭር መፍቻ አልፈታ አለ? 🔧",
+   "tts": "የጠበቀ ብሎን፣ በአጭር መፍቻ አልፈታ አለ?"
   },
-  "timelines": {
-    "tiktok": [
-      "hook",
-      "ask",
-      "wrong",
-      "see",
-      "brand",
-      "subjects",
-      "family",
-      "cta"
-    ]
+  "ask": {
+   "sub": "ረጅም መፍቻ ለምን በቀላሉ ይፈታዋል?",
+   "tts": "ረጅም መፍቻ፣ ለምን በቀላሉ ይፈታዋል?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች፦ ረጅሙ መፍቻ ጠንካራ ስለሆነ ነው ይላሉ… አይደለም!",
+   "tts": "ብዙዎች፣ ረጅሙ መፍቻ ጠንካራ ስለሆነ ነው ይላሉ። አይደለም!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ ርቀቱ በእጥፍ ሲሆን የሚያስፈልገው ኃይል በግማሽ ይቀንሳል",
+   "tts": "በዓይን እንየው። የሚያዞረው ኃይል፣ ኃይል ጊዜ ርቀት ነው። ርቀቱ በእጥፍ ሲጨምር፣ የሚያስፈልገው ኃይል በግማሽ ይቀንሳል።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
   }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
 }

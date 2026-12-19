@@ -19,7 +19,7 @@ CX = L["cx"]
 
 class Base(P1.Promo):
     EPISODE = HERE
-    EASY = "ቀላል ነው… 😎"
+    EASY = "ቀላል ነው…"
     OOPS = "ብዙዎች ይሳሳታሉ!"
     HEAD = "EVERYDAY"
 
@@ -90,7 +90,7 @@ def person():
 class TikTok(TikTokBase):
     HEAD = "TAXI"
     EASY = "ታክሲው ቆመ…"
-    OOPS = "ወደ ፊት ወደቅን! 😵"
+    OOPS = "ወደ ፊት ወደቅን!"
 
     def beat_ask(self, c):
         self.drop(self.card, rt=c.t(0.08))
@@ -98,7 +98,7 @@ class TikTok(TikTokBase):
         p = person().move_to(t[1].get_center() + DOWN * 0.1)
         self.play(FadeIn(t), FadeIn(p), run_time=c.t(0.12))
         self.play(VGroup(t, p).animate.shift(RIGHT * 1.0), run_time=c.t(0.2), rate_func=linear)
-        q = am("ማን ገፋን? 🤔", 56, color=C_ACC, weight=BOLD).move_to(UP * 1.3 + RIGHT * CX)
+        q = am("ማን ገፋን?", 56, color=C_ACC, weight=BOLD).move_to(UP * 1.3 + RIGHT * CX)
         self.play(FadeIn(q, scale=0.6), run_time=c.t(0.12))
         self.play(Indicate(q, color=C_ACC, scale_factor=1.15), run_time=c.left(0.6))
         self.t, self.p, self.q = t, p, q
@@ -111,7 +111,7 @@ class TikTok(TikTokBase):
         self.drop(self.wrong_g, rt=c.t(0.06))
         v = Arrow(self.p.get_center(), self.p.get_center() + RIGHT * 1.2, color=C_P, buff=0, stroke_width=8)
         self.play(GrowArrow(v), run_time=c.t(0.1))
-        stop = am("STOP 🛑", 40, color=C_BAD, weight=BOLD).next_to(self.t, UP, buff=0.2)
+        stop = am("STOP", 40, color=C_BAD, weight=BOLD).next_to(self.t, UP, buff=0.2)
         self.sfx("boing", -10)
         self.play(FadeIn(stop), run_time=c.t(0.08))
         self.play(self.p.animate.shift(RIGHT * 1.3).rotate(-0.5), v.animate.shift(RIGHT * 1.3), run_time=c.t(0.25))

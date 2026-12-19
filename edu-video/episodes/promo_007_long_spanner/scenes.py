@@ -19,7 +19,7 @@ CX = L["cx"]
 
 class Base(P1.Promo):
     EPISODE = HERE
-    EASY = "ቀላል ነው… 😎"
+    EASY = "ቀላል ነው…"
     OOPS = "ብዙዎች ይሳሳታሉ!"
     HEAD = "EVERYDAY"
 
@@ -82,18 +82,18 @@ def spanner(length):
 
 class TikTok(TikTokBase):
     HEAD = "GARAGE"
-    EASY = "ጠበቀ… 😤"
+    EASY = "ጠበቀ…"
     OOPS = "አልፈታ አለ!"
 
     def beat_ask(self, c):
         self.drop(self.card, rt=c.t(0.08))
         a = spanner(2.0).move_to(UP * 4.0 + RIGHT * (CX - 1.2))
         b = spanner(4.0).move_to(UP * 2.4 + RIGHT * (CX - 0.2))
-        la = am("አጭር 😩", 34, color=INK, weight=BOLD).next_to(a, RIGHT, buff=0.3)
-        lb = am("ረጅም 😎", 34, color=C_GOOD, weight=BOLD).next_to(b, DOWN, buff=0.25)
+        la = am("አጭር", 34, color=INK, weight=BOLD).next_to(a, RIGHT, buff=0.3)
+        lb = am("ረጅም", 34, color=C_GOOD, weight=BOLD).next_to(b, DOWN, buff=0.25)
         self.play(FadeIn(a), FadeIn(la), run_time=c.t(0.15))
         self.play(FadeIn(b), FadeIn(lb), run_time=c.t(0.15))
-        q = am("ለምን? 🤔", 56, color=C_ACC, weight=BOLD).move_to(UP * 0.7 + RIGHT * CX)
+        q = am("ለምን?", 56, color=C_ACC, weight=BOLD).move_to(UP * 0.7 + RIGHT * CX)
         self.play(FadeIn(q, scale=0.6), run_time=c.t(0.12))
         self.play(Indicate(q, color=C_ACC, scale_factor=1.15), run_time=c.left(0.6))
         self.ask_g, self.q = VGroup(a, b, la, lb), q

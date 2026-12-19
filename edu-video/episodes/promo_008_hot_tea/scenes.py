@@ -19,7 +19,7 @@ CX = L["cx"]
 
 class Base(P1.Promo):
     EPISODE = HERE
-    EASY = "ቀላል ነው… 😎"
+    EASY = "ቀላል ነው…"
     OOPS = "ብዙዎች ይሳሳታሉ!"
     HEAD = "EVERYDAY"
 
@@ -84,18 +84,18 @@ def cup(color, label):
 class TikTok(TikTokBase):
     HEAD = "TEA"
     EASY = "ስኳር ጨመርን…"
-    OOPS = "ቀዝቃዛው ዘገየ! 🐢"
+    OOPS = "ቀዝቃዛው ዘገየ!"
 
     def beat_ask(self, c):
         self.drop(self.card, rt=c.t(0.08))
-        hot = cup(C_HOT, "ትኩስ 🔥").move_to(UP * 3.2 + RIGHT * (CX - 1.6))
-        cold = cup(C_COLD, "ቀዝቃዛ 🧊").move_to(UP * 3.2 + RIGHT * (CX + 1.6))
+        hot = cup(C_HOT, "ትኩስ").move_to(UP * 3.2 + RIGHT * (CX - 1.6))
+        cold = cup(C_COLD, "ቀዝቃዛ").move_to(UP * 3.2 + RIGHT * (CX + 1.6))
         self.play(FadeIn(hot), FadeIn(cold), run_time=c.t(0.12))
         cubes = VGroup(*[Square(side_length=0.45, fill_color=C_SUG, fill_opacity=1, stroke_width=0).move_to(g[0].get_center() + DOWN * 0.7) for g in (hot, cold)])
         self.sfx("pop", -12)
         self.play(FadeIn(cubes, shift=DOWN * 0.4), run_time=c.t(0.12))
         self.play(cubes[0].animate.scale(0.15).set_opacity(0.2), cubes[1].animate.scale(0.8), run_time=c.t(0.3))
-        q = am("ሙቀቱ ምን አደረገ? 🤔", 52, color=C_ACC, weight=BOLD).move_to(UP * 0.9 + RIGHT * CX)
+        q = am("ሙቀቱ ምን አደረገ?", 52, color=C_ACC, weight=BOLD).move_to(UP * 0.9 + RIGHT * CX)
         fit(q, 6.6)
         self.play(FadeIn(q, scale=0.6), run_time=c.t(0.1))
         self.play(Indicate(q, color=C_ACC, scale_factor=1.15), run_time=c.left(0.6))
@@ -108,7 +108,7 @@ class TikTok(TikTokBase):
     def beat_see(self, c):
         self.drop(self.ask_g, self.wrong_g, rt=c.t(0.06))
         boxes = []
-        for dx, col, lab in ((-1.6, C_HOT, "ትኩስ 🔥"), (1.6, C_COLD, "ቀዝቃዛ 🧊")):
+        for dx, col, lab in ((-1.6, C_HOT, "ትኩስ"), (1.6, C_COLD, "ቀዝቃዛ")):
             b = Square(side_length=2.8, stroke_color=col, stroke_width=5).move_to(UP * 3.0 + RIGHT * (CX + dx))
             t = am(lab, 32, color=col, weight=BOLD).next_to(b, UP, buff=0.15)
             boxes.append(VGroup(b, t))

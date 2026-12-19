@@ -19,7 +19,7 @@ CX = L["cx"]
 
 class Base(P1.Promo):
     EPISODE = HERE
-    EASY = "ቀላል ነው… 😎"
+    EASY = "ቀላል ነው…"
     OOPS = "ብዙዎች ይሳሳታሉ!"
     HEAD = "EVERYDAY"
 
@@ -75,8 +75,8 @@ C_D = "#38BDF8"
 
 class TikTok(TikTokBase):
     HEAD = "MARKET"
-    EASY = "ዝናብ ጠፋ… 🌤️"
-    OOPS = "ዋጋ ጨመረ! 📈"
+    EASY = "ዝናብ ጠፋ…"
+    OOPS = "ዋጋ ጨመረ!"
 
     def beat_ask(self, c):
         self.drop(self.card, rt=c.t(0.08))
@@ -85,7 +85,7 @@ class TikTok(TikTokBase):
         self.play(FadeIn(tags[0], shift=UP * 0.2), run_time=c.t(0.15))
         self.sfx("pop", -12)
         self.play(FadeIn(tags[1], shift=UP * 0.2), run_time=c.t(0.15))
-        q = am("ለምን? 🤔", 60, color=C_ACC, weight=BOLD).move_to(UP * 1.3 + RIGHT * CX)
+        q = am("ለምን?", 60, color=C_ACC, weight=BOLD).move_to(UP * 1.3 + RIGHT * CX)
         self.play(FadeIn(q, scale=0.6), run_time=c.t(0.12))
         self.play(Indicate(q, color=C_ACC, scale_factor=1.15), run_time=c.left(0.6))
         self.tags, self.q = tags, q
@@ -107,11 +107,17 @@ class TikTok(TikTokBase):
         self.play(FadeIn(ax), FadeIn(py), FadeIn(qx), Create(d), Create(s), FadeIn(dl), FadeIn(sl), run_time=c.t(0.15))
         e1 = Dot(line_intersection(d.get_start_and_end(), s.get_start_and_end()), color=WHITE, radius=0.1)
         self.play(FadeIn(e1, scale=0.5), run_time=c.t(0.06))
-        s2 = s.copy().shift(LEFT * 1.3)
-        sl2 = lat("S₂", 32, color=C_BAD, weight=BOLD).next_to(s2.get_end(), RIGHT, buff=0.1)
+        k = 2.8 / 3.7
+        s2 = Line(o + RIGHT * 0.5 + UP * (0.4 + 1.2 * k), o + RIGHT * 3.0 + UP * 3.2, color=C_BAD, stroke_width=7)
+        sl2 = lat("S2", 32, color=C_BAD, weight=BOLD).next_to(s2.get_end(), RIGHT, buff=0.1)
         self.sfx("whoosh", -12)
-        self.play(Transform(s, s2.set_color(C_BAD)), Transform(sl, sl2), run_time=c.t(0.2))
+        self.play(Transform(s, s2), Transform(sl, sl2), run_time=c.t(0.2))
         e2 = Dot(line_intersection(d.get_start_and_end(), s2.get_start_and_end()), color=C_BAD, radius=0.12)
-        up = Arrow(e1.get_center(), e1.get_center() + UP * (e2.get_center()[1] - e1.get_center()[1]), buff=0, color=C_BAD, stroke_width=8)
-        self.play(FadeIn(e2, scale=0.5), GrowArrow(up), run_time=c.t(0.12))
-        self.finish_see(c, "አቅርቦት ↓ → ዋጋ ↑", DOWN * 1.4 + RIGHT * CX)
+        p1 = DashedLine(e1.get_center(), [o[0], e1.get_center()[1], 0], color=WHITE, stroke_width=3)
+        p2 = DashedLine(e2.get_center(), [o[0], e2.get_center()[1], 0], color=C_BAD, stroke_width=3)
+        l1 = lat("P1", 28, color=WHITE, weight=BOLD).next_to(p1.get_end(), LEFT, buff=0.12)
+        l2 = lat("P2", 28, color=C_BAD, weight=BOLD).next_to(p2.get_end(), LEFT, buff=0.12)
+        up = Arrow(p1.get_end() + LEFT * 0.75, p2.get_end() + LEFT * 0.75, buff=0, color=C_BAD, stroke_width=8, max_tip_length_to_length_ratio=0.5)
+        self.play(FadeIn(e2, scale=0.5), Create(p1), Create(p2), FadeIn(l1), FadeIn(l2), run_time=c.t(0.12))
+        self.play(GrowArrow(up), run_time=c.t(0.08))
+        self.finish_see(c, "አቅርቦት ↓ → ዋጋ ↑", DOWN * 1.0 + RIGHT * CX)

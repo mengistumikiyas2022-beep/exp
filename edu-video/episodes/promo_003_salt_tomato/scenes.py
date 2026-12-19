@@ -19,7 +19,7 @@ CX = L["cx"]
 
 class Base(P1.Promo):
     EPISODE = HERE
-    EASY = "ቀላል ነው… 😎"
+    EASY = "ቀላል ነው…"
     OOPS = "ብዙዎች ይሳሳታሉ!"
     HEAD = "EVERYDAY"
 
@@ -76,8 +76,8 @@ C_SALT = "#F8FAFC"
 
 class TikTok(TikTokBase):
     HEAD = "SALAD"
-    EASY = "ጨው ጨመርን… 🧂"
-    OOPS = "ውሃ ወጣ! 💧"
+    EASY = "ጨው ጨመርን…"
+    OOPS = "ውሃ ወጣ!"
 
     def beat_ask(self, c):
         self.drop(self.card, rt=c.t(0.08))
@@ -89,7 +89,7 @@ class TikTok(TikTokBase):
         self.sfx("pop", -12)
         self.play(LaggedStart(*[d.animate.shift(DOWN * 1.2) for d in salt], lag_ratio=0.03), FadeIn(salt), run_time=c.t(0.2))
         puddle = Ellipse(width=4.6, height=0.6, fill_color=C_WATER, fill_opacity=0.55, stroke_width=0).move_to(plate.get_center() + DOWN * 0.35)
-        q = am("💧 ከየት መጣ?", 56, color=C_ACC, weight=BOLD).move_to(UP * 1.4 + RIGHT * CX)
+        q = am("ከየት መጣ?", 56, color=C_ACC, weight=BOLD).move_to(UP * 1.4 + RIGHT * CX)
         self.play(FadeIn(puddle), FadeIn(q, scale=0.6), run_time=c.t(0.2))
         self.play(Indicate(q, color=C_ACC, scale_factor=1.15), run_time=c.left(0.6))
         self.ask_g = VGroup(plate, slices, salt, puddle)
@@ -107,7 +107,7 @@ class TikTok(TikTokBase):
         lab = lat("cell", 30, color="#22C55E", weight=BOLD).next_to(cell, UP, buff=0.15)
         water = VGroup(*[Dot(radius=0.09, color=C_WATER).move_to(cell.get_center() + RIGHT * np.random.uniform(-1.2, 1.2) + UP * np.random.uniform(-0.9, 0.9)) for _ in range(18)])
         salt = VGroup(*[Square(side_length=0.16, fill_color=C_SALT, fill_opacity=1, stroke_width=0).move_to(cen + RIGHT * np.random.uniform(1.0, 3.0) + UP * np.random.uniform(-1.1, 1.1)) for _ in range(14)])
-        sl = am("ጨው 🧂", 30, color=C_SALT, weight=BOLD).next_to(salt, UP, buff=0.2)
+        sl = am("ጨው", 30, color=C_SALT, weight=BOLD).next_to(salt, UP, buff=0.2)
         self.play(FadeIn(cell), FadeIn(lab), FadeIn(water), FadeIn(salt), FadeIn(sl), run_time=c.t(0.15))
         movers = water[:11]
         self.sfx("whoosh", -12)
@@ -115,4 +115,4 @@ class TikTok(TikTokBase):
                   cell.animate.stretch(0.82, 0), run_time=c.t(0.3))
         arr = Arrow(cell.get_right() + LEFT * 0.2, cen + RIGHT * 1.6, color=C_WATER, buff=0.05, stroke_width=8)
         self.play(GrowArrow(arr), run_time=c.t(0.08))
-        self.finish_see(c, "Osmosis 💧→🧂", DOWN * 0.3 + RIGHT * CX)
+        self.finish_see(c, "Osmosis", DOWN * 0.3 + RIGHT * CX)

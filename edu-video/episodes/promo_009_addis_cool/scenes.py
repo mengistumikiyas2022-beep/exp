@@ -19,7 +19,7 @@ CX = L["cx"]
 
 class Base(P1.Promo):
     EPISODE = HERE
-    EASY = "ቀላል ነው… 😎"
+    EASY = "ቀላል ነው…"
     OOPS = "ብዙዎች ይሳሳታሉ!"
     HEAD = "EVERYDAY"
 
@@ -76,17 +76,17 @@ C_LAND = "#16A34A"
 
 class TikTok(TikTokBase):
     HEAD = "WEATHER"
-    EASY = "ወደ ድሬዳዋ ጉዞ… 🚌"
-    OOPS = "ሞቀ! 🥵"
+    EASY = "ወደ ድሬዳዋ ጉዞ…"
+    OOPS = "ሞቀ!"
 
     def beat_ask(self, c):
         self.drop(self.card, rt=c.t(0.08))
-        a = am("አዲስ አበባ · ቀዝቃዛ 🧥", 40, color=C_HI, weight=BOLD)
-        d = am("ድሬዳዋ · ሞቃት 🥵", 40, color=C_LO, weight=BOLD)
+        a = am("አዲስ አበባ · ቀዝቃዛ", 40, color=C_HI, weight=BOLD)
+        d = am("ድሬዳዋ · ሞቃት", 40, color=C_LO, weight=BOLD)
         g = VGroup(a, d).arrange(DOWN, buff=0.5).move_to(UP * 3.3 + RIGHT * CX)
         self.play(FadeIn(a, shift=UP * 0.2), run_time=c.t(0.15))
         self.play(FadeIn(d, shift=UP * 0.2), run_time=c.t(0.15))
-        q = am("ለምን? 🤔", 60, color=C_ACC, weight=BOLD).move_to(UP * 1.2 + RIGHT * CX)
+        q = am("ለምን?", 60, color=C_ACC, weight=BOLD).move_to(UP * 1.2 + RIGHT * CX)
         self.play(FadeIn(q, scale=0.6), run_time=c.t(0.1))
         self.play(Indicate(q, color=C_ACC, scale_factor=1.15), run_time=c.left(0.6))
         self.ask_g, self.q = g, q
@@ -108,11 +108,11 @@ class TikTok(TikTokBase):
         ld = am("ድሬዳዋ\n1200 m", 28, color=C_LO, weight=BOLD).next_to(pd, UP, buff=0.15)
         self.sfx("pop", -12)
         self.play(FadeIn(pa), FadeIn(la), FadeIn(pd), FadeIn(ld), run_time=c.t(0.15))
-        br = BraceBetweenPoints(pd.get_center() + RIGHT * 0.5, pd.get_center() + RIGHT * 0.5 + UP * 1.8, direction=RIGHT, color=INK)
-        bt = lat("≈ 1150 m", 30, color=INK, weight=BOLD).next_to(br, RIGHT, buff=0.1)
-        fit(VGroup(br, bt), 1.6)
-        self.play(FadeIn(br), FadeIn(bt), run_time=c.t(0.12))
-        rule = am("ከፍታ +1000 m → ሙቀት −6.5°C", 34, color=C_ACC, weight=BOLD).move_to(DOWN * 0.4 + RIGHT * CX)
+        lvl = DashedLine(pd.get_center(), [pa.get_center()[0], pd.get_center()[1], 0], color=C_LO, stroke_width=3)
+        h = DoubleArrow([pa.get_center()[0], pd.get_center()[1], 0], pa.get_center() + DOWN * 0.15, buff=0, color=INK, stroke_width=5, tip_length=0.2)
+        bt = lat("≈ 1150 m", 30, color=INK, weight=BOLD).next_to(h, LEFT, buff=0.15)
+        self.play(Create(lvl), GrowFromCenter(h), FadeIn(bt), run_time=c.t(0.12))
+        rule = am("ከፍታ +1000 m → ሙቀት −6.5°C", 34, color=C_ACC, weight=BOLD).move_to(DOWN * 0.1 + RIGHT * CX)
         fit(rule, 6.6)
         self.play(Write(rule), run_time=c.t(0.15))
-        self.finish_see(c, "≈ 7°C ይቀዘቅዛል 🧥", DOWN * 1.6 + RIGHT * CX)
+        self.finish_see(c, "≈ 7°C ይቀዘቅዛል", DOWN * 1.15 + RIGHT * CX)

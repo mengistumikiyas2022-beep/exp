@@ -19,7 +19,7 @@ CX = L["cx"]
 
 class Base(P1.Promo):
     EPISODE = HERE
-    EASY = "ቀላል ነው… 😎"
+    EASY = "ቀላል ነው…"
     OOPS = "ብዙዎች ይሳሳታሉ!"
     HEAD = "EVERYDAY"
 
@@ -81,7 +81,7 @@ def bar(h, color, label):
 
 class TikTok(TikTokBase):
     HEAD = "SALE"
-    EASY = "ወደ 100 ይመለሳል… 😎"
+    EASY = "ወደ 100 ይመለሳል…"
 
     def beat_ask(self, c):
         self.drop(self.card, rt=c.t(0.08))
@@ -116,4 +116,4 @@ class TikTok(TikTokBase):
         self.play(GrowFromEdge(b2, DOWN), FadeIn(l2), FadeIn(n2), run_time=c.t(0.2))
         self.sfx("pop", -12)
         self.play(GrowFromEdge(b3, DOWN), FadeIn(l3), FadeIn(n3), run_time=c.t(0.25))
-        self.finish_see(c, "96 ብር ✅", DOWN * 2.6 + RIGHT * CX)
+        self.finish_see(c, "96 ብር", DOWN * 2.6 + RIGHT * CX)
