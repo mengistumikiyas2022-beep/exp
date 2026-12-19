@@ -1,0 +1,53 @@
+{
+  "episode": "promo_005_taxi_brake",
+  "series": "promo",
+  "title_am": "ማትሪክ በዓይን · Daily promo 5 — why we lurch forward when the taxi brakes (inertia)",
+  "source": "Channel promo, no exam item. Physics: Newton's first law. When the minibus brakes, the seat and floor slow down with it, but the passenger's body keeps moving forward at the old speed until a force (seat belt, seat, hand on the rail) slows it. Nothing pushes the passenger forward.",
+  "voice_ref_cue": "brand",
+  "cues": {
+    "hook": {
+      "sub": "ታክሲ በድንገት ሲቆም… ሁላችንም ወደ ፊት እንወድቃለን 🚐",
+      "tts": "ታክሲ በድንገት ሲቆም፣ ሁላችንም ወደ ፊት እንወድቃለን።"
+    },
+    "ask": {
+      "sub": "ወደ ፊት የገፋን ማን ነው?",
+      "tts": "ወደ ፊት የገፋን፣ ማን ነው?"
+    },
+    "wrong": {
+      "sub": "ብዙዎች፦ ታክሲው ገፋን ይላሉ… ግን ማንም አልገፋንም!",
+      "tts": "ብዙዎች፣ ታክሲው ገፋን ይላሉ። ግን ማንም አልገፋንም!"
+    },
+    "see": {
+      "sub": "በዓይን እንየው፦ ታክሲው ቆመ፤ ሰውነታችን ግን መሄዱን ቀጠለ → Inertia · የኒውተን 1ኛ ሕግ",
+      "tts": "በዓይን እንየው። ታክሲው ቆመ። ሰውነታችን ግን፣ በነበረበት ፍጥነት መሄዱን ቀጠለ። ይሄ ኢነርሻ ነው፤ የኒውተን አንደኛ ሕግ።"
+    },
+    "brand": {
+      "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+      "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+    },
+    "subjects": {
+      "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+      "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+    },
+    "family": {
+      "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+      "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+    },
+    "cta": {
+      "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+      "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+    }
+  },
+  "timelines": {
+    "tiktok": [
+      "hook",
+      "ask",
+      "wrong",
+      "see",
+      "brand",
+      "subjects",
+      "family",
+      "cta"
+    ]
+  }
+}

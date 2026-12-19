@@ -1,0 +1,53 @@
+{
+ "episode": "promo_008_hot_tea",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 8 — sugar dissolves faster in hot tea (particle kinetic energy)",
+ "source": "Channel promo, no exam item. Chemistry: in hot water the water particles have more kinetic energy and move faster, so they hit the sugar crystals harder and more often and pull particles away faster. Hot water dissolves sugar faster (and can hold more of it).",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "ስኳር በትኩስ ሻይ ውስጥ ቶሎ ይሟሟል… በቀዝቃዛው ግን ይዘገያል ☕",
+   "tts": "ስኳር በትኩስ ሻይ ውስጥ ቶሎ ይሟሟል። በቀዝቃዛው ግን ይዘገያል።"
+  },
+  "ask": {
+   "sub": "ሙቀቱ ምን አደረገ?",
+   "tts": "ሙቀቱ ምን አደረገ?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች፦ ሙቀቱ ስኳሩን አቀለጠው ይላሉ… ግን አልቀለጠም!",
+   "tts": "ብዙዎች፣ ሙቀቱ ስኳሩን አቀለጠው ይላሉ። ግን አልቀለጠም!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ በሙቀት የውሃ ቅንጣቶች ፈጥነው ይንቀሳቀሳሉ → ስኳሩን ቶሎ ይበትኑታል · Kinetic energy",
+   "tts": "በዓይን እንየው። በሙቀት፣ የውሃ ቅንጣቶች ፈጥነው ይንቀሳቀሳሉ። ስኳሩን ደጋግመው እየመቱ ቶሎ ይበትኑታል።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
+}

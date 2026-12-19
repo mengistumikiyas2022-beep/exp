@@ -1,0 +1,53 @@
+{
+  "episode": "promo_006_tomato_price",
+  "series": "promo",
+  "title_am": "ማትሪክ በዓይን · Daily promo 6 — why tomatoes cost more when the rain fails (supply)",
+  "source": "Channel promo, no exam item. Economics: less rain means a smaller harvest, so supply falls (the supply curve shifts left). Demand stays about the same, so the market price rises and the quantity sold falls.",
+  "voice_ref_cue": "brand",
+  "cues": {
+    "hook": {
+      "sub": "ዝናብ ሲጠፋ… የቲማቲም ዋጋ ይጨምራል 🍅📈",
+      "tts": "ዝናብ ሲጠፋ፣ የቲማቲም ዋጋ ይጨምራል።"
+    },
+    "ask": {
+      "sub": "ለምን?",
+      "tts": "ለምን?"
+    },
+    "wrong": {
+      "sub": "ብዙዎች፦ ነጋዴዎች ስለፈለጉ ብቻ ነው ይላሉ… ግን ገበያው ራሱ ያሳየናል!",
+      "tts": "ብዙዎች፣ ነጋዴዎች ስለፈለጉ ብቻ ነው ይላሉ። ግን ገበያው ራሱ ያሳየናል!"
+    },
+    "see": {
+      "sub": "በዓይን እንየው፦ ምርት ቀነሰ → አቅርቦት (Supply) ቀነሰ → ፍላጎት ያው ነው → ዋጋ ጨመረ",
+      "tts": "በዓይን እንየው። ምርት ሲቀንስ፣ አቅርቦት ይቀንሳል። ፍላጎት ግን ያው ነው። ስለዚህ ዋጋ ይጨምራል።"
+    },
+    "brand": {
+      "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+      "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+    },
+    "subjects": {
+      "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+      "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+    },
+    "family": {
+      "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+      "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+    },
+    "cta": {
+      "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+      "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+    }
+  },
+  "timelines": {
+    "tiktok": [
+      "hook",
+      "ask",
+      "wrong",
+      "see",
+      "brand",
+      "subjects",
+      "family",
+      "cta"
+    ]
+  }
+}

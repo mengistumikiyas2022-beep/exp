@@ -1,9 +1,17 @@
 # One episode folder per line; pushing this file makes their narration.
 # Round 1 fixes not reached before the last run's time limit, then the new Question 7 lessons in airing order.
-2017_maths_social_q07_sqrt_domain
-2017_english_q07_there_reference
-2017_sat_q07_humorous
-2017_economics_q07_pollution_tax
-2017_geography_q07_antinatalist_success
-2017_history_q07_kaaba_inherit
+# 2017_maths_social_q07_sqrt_domain
+# 2017_english_q07_there_reference
+# 2017_sat_q07_humorous
+# 2017_economics_q07_pollution_tax
+# 2017_geography_q07_antinatalist_success
+# 2017_history_q07_kaaba_inherit
 # 2026-12-15T07:45Z (runs now continue by themselves after the time limit)
+# 2026-12-19T20:55Z daily promos 3 to 9 (Dec 21 to 27)
+promo_003_salt_tomato
+promo_004_price_trap
+promo_005_taxi_brake
+promo_006_tomato_price
+promo_007_long_spanner
+promo_008_hot_tea
+promo_009_addis_cool

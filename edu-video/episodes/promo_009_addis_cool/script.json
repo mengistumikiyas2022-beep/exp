@@ -1,0 +1,53 @@
+{
+ "episode": "promo_009_addis_cool",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 9 — why Addis is cooler than Dire Dawa (temperature falls with altitude)",
+ "source": "Channel promo, no exam item. Geography: air temperature drops on average about 6.5 °C for every 1000 m of height (normal lapse rate). Addis Ababa is about 2,350 m above sea level and Dire Dawa about 1,200 m, so Addis is roughly 7 °C cooler on average, though both are in the tropics.",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "ከአዲስ አበባ ወደ ድሬዳዋ ስትሄዱ… ሙቀቱ ይጨምራል 🌡️",
+   "tts": "ከአዲስ አበባ ወደ ድሬዳዋ ስትሄዱ፣ ሙቀቱ ይጨምራል።"
+  },
+  "ask": {
+   "sub": "ሁለቱም ኢትዮጵያ ውስጥ ናቸው፤ ለምን ይለያያሉ?",
+   "tts": "ሁለቱም ኢትዮጵያ ውስጥ ናቸው። ለምን ይለያያሉ?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች፦ ድሬዳዋ ለፀሐይ ስለሚቀርብ ነው ይላሉ… አይደለም!",
+   "tts": "ብዙዎች፣ ድሬዳዋ ለፀሐይ ስለሚቀርብ ነው ይላሉ። አይደለም!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ በየ1000 ሜትር ከፍታ ሙቀት 6.5°C ገደማ ይቀንሳል → አዲስ አበባ በ1150 ሜትር ገደማ ትበልጣለች",
+   "tts": "በዓይን እንየው። በየአንድ ሺህ ሜትር ከፍታ፣ ሙቀት ስድስት ነጥብ አምስት ዲግሪ ገደማ ይቀንሳል። አዲስ አበባ፣ ከድሬዳዋ በአንድ ሺህ መቶ ሃምሳ ሜትር ገደማ ከፍ ትላለች።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
+}
