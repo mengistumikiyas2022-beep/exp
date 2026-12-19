@@ -1,0 +1,17 @@
+{
+ "approved": {
+  "by": "Mike",
+  "message_id": "cmsg_017ib68MFWSjVKM38VLZKwWP7DnufwTxoroWaLUDXwAR4H",
+  "at": "2026-12-19T20:32:26Z",
+  "what": "Yes to posting promo 2 (the injera Short) publicly on Dec 20 at 6 PM Addis, with the title and description shown to him in the task thread."
+ },
+ "items": [
+  {
+   "ep": "promo_002_injera",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-20T15:00:00Z"
+   }
+  }
+ ]
+}
