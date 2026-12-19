@@ -1,0 +1,28 @@
+Mon Dec 21 12:30  long   2017 ማትሪክ ፊዚክስ ጥያቄ 4 | Wheel and Axle Efficiency = MA ÷ VR
+Mon Dec 21 16:30  long   2017 ማትሪክ ኬሚስትሪ ጥያቄ 4 | Ostwald Process — HNO₃ የሚሰራበት Catalyst የትኛው ነው? Fe ወይስ Pt?
+Mon Dec 21 19:00  long   2017 ማትሪክ ባዮሎጂ ጥያቄ 4 | Osmosis · ድንች በ Hypertonic እና Hypotonic
+Mon Dec 21 21:00  long   2017 ማትሪክ ሒሳብ ጥያቄ 4 | Coefficient of Mean Deviation about the Median | Grade 12
+Tue Dec 22 12:30  long   2017 ማትሪክ ሒሳብ ጥያቄ 4 | Cofactor of a 3×3 matrix entry | Grade 12 Maths (Social)
+Tue Dec 22 16:30  long   2017 ማትሪክ እንግሊዝኛ ጥያቄ 4 | ጸሐፊው የግል ልምዱን ለምን ጠቀሰ? | Grade 12 English Reading
+Tue Dec 22 19:00  long   2017 ማትሪክ SAT ጥያቄ 4 | AUTOMOBILE : GARAGE ; ? : Hangar Analogy
+Tue Dec 22 21:00  long   2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 4 | Short-run aggregate supply curve | SRAS በአማርኛ
+Wed Dec 23 12:30  long   2017 ማትሪክ ጂኦግራፊ ጥያቄ 4 | Good Governance የተፈጥሮ ሀብት | Grade 12
+Wed Dec 23 16:30  long   2017 ማትሪክ ታሪክ ጥያቄ 4 | የጥንቷ ቻይና ሥልጣኔ መነሻ የት ነው? Hwang Ho ወይስ Yellow River? | Grade 12 History
+Wed Dec 23 19:00  long   2017 ማትሪክ ፊዚክስ ጥያቄ 5 | Collision · Momentum Conservation
+Wed Dec 23 21:00  long   2017 ማትሪክ ኬሚስትሪ ጥያቄ 5 | Reaction Rate — Solid reactants ላይ የማይሰራው Factor የትኛው ነው?
+Thu Dec 24 12:30  long   2017 ማትሪክ ባዮሎጂ ጥያቄ 5 | Balanced Diet · ስጋ የሌለበት ምግብ ምን ይጎድለዋል?
+Thu Dec 24 16:30  long   2017 ማትሪክ ሒሳብ ጥያቄ 5 | Which one is an Irrational Number? | Grade 12
+Thu Dec 24 19:00  long   2017 ማትሪክ ሒሳብ ጥያቄ 5 | Recurring decimal → Geometric series | Grade 12 Maths (Social)
+Thu Dec 24 21:00  long   2017 ማትሪክ እንግሊዝኛ ጥያቄ 5 | 'haggard' ማለት ምን? | Grade 12 English Vocabulary in Context
+Fri Dec 25 12:30  long   2017 ማትሪክ SAT ጥያቄ 5 | PHONEY ተመሳሳይ ቃል (Synonym) በአማርኛ
+Fri Dec 25 16:30  long   2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 5 | Short-run equilibrium | AD እና SRAS በአማርኛ
+Fri Dec 25 19:00  long   2017 ማትሪክ ጂኦግራፊ ጥያቄ 5 | ባህላዊ የግጭት አፈታት | Grade 12
+Fri Dec 25 21:00  long   2017 ማትሪክ ታሪክ ጥያቄ 5 | ግብፅ፣ ሜሶፖታሚያና ቻይና በጋራ የነበራቸው ስኬት? | Grade 12 History
+Sat Dec 26 12:30  long   2017 ማትሪክ ፊዚክስ ጥያቄ 6 | Magnetic Field of a Straight Wire
+Sat Dec 26 16:30  long   2017 ማትሪክ ኬሚስትሪ ጥያቄ 6 | O₂⁻ Molecular Orbital Electron Configuration — π* ውስጥ ስንት electrons?
+Sat Dec 26 19:00  long   2017 ማትሪክ ባዮሎጂ ጥያቄ 6 | Small Intestine · HCl ወይስ Bile? | Grade 12
+Sat Dec 26 21:00  long   2017 ማትሪክ ሒሳብ ጥያቄ 6 | Which Function is this Graph? sin, cos, sec, csc | Grade 12
+Sun Dec 27 12:30  long   2017 ማትሪክ ሒሳብ ጥያቄ 6 | Linear Programming: Max & Min of z = 3x + y | Grade 12 Maths (Social)
+Sun Dec 27 16:30  long   2017 ማትሪክ እንግሊዝኛ ጥያቄ 6 | 'content' ማለት ምን? | Grade 12 English Synonym in Context
+Sun Dec 27 19:00  long   2017 ማትሪክ SAT ጥያቄ 6 | THEFT ተመሳሳይ ቃል (Synonym) በአማርኛ
+Sun Dec 27 21:00  long   2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 6 | Surplus ወይስ Shortage? | AD እና SRAS በአማርኛ
