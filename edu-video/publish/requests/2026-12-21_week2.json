@@ -1,0 +1,207 @@
+{
+ "approved": {
+  "by": "Mike",
+  "message_id": "cmsg_017ib68MFWSjVKM38VLZKwWPBtahZUMx5hAbz7tbt2Qfou",
+  "at": "2026-12-19T20:34:11Z",
+  "what": "Yes to 'Should I schedule week 2?': 28 long lessons, Dec 21 to 27, 4 a day at 12:30, 16:30, 19:00 and 21:00 Addis, as proposed."
+ },
+ "items": [
+  {
+   "ep": "2017_physics_q04_wheel_axle",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-21T09:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_chemistry_q04_ostwald_platinum",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-21T13:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_biology_q04_potato_osmosis",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-21T16:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_natural_q04_mean_deviation",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-21T18:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_social_q04_cofactor",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-22T09:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_english_q04_personal_experience",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-22T13:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_sat_q04_analogy_hangar",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-22T16:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_economics_q04_sras_curve",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-22T18:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_geography_q04_resource_governance",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-23T09:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_history_q04_hwang_ho",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-23T13:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_physics_q05_block_collision",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-23T16:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_chemistry_q05_reaction_rate",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-23T18:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_biology_q05_balanced_diet",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-24T09:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_natural_q05_irrational",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-24T13:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_social_q05_geometric_decimal",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-24T16:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_english_q05_haggard",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-24T18:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_sat_q05_phoney",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-25T09:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_economics_q05_short_run_equilibrium",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-25T13:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_geography_q05_indigenous_conflict",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-25T16:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_history_q05_writing_systems",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-25T18:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_physics_q06_wire_field",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-26T09:30:00Z",
+    "video_id": "3_GrbH1gzg0"
+   }
+  },
+  {
+   "ep": "2017_chemistry_q06_superoxide_mo",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-26T13:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_biology_q06_bile_emulsify",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-26T16:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_natural_q06_sine_graph",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-26T18:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_social_q06_linear_programming",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-27T09:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_english_q06_content",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-27T13:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_sat_q06_theft",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-27T16:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_economics_q06_price_adjustment",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-27T18:00:00Z"
+   }
+  }
+ ]
+}
