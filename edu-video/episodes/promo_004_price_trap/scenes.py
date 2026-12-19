@@ -99,7 +99,7 @@ class TikTok(TikTokBase):
 
     def beat_see(self, c):
         self.drop(self.steps, self.wrong_g, rt=c.t(0.06))
-        base = DOWN * 0.4
+        base = UP * 0.4
         k = 0.03
         b1 = Rectangle(width=1.3, height=100 * k, fill_color=C_ACCENT, fill_opacity=0.85, stroke_color=WHITE, stroke_width=3)
         b2 = Rectangle(width=1.3, height=120 * k, fill_color=C_UP, fill_opacity=0.85, stroke_color=WHITE, stroke_width=3)
@@ -116,4 +116,4 @@ class TikTok(TikTokBase):
         self.play(GrowFromEdge(b2, DOWN), FadeIn(l2), FadeIn(n2), run_time=c.t(0.2))
         self.sfx("pop", -12)
         self.play(GrowFromEdge(b3, DOWN), FadeIn(l3), FadeIn(n3), run_time=c.t(0.25))
-        self.finish_see(c, "96 ብር", DOWN * 2.6 + RIGHT * CX)
+        self.finish_see(c, "96 ብር", DOWN * 0.75 + RIGHT * CX)
