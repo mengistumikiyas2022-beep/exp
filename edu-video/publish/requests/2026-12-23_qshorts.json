@@ -1,0 +1,178 @@
+{
+ "approved": {
+  "by": "Mike",
+  "message_id": "cmsg_017ib68MFWSjVKM38VLZKwWP9cw9gnNfaKnQPnjuygieBw",
+  "at": "2026-12-22T08:52:42Z",
+  "what": "Schedule them: yes to 'Should I schedule the 24 question Shorts for Dec 23 to 28?' Lesson vertical cuts (youtube_short) for week 2 lessons Dec 22-27, the day after each lesson at 08:00, 11:00, 14:00 and 17:00 Addis."
+ },
+ "items": [
+  {
+   "ep": "2017_maths_social_q04_cofactor",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-23T05:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_english_q04_personal_experience",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-23T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_sat_q04_analogy_hangar",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-23T11:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_economics_q04_sras_curve",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-23T14:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_geography_q04_resource_governance",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-24T05:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_history_q04_hwang_ho",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-24T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_physics_q05_block_collision",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-24T11:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_chemistry_q05_reaction_rate",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-24T14:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_biology_q05_balanced_diet",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-25T05:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_natural_q05_irrational",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-25T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_social_q05_geometric_decimal",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-25T11:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_english_q05_haggard",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-25T14:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_sat_q05_phoney",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-26T05:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_economics_q05_short_run_equilibrium",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-26T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_geography_q05_indigenous_conflict",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-26T11:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_history_q05_writing_systems",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-26T14:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_physics_q06_wire_field",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-27T05:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_chemistry_q06_superoxide_mo",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-27T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_biology_q06_bile_emulsify",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-27T11:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_natural_q06_sine_graph",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-27T14:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_social_q06_linear_programming",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-28T05:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_english_q06_content",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-28T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_sat_q06_theft",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-28T11:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_economics_q06_price_adjustment",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-28T14:00:00Z"
+   }
+  }
+ ]
+}
