@@ -10,6 +10,7 @@ on:
     branches: [claude/chombe-kids]
     paths:
       - "kids/queue.txt"
+  workflow_dispatch:
 
 concurrency:
   group: chombe-kids
@@ -61,10 +62,12 @@ jobs:
           for ep in ${{ steps.q.outputs.eps }}; do
             echo "::group::$ep narration"
             python kids/pipeline/tts.py "kids/episodes/$ep"
-            if ! python kids/pipeline/qa_asr.py "kids/episodes/$ep"; then
+            ok=0
+            for try in 1 2 3; do
+              if python kids/pipeline/qa_asr.py "kids/episodes/$ep"; then ok=1; break; fi
               python kids/pipeline/tts.py "kids/episodes/$ep" --retry-flagged
-              python kids/pipeline/qa_asr.py "kids/episodes/$ep" || echo "Some lines still flagged in $ep (see qa_asr.json)"
-            fi
+            done
+            [ $ok = 1 ] || python kids/pipeline/qa_asr.py "kids/episodes/$ep" || echo "Some lines still flagged in $ep (see qa_asr.json)"
             echo "::endgroup::"
           done
 

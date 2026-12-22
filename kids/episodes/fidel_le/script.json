@@ -1,298 +1,298 @@
 {
-  "id": "fidel_le",
-  "series": "fidel",
-  "title_am": "ለ ሉ ሊ ላ ሌ ል ሎ",
-  "title_en": "The ለ (Le) Family",
-  "letters": [
-    "ለ",
-    "ሉ",
-    "ሊ",
-    "ላ",
-    "ሌ",
-    "ል",
-    "ሎ"
-  ],
-  "voices": {
-    "chombe": "female, child, high pitch"
+ "id": "fidel_le",
+ "series": "fidel",
+ "title_am": "ለ ሉ ሊ ላ ሌ ል ሎ",
+ "title_en": "The ለ (Le) Family",
+ "letters": [
+  "ለ",
+  "ሉ",
+  "ሊ",
+  "ላ",
+  "ሌ",
+  "ል",
+  "ሎ"
+ ],
+ "voices": {
+  "chombe": "female, child, high pitch"
+ },
+ "cues": {
+  "hello": {
+   "tts": "ሰላም ልጆች! እኔ ቾምቤ ነኝ።",
+   "sub": "ሰላም ልጆች! እኔ ቾምቤ ነኝ።",
+   "en": "Hello kids! I'm Chombe.",
+   "seed": 11
   },
-  "cues": {
-    "hello": {
-      "tts": "ሰላም ልጆች! እኔ ቾምቤ ነኝ።",
-      "sub": "ሰላም ልጆች! እኔ ቾምቤ ነኝ።",
-      "en": "Hello kids! I'm Chombe.",
-      "seed": 8
-    },
-    "friend": {
-      "tts": "ይሄ ደግሞ ጓደኛዬ ቡቡ ነው። ቡቡ፣ ሰላም በል!",
-      "sub": "ይሄ ደግሞ ጓደኛዬ ቡቡ ነው። ቡቡ፣ ሰላም በል!",
-      "en": "And this is my friend Bubu. Bubu, say hello!"
-    },
-    "today": {
-      "tts": "ዛሬ፣ የ ለ ቤተሰብን አብረን እንማራለን።",
-      "sub": "ዛሬ የ«ለ» ቤተሰብን አብረን እንማራለን።",
-      "en": "Today we'll learn the ለ family together."
-    },
-    "seven": {
-      "tts": "ለ ሰባት ልጆች አሉት። እንያቸው!",
-      "sub": "«ለ» ሰባት ልጆች አሉት። እንያቸው!",
-      "en": "ለ has seven children. Let's meet them!"
-    },
-    "l1": {
-      "tts": "ለ",
-      "sub": "ለ",
-      "en": "le",
-      "seed": 8
-    },
-    "l2": {
-      "tts": "ሉ",
-      "sub": "ሉ",
-      "en": "lu",
-      "seed": 8
-    },
-    "l3": {
-      "tts": "ሊ",
-      "sub": "ሊ",
-      "en": "li"
-    },
-    "l4": {
-      "tts": "ላ",
-      "sub": "ላ",
-      "en": "la"
-    },
-    "l5": {
-      "tts": "ሌ",
-      "sub": "ሌ",
-      "en": "lé"
-    },
-    "l6": {
-      "tts": "ል",
-      "sub": "ል",
-      "en": "l"
-    },
-    "l7": {
-      "tts": "ሎ",
-      "sub": "ሎ",
-      "en": "lo",
-      "seed": 8
-    },
-    "together": {
-      "tts": "አሁን ከእኔ ጋር በሉ!",
-      "sub": "አሁን ከእኔ ጋር በሉ!",
-      "en": "Now say it with me!"
-    },
-    "row": {
-      "tts": "ለ፣ ሉ፣ ሊ፣ ላ፣ ሌ፣ ል፣ ሎ።",
-      "sub": "ለ ሉ ሊ ላ ሌ ል ሎ",
-      "en": "le, lu, li, la, lé, l, lo"
-    },
-    "q_la": {
-      "tts": "በ ላ የሚጀምር ቃል ማን ያውቃል?",
-      "sub": "በ«ላ» የሚጀምር ቃል ማን ያውቃል?",
-      "en": "Who knows a word that starts with ላ?"
-    },
-    "a_la": {
-      "tts": "ላም! ላሟ ወተት ትሰጠናለች።",
-      "sub": "ላም! ላሟ ወተት ትሰጠናለች።",
-      "en": "Cow! The cow gives us milk.",
-      "seed": 8
-    },
-    "q_lo": {
-      "tts": "በ ሎ የሚጀምርስ?",
-      "sub": "በ«ሎ» የሚጀምርስ?",
-      "en": "And one that starts with ሎ?"
-    },
-    "a_lo": {
-      "tts": "ሎሚ! ሎሚው ቢጫ ነው።",
-      "sub": "ሎሚ! ሎሚው ቢጫ ነው።",
-      "en": "Lemon! The lemon is yellow.",
-      "seed": 8
-    },
-    "q_l": {
-      "tts": "በ ል የሚጀምርስ?",
-      "sub": "በ«ል» የሚጀምርስ?",
-      "en": "And one that starts with ል?"
-    },
-    "a_l": {
-      "tts": "ልጅ! ልክ እንደ እናንተ!",
-      "sub": "ልጅ! ልክ እንደ እናንተ!",
-      "en": "Child! Just like you!",
-      "seed": 8
-    },
-    "again": {
-      "tts": "አንድ ጊዜ ደግሞ፣ ጮክ ብላችሁ!",
-      "sub": "አንድ ጊዜ ደግሞ፣ ጮክ ብላችሁ!",
-      "en": "One more time, nice and loud!"
-    },
-    "wow": {
-      "tts": "ጎበዞች! ዛሬ የ ለ ቤተሰብን ተማርን።",
-      "sub": "ጎበዞች! ዛሬ የ«ለ» ቤተሰብን ተማርን።",
-      "en": "Well done! Today we learned the ለ family."
-    },
-    "bye": {
-      "tts": "በሚቀጥለው ጊዜ ሌላ ፊደል እንማራለን። ቻው ቻው!",
-      "sub": "በሚቀጥለው ጊዜ ሌላ ፊደል እንማራለን። ቻው ቻው!",
-      "en": "Next time we'll learn another letter. Bye bye!"
-    }
+  "friend": {
+   "tts": "ይሄ ደግሞ ጓደኛዬ ቡቡ ነው። ቡቡ፣ ሰላም በል!",
+   "sub": "ይሄ ደግሞ ጓደኛዬ ቡቡ ነው። ቡቡ፣ ሰላም በል!",
+   "en": "And this is my friend Bubu. Bubu, say hello!"
   },
-  "timeline": [
-    {
-      "scene": "title",
-      "hold": 4.0
-    },
-    {
-      "scene": "greet",
-      "cue": "hello",
-      "pad": 0.5
-    },
-    {
-      "scene": "greet",
-      "cue": "friend",
-      "pad": 0.2,
-      "bubu": "hop"
-    },
-    {
-      "scene": "greet",
-      "hold": 1.4,
-      "sfx": "bleat",
-      "bubu": "bleat"
-    },
-    {
-      "scene": "board",
-      "cue": "today",
-      "pad": 0.6
-    },
-    {
-      "scene": "row",
-      "cue": "seven",
-      "pad": 0.6
-    },
-    {
-      "scene": "letter",
-      "cue": "l1",
-      "i": 0,
-      "pad": 0.4,
-      "repeat": 1.6
-    },
-    {
-      "scene": "letter",
-      "cue": "l2",
-      "i": 1,
-      "pad": 0.4,
-      "repeat": 1.6
-    },
-    {
-      "scene": "letter",
-      "cue": "l3",
-      "i": 2,
-      "pad": 0.4,
-      "repeat": 1.6
-    },
-    {
-      "scene": "letter",
-      "cue": "l4",
-      "i": 3,
-      "pad": 0.4,
-      "repeat": 1.6
-    },
-    {
-      "scene": "letter",
-      "cue": "l5",
-      "i": 4,
-      "pad": 0.4,
-      "repeat": 1.6
-    },
-    {
-      "scene": "letter",
-      "cue": "l6",
-      "i": 5,
-      "pad": 0.4,
-      "repeat": 1.6
-    },
-    {
-      "scene": "letter",
-      "cue": "l7",
-      "i": 6,
-      "pad": 0.4,
-      "repeat": 1.6
-    },
-    {
-      "scene": "row",
-      "cue": "together",
-      "pad": 0.5
-    },
-    {
-      "scene": "chant",
-      "cue": "row",
-      "pad": 0.8
-    },
-    {
-      "scene": "ask",
-      "cue": "q_la",
-      "i": 3,
-      "pad": 1.6
-    },
-    {
-      "scene": "word",
-      "cue": "a_la",
-      "i": 3,
-      "word": "ላም",
-      "pic": "cow",
-      "pad": 1.0
-    },
-    {
-      "scene": "ask",
-      "cue": "q_lo",
-      "i": 6,
-      "pad": 1.6
-    },
-    {
-      "scene": "word",
-      "cue": "a_lo",
-      "i": 6,
-      "word": "ሎሚ",
-      "pic": "lemon",
-      "pad": 1.0
-    },
-    {
-      "scene": "ask",
-      "cue": "q_l",
-      "i": 5,
-      "pad": 1.6
-    },
-    {
-      "scene": "word",
-      "cue": "a_l",
-      "i": 5,
-      "word": "ልጅ",
-      "pic": "child",
-      "pad": 1.0
-    },
-    {
-      "scene": "row",
-      "cue": "again",
-      "pad": 0.4
-    },
-    {
-      "scene": "chant",
-      "cue": "row",
-      "pad": 0.8
-    },
-    {
-      "scene": "greet",
-      "cue": "wow",
-      "pad": 0.6,
-      "bubu": "hop",
-      "confetti": true
-    },
-    {
-      "scene": "greet",
-      "cue": "bye",
-      "pad": 0.6,
-      "wave": true
-    },
-    {
-      "scene": "end",
-      "hold": 4.0
-    }
-  ]
+  "today": {
+   "tts": "ዛሬ፣ የ ለ ቤተሰብን አብረን እንማራለን።",
+   "sub": "ዛሬ የ«ለ» ቤተሰብን አብረን እንማራለን።",
+   "en": "Today we'll learn the ለ family together."
+  },
+  "seven": {
+   "tts": "ለ ሰባት ልጆች አሉት። እንያቸው!",
+   "sub": "«ለ» ሰባት ልጆች አሉት። እንያቸው!",
+   "en": "ለ has seven children. Let's meet them!"
+  },
+  "l1": {
+   "tts": "ለ።",
+   "sub": "ለ",
+   "en": "le",
+   "seed": 11
+  },
+  "l2": {
+   "tts": "ሉ",
+   "sub": "ሉ",
+   "en": "lu",
+   "seed": 8
+  },
+  "l3": {
+   "tts": "ሊ",
+   "sub": "ሊ",
+   "en": "li"
+  },
+  "l4": {
+   "tts": "ላ",
+   "sub": "ላ",
+   "en": "la"
+  },
+  "l5": {
+   "tts": "ሌ",
+   "sub": "ሌ",
+   "en": "lé"
+  },
+  "l6": {
+   "tts": "ል",
+   "sub": "ል",
+   "en": "l"
+  },
+  "l7": {
+   "tts": "ሎ።",
+   "sub": "ሎ",
+   "en": "lo",
+   "seed": 11
+  },
+  "together": {
+   "tts": "አሁን ከእኔ ጋር በሉ!",
+   "sub": "አሁን ከእኔ ጋር በሉ!",
+   "en": "Now say it with me!"
+  },
+  "row": {
+   "tts": "ለ፣ ሉ፣ ሊ፣ ላ፣ ሌ፣ ል፣ ሎ።",
+   "sub": "ለ ሉ ሊ ላ ሌ ል ሎ",
+   "en": "le, lu, li, la, lé, l, lo"
+  },
+  "q_la": {
+   "tts": "በ ላ የሚጀምር ቃል ማን ያውቃል?",
+   "sub": "በ«ላ» የሚጀምር ቃል ማን ያውቃል?",
+   "en": "Who knows a word that starts with ላ?"
+  },
+  "a_la": {
+   "tts": "ላም! ላሟ ወተት ትሰጠናለች።",
+   "sub": "ላም! ላሟ ወተት ትሰጠናለች።",
+   "en": "Cow! The cow gives us milk.",
+   "seed": 8
+  },
+  "q_lo": {
+   "tts": "በ ሎ የሚጀምርስ?",
+   "sub": "በ«ሎ» የሚጀምርስ?",
+   "en": "And one that starts with ሎ?"
+  },
+  "a_lo": {
+   "tts": "ሎሚ! ሎሚው ቢጫ ነው።",
+   "sub": "ሎሚ! ሎሚው ቢጫ ነው።",
+   "en": "Lemon! The lemon is yellow.",
+   "seed": 8
+  },
+  "q_l": {
+   "tts": "በ ል የሚጀምርስ?",
+   "sub": "በ«ል» የሚጀምርስ?",
+   "en": "And one that starts with ል?"
+  },
+  "a_l": {
+   "tts": "ልጅ! ልክ እንደ እናንተ!",
+   "sub": "ልጅ! ልክ እንደ እናንተ!",
+   "en": "Child! Just like you!",
+   "seed": 8
+  },
+  "again": {
+   "tts": "አንድ ጊዜ ደግሞ፣ ጮክ ብላችሁ!",
+   "sub": "አንድ ጊዜ ደግሞ፣ ጮክ ብላችሁ!",
+   "en": "One more time, nice and loud!"
+  },
+  "wow": {
+   "tts": "ጎበዞች! ዛሬ የ ለ ቤተሰብን ተማርን።",
+   "sub": "ጎበዞች! ዛሬ የ«ለ» ቤተሰብን ተማርን።",
+   "en": "Well done! Today we learned the ለ family."
+  },
+  "bye": {
+   "tts": "በሚቀጥለው ጊዜ ሌላ ፊደል እንማራለን። ቻው ቻው!",
+   "sub": "በሚቀጥለው ጊዜ ሌላ ፊደል እንማራለን። ቻው ቻው!",
+   "en": "Next time we'll learn another letter. Bye bye!"
+  }
+ },
+ "timeline": [
+  {
+   "scene": "title",
+   "hold": 4.0
+  },
+  {
+   "scene": "greet",
+   "cue": "hello",
+   "pad": 0.5
+  },
+  {
+   "scene": "greet",
+   "cue": "friend",
+   "pad": 0.2,
+   "bubu": "hop"
+  },
+  {
+   "scene": "greet",
+   "hold": 1.4,
+   "sfx": "bleat",
+   "bubu": "bleat"
+  },
+  {
+   "scene": "board",
+   "cue": "today",
+   "pad": 0.6
+  },
+  {
+   "scene": "row",
+   "cue": "seven",
+   "pad": 0.6
+  },
+  {
+   "scene": "letter",
+   "cue": "l1",
+   "i": 0,
+   "pad": 0.4,
+   "repeat": 1.6
+  },
+  {
+   "scene": "letter",
+   "cue": "l2",
+   "i": 1,
+   "pad": 0.4,
+   "repeat": 1.6
+  },
+  {
+   "scene": "letter",
+   "cue": "l3",
+   "i": 2,
+   "pad": 0.4,
+   "repeat": 1.6
+  },
+  {
+   "scene": "letter",
+   "cue": "l4",
+   "i": 3,
+   "pad": 0.4,
+   "repeat": 1.6
+  },
+  {
+   "scene": "letter",
+   "cue": "l5",
+   "i": 4,
+   "pad": 0.4,
+   "repeat": 1.6
+  },
+  {
+   "scene": "letter",
+   "cue": "l6",
+   "i": 5,
+   "pad": 0.4,
+   "repeat": 1.6
+  },
+  {
+   "scene": "letter",
+   "cue": "l7",
+   "i": 6,
+   "pad": 0.4,
+   "repeat": 1.6
+  },
+  {
+   "scene": "row",
+   "cue": "together",
+   "pad": 0.5
+  },
+  {
+   "scene": "chant",
+   "cue": "row",
+   "pad": 0.8
+  },
+  {
+   "scene": "ask",
+   "cue": "q_la",
+   "i": 3,
+   "pad": 1.6
+  },
+  {
+   "scene": "word",
+   "cue": "a_la",
+   "i": 3,
+   "word": "ላም",
+   "pic": "cow",
+   "pad": 1.0
+  },
+  {
+   "scene": "ask",
+   "cue": "q_lo",
+   "i": 6,
+   "pad": 1.6
+  },
+  {
+   "scene": "word",
+   "cue": "a_lo",
+   "i": 6,
+   "word": "ሎሚ",
+   "pic": "lemon",
+   "pad": 1.0
+  },
+  {
+   "scene": "ask",
+   "cue": "q_l",
+   "i": 5,
+   "pad": 1.6
+  },
+  {
+   "scene": "word",
+   "cue": "a_l",
+   "i": 5,
+   "word": "ልጅ",
+   "pic": "child",
+   "pad": 1.0
+  },
+  {
+   "scene": "row",
+   "cue": "again",
+   "pad": 0.4
+  },
+  {
+   "scene": "chant",
+   "cue": "row",
+   "pad": 0.8
+  },
+  {
+   "scene": "greet",
+   "cue": "wow",
+   "pad": 0.6,
+   "bubu": "hop",
+   "confetti": true
+  },
+  {
+   "scene": "greet",
+   "cue": "bye",
+   "pad": 0.6,
+   "wave": true
+  },
+  {
+   "scene": "end",
+   "hold": 4.0
+  }
+ ]
 }
