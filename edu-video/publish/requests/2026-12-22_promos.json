@@ -1,0 +1,60 @@
+{
+  "approved": {
+    "by": "Mike",
+    "message_id": "cmsg_017ib68MFWSjVKM38VLZKwWP7Uw52a18sNAF4pzPByWYCn",
+    "at": "2026-12-22T05:35:07Z",
+    "what": "Post all seven: yes to posting promo Shorts 3 to 9 publicly, one a day at 6 PM Addis from Dec 22 to 28, with the titles and descriptions shown to him in the task thread."
+  },
+  "note": "Daily promo Shorts Dec 22-28 at 6 PM Addis.",
+  "items": [
+    {
+      "ep": "promo_003_salt_tomato",
+      "youtube_short": {
+        "privacy": "private",
+        "publish_at": "2026-12-22T15:00:00Z"
+      }
+    },
+    {
+      "ep": "promo_004_price_trap",
+      "youtube_short": {
+        "privacy": "private",
+        "publish_at": "2026-12-23T15:00:00Z"
+      }
+    },
+    {
+      "ep": "promo_005_taxi_brake",
+      "youtube_short": {
+        "privacy": "private",
+        "publish_at": "2026-12-24T15:00:00Z"
+      }
+    },
+    {
+      "ep": "promo_006_tomato_price",
+      "youtube_short": {
+        "privacy": "private",
+        "publish_at": "2026-12-25T15:00:00Z"
+      }
+    },
+    {
+      "ep": "promo_007_long_spanner",
+      "youtube_short": {
+        "privacy": "private",
+        "publish_at": "2026-12-26T15:00:00Z"
+      }
+    },
+    {
+      "ep": "promo_008_hot_tea",
+      "youtube_short": {
+        "privacy": "private",
+        "publish_at": "2026-12-27T15:00:00Z"
+      }
+    },
+    {
+      "ep": "promo_009_addis_cool",
+      "youtube_short": {
+        "privacy": "private",
+        "publish_at": "2026-12-28T15:00:00Z"
+      }
+    }
+  ]
+}
