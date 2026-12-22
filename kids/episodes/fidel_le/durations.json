@@ -1,8 +1,8 @@
 {
  "hello": {
   "file": "hello.wav",
-  "dur": 2.81,
-  "hash": "4d5423ca96"
+  "dur": 2.79,
+  "hash": "6d0ffb2c15"
  },
  "friend": {
   "file": "friend.wav",
@@ -21,8 +21,8 @@
  },
  "l1": {
   "file": "l1.wav",
-  "dur": 0.7,
-  "hash": "a7ffeaaffc"
+  "dur": 0.82,
+  "hash": "9c65f3aceb"
  },
  "l2": {
   "file": "l2.wav",
@@ -51,8 +51,8 @@
  },
  "l7": {
   "file": "l7.wav",
-  "dur": 0.67,
-  "hash": "7c3acda1c8"
+  "dur": 0.85,
+  "hash": "a810d23f44"
  },
  "together": {
   "file": "together.wav",
@@ -71,8 +71,8 @@
  },
  "a_la": {
   "file": "a_la.wav",
-  "dur": 2.65,
-  "hash": "ac67bbbdbe"
+  "dur": 2.84,
+  "hash": "a51f226af6"
  },
  "q_lo": {
   "file": "q_lo.wav",
