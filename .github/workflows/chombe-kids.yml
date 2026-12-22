@@ -90,6 +90,7 @@ jobs:
           for ep in ${{ steps.q.outputs.eps }}; do
             echo "::group::$ep render"
             python kids/pipeline/build.py "kids/episodes/$ep" --out "kids/out/$ep"
+            python kids/pipeline/short.py "kids/episodes/$ep" --out "kids/out/$ep"
             tag="chombe-$ep"
             gh release view "$tag" > /dev/null 2>&1 || gh release create "$tag" --prerelease --target claude/chombe-kids \
               --title "Chombe Kids: $ep" --notes "Rendered episode for review. Not posted anywhere."

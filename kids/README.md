@@ -11,6 +11,7 @@ pipeline/
   tts.py      Amharic voices with OmniVoice-Amharic (Apache-2.0); one designed voice per character
   qa_asr.py   automatic listener: flags lines the voice said badly
   build.py    timeline -> voice track -> animation (lip-synced) -> mix -> MP4 + thumbnail
+  short.py    tall 1080x1920 Short cut from the episode (the letter run)
 episodes/<id>/
   script.json lines (Amharic + English), voices, and the scene timeline
   audio/      narration made on GitHub (+ durations.json, qa_asr.json)
