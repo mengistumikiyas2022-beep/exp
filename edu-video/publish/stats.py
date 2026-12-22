@@ -56,3 +56,6 @@ for v in sorted(out["videos"], key=lambda v: v["published"]):
     print(v["published"][:16], v["privacy"][:4], v["duration"], st.get("viewCount", "-"), st.get("likeCount", "-"),
           st.get("commentCount", "-"), v["id"], v["title"][:70])
 print("analytics:", "ok" if "analytics_by_video" in out else out.get("analytics_error"))
+print("customUrl:", c["snippet"].get("customUrl"))
+for pid, title in yt.channel_playlists():
+    print("playlist", pid, title)
