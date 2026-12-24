@@ -1,0 +1,53 @@
+{
+ "episode": "promo_011_rainbow",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 11 — dispersion: where the colours of a rainbow come from",
+ "source": "Channel promo, no exam item. Physics: white sunlight is a mixture of colours; when it refracts in a raindrop each wavelength bends by a different amount (violet most, red least), so the colours separate (dispersion), then reflect inside the drop back to the viewer.",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "ዝናብ አቁሞ ፀሐይ ስትወጣ… ቀስተ ደመና 🌈",
+   "tts": "ዝናብ አቁሞ ፀሐይ ስትወጣ፣ ቀስተ ደመና ይታያል።"
+  },
+  "ask": {
+   "sub": "ነጭ የፀሐይ ብርሃን ውስጥ እነዚህ ቀለማት ከየት መጡ?",
+   "tts": "ነጭ የፀሐይ ብርሃን ውስጥ፣ እነዚህ ቀለማት ከየት መጡ?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች፦ ደመናው ራሱ ቀለም አለው ይላሉ… አይደለም!",
+   "tts": "ብዙዎች፣ ደመናው ራሱ ቀለም አለው ይላሉ። አይደለም!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ ነጭ ብርሃን የቀለማት ድብልቅ ነው፤ በዝናብ ጠብታ ውስጥ እያንዳንዱ ቀለም በተለያየ መጠን ይታጠፋል — Dispersion",
+   "tts": "በዓይን እንየው። ነጭ ብርሃን፣ የብዙ ቀለማት ድብልቅ ነው። በዝናብ ጠብታ ውስጥ ሲያልፍ ይታጠፋል፤ እያንዳንዱ ቀለም ደግሞ በተለያየ መጠን ይታጠፋል። ቀዩ ትንሽ፣ ወይን ጠጁ ብዙ። ይህ ዲስፐርሽን ይባላል።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
+}

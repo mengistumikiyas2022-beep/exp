@@ -1,0 +1,53 @@
+{
+ "episode": "promo_015_day_length",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 15 — why the day in Addis is about 12 hours all year",
+ "source": "Channel promo, no exam item. Geography: Earth spins on a tilted axis; near the equator day length changes little through the year (Addis, about 9 N: roughly 11.5 to 12.7 hours), while far from it the change is large (London: about 8 hours in December, about 16.5 in June).",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "አዲስ አበባ ላይ ቀኑ በታህሳስም በሰኔም… 12 ሰዓት ገደማ ነው ☀️",
+   "tts": "አዲስ አበባ ላይ፣ ቀኑ በታህሳስም በሰኔም፣ አሥራ ሁለት ሰዓት ገደማ ነው።"
+  },
+  "ask": {
+   "sub": "ለንደን ግን በታህሳስ 8 ሰዓት፣ በሰኔ 16 ሰዓት ገደማ — ለምን?",
+   "tts": "ለንደን ግን፣ በታህሳስ ስምንት ሰዓት፣ በሰኔ ደግሞ አሥራ ስድስት ሰዓት ገደማ ነው። ለምን?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች፦ ፀሐይ ለኛ ስለምትቀርብ ነው ይላሉ… አይደለም!",
+   "tts": "ብዙዎች፣ ፀሐይ ለኛ ስለምትቀርብ ነው ይላሉ። አይደለም!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ መሬት ዘንበል ብላ ትሽከረከራለች፤ ወደ ኢኳተር በቀረባችሁ ቁጥር የቀን ርዝመት ብዙም አይለዋወጥም",
+   "tts": "በዓይን እንየው። መሬት፣ ዘንበል ብላ ትሽከረከራለች። ወደ ኢኳተር በቀረባችሁ ቁጥር፣ የቀንና የሌሊት ርዝመት ብዙም አይለዋወጥም። ከኢኳተር በራቃችሁ ቁጥር ግን፣ ልዩነቱ ይሰፋል።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
+}

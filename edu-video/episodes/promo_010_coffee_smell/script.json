@@ -1,0 +1,53 @@
+{
+ "episode": "promo_010_coffee_smell",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 10 — diffusion: why the smell of roasting coffee fills the house",
+ "source": "Channel promo, no exam item. Chemistry/physics: gas particles move randomly and spread from high to low concentration (diffusion); higher temperature means faster particles and faster spreading, so the smell travels even with no wind.",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "ቡና ሲቆላ… ሽታው ከኩሽና እስከ ሳሎን ይደርሳል ☕",
+   "tts": "ቡና ሲቆላ፣ ሽታው ከኩሽና እስከ ሳሎን ይደርሳል።"
+  },
+  "ask": {
+   "sub": "ማንም ሳይሸከመው ሽታው እንዴት ተጓዘ?",
+   "tts": "ማንም ሳይሸከመው፣ ሽታው እንዴት ተጓዘ?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች፦ ንፋስ ነው ያመጣው ይላሉ… መስኮቱ ተዘግቶም ይደርሳል!",
+   "tts": "ብዙዎች፣ ንፋስ ነው ያመጣው ይላሉ። መስኮቱ ተዘግቶም ይደርሳል!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ የሽታው ሞለኪውሎች ይሯሯጣሉ፤ ከበዛበት ወደ ያነሰበት ይሰራጫሉ — Diffusion",
+   "tts": "በዓይን እንየው። የሽታው ሞለኪውሎች፣ ሳያቋርጡ ይሯሯጣሉ። ከበዛበት ቦታ፣ ወደ ያነሰበት ቦታ ይሰራጫሉ። ይህ ዲፊውዥን ይባላል። ሙቀት ሲጨምር ደግሞ፣ ይበልጥ ይፈጥናሉ።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
+}

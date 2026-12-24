@@ -1,0 +1,53 @@
+{
+ "episode": "promo_014_coin_toss",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 14 — probability: after five heads, is tails due",
+ "source": "Channel promo, no exam item. Maths: tosses of a fair coin are independent events; the probability of tails on the next toss is 1/2 whatever came before (the gambler's fallacy).",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "ሳንቲም 5 ጊዜ ተወረወረ… 5ቱም ጭንቅላት 🪙",
+   "tts": "ሳንቲም አምስት ጊዜ ተወረወረ። አምስቱም ጭንቅላት።"
+  },
+  "ask": {
+   "sub": "6ኛው ላይ ጅራት የመውጣት ዕድሉ ስንት ነው?",
+   "tts": "ስድስተኛው ላይ፣ ጅራት የመውጣት ዕድሉ ስንት ነው?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች፦ አሁንማ ጅራት መውጣት አለበት ይላሉ… አይደለም!",
+   "tts": "ብዙዎች፣ አሁንማ ጅራት መውጣት አለበት ይላሉ። አይደለም!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ ሳንቲሙ ያለፈውን አያስታውስም፤ እያንዳንዱ ውርወራ ራሱን የቻለ ነው — ዕድሉ አሁንም 1/2",
+   "tts": "በዓይን እንየው። ሳንቲሙ ያለፈውን አያስታውስም። እያንዳንዱ ውርወራ፣ ራሱን የቻለ ነው። ስለዚህ የጅራት ዕድሉ፣ አሁንም አንድ ሁለተኛ ነው።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
+}

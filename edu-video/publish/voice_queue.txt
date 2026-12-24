@@ -8,10 +8,10 @@
 # 2017_history_q07_kaaba_inherit
 # 2026-12-15T07:45Z (runs now continue by themselves after the time limit)
 # 2026-12-19T20:55Z daily promos 3 to 9 (Dec 21 to 27)
-promo_003_salt_tomato
-promo_004_price_trap
-promo_005_taxi_brake
-promo_006_tomato_price
-promo_007_long_spanner
-promo_008_hot_tea
-promo_009_addis_cool
+promo_010_coffee_smell
+promo_011_rainbow
+promo_012_free_movie
+promo_013_onion_tears
+promo_014_coin_toss
+promo_015_day_length
+promo_016_affect_effect

@@ -1,0 +1,53 @@
+{
+ "episode": "promo_013_onion_tears",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 13 — why cutting an onion makes you cry",
+ "source": "Channel promo, no exam item. Biology/chemistry: cutting breaks onion cells; enzymes released turn sulfur compounds into an irritating gas (syn-propanethial-S-oxide) that reaches the eye, and the eye makes tears to wash it away.",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "ሽንኩርት ስትከትፉ… እንባ ይመጣል 🧅😭",
+   "tts": "ሽንኩርት ስትከትፉ፣ እንባ ይመጣል።"
+  },
+  "ask": {
+   "sub": "ሽንኩርቱ ምን አደረገን?",
+   "tts": "ሽንኩርቱ ምን አደረገን?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች፦ ጭማቂው ዓይን ውስጥ ስለሚረጭ ነው ይላሉ… ዋናው ምክንያት ጋዝ ነው!",
+   "tts": "ብዙዎች፣ ጭማቂው ዓይን ውስጥ ስለሚረጭ ነው ይላሉ። ዋናው ምክንያት ግን ጋዝ ነው!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ ሲቆረጥ ሴሎቹ ይፈርሳሉ፤ ኢንዛይም ተለቆ የሚያቃጥል ጋዝ ይፈጠራል፤ ዓይን በእንባ ያጥበዋል",
+   "tts": "በዓይን እንየው። ሽንኩርቱ ሲቆረጥ፣ ሴሎቹ ይፈርሳሉ። ኢንዛይም ተለቆ፣ የሚያቃጥል ጋዝ ይፈጠራል። ጋዙ ዓይን ሲደርስ፣ ዓይን ራሱን ለመከላከል፣ እንባ ያፈሳል።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "episode": "promo_012_free_movie",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 12 — opportunity cost: is a free movie really free",
+ "source": "Channel promo, no exam item. Economics: the opportunity cost of a choice is the value of the best alternative given up; choosing two hours of a free film costs the two hours of study you gave up.",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "ምሽት ሁለት ሰዓት አላችሁ… ፊልም ወይስ ጥናት? 🎬📚",
+   "tts": "ምሽት ሁለት ሰዓት አላችሁ። ፊልም ወይስ ጥናት?"
+  },
+  "ask": {
+   "sub": "ፊልሙ ነፃ ቢሆንም… በእርግጥ ነፃ ነው?",
+   "tts": "ፊልሙ ነፃ ቢሆንም፣ በእርግጥ ነፃ ነው?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች፦ ገንዘብ ካልከፈልኩ ዋጋ የለውም ይላሉ… ተሳስተዋል!",
+   "tts": "ብዙዎች፣ ገንዘብ ካልከፈልኩ ዋጋ የለውም ይላሉ። ተሳስተዋል!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ አንዱን ስትመርጡ የተዋችሁት ምርጥ አማራጭ ነው ዋጋው — Opportunity Cost",
+   "tts": "በዓይን እንየው። አንዱን ስትመርጡ፣ የተዋችሁት ምርጥ አማራጭ፣ እውነተኛው ዋጋ ነው። ፊልሙን ከመረጣችሁ፣ ዋጋው የሁለት ሰዓት ጥናት ነው። ይህ ኦፖርቹኒቲ ኮስት ይባላል።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "episode": "promo_016_affect_effect",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 16 — English: affect or effect",
+ "source": "Channel promo, no exam item. English usage: 'affect' is normally the verb (to influence) and 'effect' normally the noun (a result), so 'The rain will affect the match' is correct.",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "English ፈተና ላይ… affect ወይስ effect? 🤔",
+   "tts": "እንግሊዝኛ ፈተና ላይ፣ አፌክት ወይስ ኢፌክት?"
+  },
+  "ask": {
+   "sub": "“The rain will ___ the match.” የትኛው ይገባል?",
+   "tts": "ዘ ሬይን ዊል፣ ባዶ ቦታ፣ ዘ ማች። የትኛው ይገባል?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች effect ይመርጣሉ… ልክ አይደለም!",
+   "tts": "ብዙዎች ኢፌክት ይመርጣሉ። ልክ አይደለም!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ affect ግስ ነው (ይነካል)፤ effect ስም ነው (ውጤት) → The rain will affect the match.",
+   "tts": "በዓይን እንየው። አፌክት ግስ ነው፤ ይነካል ማለት ነው። ኢፌክት ስም ነው፤ ውጤት ማለት ነው። ስለዚህ፣ ዘ ሬይን ዊል አፌክት ዘ ማች።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
+}
