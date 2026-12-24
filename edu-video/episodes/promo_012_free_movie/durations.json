@@ -1,0 +1,42 @@
+{
+ "hook": {
+  "file": "hook.wav",
+  "dur": 4.83,
+  "hash": "cf5cfb8029"
+ },
+ "ask": {
+  "file": "ask.wav",
+  "dur": 4.02,
+  "hash": "cf3c914049"
+ },
+ "wrong": {
+  "file": "wrong.wav",
+  "dur": 6.42,
+  "hash": "a17712eeac"
+ },
+ "see": {
+  "file": "see.wav",
+  "dur": 17.55,
+  "hash": "d731f79800"
+ },
+ "brand": {
+  "file": "brand.wav",
+  "dur": 8.08,
+  "hash": "9199040bcb"
+ },
+ "subjects": {
+  "file": "subjects.wav",
+  "dur": 8.56,
+  "hash": "fd1e4da9ff"
+ },
+ "family": {
+  "file": "family.wav",
+  "dur": 7.5,
+  "hash": "ed35f258fd"
+ },
+ "cta": {
+  "file": "cta.wav",
+  "dur": 4.16,
+  "hash": "fab55487ee"
+ }
+}
