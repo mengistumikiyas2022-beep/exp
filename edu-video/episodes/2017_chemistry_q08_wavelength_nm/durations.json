@@ -1,0 +1,132 @@
+{
+ "hook": {
+  "file": "hook.wav",
+  "dur": 7.87,
+  "hash": "e62e5fcbb5"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 9.19,
+  "hash": "8ec50533f5"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 14.5,
+  "hash": "f3b24b4c8b"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 15.83,
+  "hash": "00a49c940b"
+ },
+ "pause": {
+  "file": "pause.wav",
+  "dur": 7.59,
+  "hash": "3a4f8c8c75"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.66,
+  "hash": "a457dfe505"
+ },
+ "wave": {
+  "file": "wave.wav",
+  "dur": 13.16,
+  "hash": "3ed865f06a"
+ },
+ "formula": {
+  "file": "formula.wav",
+  "dur": 6.62,
+  "hash": "10bc6a04cc"
+ },
+ "inverse": {
+  "file": "inverse.wav",
+  "dur": 6.58,
+  "hash": "004ba77387"
+ },
+ "rearrange": {
+  "file": "rearrange.wav",
+  "dur": 7.87,
+  "hash": "433f6e20d4"
+ },
+ "plug": {
+  "file": "plug.wav",
+  "dur": 10.74,
+  "hash": "0d9cff6bfb"
+ },
+ "digits": {
+  "file": "digits.wav",
+  "dur": 11.13,
+  "hash": "56934f5744"
+ },
+ "powers": {
+  "file": "powers.wav",
+  "dur": 6.97,
+  "hash": "7e8f891202"
+ },
+ "convert": {
+  "file": "convert.wav",
+  "dur": 11.47,
+  "hash": "146c7c964b"
+ },
+ "check": {
+  "file": "check.wav",
+  "dur": 10.77,
+  "hash": "b42b958a04"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 3.63,
+  "hash": "b980430482"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 11.06,
+  "hash": "d2516ae6d9"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 11.81,
+  "hash": "0e12ce9b12"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 10.57,
+  "hash": "1bb5d4a38f"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.43,
+  "hash": "debde3d538"
+ },
+ "outro": {
+  "file": "outro.wav",
+  "dur": 8.08,
+  "hash": "479e75cfd1"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 7.7,
+  "hash": "58fcd45b58"
+ },
+ "tt_pause": {
+  "file": "tt_pause.wav",
+  "dur": 2.1,
+  "hash": "67b1fb623d"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 8.13,
+  "hash": "1ae01b78f6"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.03,
+  "hash": "a80bca6a1c"
+ },
+ "joined": {
+  "file": "joined.wav",
+  "dur": 10.15,
+  "hash": "d7380ee598"
+ }
+}
