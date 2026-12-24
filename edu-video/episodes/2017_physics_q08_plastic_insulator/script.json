@@ -1,0 +1,157 @@
+{
+ "episode": "2017_physics_q08_plastic_insulator",
+ "series": "2017_physics",
+ "question_no": 8,
+ "title_am": "2017 ማትሪክ ፊዚክስ · ጥያቄ 8 — Why plastic insulates (tightly bound electrons)",
+ "source": "Grade 12 national (university entrance) exam, Physics, 2017 E.C., Question 8 — verbatim from the series manifest series/2017_physics.json (internal only)",
+ "question": {
+  "n": 8,
+  "stem": "We usually use plastic materials to cover metallic wires that carry electricity to protect living things from danger. Which of the following statements correctly describes the nature of the plastic to use for this purpose?",
+  "options": {
+   "A": "Since every electron in plastic is slightly bound to the parent atom, it becomes a poor conductor.",
+   "B": "Since every electron in plastic is tightly bound to the parent atom, it becomes a poor conductor.",
+   "C": "Since it has free electrons, it facilitates the easy flow of electric current in the metallic wires.",
+   "D": "Since it has no free electrons, it directs the electrons in the wire to flow in the same direction."
+  },
+  "key": "B",
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "opts",
+   "pause",
+   "trap",
+   "current",
+   "metal",
+   "plastic",
+   "voltage",
+   "insulator",
+   "safety",
+   "answer",
+   "why_a",
+   "why_cd",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "metal",
+   "plastic",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 8 እና ወጥመዱ (Question & trap)",
+  "current": "Conductor vs insulator",
+  "safety": "ሽፋኑ ለምን ይጠብቀናል? (Why the coat protects)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "የመብራት ሽቦ ለምን በ plastic ይሸፈናል? ⚡ መልሱ በ electrons ውስጥ ነው!",
+   "tts": "የመብራት ሽቦ፣ ለምን በፕላስቲክ ይሸፈናል? መልሱ፣ በኤሌክትሮኖቹ ውስጥ ነው!"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ፊዚክስ — ጥያቄ 8። Conductors & insulators!",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ፊዚክስ፣ ጥያቄ ቁጥር ስምንት።"
+  },
+  "q1": {
+   "sub": "ኤሌክትሪክ የሚያስተላልፉ የብረት ሽቦዎችን በ plastic እንሸፍናለን። የ plastic ን ባሕሪ በትክክል የሚገልጸው የትኛው ነው?",
+   "tts": "የብረት ሽቦዎችን፣ ሰዎችን ለመጠበቅ በፕላስቲክ እንሸፍናለን። የፕላስቲኩን ባሕሪ በትክክል የሚገልጸው የትኛው ነው?"
+  },
+  "opts": {
+   "sub": "A electrons በትንሹ (slightly) ታስረዋል · B በጥብቅ (tightly) ታስረዋል · C free electrons አሉት · D electrons ን በአንድ አቅጣጫ ይመራል",
+   "tts": "ኤ፣ ኤሌክትሮኖቹ በትንሹ ታስረዋል። ቢ፣ በጥብቅ ታስረዋል። ሲ፣ ነጻ ኤሌክትሮኖች አሉት። ዲ፣ ኤሌክትሮኖችን በአንድ አቅጣጫ ይመራል።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ፦ A እና B አንድ ቃል ብቻ ነው የሚለያቸው — slightly ወይስ tightly?",
+   "tts": "ወጥመዱ እዚህ ነው። ኤ እና ቢ፣ በአንድ ቃል ብቻ ነው የሚለያዩት። በትንሹ፣ ወይስ በጥብቅ?"
+  },
+  "current": {
+   "sub": "current = የ charge (electrons) እንቅስቃሴ · ለመፍሰስ ነጻ electrons ያስፈልጋሉ",
+   "tts": "የኤሌክትሪክ ፍሰት፣ የኤሌክትሮኖች እንቅስቃሴ ነው። ለመፍሰስ፣ ነጻ ኤሌክትሮኖች ያስፈልጋሉ።"
+  },
+  "metal": {
+   "sub": "ብረት (copper)፦ የውጪ electrons ለሁሉም atoms የጋራ ናቸው — 'የ electrons ባሕር' → conductor",
+   "tts": "በብረት ውስጥ፣ የውጪ ኤሌክትሮኖች ከአቶማቸው ተላቀው ይንቀሳቀሳሉ። ስለዚህ ብረት ጥሩ አስተላላፊ ነው።"
+  },
+  "plastic": {
+   "sub": "plastic፦ እያንዳንዱ electron በ bond ውስጥ ወይም ከ atom ጋር በጥብቅ ታስሯል → free electrons የሉም",
+   "tts": "በፕላስቲክ ውስጥ ግን፣ እያንዳንዱ ኤሌክትሮን ከአቶሙ ጋር በጥብቅ ታስሯል። ነጻ ኤሌክትሮን የለም።"
+  },
+  "voltage": {
+   "sub": "voltage ሲሰጥ፦ በብረት electrons ይፈሳሉ → · በ plastic ይንቀጠቀጣሉ እንጂ አይንቀሳቀሱም",
+   "tts": "ቮልቴጅ ስንሰጥ፣ በብረቱ ውስጥ ኤሌክትሮኖቹ ይፈሳሉ። በፕላስቲኩ ውስጥ ግን፣ ባሉበት ይንቀጠቀጣሉ እንጂ አይሄዱም።"
+  },
+  "insulator": {
+   "sub": "→ plastic መጥፎ አስተላላፊ (insulator) ነው",
+   "tts": "ስለዚህ ፕላስቲክ፣ መጥፎ አስተላላፊ ነው። ኢንሱሌተር እንለዋለን።"
+  },
+  "safety": {
+   "sub": "ሽፋኑ ሲኖር፦ current ከሽቦው አይወጣም → እጃችን ደህና ነው ✓",
+   "tts": "ሽፋኑ ሲኖር፣ ፍሰቱ ከሽቦው ወጥቶ ወደ ሰውነታችን አይመጣም። ደህና ነን!"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ B · electrons በጥብቅ (tightly) ታስረዋል → poor conductor",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+  },
+  "why_a": {
+   "sub": "A ✗ በትንሹ የታሰሩ electrons በቀላሉ ይላቀቃሉ → ይህ የ conductor ባሕሪ ነው",
+   "tts": "ኤ ስህተት ነው። በትንሹ የታሰሩ ኤሌክትሮኖች በቀላሉ ይላቀቃሉ። ይህ የአስተላላፊ ባሕሪ ነው።"
+  },
+  "why_cd": {
+   "sub": "C ✗ free electrons ቢኖሩት current ወደ እኛ ያስተላልፍ ነበር · D ✗ ሽፋኑ ፍሰቱን አይመራም፣ የሚከለክለው መውጣቱን ብቻ ነው",
+   "tts": "ሲ፣ ነጻ ኤሌክትሮኖች ቢኖሩት፣ ፍሰቱን ወደ እኛ ያመጣ ነበር። ዲ ደግሞ፣ ሽፋኑ ፍሰቱን አይመራም፣ መውጣቱን ብቻ ይከለክላል።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ conductor = free electrons · insulator = በጥብቅ የታሰሩ electrons",
+   "tts": "የፈተና ምክር። ነጻ ኤሌክትሮኖች ካሉ አስተላላፊ ነው። በጥብቅ ከታሰሩ ደግሞ ኢንሱሌተር ነው።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ plastic → electrons በጥብቅ ታስረዋል → free electrons የሉም → insulator → B",
+   "tts": "ፕላስቲክ ነጻ ኤሌክትሮን የለውም፣ ሁሉም በጥብቅ ታስረዋል። መልሱ ቢ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 9",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ዘጠኝን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 8፦ plastic ለምን መጥፎ አስተላላፊ ነው? slightly ወይስ tightly?",
+   "tts": "ጥያቄ ስምንት። ፕላስቲክ ለምን መጥፎ አስተላላፊ ነው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ free electrons የሉም → insulator!",
+   "tts": "አስታውሱ። ነጻ ኤሌክትሮን ከሌለ፣ ኢንሱሌተር ነው!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 9 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ ዘጠኝ ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}
