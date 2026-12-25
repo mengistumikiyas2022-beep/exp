@@ -1,0 +1,22 @@
+{
+ "hello": {
+  "file": "hello.wav",
+  "dur": 2.904
+ },
+ "today": {
+  "file": "today.wav",
+  "dur": 2.047
+ },
+ "le": {
+  "file": "le.wav",
+  "dur": 0.179
+ },
+ "cow": {
+  "file": "cow.wav",
+  "dur": 2.885
+ },
+ "bye": {
+  "file": "bye.wav",
+  "dur": 2.167
+ }
+}
