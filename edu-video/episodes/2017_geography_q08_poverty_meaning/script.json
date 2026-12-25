@@ -1,0 +1,151 @@
+{
+ "episode": "2017_geography_q08_poverty_meaning",
+ "series": "2017_geography",
+ "question_no": 8,
+ "title_am": "2017 ማትሪክ ጂኦግራፊ · ጥያቄ 8 — What poverty means (basic human needs)",
+ "source": "Grade 12 national (university entrance) exam, Geography, 2017 E.C., Question 8 — verbatim from the series manifest series/2017_geography.json (internal only)",
+ "question": {
+  "n": 8,
+  "stem": "What does the concept of poverty imply?",
+  "options": {
+   "A": "Deficiency in basic human needs",
+   "B": "Shortage of natural resources",
+   "C": "The incapability of using technologies",
+   "D": "The ability to lead a descent life"
+  },
+  "key": null,
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "optAB",
+   "optCD",
+   "pause",
+   "trap",
+   "basket",
+   "missing",
+   "types",
+   "rich",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "tt_basket",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 8 (Question)",
+  "trap": "ወጥመዱ፦ ምክንያት vs ትርጉም",
+  "basket": "የመሠረታዊ ፍላጎቶች ቅርጫት",
+  "types": "Absolute vs relative poverty",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "ድህነት ማለት የተፈጥሮ ሀብት ማጣት ነው? ወይስ ሌላ ነገር?",
+   "tts": "ድህነት ማለት፣ የተፈጥሮ ሀብት ማጣት ነው፣ ወይስ ሌላ ነገር ነው?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ጂኦግራፊ — ጥያቄ 8። ጥያቄ በጥያቄ እንቀጥላለን!",
+   "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ጂኦግራፊ፣ ጥያቄ ቁጥር ስምንት። ጥያቄ በጥያቄ እንቀጥላለን።"
+  },
+  "q1": {
+   "sub": "የድህነት (poverty) ጽንሰ ሀሳብ ምንን ያመለክታል?",
+   "tts": "የድህነት ጽንሰ ሀሳብ፣ ምንን ያመለክታል?"
+  },
+  "optAB": {
+   "sub": "A · የመሠረታዊ ሰብዓዊ ፍላጎቶች (basic human needs) ጉድለት · B · የተፈጥሮ ሀብት እጥረት",
+   "tts": "ኤ፣ የመሠረታዊ ሰብዓዊ ፍላጎቶች ጉድለት። ቢ፣ የተፈጥሮ ሀብት እጥረት።"
+  },
+  "optCD": {
+   "sub": "C · ቴክኖሎጂን መጠቀም አለመቻል · D · ጨዋ ኑሮ (a decent life) የመኖር ችሎታ",
+   "tts": "ሲ፣ ቴክኖሎጂን መጠቀም አለመቻል። ዲ፣ ጨዋ ኑሮ የመኖር ችሎታ።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (B እና C)፦ የድህነት ምክንያቶች ሊሆኑ ይችላሉ — ግን ጥያቄው ትርጉሙን ነው የሚጠይቀው",
+   "tts": "ወጥመዱ፣ ቢ እና ሲ ናቸው። የድህነት ምክንያቶች ሊሆኑ ይችላሉ። ግን ጥያቄው፣ ትርጉሙን ነው የሚጠይቀው።"
+  },
+  "basket": {
+   "sub": "የመሠረታዊ ፍላጎቶች ቅርጫት፦ ምግብ · ንጹሕ ውሃ · መጠለያ · ልብስ · ጤና · ትምህርት",
+   "tts": "የመሠረታዊ ፍላጎቶችን ቅርጫት እንሙላ። ምግብ፣ ንጹሕ ውሃ፣ መጠለያ፣ ልብስ፣ ጤና፣ እና ትምህርት።"
+  },
+  "missing": {
+   "sub": "ከቅርጫቱ ዕቃዎች ሲጎድሉ → ያ ነው ድህነት = deficiency in basic human needs",
+   "tts": "ከዚህ ቅርጫት ዕቃዎች ሲጎድሉ፣ ያ ነው ድህነት። የመሠረታዊ ፍላጎቶች ጉድለት።"
+  },
+  "types": {
+   "sub": "Absolute poverty = ከዝቅተኛው መስመር በታች · Relative poverty = ከማኅበረሰቡ ኑሮ በጣም በታች",
+   "tts": "ፍጹም ድህነት፣ ከዝቅተኛው መስመር በታች መኖር ነው። አንጻራዊ ድህነት፣ ከማኅበረሰቡ ኑሮ በጣም በታች መሆን ነው።"
+  },
+  "rich": {
+   "sub": "ብዙ ሀብት ያላቸው አገሮች ድሆች ሊሆኑ ይችላሉ · ሀብት የሌላቸው ደግሞ ሀብታም → B ትርጉም አይደለም",
+   "tts": "ሀብት ያላቸው አገሮች ድሆች፣ ሀብት የሌላቸው ደግሞ ሀብታም ሊሆኑ ይችላሉ። ስለዚህ ቢ፣ ትርጉም አይደለም።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ A · Deficiency in basic human needs",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+  },
+  "why": {
+   "sub": "B · C ✗ ምክንያቶች እንጂ ትርጉም አይደሉም · D ✗ ተቃራኒው ነው (ድህነት የሌለበት)",
+   "tts": "ቢ እና ሲ፣ ምክንያቶች እንጂ ትርጉም አይደሉም። ዲ ደግሞ፣ ተቃራኒው ነው።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ 'ምን ማለት ነው' እና 'ለምን ይከሰታል' የሚሉትን ለዩ — ትርጉም ≠ ምክንያት",
+   "tts": "የፈተና ምክር። ምን ማለት ነው፣ እና ለምን ይከሰታል፣ የሚሉትን ለዩ። ትርጉም፣ ምክንያት አይደለም።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ ድህነት = መሠረታዊ ፍላጎቶችን ማሟላት አለመቻል → A",
+   "tts": "ድህነት ማለት፣ መሠረታዊ ፍላጎቶችን ማሟላት አለመቻል ነው። መልሱ ኤ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 9",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ዘጠኝን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 8፦ ድህነት (poverty) ምን ማለት ነው?",
+   "tts": "ጥያቄ ስምንት። ድህነት ምን ማለት ነው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_basket": {
+   "sub": "ምግብ · ውሃ · መጠለያ · ጤና · ትምህርት — ሲጎድሉ = ድህነት",
+   "tts": "ምግብ፣ ውሃ፣ መጠለያ፣ ጤና፣ ትምህርት። እነዚህ ሲጎድሉ፣ ያ ድህነት ነው!"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ ትርጉም ≠ ምክንያት!",
+   "tts": "አስታውሱ። ትርጉም፣ ምክንያት አይደለም!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 9 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ ዘጠኝ ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}
