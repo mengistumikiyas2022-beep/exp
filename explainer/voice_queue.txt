@@ -1,2 +1,2 @@
-# retake hook_2, power_0 (Dec 25)
+# retake hook_2, power_0 (Dec 25, 2nd)
 ep01_car_engine

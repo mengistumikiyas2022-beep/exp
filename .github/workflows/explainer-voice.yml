@@ -48,8 +48,14 @@ jobs:
           print(','.join(i for n,i in enumerate(ids) if n % $SHARDS == ${{ matrix.shard }}))")
             echo "$ep shard ${{ matrix.shard }}: $only"
             [ -n "$only" ] && python pipeline/tts_amharic.py "episodes/$ep" --only "$only"
-            mkdir -p ../out/$ep && cp episodes/$ep/audio/*.wav ../out/$ep/ 2>/dev/null || true
-            cp episodes/$ep/durations.json ../out/$ep/durations_${{ matrix.shard }}.json 2>/dev/null || true
+            # hand back only this shard's own lines, so older copies of other lines never overwrite new ones
+            mkdir -p ../out/$ep
+            python3 -c "
+          import json,shutil,sys
+          ep='episodes/$ep'; ids=[i for i in '$only'.split(',') if i]
+          d=json.load(open(ep+'/durations.json'))
+          for i in ids: shutil.copy(f'{ep}/audio/{d[i][\"file\"]}', '../out/$ep/')
+          json.dump({i:d[i] for i in ids}, open('../out/$ep/durations_${{ matrix.shard }}.json','w'), ensure_ascii=False)"
           done
       - uses: actions/upload-artifact@v4
         with: { name: "shard-${{ matrix.shard }}", path: out/ }
@@ -72,7 +78,8 @@ jobs:
           for ep in [l.strip() for l in open("explainer/voice_queue.txt") if l.strip() and not l.startswith("#")]:
               dst = pathlib.Path("explainer/episodes") / ep
               (dst / "audio").mkdir(parents=True, exist_ok=True)
-              dur = {}
+              old = dst / "durations.json"
+              dur = json.loads(old.read_text()) if old.exists() else {}
               for sh in sorted(pathlib.Path("shards").glob(f"shard-*/{ep}")):
                   for w in sh.glob("*.wav"):
                       if not w.name.startswith("_"):
