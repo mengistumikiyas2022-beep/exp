@@ -1,0 +1,158 @@
+{
+ "episode": "2017_maths_social_q08_mantissa",
+ "series": "2017_maths_social",
+ "question_no": 8,
+ "title_am": "2017 ማትሪክ ሒሳብ (Social) · ጥያቄ 8 — Characteristic and mantissa of log 0.00471",
+ "source": "Grade 12 national (university entrance) exam, Mathematics (Social Science), 2017 E.C., Question 8 — verbatim from the series manifest series/2017_maths_social.json (internal only)",
+ "question": {
+  "n": 8,
+  "stem": "If $x = 0.00471$, then which of the following gives the mantissa of $\\log x$?",
+  "options": {
+   "A": "$-3$",
+   "B": "$3$",
+   "C": "$\\log 4.71$",
+   "D": "$\\log 0.471$"
+  },
+  "key": null,
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "opts",
+   "pause",
+   "trap",
+   "parts",
+   "sci",
+   "hop",
+   "split",
+   "label",
+   "same",
+   "answer",
+   "why_ab",
+   "why_d",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "sci",
+   "split",
+   "label",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 8 እና ወጥመዱ (Question & trap)",
+  "parts": "Characteristic እና mantissa",
+  "sci": "ስሌቱ (Calculation)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "log 0.00471 — characteristic ው የትኛው ነው? mantissa ውስ? 🤔",
+   "tts": "የዜሮ ነጥብ ዜሮ ዜሮ አራት ሰባት አንድ ሎግ፣ ሁለት ክፍሎች አሉት። ማንቲሳው የትኛው ነው?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ሒሳብ (Social) — ጥያቄ 8። Logarithms!",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ሒሳብ፣ የማኅበራዊ ሳይንስ፣ ጥያቄ ቁጥር ስምንት።"
+  },
+  "q1": {
+   "sub": "x = 0.00471 ከሆነ፣ የ log x mantissa የትኛው ነው?",
+   "tts": "ኤክስ፣ ዜሮ ነጥብ ዜሮ ዜሮ አራት ሰባት አንድ ከሆነ፣ የሎግ ኤክስ ማንቲሳ የትኛው ነው?"
+  },
+  "opts": {
+   "sub": "A −3 · B 3 · C log 4.71 · D log 0.471",
+   "tts": "ኤ፣ አሉታዊ ሶስት። ቢ፣ ሶስት። ሲ፣ የአራት ነጥብ ሰባት አንድ ሎግ። ዲ፣ የዜሮ ነጥብ አራት ሰባት አንድ ሎግ።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (A)፦ −3 ን መምረጥ — እሱ characteristic ነው እንጂ mantissa አይደለም!",
+   "tts": "ወጥመዱ እዚህ ነው። አሉታዊ ሶስትን መምረጥ። እሱ ካራክቴሪስቲክ ነው እንጂ፣ ማንቲሳ አይደለም!"
+  },
+  "parts": {
+   "sub": "log x = characteristic (ሙሉ ቁጥር) + mantissa (0 ≤ m < 1)",
+   "tts": "የማንኛውም ሎግ ዋጋ፣ ሁለት ክፍል አለው። ሙሉ ቁጥሩ ካራክቴሪስቲክ ነው። ከዜሮ እስከ አንድ ያለው ክፍል ደግሞ ማንቲሳ ነው።"
+  },
+  "sci": {
+   "sub": "መጀመሪያ፦ scientific notation → 0.00471 = 4.71 × 10⁻³",
+   "tts": "መጀመሪያ ቁጥሩን፣ አራት ነጥብ ሰባት አንድ፣ ጊዜ አስር በአሉታዊ ሶስት ኃይል ብለን እንጽፋለን።"
+  },
+  "hop": {
+   "sub": "ነጥቡ 3 ቦታ ወደ ቀኝ ዘለለ → × 10⁻³",
+   "tts": "ነጥቡ ሶስት ቦታ ወደ ቀኝ ስለዘለለ፣ አስር በአሉታዊ ሶስት ኃይል እናባዛለን።"
+  },
+  "split": {
+   "sub": "log x = log 4.71 + log 10⁻³ = log 4.71 + (−3)",
+   "tts": "የብዜት ሎግ የሎጎች ድምር ስለሆነ፣ ሎግ ኤክስ፣ የአራት ነጥብ ሰባት አንድ ሎግ፣ ሲደመር አሉታዊ ሶስት ነው።"
+  },
+  "label": {
+   "sub": "characteristic = −3 (3̄) · mantissa = log 4.71 ≈ 0.6730",
+   "tts": "ስለዚህ ካራክቴሪስቲኩ አሉታዊ ሶስት ነው። ማንቲሳው ደግሞ፣ የአራት ነጥብ ሰባት አንድ ሎግ ነው።"
+  },
+  "same": {
+   "sub": "471 · 47.1 · 4.71 · 0.471 · 0.00471 → ሁሉም mantissa ው log 4.71 ነው",
+   "tts": "አራት ሰባት አንድ የሚሉ አሃዞች ያሉት ማንኛውም ቁጥር፣ አንድ አይነት ማንቲሳ አለው። የሚቀየረው ካራክቴሪስቲኩ ብቻ ነው።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ C · log 4.71",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ ነው።"
+  },
+  "why_ab": {
+   "sub": "A ✗ −3 characteristic ነው · B ✗ ምልክቱም የተሳሳተ ነው፣ characteristic ም ነው",
+   "tts": "ኤ ካራክቴሪስቲኩ ነው። ቢ ደግሞ ምልክቱም ተሳስቷል።"
+  },
+  "why_d": {
+   "sub": "D ✗ log 0.471 = log 4.71 − 1 < 0 → mantissa ከ 0 ማነስ አይችልም",
+   "tts": "ዲ፣ የዜሮ ነጥብ አራት ሰባት አንድ ሎግ፣ አሉታዊ ነው። ማንቲሳ ግን አሉታዊ ሊሆን አይችልም።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ ቁጥሩን a × 10ⁿ (1 ≤ a < 10) ብላችሁ ጻፉ → n = characteristic · log a = mantissa",
+   "tts": "የፈተና ምክር። ቁጥሩን በሳይንቲፊክ ኖቴሽን ጻፉ። የአስሩ ኃይል ካራክቴሪስቲክ ነው፣ የቀረው ቁጥር ሎግ ደግሞ ማንቲሳ ነው።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ 0.00471 = 4.71 × 10⁻³ → mantissa = log 4.71 → C",
+   "tts": "ዜሮ ነጥብ ዜሮ ዜሮ አራት ሰባት አንድ፣ ማንቲሳው የአራት ነጥብ ሰባት አንድ ሎግ ነው። መልሱ ሲ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 9",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ዘጠኝን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 8፦ x = 0.00471 · የ log x mantissa የትኛው ነው?",
+   "tts": "ጥያቄ ስምንት። የሎግ ኤክስ ማንቲሳ የትኛው ነው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ mantissa ሁሌም ከ 0 እስከ 1 ነው!",
+   "tts": "አስታውሱ። ማንቲሳ ሁሌም ከዜሮ እስከ አንድ ነው!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 9 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ ዘጠኝ ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}
