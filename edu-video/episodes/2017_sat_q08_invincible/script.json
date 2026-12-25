@@ -1,0 +1,157 @@
+{
+ "episode": "2017_sat_q08_invincible",
+ "series": "2017_sat",
+ "question_no": 8,
+ "title_am": "2017 ማትሪክ SAT · ጥያቄ 8 — INVINCIBLE: the opposite is Conquerable (not Visible!)",
+ "source": "Grade 12 national (university entrance) exam, SAT, 2017 E.C., Question 8 — verbatim from the series manifest series/2017_sat.json (internal only)",
+ "question": {
+  "n": 8,
+  "stem": "INVINCIBLE",
+  "options": {
+   "A": "Visible",
+   "B": "Conquerable",
+   "C": "Breakable",
+   "D": "Debatable"
+  },
+  "key": "B",
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook1",
+   "hook2",
+   "intro",
+   "q1",
+   "opts",
+   "pause",
+   "trap",
+   "split",
+   "vinc",
+   "meaning",
+   "flip",
+   "others",
+   "answer",
+   "whynot",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook2",
+   "tt_q",
+   "opts",
+   "tt_pause",
+   "tt_split",
+   "tt_test",
+   "answer",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook1": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 8 (Question)",
+  "trap": "ወጥመዱ (The trap)",
+  "split": "ቃሉን መክፈል (IN + VINC + IBLE)",
+  "flip": "ተቃራኒውን ማግኘት (Finding the opposite)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+ },
+ "cues": {
+  "hook1": {
+   "sub": "INVINCIBLE ተቃራኒው Visible ነው ወይስ Conquerable?",
+   "tts": "ኢንቪንሲብል፣ ተቃራኒው ቪዚብል ነው፣ ወይስ ኮንከረብል?"
+  },
+  "hook2": {
+   "sub": "invisible ← → visible ቀላል ይመስላል… ግን INVINCIBLE ከማየት ጋር ምን አገናኘው?",
+   "tts": "ኢንቪዚብል እና ቪዚብል፣ ቀላል ይመስላል። ግን ኢንቪንሲብል፣ ከማየት ጋር ምን አገናኘው?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ SAT — ጥያቄ 8። ጥያቄ በጥያቄ እንፈታለን!",
+   "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኤስ ኤ ቲ፣ ጥያቄ ቁጥር ስምንት። ጥያቄ በጥያቄ እንፈታለን።"
+  },
+  "q1": {
+   "sub": "ለ INVINCIBLE በትርጉም ተቃራኒ (opposite) የሆነውን ቃል ምረጡ",
+   "tts": "ኢንቪንሲብል ለሚለው ቃል፣ በትርጉም ተቃራኒ የሆነውን ቃል ምረጡ።"
+  },
+  "opts": {
+   "sub": "A Visible · B Conquerable · C Breakable · D Debatable",
+   "tts": "ኤ፣ ቪዚብል። ቢ፣ ኮንከረብል። ሲ፣ ብሬከብል። ዲ፣ ዲቤተብል።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (A)፦ INVINCIBLE ከ INVISIBLE ጋር ይመሳሰላል — ስለዚህ ብዙዎች Visible ይመርጣሉ",
+   "tts": "ወጥመዱ ይህ ነው። ኢንቪንሲብል፣ ከኢንቪዚብል ጋር ይመሳሰላል። ስለዚህ ብዙዎች፣ ቪዚብልን ይመርጣሉ።"
+  },
+  "split": {
+   "sub": "ቃሉን እንክፈለው፦ IN (አይደለም) + VINC (ማሸነፍ) + IBLE (የሚቻል)",
+   "tts": "ቃሉን ለሶስት እንክፈለው። ኢን፣ አይደለም፤ ቪንክ፣ ማሸነፍ። ኢብል ደግሞ፣ የሚቻል ማለት ነው።"
+  },
+  "vinc": {
+   "sub": "VINC = ማሸነፍ → victory (ድል) · victor (አሸናፊ) — ከ VIS (ማየት) ጋር አይገናኝም",
+   "tts": "ቪንክ፣ ማሸነፍ ነው፤ ቪክትሪ ድል፣ ቪክተር አሸናፊ። ከማየት ጋር ምንም አይገናኝም።"
+  },
+  "meaning": {
+   "sub": "INVINCIBLE = ሊሸነፍ የማይችል (unbeatable)",
+   "tts": "ስለዚህ፣ ኢንቪንሲብል ማለት፣ ሊሸነፍ የማይችል ማለት ነው።"
+  },
+  "flip": {
+   "sub": "IN የሚለውን እናውጣ → ሊሸነፍ የሚችል = CONQUERABLE ✓",
+   "tts": "አሁን፣ ኢን የሚለውን እናውጣው። ሊሸነፍ የሚችል ይሆናል። ይህ ደግሞ፣ ኮንከረብል ነው።"
+  },
+  "others": {
+   "sub": "Breakable = የሚሰበር (ዕቃ) · Debatable = የሚያከራክር (ሀሳብ) — ተቃራኒ አይደሉም ✗",
+   "tts": "ብሬከብል፣ የሚሰበር ዕቃን ይገልጻል። ዲቤተብል፣ የሚያከራክር ሀሳብን ይገልጻል። ሁለቱም ተቃራኒ አይደሉም።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ B · Conquerable",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+  },
+  "whynot": {
+   "sub": "A Visible → የ invisible ተቃራኒ ነው፣ የ invincible አይደለም",
+   "tts": "ቪዚብል፣ የኢንቪዚብል ተቃራኒ ነው። የኢንቪንሲብል ግን አይደለም።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ ተመሳሳይ የሚመስሉ ቃላትን አትመኑ — ስሩን (root) ፈልጉ",
+   "tts": "የፈተና ምክር። ተመሳሳይ የሚመስሉ ቃላትን አትመኑ። ሁልጊዜ፣ የቃሉን ስር ፈልጉ።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ IN + VINC + IBLE = ሊሸነፍ የማይችል ↔ Conquerable = ሊሸነፍ የሚችል",
+   "tts": "ኢንቪንሲብል፣ ሊሸነፍ የማይችል ነው። ተቃራኒው ኮንከረብል፣ ሊሸነፍ የሚችል ነው።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 9",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ዘጠኝን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "2017 ማትሪክ SAT ጥያቄ 8፦ INVINCIBLE — ተቃራኒው (opposite)?",
+   "tts": "ጥያቄ ስምንት። የኢንቪንሲብል ተቃራኒ የትኛው ነው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_split": {
+   "sub": "IN (አይደለም) + VINC (ማሸነፍ) + IBLE = ሊሸነፍ የማይችል",
+   "tts": "ኢን፣ አይደለም። ቪንክ፣ ማሸነፍ። ሊሸነፍ የማይችል ማለት ነው!"
+  },
+  "tt_test": {
+   "sub": "Visible ✗ (ማየት) · Breakable ✗ · Debatable ✗ · Conquerable ✓",
+   "tts": "ቪዚብል ከማየት ጋር ነው። ኮንከረብል ግን፣ ሊሸነፍ የሚችል ነው!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 9 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ ዘጠኝ ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}
