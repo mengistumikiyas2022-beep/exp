@@ -1,6 +1,6 @@
 # Renders an episode's 3D shots in parallel (one machine per shot) with Blender EEVEE.
 # Needs explainer/episodes/<ep>/timing.json (built from the narration). Each shot comes
-# back as an artifact (mp4 + event timing json); mixing and titles happen elsewhere.
+# back as an artifact and is then committed to the branch explainer-renders (renders/<ep>/).
 name: explainer-render
 
 # Trigger: push explainer/render_queue.txt whose first line is "<episode> <shot> <shot> ...".
@@ -10,7 +10,7 @@ on:
     paths: ["explainer/render_queue.txt"]
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   plan:
@@ -56,3 +56,23 @@ jobs:
           rm -rf out/frames
       - uses: actions/upload-artifact@v4
         with: { name: "shot-${{ matrix.shot }}", path: out/ }
+
+  save:
+    needs: [plan, render]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: explainer/render_queue.txt }
+      - uses: actions/download-artifact@v4
+        with: { pattern: shot-*, path: got, merge-multiple: true }
+      - name: Commit the shots to explainer-renders
+        run: |
+          ls -la got
+          git config user.name "explainer-render"
+          git config user.email "actions@users.noreply.github.com"
+          if git fetch -q origin explainer-renders; then git checkout -q -B explainer-renders FETCH_HEAD; else git checkout -q --orphan explainer-renders; git rm -rq --cached . || true; fi
+          mkdir -p renders/${{ needs.plan.outputs.episode }} && cp got/* renders/${{ needs.plan.outputs.episode }}/
+          git add renders && git commit -qm "Shots from render run ${{ github.run_id }}"
+          for i in 1 2 3; do git push -q origin explainer-renders && break; git pull -q --rebase origin explainer-renders; done
+
