@@ -63,16 +63,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: explainer/render_queue.txt }
       - uses: actions/download-artifact@v4
-        with: { pattern: shot-*, path: got, merge-multiple: true }
+        with: { pattern: shot-*, path: /tmp/got, merge-multiple: true }
       - name: Commit the shots to explainer-renders
         run: |
-          ls -la got
+          ls -la /tmp/got
           git config user.name "explainer-render"
           git config user.email "actions@users.noreply.github.com"
-          if git fetch -q origin explainer-renders; then git checkout -q -B explainer-renders FETCH_HEAD; else git checkout -q --orphan explainer-renders; git rm -rq --cached . || true; fi
-          mkdir -p renders/${{ needs.plan.outputs.episode }} && cp got/* renders/${{ needs.plan.outputs.episode }}/
+          if git fetch -q origin explainer-renders; then git checkout -q -B explainer-renders FETCH_HEAD; else git checkout -q --orphan explainer-renders; git rm -rq --cached . ; git clean -fdxq; fi
+          mkdir -p renders/${{ needs.plan.outputs.episode }} && cp /tmp/got/* renders/${{ needs.plan.outputs.episode }}/
           git add renders && git commit -qm "Shots from render run ${{ github.run_id }}"
           for i in 1 2 3; do git push -q origin explainer-renders && break; git pull -q --rebase origin explainer-renders; done
 

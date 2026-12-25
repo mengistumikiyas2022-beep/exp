@@ -1,6 +1,6 @@
-# Copies the shot files a finished explainer-render run left as artifacts onto the branch
+# Copies the shot files that finished explainer-render runs left as artifacts onto the branch
 # explainer-renders (renders/<episode>/), so they can be fetched with git.
-# Trigger: push explainer/collect_queue.txt whose first line is "<render run id> <episode>".
+# Trigger: push explainer/collect_queue.txt with lines "<render run id> <episode>".
 name: explainer-collect
 
 on:
@@ -16,25 +16,21 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: explainer/collect_queue.txt }
-      - id: q
+      - name: Download the shots and commit them
         run: |
-          read run ep < <(grep -v '^\s*#' explainer/collect_queue.txt | head -1)
-          echo "run=$run" >> "$GITHUB_OUTPUT"; echo "ep=$ep" >> "$GITHUB_OUTPUT"
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: ${{ steps.q.outputs.run }}
-          github-token: ${{ github.token }}
-          pattern: shot-*
-          path: got
-          merge-multiple: true
-      - name: Commit to explainer-renders
-        run: |
-          ls -la got
+          cp explainer/collect_queue.txt /tmp/q.txt
           git config user.name "explainer-collect"
           git config user.email "actions@users.noreply.github.com"
-          if git fetch -q origin explainer-renders; then git checkout -q -B explainer-renders FETCH_HEAD; else git checkout -q --orphan explainer-renders; git rm -rq --cached . || true; fi
-          mkdir -p renders/${{ steps.q.outputs.ep }} && cp got/* renders/${{ steps.q.outputs.ep }}/
-          git add renders && git commit -qm "Shots from render run ${{ steps.q.outputs.run }}" && git push -q origin explainer-renders
+          if git fetch -q origin explainer-renders; then git checkout -q -B explainer-renders FETCH_HEAD; else git checkout -q --orphan explainer-renders; git rm -rq --cached . ; git clean -fdxq; fi
+          grep -v '^\s*#' /tmp/q.txt | while read run ep; do
+            [ -n "$run" ] || continue
+            rm -rf got && gh run download "$run" -R "$GITHUB_REPOSITORY" -p 'shot-*' -D got
+            mkdir -p "renders/$ep" && find got -type f -exec cp {} "renders/$ep/" \;
+          done
+          ls -la renders/*
+          git add renders && git commit -qm "Shots from render runs: $(grep -v '^\s*#' /tmp/q.txt | cut -d' ' -f1 | xargs)"
+          git push -q origin explainer-renders
