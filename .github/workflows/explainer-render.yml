@@ -1,0 +1,53 @@
+# Renders an episode's 3D shots in parallel (one machine per shot) with Blender EEVEE.
+# Needs explainer/episodes/<ep>/timing.json (built from the narration). Each shot comes
+# back as an artifact (mp4 + event timing json); mixing and titles happen elsewhere.
+name: explainer-render
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { description: "episode folder", required: true, default: "ep01_car_engine" }
+      shots: { description: "space-separated shot names", required: true,
+               default: "hook parts intake compression power exhaust crank multi addis diesel outro" }
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shots: ${{ steps.m.outputs.shots }}
+    steps:
+      - id: m
+        run: echo "shots=$(python3 -c "import json,sys;print(json.dumps(sys.argv[1:]))" ${{ inputs.shots }})" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shot: ${{ fromJson(needs.plan.outputs.shots) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            explainer/render
+            explainer/assets/fonts
+            explainer/episodes/${{ inputs.episode }}/timing.json
+      - name: Install Blender
+        run: sudo apt-get update -q && sudo apt-get install -y -q blender xvfb ffmpeg
+      - name: Render
+        env:
+          EP_DIR: ${{ github.workspace }}/explainer/episodes/${{ inputs.episode }}
+          OUT_DIR: ${{ github.workspace }}/out
+        run: |
+          mkdir -p out/frames
+          blender --version | head -1
+          xvfb-run -a -s "-screen 0 1920x1080x24" blender -b -noaudio --python explainer/render/engine.py -- ${{ matrix.shot }} 900 6
+          ffmpeg -y -loglevel error -framerate 24 -i out/frames/${{ matrix.shot }}/f_%04d.png -c:v libx264 -crf 14 -preset medium -pix_fmt yuv420p out/${{ matrix.shot }}.mp4
+          rm -rf out/frames
+      - uses: actions/upload-artifact@v4
+        with: { name: "shot-${{ matrix.shot }}", path: out/ }
