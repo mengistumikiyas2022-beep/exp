@@ -1,0 +1,43 @@
+{
+ "id": "omni_teacher",
+ "voices": {
+  "teacher": "female, young adult, moderate pitch"
+ },
+ "cues": {
+  "hello": {
+   "tts": "ሰላም ልጆች! እኔ ቾምቤ ነኝ።",
+   "sub": "ሰላም ልጆች! እኔ ቾምቤ ነኝ።",
+   "en": "Hello kids! I'm Chombe.",
+   "voice": "teacher",
+   "seed": 7
+  },
+  "today": {
+   "tts": "ዛሬ ለ የሚለውን ፊደል እንማራለን።",
+   "sub": "ዛሬ «ለ»ን እንማራለን።",
+   "en": "Today we learn the letter ለ.",
+   "voice": "teacher",
+   "seed": 7
+  },
+  "le": {
+   "tts": "ለ።",
+   "sub": "ለ",
+   "en": "le",
+   "voice": "teacher",
+   "seed": 7
+  },
+  "cow": {
+   "tts": "ላም! ላሟ ወተት ትሰጠናለች።",
+   "sub": "ላም! ላሟ ወተት ትሰጠናለች።",
+   "en": "Cow! The cow gives us milk.",
+   "voice": "teacher",
+   "seed": 7
+  },
+  "bye": {
+   "tts": "ጎበዞች! ቻው ቻው!",
+   "sub": "ጎበዞች! ቻው ቻው!",
+   "en": "Well done! Bye bye!",
+   "voice": "teacher",
+   "seed": 7
+  }
+ }
+}
