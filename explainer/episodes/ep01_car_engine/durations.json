@@ -1,0 +1,167 @@
+{
+ "parts_1": {
+  "file": "parts_1.wav",
+  "dur": 15.1,
+  "hash": "1f03937ed7"
+ },
+ "compression_0": {
+  "file": "compression_0.wav",
+  "dur": 1.97,
+  "hash": "eec46de617"
+ },
+ "power_1": {
+  "file": "power_1.wav",
+  "dur": 6.59,
+  "hash": "a533d3f4e2"
+ },
+ "diesel_2": {
+  "file": "diesel_2.wav",
+  "dur": 10.63,
+  "hash": "e30ffdf54c"
+ },
+ "outro_0": {
+  "file": "outro_0.wav",
+  "dur": 3.62,
+  "hash": "3be007bad4"
+ },
+ "outro_1": {
+  "file": "outro_1.wav",
+  "dur": 9.3,
+  "hash": "e128855438"
+ },
+ "hook_0": {
+  "file": "hook_0.wav",
+  "dur": 13.31,
+  "hash": "315f08958b"
+ },
+ "power_0": {
+  "file": "power_0.wav",
+  "dur": 1.93,
+  "hash": "f04dd32489"
+ },
+ "power_2": {
+  "file": "power_2.wav",
+  "dur": 5.91,
+  "hash": "72cec7ef87"
+ },
+ "exhaust_1": {
+  "file": "exhaust_1.wav",
+  "dur": 10.48,
+  "hash": "2ff54db078"
+ },
+ "exhaust_2": {
+  "file": "exhaust_2.wav",
+  "dur": 3.67,
+  "hash": "af358520cb"
+ },
+ "multi_1": {
+  "file": "multi_1.wav",
+  "dur": 8.35,
+  "hash": "6c6362e64a"
+ },
+ "hook_1": {
+  "file": "hook_1.wav",
+  "dur": 3.55,
+  "hash": "0509d0f5d7"
+ },
+ "intake_0": {
+  "file": "intake_0.wav",
+  "dur": 1.88,
+  "hash": "5adba92946"
+ },
+ "crank_0": {
+  "file": "crank_0.wav",
+  "dur": 8.28,
+  "hash": "3b8ede7093"
+ },
+ "addis_0": {
+  "file": "addis_0.wav",
+  "dur": 5.05,
+  "hash": "0f502b3a0a"
+ },
+ "addis_2": {
+  "file": "addis_2.wav",
+  "dur": 12.99,
+  "hash": "1aff69509b"
+ },
+ "addis_3": {
+  "file": "addis_3.wav",
+  "dur": 10.25,
+  "hash": "671cd4ec54"
+ },
+ "hook_2": {
+  "file": "hook_2.wav",
+  "dur": 4.62,
+  "hash": "a33804a76d"
+ },
+ "crank_1": {
+  "file": "crank_1.wav",
+  "dur": 2.65,
+  "hash": "f4a1115686"
+ },
+ "crank_2": {
+  "file": "crank_2.wav",
+  "dur": 12.84,
+  "hash": "82445824d4"
+ },
+ "multi_0": {
+  "file": "multi_0.wav",
+  "dur": 8.51,
+  "hash": "3187dc0277"
+ },
+ "addis_1": {
+  "file": "addis_1.wav",
+  "dur": 9.66,
+  "hash": "0f3bfbafdd"
+ },
+ "parts_0": {
+  "file": "parts_0.wav",
+  "dur": 2.26,
+  "hash": "d9768eabd3"
+ },
+ "intake_1": {
+  "file": "intake_1.wav",
+  "dur": 10.93,
+  "hash": "8e98c0b4a9"
+ },
+ "addis_4": {
+  "file": "addis_4.wav",
+  "dur": 4.62,
+  "hash": "11e5eaedeb"
+ },
+ "diesel_0": {
+  "file": "diesel_0.wav",
+  "dur": 10.01,
+  "hash": "567e8e5c73"
+ },
+ "outro_2": {
+  "file": "outro_2.wav",
+  "dur": 7.27,
+  "hash": "005aba7315"
+ },
+ "parts_2": {
+  "file": "parts_2.wav",
+  "dur": 10.66,
+  "hash": "7645e3fde8"
+ },
+ "compression_1": {
+  "file": "compression_1.wav",
+  "dur": 9.56,
+  "hash": "7d5baa0737"
+ },
+ "power_3": {
+  "file": "power_3.wav",
+  "dur": 7.2,
+  "hash": "b44610cdf8"
+ },
+ "exhaust_0": {
+  "file": "exhaust_0.wav",
+  "dur": 2.0,
+  "hash": "a47ff52c8f"
+ },
+ "diesel_1": {
+  "file": "diesel_1.wav",
+  "dur": 3.98,
+  "hash": "d1340145f7"
+ }
+}
