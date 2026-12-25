@@ -3,12 +3,11 @@
 # back as an artifact (mp4 + event timing json); mixing and titles happen elsewhere.
 name: explainer-render
 
+# Trigger: push explainer/render_queue.txt whose first line is "<episode> <shot> <shot> ...".
 on:
-  workflow_dispatch:
-    inputs:
-      episode: { description: "episode folder", required: true, default: "ep01_car_engine" }
-      shots: { description: "space-separated shot names", required: true,
-               default: "hook parts intake compression power exhaust crank multi addis diesel outro" }
+  push:
+    branches: [claude/explainer-channel]
+    paths: ["explainer/render_queue.txt"]
 
 permissions:
   contents: read
@@ -18,9 +17,15 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       shots: ${{ steps.m.outputs.shots }}
+      episode: ${{ steps.m.outputs.episode }}
     steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: explainer/render_queue.txt }
       - id: m
-        run: echo "shots=$(python3 -c "import json,sys;print(json.dumps(sys.argv[1:]))" ${{ inputs.shots }})" >> "$GITHUB_OUTPUT"
+        run: |
+          read ep rest < explainer/render_queue.txt
+          echo "episode=$ep" >> "$GITHUB_OUTPUT"
+          echo "shots=$(python3 -c 'import json,sys;print(json.dumps(sys.argv[1:]))' $rest)" >> "$GITHUB_OUTPUT"
 
   render:
     needs: plan
@@ -36,12 +41,12 @@ jobs:
           sparse-checkout: |
             explainer/render
             explainer/assets/fonts
-            explainer/episodes/${{ inputs.episode }}/timing.json
+            explainer/episodes/${{ needs.plan.outputs.episode }}/timing.json
       - name: Install Blender
         run: sudo apt-get update -q && sudo apt-get install -y -q blender xvfb ffmpeg
       - name: Render
         env:
-          EP_DIR: ${{ github.workspace }}/explainer/episodes/${{ inputs.episode }}
+          EP_DIR: ${{ github.workspace }}/explainer/episodes/${{ needs.plan.outputs.episode }}
           OUT_DIR: ${{ github.workspace }}/out
         run: |
           mkdir -p out/frames
