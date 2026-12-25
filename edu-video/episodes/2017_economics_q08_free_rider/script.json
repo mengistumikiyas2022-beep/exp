@@ -1,0 +1,156 @@
+{
+ "episode": "2017_economics_q08_free_rider",
+ "series": "2017_economics",
+ "question_no": 8,
+ "title_am": "2017 ማትሪክ ኢኮኖሚክስ · ጥያቄ 8 — The free rider problem (public goods)",
+ "source": "Grade 12 national (university entrance) exam, Economics, 2017 E.C., Question 8 — verbatim from the series manifest series/2017_economics.json (internal only)",
+ "question": {
+  "n": 8,
+  "stem": "Which one of the following explains the free rider problem in an economy?",
+  "options": {
+   "A": "Free ridership is a problem that arises due to the excludable nature of public goods.",
+   "B": "Individuals get the benefits of public goods without contributing anything to the cost.",
+   "C": "All individuals have the incentive to pay for the public good.",
+   "D": "The free rider problem enables the markets operate efficiently for public goods."
+  },
+  "key": null,
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "optAB",
+   "optCD",
+   "pause",
+   "trap",
+   "public",
+   "examples",
+   "lamp",
+   "dark",
+   "gov",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "tt_lamp",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 8 (Question)",
+  "trap": "ወጥመዱ፦ excludable",
+  "public": "Public goods ምንድን ናቸው?",
+  "lamp": "የመንገድ መብራቱ፦ free riders",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "መንገዱን የሚያበራውን መብራት ሶስት ሰው ይከፍላል፤ ሰባቱ በነጻ ይጠቀማሉ — ይህ ምን ይባላል?",
+   "tts": "መንገዱን የሚያበራውን መብራት፣ ሶስት ሰዎች ይከፍላሉ። ሰባቱ ግን በነጻ ይጠቀማሉ። ይህ ምን ይባላል?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ኢኮኖሚክስ — ጥያቄ 8",
+   "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኢኮኖሚክስ፣ ጥያቄ ቁጥር ስምንት።"
+  },
+  "q1": {
+   "sub": "በኢኮኖሚ ውስጥ ያለውን free rider problem የሚያብራራው የትኛው ነው?",
+   "tts": "በኢኮኖሚ ውስጥ፣ የነጻ ተጠቃሚ ችግርን የሚያብራራው፣ የትኛው ነው?"
+  },
+  "optAB": {
+   "sub": "A፦ public goods excludable ስለሆኑ የሚፈጠር ችግር ነው · B፦ ግለሰቦች ለወጪው ምንም ሳያዋጡ ከ public goods ይጠቀማሉ",
+   "tts": "ኤ፣ የሕዝብ ዕቃዎች መከልከል ስለሚቻሉ የሚፈጠር ችግር ነው። ቢ፣ ግለሰቦች ምንም ሳያዋጡ፣ ከሕዝብ ዕቃዎች ይጠቀማሉ።"
+  },
+  "optCD": {
+   "sub": "C፦ ሁሉም ግለሰቦች ለ public good የመክፈል ፍላጎት አላቸው · D፦ ችግሩ ገበያው ለ public goods ቀልጣፋ እንዲሆን ያደርጋል",
+   "tts": "ሲ፣ ሁሉም ሰው ለሕዝብ ዕቃ የመክፈል ፍላጎት አለው። ዲ፣ ችግሩ፣ ገበያው ቀልጣፋ እንዲሆን ያደርጋል።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (A)፦ 'excludable' የሚለው ቃል ሳይንሳዊ ይመስላል — ግን ቃሉ ተገልብጧል",
+   "tts": "ወጥመዱ፣ ኤ ነው። ቃሉ ሳይንሳዊ ይመስላል። ግን፣ ተገልብጧል።"
+  },
+  "public": {
+   "sub": "Public good፦ non-excludable (ያልከፈለን መከልከል አይቻልም) + non-rival (የአንዱ መጠቀም ሌላውን አይቀንስም)",
+   "tts": "የሕዝብ ዕቃ ሁለት ባሕርይ አለው። ያልከፈለን ሰው መከልከል አይቻልም። የአንዱ መጠቀም፣ የሌላውን አይቀንስም።"
+  },
+  "examples": {
+   "sub": "ምሳሌዎች፦ የመንገድ መብራት · የሀገር መከላከያ · የባሕር ዳርቻ መብራት (lighthouse)",
+   "tts": "ለምሳሌ፣ የመንገድ መብራት፣ የሀገር መከላከያ፣ እና የባሕር ዳርቻ መብራት።"
+  },
+  "lamp": {
+   "sub": "ሶስት ሰው ይከፍላል · ሰባቱ በብርሃኑ በነጻ ያልፋሉ → እነዚህ free riders ናቸው",
+   "tts": "ሶስት ሰዎች ለመብራቱ ይከፍላሉ። ሰባቱ ግን፣ በብርሃኑ በነጻ ያልፋሉ። እነዚህ፣ ነጻ ተጠቃሚዎች ናቸው።"
+  },
+  "dark": {
+   "sub": "ከፋዮቹም መክፈል ሲያቆሙ → መብራቱ ለሁሉም ይጠፋል → ገበያው public good በቂ አያቀርብም (market failure)",
+   "tts": "ከፋዮቹም ሲያቆሙ፣ መብራቱ ለሁሉም ይጠፋል። ስለዚህ፣ ገበያው የሕዝብ ዕቃን በቂ አያቀርብም።"
+  },
+  "gov": {
+   "sub": "መፍትሄ፦ መንግሥት public goods ን በግብር (tax) ያቀርባል",
+   "tts": "ለዚህ ነው፣ መንግሥት የሕዝብ ዕቃዎችን በግብር የሚያቀርበው።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ B",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+  },
+  "why": {
+   "sub": "A ✗ non-excludable ናቸው · C ✗ ተቃራኒው፣ ላለመክፈል ይፈልጋሉ · D ✗ ገበያው ይወድቃል",
+   "tts": "ኤ ስህተት ነው፤ መከልከል አይቻልም። ሲ ተቃራኒው ነው። ዲ ደግሞ፣ ገበያው ይወድቃል እንጂ ቀልጣፋ አይሆንም።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ free rider = ሳይከፍል የሚጠቀም · ምክንያቱ non-excludable · ውጤቱ market failure",
+   "tts": "የፈተና ምክር። ነጻ ተጠቃሚ፣ ሳይከፍል የሚጠቀም ነው። ምክንያቱ፣ መከልከል አለመቻል ነው።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ non-excludable → free riders → ገበያው በቂ አያቀርብም → መንግሥት በግብር ያቀርባል",
+   "tts": "መከልከል ስለማይቻል፣ ነጻ ተጠቃሚዎች ይፈጠራሉ። ገበያው በቂ አያቀርብም። መንግሥት በግብር ያቀርባል።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 9",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ዘጠኝን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 8፦ free rider problem ምንድን ነው?",
+   "tts": "ጥያቄ ስምንት። የነጻ ተጠቃሚ ችግር ምንድን ነው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_lamp": {
+   "sub": "3 ይከፍላሉ · 7 በነጻ ይጠቀማሉ → free riders",
+   "tts": "ሶስት ይከፍላሉ፣ ሰባት በነጻ ይጠቀማሉ። እነዚህ ነጻ ተጠቃሚዎች ናቸው!"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ non-excludable → free rider → market failure",
+   "tts": "አስታውሱ። መከልከል ሲያቅት፣ ነጻ ተጠቃሚ ይፈጠራል!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 9 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ ዘጠኝ ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}
