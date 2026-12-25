@@ -1,0 +1,117 @@
+{
+ "hook": {
+  "file": "hook.wav",
+  "dur": 8.09,
+  "hash": "17b19a36d7"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 9.02,
+  "hash": "7535f62de8"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 12.67,
+  "hash": "7221d68a44"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 13.55,
+  "hash": "bdca558819"
+ },
+ "pause": {
+  "file": "pause.wav",
+  "dur": 7.59,
+  "hash": "3a4f8c8c75"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 8.89,
+  "hash": "7fe471ea7c"
+ },
+ "current": {
+  "file": "current.wav",
+  "dur": 10.1,
+  "hash": "39bab133ab"
+ },
+ "metal": {
+  "file": "metal.wav",
+  "dur": 11.18,
+  "hash": "040f8c9c63"
+ },
+ "plastic": {
+  "file": "plastic.wav",
+  "dur": 10.47,
+  "hash": "6507c14b8a"
+ },
+ "voltage": {
+  "file": "voltage.wav",
+  "dur": 12.19,
+  "hash": "1ff7409f33"
+ },
+ "insulator": {
+  "file": "insulator.wav",
+  "dur": 7.03,
+  "hash": "c2cc3389ad"
+ },
+ "safety": {
+  "file": "safety.wav",
+  "dur": 7.48,
+  "hash": "e1f2e9d31b"
+ },
+ "answer": {
+  "file": "answer.wav",
+  "dur": 3.63,
+  "hash": "b980430482"
+ },
+ "why_a": {
+  "file": "why_a.wav",
+  "dur": 9.84,
+  "hash": "03f984aabd"
+ },
+ "why_cd": {
+  "file": "why_cd.wav",
+  "dur": 12.62,
+  "hash": "6227a65efc"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.89,
+  "hash": "9e996b5b2b"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 7.31,
+  "hash": "d885b2ef4f"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.43,
+  "hash": "debde3d538"
+ },
+ "outro": {
+  "file": "outro.wav",
+  "dur": 8.08,
+  "hash": "479e75cfd1"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 5.72,
+  "hash": "77cd450711"
+ },
+ "tt_pause": {
+  "file": "tt_pause.wav",
+  "dur": 2.1,
+  "hash": "67b1fb623d"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 5.28,
+  "hash": "36cde964b7"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.03,
+  "hash": "a80bca6a1c"
+ }
+}
