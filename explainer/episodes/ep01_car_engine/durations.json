@@ -36,8 +36,8 @@
  },
  "power_0": {
   "file": "power_0.wav",
-  "dur": 1.93,
-  "hash": "f04dd32489"
+  "dur": 1.98,
+  "hash": "fc60de8bfd"
  },
  "power_2": {
   "file": "power_2.wav",
@@ -91,8 +91,8 @@
  },
  "hook_2": {
   "file": "hook_2.wav",
-  "dur": 4.62,
-  "hash": "a33804a76d"
+  "dur": 4.56,
+  "hash": "e83326d9e8"
  },
  "crank_1": {
   "file": "crank_1.wav",
