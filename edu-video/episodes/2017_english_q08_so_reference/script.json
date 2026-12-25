@@ -1,0 +1,161 @@
+{
+ "episode": "2017_english_q08_so_reference",
+ "series": "2017_english",
+ "question_no": 8,
+ "title_am": "2017 ማትሪክ እንግሊዝኛ · ጥያቄ 8 — What 'so' refers to (chronically so = chronically homeless)",
+ "source": "Grade 12 national (university entrance) exam, English, 2017 E.C., Question 8 — verbatim from the series manifest series/2017_english.json (internal only)",
+ "question": {
+  "n": 8,
+  "stem": "What does the word 'so' in paragraph 6, refer to?",
+  "options": {
+   "A": "beggar",
+   "B": "drug addict",
+   "C": "every person",
+   "D": "homeless"
+  },
+  "key": null,
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "optAB",
+   "optCD",
+   "pause",
+   "trap",
+   "sentence",
+   "rule",
+   "pattern",
+   "swapC",
+   "swapD",
+   "confirm",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "pattern",
+   "tt_test",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 8 እና ወጥመዱ (Question & trap)",
+  "sentence": "'so' ምን ይተካል? (Substitute words)",
+  "swapC": "አስገብተን እንፈትሽ (Substitution test)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "'chronically so' — 'so' ምንን ይተካል? every person ወይስ homeless?",
+   "tts": "ሶ የሚለው ትንሽ ቃል፣ ምንን ይተካል? እያንዳንዱን ሰው ነው፣ ወይስ ቤት አልባ የሚለውን?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ እንግሊዝኛ — ጥያቄ 8",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ እንግሊዝኛ፣ ጥያቄ ቁጥር ስምንት።"
+  },
+  "q1": {
+   "sub": "ያው የ homeless ምንባብ። ¶6 ላይ ያለው 'so' የሚለው ቃል ምንን ያመለክታል (refer to)?",
+   "tts": "ያው የቤት አልባዎቹ ምንባብ። በአንቀጽ ስድስት፣ ሶ የሚለው ቃል፣ ምንን ያመለክታል?"
+  },
+  "optAB": {
+   "sub": "A · beggar  ·  B · drug addict",
+   "tts": "ኤ፣ ለማኝ። ቢ፣ የዕፅ ሱሰኛ።"
+  },
+  "optCD": {
+   "sub": "C · every person  ·  D · homeless",
+   "tts": "ሲ፣ እያንዳንዱ ሰው። ዲ፣ ቤት አልባ።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (C)፦ 'every person' ለ 'so' በጣም ቅርብ የሆነው ስም (noun) ስለሆነ ይመረጣል።",
+   "tts": "ወጥመዱ እዚህ ነው። እያንዳንዱ ሰው የሚለው፣ ለቃሉ በጣም ቅርብ ስለሆነ ብዙዎች ይመርጡታል።"
+  },
+  "sentence": {
+   "sub": "¶6፦ 'For every person temporarily homeless, though there are many who are chronically so.'",
+   "tts": "የአንቀጹ የመጀመሪያ ዓረፍተ ነገር ይህ ነው። ለጊዜው ቤት አልባ የሆነ፣ ለረጅም ጊዜ ሶ የሆኑ ብዙዎች አሉ።"
+  },
+  "rule": {
+   "sub": "'so' ብዙ ጊዜ የተነገረን ቅጽል (adjective) ይተካል — 'I am tired, and he is so too.' → so = tired",
+   "tts": "ሶ፣ ብዙ ጊዜ የተነገረን ገላጭ ቃል ይተካል። እኔ ደክሞኛል፣ እሱም እንደዚያው ነው። እንደዚያው፣ ደክሞታል ማለት ነው።"
+  },
+  "pattern": {
+   "sub": "temporarily homeless ↔ chronically so → ሁለት adverbs፣ አንድ ቅጽል",
+   "tts": "ልብ በሉ። ለጊዜው እና ለረጅም ጊዜ፣ ሁለቱም አንድን ቅጽል ይገልጻሉ። ቤት አልባ የሚለውን።"
+  },
+  "swapC": {
+   "sub": "C · '…many who are chronically every person' → ትርጉም የለውም ✗",
+   "tts": "ሲን ብናስገባ፣ ለረጅም ጊዜ እያንዳንዱ ሰው የሆኑ፣ ይሆናል። ትርጉም አይሰጥም።"
+  },
+  "swapD": {
+   "sub": "D · '…many who are chronically homeless' — ትርጉሙ ግልጽ ነው ✓",
+   "tts": "ዲን ስናስገባ ግን፣ ለረጅም ጊዜ ቤት አልባ የሆኑ ብዙዎች አሉ፣ ይሆናል። ትርጉሙ ግልጽ ነው!"
+  },
+  "confirm": {
+   "sub": "ቀጣዩ ዓረፍተ ነገርም ያረጋግጣል፦ 'these homeless are content to remain as they are'",
+   "tts": "ቀጣዩ ዓረፍተ ነገርም ያረጋግጣል። እነዚህ ቤት አልባዎች፣ ባሉበት መቆየት ይረካሉ ይላል።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ D · homeless",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ዲ ነው።"
+  },
+  "why": {
+   "sub": "A beggar · B drug addict → ከ 'so' በኋላ እንደ ምክንያቶች ብቻ ይመጣሉ (begging · drug addiction)",
+   "tts": "ለማኝ እና የዕፅ ሱሰኛ፣ ከቃሉ በኋላ እንደ ምክንያት ብቻ ይጠቀሳሉ። ሶ ወደ ኋላ ነው የሚያመለክተው።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ 'so' · 'do so' · 'not so' → የተነገረውን ቅጽል ወይም ድርጊት ፈልጉ፣ ከዚያ አስገብታችሁ ፈትሹ",
+   "tts": "የፈተና ምክር። ሶ ሲመጣ፣ ቀደም ብሎ የተነገረውን ገላጭ ቃል ፈልጉ። ከዚያ፣ በቦታው አስገብታችሁ ፈትሹ።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ temporarily homeless … chronically so → so = homeless → D",
+   "tts": "ለጊዜው ቤት አልባ፣ ለረጅም ጊዜ ሶ። ሶ ማለት ቤት አልባ ነው። መልሱ ዲ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 9",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር ዘጠኝን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 8፦ '…temporarily homeless … chronically so' — 'so' ምንን ይተካል?",
+   "tts": "ጥያቄ ስምንት። ሶ የሚለው ቃል ምንን ይተካል?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_test": {
+   "sub": "አስገብታችሁ ፈትሹ፦ chronically homeless ✓ · chronically every person ✗",
+   "tts": "አስገብታችሁ ፈትሹ። ለረጅም ጊዜ ቤት አልባ፣ ትርጉም አለው። ለረጅም ጊዜ እያንዳንዱ ሰው፣ ትርጉም የለውም።"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ 'so' ቅጽልን ይተካል!",
+   "tts": "አስታውሱ። ሶ፣ ገላጭ ቃልን ይተካል!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 9 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ ዘጠኝ ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}
