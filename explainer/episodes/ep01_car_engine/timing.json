@@ -3,9 +3,9 @@
   "sent_durs": [
    13.66,
    3.9,
-   4.97
+   4.91
   ],
-  "total": 22.53
+  "total": 22.47
  },
  "parts": {
   "sent_durs": [
@@ -31,12 +31,12 @@
  },
  "power": {
   "sent_durs": [
-   2.28,
+   2.33,
    6.94,
    6.26,
    7.55
   ],
-  "total": 23.03
+  "total": 23.08
  },
  "exhaust": {
   "sent_durs": [
