@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
       - id: p
         run: |
-          read SHOT RES SAMPLES JOBS < kids/pixar3d/render.txt
+          read SHOT RES SAMPLES JOBS TAG < kids/pixar3d/render.txt
           N=$(python3 -c "import json;print(json.load(open('$SHOT'))['frames'])")
           python3 - "$N" "$JOBS" >> "$GITHUB_OUTPUT" <<'EOF'
           import sys, json
@@ -46,7 +46,7 @@ jobs:
           pip install -q bpy==5.3.1 numpy soundfile
       - name: Render
         run: |
-          read SHOT RES SAMPLES JOBS < kids/pixar3d/render.txt
+          read SHOT RES SAMPLES JOBS TAG < kids/pixar3d/render.txt
           nproc
           python kids/pixar3d/chombe3d.py frames "$SHOT" "${{ matrix.chunk.frames }}" frames --res $RES --samples $SAMPLES 2>&1 | grep -E "^frame|Error|Traceback|line [0-9]+" || true
           ls frames | wc -l
@@ -68,7 +68,7 @@ jobs:
         with: { pattern: "f-*", path: frames, merge-multiple: true }
       - name: Lens pass and cut
         run: |
-          read SHOT RES SAMPLES JOBS < kids/pixar3d/render.txt
+          read SHOT RES SAMPLES JOBS TAG < kids/pixar3d/render.txt
           NAME=$(basename "$SHOT" .json)
           ls frames | wc -l
           python kids/pixar3d/lens.py frames lensed
