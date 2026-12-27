@@ -1,0 +1,6 @@
+{"mode": "a14b", "jobs": [
+ {"name": "cow_v1", "seed": 11, "image": "https://raw.githubusercontent.com/mengistumikiyas2022-beep/exp/claude/chombe-kids/kids/samples/pixar/keys/cow.webp",
+  "prompt": "Pixar 3D animated film. The friendly brown and white cow nods and moos happily, ears flicking, tail swishing, while the fluffy round sky-blue creature laughs, bounces and gestures toward the cow while talking to the camera. Grass sways, slow camera push-in, warm golden morning light, smooth expressive character animation."},
+ {"name": "bye_v1", "seed": 12, "image": "https://raw.githubusercontent.com/mengistumikiyas2022-beep/exp/claude/chombe-kids/kids/samples/pixar/keys/master.webp",
+  "prompt": "Pixar 3D animated film. The fluffy round sky-blue creature jumps up joyfully with squash and stretch, lands, and waves goodbye with both little arms, big smile, fur bouncing, slow camera pull back, warm golden light, smooth expressive character animation."}
+]}
