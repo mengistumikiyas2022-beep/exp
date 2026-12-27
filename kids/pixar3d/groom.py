@@ -245,4 +245,7 @@ def add_groom(obj, material, *, density, length, comb=0.55, sweep_back=0.35, clu
     hob.parent = obj
     mod = hob.modifiers.new('Groom', 'NODES')
     mod.node_group = ng
+    # strand count changes from frame to frame (cutters follow the lip sync), so Cycles can't match
+    # strands across the shutter: motion blur on the groom smears into ribbons. The skin keeps its blur.
+    hob.cycles.use_motion_blur = False
     return hob

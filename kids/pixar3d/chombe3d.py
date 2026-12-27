@@ -444,7 +444,7 @@ def build_character(rig):
             vgd = l.vertex_groups.new(name='density')
             for v in l.data.vertices:
                 vgd.add([v.index], smoothstep(0.0, 0.03, sgn * v.co.z / (EYE_R * 1.07)), 'REPLACE')
-            C.setdefault('hair', []).append(groom.add_groom(l, fur_m, density=70000, length=0.07, comb=0.35,
+            C.setdefault('hair', []).append(groom.add_groom(l, fur_m, density=80000, length=0.05, comb=0.35,
                                                             sweep_back=0.0, clump=0.25, frizz=0.10, wave=0.04,
                                                             radius=0.0028, points=5, seed=20 + i * 2 + (sgn > 0)))
         C['eyes'].append(eye); C['lids_up'].append(up); C['lids_lo'].append(lo); C['eye_piv'].append(piv)
