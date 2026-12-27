@@ -18,6 +18,8 @@ FPS = 24
 import bpy
 import bmesh
 from mathutils import Vector, Euler, Matrix
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import groom
 
 
 # ---------------------------------------------------------------- helpers
@@ -163,7 +165,21 @@ def fur_material(name, tip, root, rough=0.32):
     ramp.color_ramp.elements[1].position = 0.75
     ramp.color_ramp.elements[1].color = (*lin(tip), 1)
     nt.links.new(info.outputs['Intercept'], ramp.inputs['Fac'])
-    nt.links.new(ramp.outputs['Color'], h.inputs['Color'])
+    # lighter belly and muzzle, and each strand a touch lighter or darker than its neighbours
+    pa = nt.nodes.new('ShaderNodeAttribute'); pa.attribute_type = 'GEOMETRY'; pa.attribute_name = 'patch'
+    light = nt.nodes.new('ShaderNodeMix'); light.data_type = 'RGBA'; light.blend_type = 'MIX'
+    nt.links.new(pa.outputs['Fac'], light.inputs['Factor'])
+    nt.links.new(ramp.outputs['Color'], light.inputs['A'])
+    light.inputs['B'].default_value = (*lin(tuple(min(1.0, c * 0.70 + 0.26) for c in tip)), 1)
+    sr = nt.nodes.new('ShaderNodeAttribute'); sr.attribute_type = 'GEOMETRY'; sr.attribute_name = 'strand_rnd'
+    var = nt.nodes.new('ShaderNodeMapRange')
+    var.inputs['To Min'].default_value, var.inputs['To Max'].default_value = 0.80, 1.12
+    nt.links.new(sr.outputs['Fac'], var.inputs['Value'])
+    mul = nt.nodes.new('ShaderNodeMix'); mul.data_type = 'RGBA'; mul.blend_type = 'MULTIPLY'
+    mul.inputs['Factor'].default_value = 1.0
+    nt.links.new(light.outputs['Result'], mul.inputs['A'])
+    nt.links.new(var.outputs['Result'], mul.inputs['B'])
+    nt.links.new(mul.outputs['Result'], h.inputs['Color'])
     for k, v in (('Roughness', rough), ('Radial Roughness', 0.55), ('Coat', 0.25), ('Random Color', 0.12), ('Random Roughness', 0.2)):
         for inp in h.inputs:
             if inp.name == k:
@@ -233,7 +249,7 @@ def eye_material(name, iris_in, iris_out):
     p.inputs['Subsurface Weight'].default_value = 0.15
     p.inputs['Subsurface Radius'].default_value = (0.4, 0.2, 0.15)
     p.inputs['Subsurface Scale'].default_value = 0.02
-    p.inputs['Coat Weight'].default_value = 1.0
+    p.inputs['Coat Weight'].default_value = 0.4
     p.inputs['Coat Roughness'].default_value = 0.015
     p.inputs['Coat IOR'].default_value = 1.38
     nt.links.new(p.outputs[0], out.inputs['Surface'])
@@ -295,14 +311,68 @@ def mouth_material():
     return m
 
 
+def _bump(n, d, amp, wx, wz):
+    """Anisotropic Gaussian bump on the unit sphere around direction d (wx across, wz up)."""
+    cd = n.dot(d)
+    if cd <= 0:
+        return 0.0
+    tx = Vector((0, 0, 1)).cross(d).normalized()
+    tz = d.cross(tx)
+    rel = n - d * cd
+    u, v = rel.dot(tx) / wx, rel.dot(tz) / wz
+    return amp * math.exp(-(u * u + v * v))
+
+
+def sculpt_r(n):
+    """Radius of Chombe's sculpted body along unit direction n (front is -Y): a soft gumdrop with
+    full cheeks, a brow ridge over deep eye sockets, a rounded muzzle and a little belly."""
+    n = n.normalized()
+    r = 1.0 + 0.07 * max(0.0, -n.z) ** 1.5 - 0.04 * max(0.0, n.z) ** 2
+    for s in (-1, 1):
+        r += _bump(n, dir_vec(s * 0.64, -0.10), 0.075, 0.30, 0.26)        # cheeks
+        r += _bump(n, dir_vec(s * 0.36, 0.47), 0.060, 0.26, 0.10)         # brow ridge
+        r += _bump(n, dir_vec(s * EYE_AZ, EYE_EL), -0.13, 0.20, 0.18)     # eye sockets
+    r += _bump(n, dir_vec(0, -0.20), 0.10, 0.42, 0.20)                    # muzzle
+    r += _bump(n, dir_vec(0, 0.20), 0.035, 0.09, 0.16)                    # bridge between the eyes
+    r += _bump(n, dir_vec(0, -0.62), 0.05, 0.55, 0.40)                    # belly
+    r += _bump(n, dir_vec(0, -0.43), -0.03, 0.34, 0.07)                   # under-lip crease
+    return r
+
+
+def cube_sphere(name, cuts=48):
+    """Even quad topology sphere (subdivided, spherised cube) - no pinched poles."""
+    me = bpy.data.meshes.new(name)
+    bm = bmesh.new()
+    bmesh.ops.create_cube(bm, size=2.0)
+    bmesh.ops.subdivide_edges(bm, edges=bm.edges[:], cuts=cuts, use_grid_fill=True)
+    for v in bm.verts:
+        v.co = v.co.normalized()
+    bm.to_mesh(me)
+    bm.free()
+    for p in me.polygons:
+        p.use_smooth = True
+    return me
+
+
+def baked(me, loc=(0, 0, 0), scale=(1, 1, 1)):
+    """Bake a scale and offset into mesh vertices, so hair grown on it keeps true lengths."""
+    for v in me.vertices:
+        v.co = Vector((v.co.x * scale[0] + loc[0], v.co.y * scale[1] + loc[1], v.co.z * scale[2] + loc[2]))
+    return me
+
+
 def build_character(rig):
     """Chombe: a sky-blue pom-pom of fur, big glossy eyes, cream nub horns, stubby arms, tiny feet."""
     C = {}
-    body_me = uv_sphere('Body', 128, 64, 1.0)
+    body_me = cube_sphere('Body', 56)
+    for v in body_me.vertices:
+        v.co = v.co * sculpt_r(v.co)
     body = add_obj('Body', body_me, rig)
+    sub = body.modifiers.new('Smooth', 'SUBSURF')
+    sub.levels, sub.render_levels = 1, 1
     C['body'] = body
-    skin = principled('Skin', (0.14, 0.46, 0.88), rough=0.8, sheen=0.5, sheen_tint=(0.55, 0.8, 1.0))[0]
-    fur_m = fur_material('Fur', tip=(0.28, 0.67, 1.0), root=(0.06, 0.32, 0.88))
+    skin = principled('Skin', (0.20, 0.36, 0.66), rough=0.85, sheen=0.2, sheen_tint=(0.55, 0.8, 1.0))[0]
+    fur_m = fur_material('Fur', tip=(0.20, 0.48, 1.0), root=(0.04, 0.18, 0.82))
     body.data.materials.append(skin)
     body.data.materials.append(fur_m)
 
@@ -312,52 +382,75 @@ def build_character(rig):
     horn_dirs = [dir_vec(-0.42, 0.95), dir_vec(0.42, 0.95)]
     vg_d = body.vertex_groups.new(name='density')
     vg_l = body.vertex_groups.new(name='len')
+    vg_p = body.vertex_groups.new(name='patch')
     for v in body.data.vertices:
         n = v.co.normalized()
         dens, ln = 1.0, 1.0
         for ed in eye_dirs:
             a = n.angle(ed)
-            dens = min(dens, smoothstep(0.30, 0.37, a))
-            ln = min(ln, 0.45 + 0.55 * smoothstep(0.30, 0.55, a))
+            dens = min(dens, smoothstep(0.22, 0.26, a))
+            ln = min(ln, 0.62 + 0.38 * smoothstep(0.34, 0.60, a))
         # mouth: an elliptical patch, wider than tall
         rel = n - mouth_dir * n.dot(mouth_dir)
         mx = rel.x / 0.30
         mz = (n.z - mouth_dir.z) / 0.15
         md = math.sqrt(mx * mx + mz * mz) if n.dot(mouth_dir) > 0 else 9
-        dens = min(dens, smoothstep(0.95, 1.25, md))
-        ln = min(ln, 0.5 + 0.5 * smoothstep(1.0, 1.9, md))
+        dens = min(dens, smoothstep(0.30, 0.45, md))
+        ln = min(ln, 0.55 + 0.45 * smoothstep(0.95, 1.7, md))
         for hd_ in horn_dirs:
             a = n.angle(hd_)
             dens = min(dens, smoothstep(0.10, 0.16, a))
             ln = min(ln, 0.4 + 0.6 * smoothstep(0.10, 0.30, a))
+        # groom regions: short velvet on the muzzle, fluffy cheeks, a taller crown
+        muz = _bump(n, dir_vec(0, -0.22), 1.0, 0.40, 0.22)
+        ln *= 1.0 - 0.60 * muz
+        for s_ in (-1, 1):
+            ln *= 1.0 + 0.18 * _bump(n, dir_vec(s_ * 0.70, -0.12), 1.0, 0.25, 0.25)
+        ln *= 1.0 + 0.30 * smoothstep(0.72, 0.97, n.z)
         vg_d.add([v.index], dens, 'REPLACE')
-        vg_l.add([v.index], ln, 'REPLACE')
+        vg_l.add([v.index], min(1.0, ln / 1.30), 'REPLACE')
+        vg_p.add([v.index], min(1.0, _bump(n, dir_vec(0, -0.66), 1.0, 0.42, 0.30) + 0.75 * muz), 'REPLACE')
 
-    mod = body.modifiers.new('FurSys', 'PARTICLE_SYSTEM')
-    psys = body.particle_systems[0]
-    psys.settings = fur_settings('FurBody', 16000, FUR_LEN, 80, 2, clump=0.08, rough=0.022, radius=0.0045)
-    psys.vertex_group_density = 'density'
-    psys.vertex_group_length = 'len'
-    psys.seed = 3
+    C['hair'] = []
 
     # eyes: pivots stay put (lids live there), eyeballs rotate for gaze
     eye_m = eye_material('Eye', iris_in=(0.95, 0.62, 0.18), iris_out=(0.42, 0.20, 0.06))
-    lid_m = principled('Lid', (0.13, 0.44, 0.86), rough=0.75, sheen=0.5, sheen_tint=(0.6, 0.85, 1.0))[0]
+    cornea_m, _, cp = principled('Cornea', (1, 1, 1), rough=0.0, spec=0.5)
+    cp.inputs['Transmission Weight'].default_value = 1.0
+    cp.inputs['IOR'].default_value = 1.376
+    lid_m = principled('Lid', (0.18, 0.33, 0.62), rough=0.8, sheen=0.3, sheen_tint=(0.6, 0.85, 1.0))[0]
     C['eyes'], C['lids_up'], C['lids_lo'], C['eye_piv'] = [], [], [], []
     for i, ed in enumerate(eye_dirs):
-        piv = empty(f'EyePivot{i}', body, loc=ed * 0.93, rot=look_rot(Vector((ed.x * 0.55, -1, ed.z * 0.4))))
+        piv = empty(f'EyePivot{i}', body, loc=ed * 0.86, rot=look_rot(Vector((ed.x * 0.55, -1, ed.z * 0.4))))
         eye = add_obj(f'Eye{i}', uv_sphere(f'Eye{i}', 64, 32, 1.0), piv, scale=(EYE_R,) * 3)
         eye.data.materials.append(eye_m)
-        up = add_obj(f'LidUp{i}', uv_sphere(f'LidUp{i}', 64, 32, 1.0, keep=lambda c: c.z >= -0.02), piv, scale=(EYE_R * 1.07,) * 3)
-        lo = add_obj(f'LidLo{i}', uv_sphere(f'LidLo{i}', 64, 32, 1.0, keep=lambda c: c.z <= 0.02), piv, scale=(EYE_R * 1.06,) * 3)
-        for l in (up, lo):
+        # clear cornea bulging over the iris: refraction gives the iris depth and a real highlight
+        cme = uv_sphere(f'Cornea{i}', 64, 32, 1.0, keep=lambda c: c.y < -0.74)
+        for v in cme.vertices:
+            v.co.y -= 0.11 * smoothstep(0.74, 1.0, -v.co.y) ** 1.3
+        cor = add_obj(f'Cornea{i}', cme, eye, scale=(1.008,) * 3)
+        cor.data.materials.append(cornea_m)
+        cor.visible_shadow = False
+        up = add_obj(f'LidUp{i}', baked(uv_sphere(f'LidUp{i}', 64, 32, 1.0, keep=lambda c: c.z >= -0.02), scale=(EYE_R * 1.07,) * 3), piv)
+        lo = add_obj(f'LidLo{i}', baked(uv_sphere(f'LidLo{i}', 64, 32, 1.0, keep=lambda c: c.z <= 0.02), scale=(EYE_R * 1.06,) * 3), piv)
+        for l, sgn in ((up, 1), (lo, -1)):
             l.data.materials.append(lid_m)
-            sol = l.modifiers.new('Solid', 'SOLIDIFY')
-            sol.thickness = 0.05
+            l.data.materials.append(fur_m)
+            # short fur on the lids so they read as part of the body, not plastic caps;
+            # it thins to nothing at the lash line so the eye opening stays crisp
+            vg = l.vertex_groups.new(name='len')
+            for v in l.data.vertices:
+                vg.add([v.index], smoothstep(0.01, 0.07, sgn * v.co.z / (EYE_R * 1.07)), 'REPLACE')
+            vgd = l.vertex_groups.new(name='density')
+            for v in l.data.vertices:
+                vgd.add([v.index], smoothstep(0.0, 0.03, sgn * v.co.z / (EYE_R * 1.07)), 'REPLACE')
+            C.setdefault('hair', []).append(groom.add_groom(l, fur_m, density=70000, length=0.07, comb=0.35,
+                                                            sweep_back=0.0, clump=0.25, frizz=0.10, wave=0.04,
+                                                            radius=0.0028, points=5, seed=20 + i * 2 + (sgn > 0)))
         C['eyes'].append(eye); C['lids_up'].append(up); C['lids_lo'].append(lo); C['eye_piv'].append(piv)
 
     # mouth: shape-keyed crescent sitting in its fur-free patch
-    mpiv = empty('MouthPivot', body, loc=mouth_dir * 0.985, rot=look_rot(mouth_dir))
+    mpiv = empty('MouthPivot', body, loc=mouth_dir * (sculpt_r(mouth_dir) - 0.015), rot=look_rot(mouth_dir))
     mme = uv_sphere('Mouth', 64, 32, 1.0)
     mouth = add_obj('Mouth', mme, mpiv, scale=(0.31, 0.06, 0.19))
     mouth.data.materials.append(mouth_material())
@@ -385,6 +478,56 @@ def build_character(rig):
         kb.data.foreach_set('co', [c for p in shape(*args) for c in p])
     C['mouth'] = mouth
     C['mouth_piv'] = mpiv
+    # lips: a soft rolled rim that follows the mouth outline through every shape key, so the
+    # opening is framed like a real mouth instead of a decal on the fur
+    lip_m = principled('Lip', (0.07, 0.15, 0.48), rough=0.45, sheen=0.6, sheen_tint=(0.5, 0.7, 1.0), sss=0.15,
+                       sss_radius=(0.5, 0.25, 0.3))[0]
+    M, K = 120, 14
+    sx, sz = mouth.scale.x, mouth.scale.z
+
+    def lip_ring(args):
+        ring = []
+        for a in range(M):
+            th = 2 * math.pi * a / M
+            q = shape(*args) if False else None
+            ring.append(th)
+        outl = []
+        for th in ring:
+            x, z = math.cos(th), math.sin(th)
+            o_, w_, sm_, oo_ = args
+            xx = x * w_ * (1 - 0.45 * oo_)
+            zz = z * (0.10 + 0.9 * o_) + sm_ * 0.55 * xx * xx - sm_ * 0.18
+            if z < 0:
+                zz = (z * (0.10 + 0.9 * o_) + sm_ * 0.55 * xx * xx - sm_ * 0.18) * (1.0 + 0.6 * o_) if False else zz * (1.0 + 0.6 * o_)
+            outl.append(Vector((xx * sx * 0.97, -0.015, zz * sz * 0.97)))
+        pts = []
+        for a in range(M):
+            c = outl[a]
+            tng = (outl[(a + 1) % M] - outl[a - 1])
+            nrm = Vector((tng.z, 0, -tng.x)).normalized()
+            if nrm.dot(Vector((c.x, 0, c.z))) < 0:
+                nrm = -nrm
+            th = 2 * math.pi * a / M
+            rad = 0.012 + 0.009 * abs(math.sin(th)) ** 0.7
+            for k in range(K):
+                ph = 2 * math.pi * k / K
+                pts.append(c + nrm * (rad * math.cos(ph)) + Vector((0, -rad * 0.8 * math.sin(ph), 0)))
+        return pts
+
+    lme = bpy.data.meshes.new('Lips')
+    base_pts = lip_ring((0.0, 1.0, 1.0, 0.0))
+    faces = [((a * K + k), (a * K + (k + 1) % K), (((a + 1) % M) * K + (k + 1) % K), (((a + 1) % M) * K + k))
+             for a in range(M) for k in range(K)]
+    lme.from_pydata([tuple(p) for p in base_pts], [], faces)
+    for pl in lme.polygons:
+        pl.use_smooth = True
+    lips = add_obj('Lips', lme, mpiv)
+    lips.data.materials.append(lip_m)
+    lips.shape_key_add(name='Basis')
+    for kname, args in (('open', (1.0, 1.0, 0.5, 0.0)), ('wide', (0.0, 1.25, 1.3, 0.0)), ('oo', (0.55, 1.0, 0.2, 1.0))):
+        kb_ = lips.shape_key_add(name=kname)
+        kb_.data.foreach_set('co', [c for p in lip_ring(args) for c in p])
+    C['lips'] = lips
     # real teeth and tongue, keyed to the lip-sync shape (see animate)
     tooth_m = principled('Tooth', (0.98, 0.96, 0.91), rough=0.28, sss=0.15, coat=0.5)[0]
     tongue_m = principled('Tongue', (0.88, 0.38, 0.45), rough=0.35, sss=0.5, sss_radius=(0.6, 0.2, 0.15), coat=0.3)[0]
@@ -411,38 +554,66 @@ def build_character(rig):
             v.co.x *= k; v.co.y *= k
             v.co.x += s * 0.25 * t * t
         hd = dir_vec(s * 0.42, 0.95)
-        h = add_obj(f'Horn{i}', hme, body, loc=hd * 1.10, rot=(0, s * -0.42, 0), scale=(0.14, 0.14, 0.30))
+        h = add_obj(f'Horn{i}', hme, body, loc=hd * (sculpt_r(hd) + 0.10), rot=(0, s * -0.42, 0), scale=(0.14, 0.14, 0.30))
         h.data.materials.append(horn_m)
 
     # arms: furry stubs on shoulder pivots
     C['arms'] = []
-    paw_m = principled('Paw', (0.10, 0.40, 0.84), rough=0.7, sheen=0.6, sheen_tint=(0.6, 0.85, 1.0))[0]
-    arm_fur = fur_settings('FurArm', 2500, 0.10, 30, 2, clump=0.15, rough=0.03, radius=0.005)
+    paw_m = principled('Paw', (0.06, 0.24, 0.66), rough=0.7, sheen=0.6, sheen_tint=(0.6, 0.85, 1.0))[0]
     for i, s in enumerate((-1, 1)):
         sh = empty(f'Shoulder{i}', body, loc=(s * 0.90, -0.34, -0.02), rot=(0, -s * 0.75, 0))
-        ame = uv_sphere(f'Arm{i}', 48, 24, 1.0)
-        arm = add_obj(f'Arm{i}', ame, sh, loc=(0, 0, -0.40), scale=(0.17, 0.17, 0.42))
+        # tapered limb: plump upper arm narrowing to the wrist
+        ame = cube_sphere(f'Arm{i}', 16)
+        for v in ame.vertices:
+            t = (1 - v.co.z) / 2                       # 0 at shoulder, 1 at wrist
+            k = 1.0 - 0.30 * t
+            v.co = Vector((v.co.x * 0.17 * k, v.co.y * 0.17 * k, v.co.z * 0.42 - 0.40))
+        arm = add_obj(f'Arm{i}', ame, sh)
+        arm.modifiers.new('Smooth', 'SUBSURF').render_levels = 1
         arm.data.materials.append(skin)
-        arm.data.materials.append(fur_m)
-        arm.modifiers.new('FurSys', 'PARTICLE_SYSTEM')
-        arm.particle_systems[0].settings = arm_fur
+        avg = arm.vertex_groups.new(name='len')
+        for v in arm.data.vertices:
+            avg.add([v.index], 1.0 - 0.6 * smoothstep(-0.55, -0.80, v.co.z), 'REPLACE')
+        C['hair'].append(groom.add_groom(arm, fur_m, density=42000, length=0.11, comb=0.75, sweep_back=0.0,
+                                         clump=0.40, frizz=0.15, wave=0.08, radius=0.0036, seed=40 + i))
         # a soft paw with three finger nubs so the arm reads as an arm
-        paw = add_obj(f'Paw{i}', uv_sphere(f'Paw{i}', 32, 16, 1.0), sh, loc=(0, -0.02, -0.80), scale=(0.13, 0.10, 0.12))
+        hme = cube_sphere(f'Paw{i}', 14)
+        for v in hme.vertices:
+            x, y, z = v.co
+            z2 = z * (1.0 - 0.18 * max(0.0, -z))                 # flatter fingertips
+            v.co = Vector((x * 0.135 * (1 + 0.15 * max(0.0, -z)), y * 0.095, z2 * 0.135 - 0.80))
+        paw = add_obj(f'Paw{i}', hme, sh)
+        paw.modifiers.new('Smooth', 'SUBSURF').render_levels = 2
         paw.data.materials.append(paw_m)
-        for j, a in enumerate((-0.55, 0.0, 0.55)):
-            fn = add_obj(f'Finger{i}{j}', uv_sphere('Fn', 20, 10, 1.0), sh,
-                         loc=(math.sin(a) * 0.09, -0.03, -0.90 - 0.02 * math.cos(a)), scale=(0.045, 0.045, 0.055))
+        tme = cube_sphere(f'Thumb{i}', 8)
+        baked(tme, scale=(0.048, 0.048, 0.075))
+        th = add_obj(f'Thumb{i}', tme, sh, loc=(-s * 0.115, -0.045, -0.75), rot=(0.0, s * 0.5, 0.0))
+        th.modifiers.new('Smooth', 'SUBSURF').render_levels = 2
+        th.data.materials.append(paw_m)
+        for j, a in enumerate((-0.42, 0.0, 0.42)):            # finger creases as soft ridges
+            fme = cube_sphere('Fn', 8)
+            baked(fme, loc=(math.sin(a) * 0.085, -0.012, -0.915), scale=(0.042, 0.075, 0.042))
+            fn = add_obj(f'Finger{i}{j}', fme, sh)
             fn.data.materials.append(paw_m)
         C['arms'].append(sh)
 
     # feet: soft velvet ovals peeking out under the fur
-    foot_m = principled('Foot', (0.13, 0.33, 0.70), rough=0.7, sheen=0.8, sheen_tint=(0.5, 0.75, 1.0))[0]
+    foot_m = principled('Foot', (0.06, 0.22, 0.60), rough=0.7, sheen=0.8, sheen_tint=(0.5, 0.75, 1.0))[0]
     pad_m = principled('Pad', (0.96, 0.78, 0.66), rough=0.6, sss=0.2)[0]
     C['feet'] = []
     for i, s in enumerate((-1, 1)):
-        f = add_obj(f'Foot{i}', uv_sphere(f'Foot{i}', 48, 24, 1.0), rig, loc=(s * 0.42, -0.30, -1.02), scale=(0.27, 0.36, 0.15))
+        f = add_obj(f'Foot{i}', uv_sphere(f'Foot{i}', 48, 24, 1.0), rig, loc=(s * 0.40, -0.40, -1.00), scale=(0.29, 0.40, 0.17))
         f.data.materials.append(foot_m)
+        f.modifiers.new('Smooth', 'SUBSURF').render_levels = 1
+        for j, a in enumerate((-0.5, 0.0, 0.5)):                 # three chubby toes
+            toe = add_obj(f'Toe{i}{j}', uv_sphere('Toe', 24, 12, 1.0), f,
+                          loc=(math.sin(a) * 0.62, -0.86 + 0.08 * abs(a), 0.05), scale=(0.30, 0.26, 0.55))
+            toe.data.materials.append(foot_m)
         C['feet'].append(f)
+    # body coat last, so it can be cut around the eyes, mouth and lips every frame
+    C['hair'].append(groom.add_groom(body, fur_m, density=46000, length=FUR_LEN * 1.30, comb=0.55, sweep_back=0.45,
+                                     clump=0.45, frizz=0.16, wave=0.10, radius=0.0040, seed=3, patch_attr='patch',
+                                     cutters=C['eyes'] + [C['mouth'], C['lips']], cut_margin=0.012))
     return C
 
 
@@ -562,7 +733,30 @@ def build_meadow(rng):
             o.data.materials.append(cloud)
 
     # lollipop trees and soft hills in the distance
-    leaf = principled('Leaf', (0.25, 0.55, 0.16), rough=0.75, sss=0.25, sss_radius=(0.3, 0.6, 0.1))[0]
+    leaf, lnt, lp = principled('Leaf', (0.25, 0.55, 0.16), rough=0.75, sss=0.25, sss_radius=(0.3, 0.6, 0.1))
+    # clumps of leaves: a Voronoi bump plus light/dark leaf colour variation
+    tc = lnt.nodes.new('ShaderNodeTexCoord')
+    vor = lnt.nodes.new('ShaderNodeTexVoronoi')
+    vor.inputs['Scale'].default_value = 14.0
+    lnt.links.new(tc.outputs['Object'], vor.inputs['Vector'])
+    bump = lnt.nodes.new('ShaderNodeBump')
+    bump.inputs['Strength'].default_value = 0.65
+    bump.inputs['Distance'].default_value = 0.08
+    lnt.links.new(vor.outputs['Distance'], bump.inputs['Height'])
+    lnt.links.new(bump.outputs['Normal'], lp.inputs['Normal'])
+    noi = lnt.nodes.new('ShaderNodeTexNoise')
+    noi.inputs['Scale'].default_value = 3.0
+    lnt.links.new(tc.outputs['Object'], noi.inputs['Vector'])
+    ramp = lnt.nodes.new('ShaderNodeValToRGB')
+    ramp.color_ramp.elements[0].color = (*lin((0.16, 0.40, 0.10)), 1)
+    ramp.color_ramp.elements[1].color = (*lin((0.42, 0.68, 0.20)), 1)
+    mixv = lnt.nodes.new('ShaderNodeMath')
+    mixv.operation = 'MULTIPLY_ADD'
+    mixv.inputs[1].default_value = 0.6
+    lnt.links.new(noi.outputs['Fac'], mixv.inputs[0])
+    lnt.links.new(vor.outputs['Distance'], mixv.inputs[2])
+    lnt.links.new(mixv.outputs[0], ramp.inputs['Fac'])
+    lnt.links.new(ramp.outputs['Color'], lp.inputs['Base Color'])
     bark = principled('Bark', (0.42, 0.27, 0.15), rough=0.8)[0]
     for (x, y, s) in [(-5.5, 9, 1.4), (6.5, 12, 1.8), (-10, 18, 2.4), (11, 22, 2.6), (2.5, 26, 2.2), (-3, 30, 3.0)]:
         trunk = bpy.data.meshes.new('Trunk')
@@ -572,12 +766,16 @@ def build_meadow(rng):
         tz = ground_z(x, y)
         t = add_obj('Trunk', trunk, None, loc=(x, y, tz + 0.8 * s))
         t.data.materials.append(bark)
-        cme = uv_sphere('Canopy', 48, 24, 1.0)
-        for v in cme.vertices:
-            n = v.co.normalized()
-            v.co *= 1 + 0.12 * math.sin(7 * n.x + 3) * math.sin(6 * n.y + 1) * math.sin(5 * n.z)
-        c = add_obj('Canopy', cme, None, loc=(x, y, tz + 2.1 * s), scale=(1.1 * s, 1.1 * s, 1.0 * s))
-        c.data.materials.append(leaf)
+        blobs = [(0, 0, 0, 1.0)] + [(math.cos(a) * 0.62, math.sin(a) * 0.45, rng.uniform(-0.25, 0.35), rng.uniform(0.55, 0.72))
+                                    for a in [k * 2 * math.pi / 6 + rng.uniform(-0.3, 0.3) for k in range(6)]] + [(0, 0, 0.62, 0.62)]
+        for bx, by, bz, br in blobs:
+            cme = uv_sphere('Canopy', 40, 20, 1.0)
+            ph = rng.uniform(0, 6)
+            for v in cme.vertices:
+                n = v.co.normalized()
+                v.co *= 1 + 0.10 * math.sin(9 * n.x + ph) * math.sin(8 * n.y + 1 + ph) * math.sin(7 * n.z + ph)
+            c = add_obj('Canopy', cme, None, loc=(x + bx * s, y + by * s, tz + 2.1 * s + bz * s), scale=(br * s,) * 3)
+            c.data.materials.append(leaf)
     return ground
 
 
@@ -756,6 +954,10 @@ def animate(C, rig, cam, shot, rng):
         for a, b in smile:
             sm = max(sm, smoothstep(a - 5, a + 5, f) * (1 - smoothstep(b - 5, b + 5, f)))
         kb['open'].value = float(op[f]); kb['open'].keyframe_insert('value', frame=f)
+        lk = C['lips'].data.shape_keys.key_blocks
+        lk['open'].value = float(op[f]); lk['open'].keyframe_insert('value', frame=f)
+        lk['wide'].value = float(min(1, wd[f] + 0.6 * sm)); lk['wide'].keyframe_insert('value', frame=f)
+        lk['oo'].value = float(oo[f]); lk['oo'].keyframe_insert('value', frame=f)
         # teeth hang from the top lip, tongue rests on the bottom lip (mouth local -> pivot space)
         w_ = min(1, wd[f] + 0.6 * sm)
         msz = C['mouth'].scale.z
