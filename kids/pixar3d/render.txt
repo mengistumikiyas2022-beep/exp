@@ -1,0 +1,1 @@
+kids/pixar3d/shot_hello.json 1920x1080 64 20
