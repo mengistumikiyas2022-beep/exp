@@ -1,3 +1,5 @@
 # name url  (hf.space only)
 key_zimg_725958.webp https://mcp-tools-z-image-turbo.hf.space/--replicas/9wj84/gradio_api/file=/tmp/gradio/c96bce9bbcc872eacd43ec7eac365a94ff053c64cd377deff1ce44bd9541252d/image.webp
 wan_wave_v1.mp4 https://zerogpu-aoti-wan2-2-fp8da-aoti-faster.hf.space/--replicas/tncn8/gradio_api/file=/tmp/gradio/50d3dbab4225887d63689a1208a04981b6d3f3ffb901e97ff3c8e3761e0390aa/tmpbc9dcxum.mp4
+wan_talk_v1.mp4 https://zerogpu-aoti-wan2-2-fp8da-aoti-faster.hf.space/--replicas/tncn8/gradio_api/file=/tmp/gradio/0299e63e236ef0a6e19b46e3ad78bf6353921bb28d8ceacf2e7b37b29bac6718/tmpz_1tuxwj.mp4
+wan_board_v1.mp4 https://zerogpu-aoti-wan2-2-fp8da-aoti-faster.hf.space/--replicas/tncn8/gradio_api/file=/tmp/gradio/6ed989cac6e3d4b77a286ee50e51dc159aa748733fd512a5b65f84932040430d/tmp4k1f_505.mp4
