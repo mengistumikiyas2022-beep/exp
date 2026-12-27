@@ -241,24 +241,54 @@ def eye_material(name, iris_in, iris_out):
 
 
 def mouth_material():
+    """Mouth cavity: dark throat, pink tongue at the bottom, two front teeth under the top lip.
+    Uses the undeformed (generated) coordinates, so the teeth band always hugs the top lip and the
+    tongue the bottom, at any opening. 'OpenAmt' is keyed per frame so the teeth fade in as it opens."""
     m, nt, out = new_mat('Mouth')
     tc = nt.nodes.new('ShaderNodeTexCoord')
     sep = nt.nodes.new('ShaderNodeSeparateXYZ')
-    nt.links.new(tc.outputs['Object'], sep.inputs[0])
-    ramp = nt.nodes.new('ShaderNodeValToRGB')
-    cr = ramp.color_ramp
-    cr.elements[0].position, cr.elements[0].color = 0.0, (*lin((0.78, 0.30, 0.36)), 1)   # tongue
-    cr.elements[1].position, cr.elements[1].color = 0.45, (*lin((0.16, 0.02, 0.05)), 1)
-    e = cr.elements.new(0.75)
-    e.color = (*lin((0.07, 0.0, 0.02)), 1)
-    mr = nt.nodes.new('ShaderNodeMapRange')
-    mr.inputs['From Min'].default_value = -1.0
-    mr.inputs['From Max'].default_value = 1.0
-    nt.links.new(sep.outputs['Z'], mr.inputs['Value'])
-    nt.links.new(mr.outputs[0], ramp.inputs['Fac'])
+    nt.links.new(tc.outputs['Generated'], sep.inputs[0])
+    gx, gz = sep.outputs['X'], sep.outputs['Z']
+
+    def mth(op, a, b=None, clamp=False):
+        n = nt.nodes.new('ShaderNodeMath')
+        n.operation = op
+        n.use_clamp = clamp
+        for i, x in enumerate((a, b)):
+            if x is None:
+                continue
+            if isinstance(x, (int, float)):
+                n.inputs[i].default_value = x
+            else:
+                nt.links.new(x, n.inputs[i])
+        return n.outputs[0]
+
+    def sstep(lo, hi, x):
+        n = nt.nodes.new('ShaderNodeMapRange')
+        n.interpolation_type = 'SMOOTHSTEP'
+        n.inputs['From Min'].default_value = lo
+        n.inputs['From Max'].default_value = hi
+        nt.links.new(x, n.inputs['Value'])
+        return n.outputs[0]
+
+    openv = nt.nodes.new('ShaderNodeValue')
+    openv.name = 'OpenAmt'
+    openv.outputs[0].default_value = 0.0
+    dx = mth('ABSOLUTE', mth('SUBTRACT', gx, 0.5))
+    teeth = mth('MULTIPLY', sstep(0.74, 0.80, gz),
+                mth('MULTIPLY', sstep(0.012, 0.022, dx), mth('SUBTRACT', 1.0, sstep(0.14, 0.16, dx))))
+    teeth = mth('MULTIPLY', teeth, 0.0)
+    tongue = mth('MULTIPLY', mth('SUBTRACT', 1.0, sstep(0.0, 0.5, gz)), 0.25)
+    throat = nt.nodes.new('ShaderNodeRGB'); throat.outputs[0].default_value = (*lin((0.10, 0.01, 0.03)), 1)
+    tng = nt.nodes.new('ShaderNodeRGB'); tng.outputs[0].default_value = (*lin((0.86, 0.36, 0.42)), 1)
+    tth = nt.nodes.new('ShaderNodeRGB'); tth.outputs[0].default_value = (*lin((0.97, 0.95, 0.90)), 1)
+    m1 = nt.nodes.new('ShaderNodeMix'); m1.data_type = 'RGBA'
+    nt.links.new(tongue, m1.inputs['Factor']); nt.links.new(throat.outputs[0], m1.inputs['A']); nt.links.new(tng.outputs[0], m1.inputs['B'])
+    m2 = nt.nodes.new('ShaderNodeMix'); m2.data_type = 'RGBA'
+    nt.links.new(teeth, m2.inputs['Factor']); nt.links.new(m1.outputs['Result'], m2.inputs['A']); nt.links.new(tth.outputs[0], m2.inputs['B'])
     p = nt.nodes.new('ShaderNodeBsdfPrincipled')
-    nt.links.new(ramp.outputs['Color'], p.inputs['Base Color'])
-    p.inputs['Roughness'].default_value = 0.45
+    nt.links.new(m2.outputs['Result'], p.inputs['Base Color'])
+    nt.links.new(mth('SUBTRACT', 0.5, mth('MULTIPLY', teeth, 0.25)), p.inputs['Roughness'])
     p.inputs['Subsurface Weight'].default_value = 0.2
     p.inputs['Subsurface Scale'].default_value = 0.02
     nt.links.new(p.outputs[0], out.inputs['Surface'])
@@ -271,8 +301,8 @@ def build_character(rig):
     body_me = uv_sphere('Body', 128, 64, 1.0)
     body = add_obj('Body', body_me, rig)
     C['body'] = body
-    skin = principled('Skin', (0.25, 0.55, 0.95), rough=0.85, sheen=1.0, sheen_tint=(0.55, 0.8, 1.0))[0]
-    fur_m = fur_material('Fur', tip=(0.24, 0.62, 1.0), root=(0.05, 0.28, 0.85))
+    skin = principled('Skin', (0.14, 0.46, 0.88), rough=0.8, sheen=0.5, sheen_tint=(0.55, 0.8, 1.0))[0]
+    fur_m = fur_material('Fur', tip=(0.28, 0.67, 1.0), root=(0.06, 0.32, 0.88))
     body.data.materials.append(skin)
     body.data.materials.append(fur_m)
 
@@ -312,7 +342,7 @@ def build_character(rig):
 
     # eyes: pivots stay put (lids live there), eyeballs rotate for gaze
     eye_m = eye_material('Eye', iris_in=(0.95, 0.62, 0.18), iris_out=(0.42, 0.20, 0.06))
-    lid_m = principled('Lid', (0.22, 0.52, 0.92), rough=0.8, sheen=1.0, sheen_tint=(0.6, 0.85, 1.0))[0]
+    lid_m = principled('Lid', (0.13, 0.44, 0.86), rough=0.75, sheen=0.5, sheen_tint=(0.6, 0.85, 1.0))[0]
     C['eyes'], C['lids_up'], C['lids_lo'], C['eye_piv'] = [], [], [], []
     for i, ed in enumerate(eye_dirs):
         piv = empty(f'EyePivot{i}', body, loc=ed * 0.93, rot=look_rot(Vector((ed.x * 0.55, -1, ed.z * 0.4))))
@@ -354,6 +384,22 @@ def build_character(rig):
         kb = mouth.shape_key_add(name=kname)
         kb.data.foreach_set('co', [c for p in shape(*args) for c in p])
     C['mouth'] = mouth
+    C['mouth_piv'] = mpiv
+    # real teeth and tongue, keyed to the lip-sync shape (see animate)
+    tooth_m = principled('Tooth', (0.98, 0.96, 0.91), rough=0.28, sss=0.15, coat=0.5)[0]
+    tongue_m = principled('Tongue', (0.88, 0.38, 0.45), rough=0.35, sss=0.5, sss_radius=(0.6, 0.2, 0.15), coat=0.3)[0]
+    C['teeth'] = []
+    for sx in (-0.036, 0.036):
+        tme = uv_sphere('Tooth', 24, 12, 1.0)
+        for v in tme.vertices:   # rounded-square incisor
+            v.co.x = math.copysign(abs(v.co.x) ** 0.6, v.co.x)
+            v.co.z = math.copysign(abs(v.co.z) ** 0.7, v.co.z)
+        t = add_obj('Tooth', tme, mpiv, loc=(sx, -0.045, 0.0), scale=(0.030, 0.012, 0.032))
+        t.data.materials.append(tooth_m)
+        C['teeth'].append(t)
+    tg = add_obj('Tongue', uv_sphere('Tongue', 32, 16, 1.0), mpiv, loc=(0, -0.04, -0.05), scale=(0.11, 0.025, 0.045))
+    tg.data.materials.append(tongue_m)
+    C['tongue'] = tg
 
     # horns: cream nubs, slightly curved outward
     horn_m = principled('Horn', (0.97, 0.88, 0.70), rough=0.42, sss=0.35, sss_radius=(0.5, 0.35, 0.2), coat=0.15)[0]
@@ -370,6 +416,7 @@ def build_character(rig):
 
     # arms: furry stubs on shoulder pivots
     C['arms'] = []
+    paw_m = principled('Paw', (0.10, 0.40, 0.84), rough=0.7, sheen=0.6, sheen_tint=(0.6, 0.85, 1.0))[0]
     arm_fur = fur_settings('FurArm', 2500, 0.10, 30, 2, clump=0.15, rough=0.03, radius=0.005)
     for i, s in enumerate((-1, 1)):
         sh = empty(f'Shoulder{i}', body, loc=(s * 0.90, -0.34, -0.02), rot=(0, -s * 0.75, 0))
@@ -379,6 +426,13 @@ def build_character(rig):
         arm.data.materials.append(fur_m)
         arm.modifiers.new('FurSys', 'PARTICLE_SYSTEM')
         arm.particle_systems[0].settings = arm_fur
+        # a soft paw with three finger nubs so the arm reads as an arm
+        paw = add_obj(f'Paw{i}', uv_sphere(f'Paw{i}', 32, 16, 1.0), sh, loc=(0, -0.02, -0.80), scale=(0.13, 0.10, 0.12))
+        paw.data.materials.append(paw_m)
+        for j, a in enumerate((-0.55, 0.0, 0.55)):
+            fn = add_obj(f'Finger{i}{j}', uv_sphere('Fn', 20, 10, 1.0), sh,
+                         loc=(math.sin(a) * 0.09, -0.03, -0.90 - 0.02 * math.cos(a)), scale=(0.045, 0.045, 0.055))
+            fn.data.materials.append(paw_m)
         C['arms'].append(sh)
 
     # feet: soft velvet ovals peeking out under the fur
@@ -497,6 +551,15 @@ def build_meadow(rng):
         f.data.materials.append(fm)
         c = add_obj('FlC', uv_sphere('FlC', 12, 6, 1.0), f, loc=(0, 0, 0.6), scale=(0.35, 0.35, 0.9))
         c.data.materials.append(centre)
+
+    # soft clouds far behind (DOF keeps them dreamy)
+    cloud = principled('Cloud', (1.0, 0.99, 0.97), rough=1.0, sss=0.6, sss_radius=(1.0, 1.0, 1.0))[0]
+    for (cx, cy, cz, cs) in [(-24, 80, 15, 3.0), (8, 95, 19, 3.6), (32, 85, 14, 3.2), (-50, 100, 21, 4.0)]:
+        for j in range(9):
+            o = add_obj('Cloud', uv_sphere('Cl', 32, 16, 1.0), None,
+                        loc=(cx + rng.uniform(-1.6, 1.6) * cs, cy + rng.uniform(-1, 1) * cs, cz + rng.uniform(-0.2, 0.5) * cs),
+                        scale=(cs * rng.uniform(0.6, 1.1),) * 2 + (cs * rng.uniform(0.55, 0.85),))
+            o.data.materials.append(cloud)
 
     # lollipop trees and soft hills in the distance
     leaf = principled('Leaf', (0.25, 0.55, 0.16), rough=0.75, sss=0.25, sss_radius=(0.3, 0.6, 0.1))[0]
@@ -654,8 +717,8 @@ def animate(C, rig, cam, shot, rng):
             rx = 0.0
             if wave and i == 0 and wave[0] - 6 <= f <= wave[1] + 6:
                 up = smoothstep(wave[0] - 6, wave[0] + 2, f) * (1 - smoothstep(wave[1], wave[1] + 6, f))
-                ry = (1 - up) * ry + up * (2.35 + 0.38 * math.sin((f - wave[0]) / FPS * 2 * math.pi * 2.1))
-                rx = up * -0.45
+                ry = (1 - up) * ry + up * (2.35 + 0.42 * math.sin((f - wave[0]) / FPS * 2 * math.pi * 2.1))
+                rx = up * -0.25
             key(sh, 'rotation_euler', f, ry, 1)
             key(sh, 'rotation_euler', f, rx, 0)
 
@@ -693,6 +756,20 @@ def animate(C, rig, cam, shot, rng):
         for a, b in smile:
             sm = max(sm, smoothstep(a - 5, a + 5, f) * (1 - smoothstep(b - 5, b + 5, f)))
         kb['open'].value = float(op[f]); kb['open'].keyframe_insert('value', frame=f)
+        # teeth hang from the top lip, tongue rests on the bottom lip (mouth local -> pivot space)
+        w_ = min(1, wd[f] + 0.6 * sm)
+        msz = C['mouth'].scale.z
+        top = (-0.08 + 0.99 * op[f] - 0.054 * w_ + 0.639 * oo[f]) * msz
+        bot = (-0.28 - 1.41 * op[f] - 0.054 * w_ - 0.547 * oo[f]) * msz
+        vis = smoothstep(0.10, 0.32, op[f] + 0.5 * oo[f])
+        for t in C['teeth']:
+            t.location.z = top - 0.026
+            t.scale = (0.030 * vis + 1e-4, 0.012, 0.032 * vis + 1e-4)
+            t.keyframe_insert('location', index=2, frame=f); t.keyframe_insert('scale', frame=f)
+        tg = C['tongue']
+        tg.location.z = bot + 0.055
+        tg.scale = ((0.11 * (1 + 0.25 * w_) * (1 - 0.4 * oo[f])) * vis + 1e-4, 0.025, 0.045 * vis + 1e-4)
+        tg.keyframe_insert('location', index=2, frame=f); tg.keyframe_insert('scale', frame=f)
         kb['wide'].value = float(min(1, wd[f] + 0.6 * sm)); kb['wide'].keyframe_insert('value', frame=f)
         kb['oo'].value = float(oo[f]); kb['oo'].keyframe_insert('value', frame=f)
 
@@ -739,6 +816,8 @@ def build(shot, res, samples):
     sc.cycles.blur_glossy = 0.6
     sc.cycles_curves.shape = shot.get('curve_shape', 'THICK')
     sc.render.use_persistent_data = True
+    sc.render.use_motion_blur = shot.get('motion_blur', True)
+    sc.render.motion_blur_shutter = 0.5
     sc.view_settings.view_transform = 'AgX'
     sc.view_settings.look = 'AgX - Medium High Contrast'
     sc.view_settings.exposure = shot.get('exposure', 0.0)
