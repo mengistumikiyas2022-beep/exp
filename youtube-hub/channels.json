@@ -4,5 +4,40 @@
   "daily_cap": 9,
   "note": "Uploads come from edu-video/publish/requests (run.py); the hub only holds its sign-in.",
   "channel_id": "UCsD3uXhUNTtzDZBinVIc_bQ"
+ },
+ "offsideollie": {
+  "channel_id": "UCaskP1Oz7nhJN1s-UeQlTOA",
+  "title": "Offside Ollie",
+  "daily_cap": 9
+ },
+ "theaddisintercept": {
+  "channel_id": "UCgS226j4AdKTdkatWsUacYw",
+  "title": "The Addis Intercept (አዲስ ኢንተርሴፕት)",
+  "daily_cap": 9
+ },
+ "chombekidstv": {
+  "channel_id": "UC0K1dwGXNIxfTFS9NJtuzkw",
+  "title": "Chombe Kids",
+  "daily_cap": 9
+ },
+ "somasonichealing": {
+  "channel_id": "UCC1cfiaL_SKAMnTCF8kn47g",
+  "title": "Soma Sonic",
+  "daily_cap": 9
+ },
+ "kinshipinitiative": {
+  "channel_id": "UCz7dwAHu-SMGLucZHe0SxhA",
+  "title": "Kinship Initiative",
+  "daily_cap": 9
+ },
+ "lulethiojazz": {
+  "channel_id": "UCIwxbs9yyzUc72-RLAKI1RQ",
+  "title": "LUL - Relaxing Ethio-Jazz & Deep Focus",
+  "daily_cap": 9
+ },
+ "melattilahun": {
+  "channel_id": "UCtKI_tO1BirtTuAdDDvVqxA",
+  "title": "Melat Tilahun",
+  "daily_cap": 9
  }
 }
