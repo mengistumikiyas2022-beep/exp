@@ -1,0 +1,11 @@
+{
+ "format": "aes-256-cbc+hmac-sha256, key from YT_CLIENT_SECRET",
+ "channels": {
+  "matric": {
+   "channel_title": "ማትሪክ ጥያቄና መልስ · Entrance Exam Q&A",
+   "client": "tv",
+   "added": "2026-12-28T20:36:04Z"
+  }
+ },
+ "data": "Hr+gywVGFz1uGHjXvWhZscG+VrlLcvQQzoqamnQjA7QZcE2soFhzzGgyGJ3uolcMbnvmVec7U2ENBmKDZB6wXDyEPX7TXtisXEuhH6QB8Ec0TZGtyIZHI7yZI6qv93wRmAR/J15LN9nTeCJa3toEWTZ7hsvqxvQRFCkB8HOcNhmHZ8/Wjsrg61kLtHwPSfqr8gy85MGjsdR2QLKvwDjwVwqAsL7S8fGj/N2XnoGOHlly8saeRxW/Amsb7h+DkEHO5NKdybT9Z2UYaCPfBdwFfjQVYOx6VxAQZHdqaUvRx9Kzbss512KdmV4LJfold7/nFzFpGpSZshdQGCn4TkK6U/fp/db6TInexVhtnuTVaRFBUE4Ks/wp64eKXqp+5qq1eMLCQNHK9x+rs2D6PMOhxbcHMjKiiegXjXxp0ebVJ3+xgaYZhNSCcaZFmu0eyEQlkVp+WkA3aZgrtVHCSAh7tnHvl0W9wqC6QIXu8JCwrtN9WarY+yJQV53CTW2K6ptWqydANN/ZgiAEyXPAi6SjlebXfIekvpq29hSUytrgkX+23gkbdiLHBG0lNRHuB25orbekZYb7/LJyj94/pPiR2QNAB0hny0dZhlOUqqXCM0IkP0vhwt4NpmKYa9ftyTYAxVN8T41bRO+b250DeLz5NrSuP48uBPCv1ogwuJqslJA8OB55b4ttU5W3GS/gy129hcMr0XpgO/VchBBJgZjGbTyuVdrYrOl4abIp2zyp/9zCnn+DXreYSat0wkaMoUCjW4ANvIAtznv6vl2zJT5fHA=="
+}

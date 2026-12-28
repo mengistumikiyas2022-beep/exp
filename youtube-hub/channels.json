@@ -1,3 +1,8 @@
 {
- "matric": {"title": "ማትሪክ በዓይን", "daily_cap": 9, "note": "Uploads come from edu-video/publish/requests (run.py); the hub only holds its sign-in."}
+ "matric": {
+  "title": "ማትሪክ ጥያቄና መልስ · Entrance Exam Q&A",
+  "daily_cap": 9,
+  "note": "Uploads come from edu-video/publish/requests (run.py); the hub only holds its sign-in.",
+  "channel_id": "UCsD3uXhUNTtzDZBinVIc_bQ"
+ }
 }
