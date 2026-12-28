@@ -92,7 +92,7 @@ class G:
 
 def add_groom(obj, material, *, density, length, comb=0.55, sweep_back=0.35, clump=0.55, clump_density=None,
               frizz=0.18, wave=0.10, radius=0.0042, points=7, seed=0, length_attr='len', density_attr='density',
-              patch_attr=None, keep_mesh=True, cutters=(), cut_margin=0.012):
+              patch_attr=None, keep_mesh=True, cutters=(), cut_margin=0.012, flow_vec=None, curl=0.0, curl_turns=4.0):
     """Add a Geometry Nodes groom to obj. density in strands per unit area (object space)."""
     ng = bpy.data.node_groups.new(f'Groom_{obj.name}', 'GeometryNodeTree')
     ng.interface.new_socket('Geometry', in_out='INPUT', socket_type='NodeSocketGeometry')
@@ -186,7 +186,7 @@ def add_groom(obj, material, *, density, length, comb=0.55, sweep_back=0.35, clu
     L = g.math('MULTIPLY', g.math('MULTIPLY', lsw.outputs[0], length), g.math('ADD', 0.78, g.math('MULTIPLY', rnd, 0.34)))
 
     # comb flow: gravity projected onto the surface, swept back on the crown
-    grav = g.combine(0.0, sweep_back, -1.0)
+    grav = g.combine(*(flow_vec if flow_vec is not None else (0.0, sweep_back, -1.0)))
     gproj = g.vmath('SUBTRACT', grav, g.scale(n, g.vmath('DOT_PRODUCT', grav, n, out='Value')))
     # low-frequency direction noise so the coat has parted, swirled areas
     dn = g.vmath('SUBTRACT', g.noise(root, 2.2, 1.0), (0.5, 0.5, 0.5))
@@ -217,6 +217,14 @@ def add_groom(obj, material, *, density, length, comb=0.55, sweep_back=0.35, clu
     fz = g.vmath('SUBTRACT', g.noise(g.vmath('ADD', root, g.scale(n, t)), 60.0, 0.0), (0.5, 0.5, 0.5))
     jit = g.vmath('ADD', g.scale(wv, g.math('MULTIPLY', L, wave * 2)), g.scale(fz, g.math('MULTIPLY', L, frizz)))
     shaped = g.vmath('ADD', shaped, g.scale(jit, t))
+    if curl > 0.0:
+        # coily hair: a helix around the strand, phase random per strand, easing in from the root
+        u = g.vmath('NORMALIZE', g.vmath('CROSS_PRODUCT', n, g.combine(0.31, 0.53, 0.79)))
+        v = g.vmath('CROSS_PRODUCT', n, u)
+        ang = g.math('ADD', g.math('MULTIPLY', g.math('MULTIPLY', t, curl_turns), 6.2831853), g.math('MULTIPLY', rnd, 6.2831853))
+        rr = g.math('MULTIPLY', curl, g.math('MINIMUM', 1.0, g.math('MULTIPLY', t, 5.0)))
+        hel = g.vmath('ADD', g.scale(u, g.math('MULTIPLY', g.math('COSINE', ang), rr)), g.scale(v, g.math('MULTIPLY', g.math('SINE', ang), rr)))
+        shaped = g.vmath('ADD', shaped, hel)
 
     sp = g.node('GeometryNodeSetPosition')
     g.link(curves, sp.inputs['Geometry'])
