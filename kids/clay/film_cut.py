@@ -29,7 +29,7 @@ def main():
     vf = ['fade=t=in:st=0:d=0.5'] + vf + [f'fade=t=out:st={dur - 1.0:.3f}:d=1.0', 'format=yuv420p']
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(fps), '-i', os.path.join(frames, 'f%05d.png'),
            '-i', audio, '-filter_complex', f"[0:v]{','.join(vf)}[vo];[1:a]aresample=48000,loudnorm=I=-16:TP=-1.5[ao]",
-           '-map', '[vo]', '-map', '[ao]', '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-tune', 'film',
+           '-map', '[vo]', '-map', '[ao]', '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-maxrate', '8M', '-bufsize', '16M', '-tune', 'film',
            '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-t', f'{dur:.3f}', out]
     subprocess.run(cmd, check=True)
     print('wrote', out)

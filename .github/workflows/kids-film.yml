@@ -80,4 +80,4 @@ jobs:
           for f in 80 236 334 438 600 780 904 1046 1140 1216 1396; do P=$(printf "lensed/f%05d.png" $f); [ -f "$P" ] && ffmpeg -y -loglevel error -i "$P" -vf scale=1280:-1 "kids/samples/clay/${NAME}_f$f.jpg"; done
           git config user.name "chombe-bot"; git config user.email "actions@users.noreply.github.com"
           git add kids/samples/clay
-          git commit -m "Kids clay film: ${NAME}" && git pull --rebase -q origin claude/chombe-kids && git push origin HEAD:claude/chombe-kids || true
+          git commit -m "Kids clay film: ${NAME}" && git pull --rebase -q origin claude/chombe-kids && git push origin HEAD:claude/chombe-kids
