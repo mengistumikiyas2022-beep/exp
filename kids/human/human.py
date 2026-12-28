@@ -385,8 +385,8 @@ def build_character():
     for nd in eyes.data.materials[0].node_tree.nodes:
         if nd.type == 'GROUP':
             ins = {i.name: i for i in nd.inputs}
-            for k, c in (('IrisMajorColor', (0.45, 0.24, 0.09)), ('IrisMinorColor', (0.20, 0.10, 0.035)),
-                         ('IrisSection4Color', (0.06, 0.035, 0.015)), ('EyeWhiteColor', (0.84, 0.79, 0.74))):
+            for k, c in (('IrisMajorColor', (0.30, 0.15, 0.055)), ('IrisMinorColor', (0.13, 0.065, 0.025)),
+                         ('IrisSection4Color', (0.06, 0.035, 0.015)), ('EyeWhiteColor', (0.80, 0.74, 0.68))):
                 if k in ins:
                     ins[k].default_value = (*lin(c), 1)
             if 'PupilSize' in ins:
@@ -420,7 +420,7 @@ def pose_rest(C):
 
 def tooth_material():
     m, nt, p = new_mat('Enamel')
-    p.inputs['Base Color'].default_value = (*lin((0.90, 0.87, 0.80)), 1)
+    p.inputs['Base Color'].default_value = (*lin((0.86, 0.82, 0.74)), 1)
     p.inputs['Roughness'].default_value = 0.18
     p.inputs['Subsurface Weight'].default_value = 0.35
     p.inputs['Subsurface Radius'].default_value = (0.9, 0.8, 0.6)
@@ -861,9 +861,10 @@ def build_set(shot):
     sc.collection.objects.link(so)
     so.rotation_euler = (math.radians(58), 0, math.radians(-145))   # from behind-left: warm rim on hair and cheek
     head = (0, -0.02, 1.13)
-    area('Key', (-0.75, -1.25, 1.55), 1.4, shot.get('key', 45), (1.0, 0.94, 0.86), head)     # soft bounce/key
-    area('Fill', (1.1, -1.0, 1.15), 2.0, shot.get('fill', 22), (0.88, 0.93, 1.0), head)
-    area('Bounce', (0.0, -0.9, 0.55), 1.6, 12, (0.95, 1.0, 0.85), head)                      # grass bounce
+    area('Key', (-0.75, -1.25, 1.55), 0.7, shot.get('key', 45), (1.0, 0.94, 0.86), head)     # key (its small reflection is the eye catchlight)
+    # fill and bounce light the skin but stay out of reflections, so the eyes keep clear dark irises
+    area('Fill', (1.1, -1.0, 1.15), 2.0, shot.get('fill', 22), (0.88, 0.93, 1.0), head).visible_glossy = False
+    area('Bounce', (0.0, -0.9, 0.55), 1.6, 12, (0.95, 1.0, 0.85), head).visible_glossy = False
 
 
 def build_camera(shot):
@@ -958,6 +959,10 @@ def performance(shot):
                 keys['mouth-pursing'][f] += 0.16 * max(0.0, min(1.0, (1300 - c) / 500)) * o
             talking[f] = 1.0
     keys['mouth-open'] += 0.30 * np.array(smooth(openv, 0.7, 0.45))
+    # syllable beats: loudness peaks above its slow average open the jaw a little more, so long
+    # Rhubarb shapes still move with each syllable
+    slow = np.array(smooth(list(openv), 0.18, 0.18))
+    keys['mouth-open'] += 0.40 * np.clip(openv - slow, 0.0, 1.0)
     for k in MOUTH_KEYS:
         keys[k] = np.array(smooth(list(keys[k]), 0.65, 0.42))
 
