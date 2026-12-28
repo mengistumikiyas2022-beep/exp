@@ -1,0 +1,87 @@
+{
+ "series": "2017_physics",
+ "n": 9,
+ "topic_title": "Diode I-V Curve (Forward vs Reverse Bias)",
+ "playlist_hook": "የ diode current በፍጥነት የሚያሻቅበው ከ cut-in በኋላ ነው ወይስ ከ breakdown በኋላ?",
+ "titles": [
+  "2017 ማትሪክ ፊዚክስ ጥያቄ 9 | Diode I-V Curve · Forward vs Reverse Bias",
+  "Cut-in ወይስ Breakdown? 2017 ማትሪክ ፊዚክስ Q9 · Diode Graph በአማርኛ",
+  "Grade 12 Physics Exam 2017 E.C. Q9 in Amharic | Diode I-V Characteristics"
+ ],
+ "desc_hook": "የ2017 ማትሪክ ፊዚክስ ጥያቄ 9 — በ semiconductor diode I-V graph ላይ current በፍጥነት የሚያሻቅበው ከ cut-in voltage በኋላ ነው ወይስ ከ breakdown voltage በኋላ? የትኛው forward bias ነው? በተሳለ graph፣ በሚንቀሳቀስ ነጥብ እና በ live V እና I readout በአማርኛ እንፈታዋለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Physics · Question 9 — the I-V characteristic of a p-n junction diode: forward bias, cut-in voltage (0.7 V for silicon), majority and minority carriers, reverse leakage and breakdown, solved step by step in Amharic.",
+ "learn": [
+  "diode = p-n junction — current ን በአንድ አቅጣጫ ብቻ ያሳልፋል",
+  "forward bias (p → +, n → −)፦ barrier ይጠባል፣ ከ cut-in (Si ≈ 0.7 V) በኋላ current በፍጥነት ያሻቅባል",
+  "forward current = majority carriers (p ውስጥ holes · n ውስጥ electrons)",
+  "reverse bias፦ barrier ይሰፋል → minority carriers ብቻ → በጣም ትንሽ leakage current",
+  "breakdown voltage ሲያልፍ current በድንገት ይጨምራል — ግን በ reverse bias ክልል (graph ላይ ግራ ታች)"
+ ],
+ "next": "ጥያቄ 10",
+ "hashtags": [
+  "#ማትሪክ",
+  "#EntranceExam",
+  "#Physics",
+  "#Grade12",
+  "#Ethiopia",
+  "#ፊዚክስ",
+  "#Diode",
+  "#EUEE"
+ ],
+ "tags": [
+  "2017 ማትሪክ",
+  "ማትሪክ ፊዚክስ",
+  "2017 entrance exam",
+  "2017 entrance exam physics",
+  "grade 12 physics",
+  "grade 12 entrance exam",
+  "ethiopian entrance exam",
+  "ethiopian national exam",
+  "matric exam ethiopia",
+  "EUEE",
+  "diode I-V curve",
+  "forward bias reverse bias",
+  "cut-in voltage",
+  "breakdown voltage",
+  "p-n junction diode",
+  "physics in amharic",
+  "ፊዚክስ በአማርኛ",
+  "matric physics"
+ ],
+ "pinned": "🧠 ቪዲዮውን ከማየታችሁ በፊት የመረጣችሁት የትኛው ነበር? A፣ B፣ C ወይስ D? 👇\nትክክል የመለሳችሁ ❤️ ስጡ። የተሳሳታችሁም አትጨነቁ — 'forward = majority + cut-in፣ reverse = minority + breakdown' አስታውሱ፣ ፈተናው ላይ አትሳሳቱም!\nቀጣዩ፦ ጥያቄ 10 🔔",
+ "poll_text": "📝 2017 ማትሪክ ፊዚክስ · ጥያቄ 9\nWhich statement is correct about the I-V characteristics of a typical semiconductor diode?\nምረጡና መልሱን በቪዲዮው እዩ 👇",
+ "poll_opts": [
+  "A · rapid rise after cut-in = forward",
+  "B · rapid rise after breakdown = forward",
+  "C · minority current in forward",
+  "D · majority current in reverse"
+ ],
+ "reply": "ጥሩ ሙከራ ነው! 💪 ቪዲዮው ላይ ነጥቡ graph ን ሲከተል ተመልከቱ — breakdown የሚከሰተው በቀኝ (forward) ነው ወይስ በግራ (reverse)? 😉",
+ "shorts_title": "Cut-in ወይስ Breakdown? 😳 2017 ማትሪክ ፊዚክስ ጥያቄ 9 · Diode #Shorts",
+ "shorts_desc": "2017 ማትሪክ ፊዚክስ ጥያቄ 9 — በ diode I-V graph ላይ forward bias region የቱ ነው? cut-in ወይስ breakdown? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Physics #Grade12 #Ethiopia #Shorts",
+ "tiktok": "diode graph ላይ current በፍጥነት የሚያሻቅበው የት ነው? ⚡ cut-in ወይስ breakdown? የ2017 ማትሪክ ፊዚክስ ጥያቄ 9 — comment ላይ ጻፉ 👇 ጥያቄ 10 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #physics #ፊዚክስ #habesha #studytok",
+ "telegram": "📚 የ2017 ማትሪክ ፊዚክስ — ጥያቄ 9 ተፈታ!\n\n“Which one of the following statements is correct about the current-voltage (I-V) characteristics of a typical semiconductor diode?”\nA እና B ሁለቱም 'current በፍጥነት ያሻቅባል' ይላሉ — cut-in ወይስ breakdown? 😳 በተሳለ diode graph፣ በ forward እና reverse bias አኒሜሽን በአማርኛ እዩ 👇\n▶️ [LINK]\n\n🔔 ሁሉንም የ2017 ጥያቄዎች አንድ በአንድ እንፈታለን — ቻናሉን subscribe አድርጉ፣ ለጓደኞቻችሁም አጋሩ!",
+ "thumbs": [
+  {
+   "img": "thumb_A_trap.png",
+   "file": "thumb_A_trap.png",
+   "first": true,
+   "title": "A · DIODE ወጥመድ!",
+   "caption": "A diode I-V curve with both steep parts (the forward rise and the breakdown plunge) circled the same way with question marks. The answer is not shown.",
+   "alt": "Thumbnail A: exam banner '2017 ማትሪክ | ENTRANCE EXAM | Q9', 'DIODE ወጥመድ!', 'I-V CURVE' and a diode graph with two circled steep parts"
+  },
+  {
+   "img": "thumb_B_versus.png",
+   "file": "thumb_B_versus.png",
+   "title": "B · CUT-IN ወይስ BREAKDOWN?",
+   "caption": "The trap, huge: CUT-IN or BREAKDOWN, with a knee curve and a plunge curve side by side, neither highlighted.",
+   "alt": "Thumbnail B: exam banner, 'CUT-IN ወይስ BREAKDOWN?' with a rising knee curve and a falling breakdown curve and a question mark"
+  },
+  {
+   "img": "thumb_C_grid.png",
+   "file": "thumb_C_grid.png",
+   "title": "C · የትኛው ትክክል ነው?",
+   "caption": "Exam-paper feel: four answer tiles with a question mark, none highlighted.",
+   "alt": "Thumbnail C: exam banner, 'የትኛው ትክክል ነው?', DIODE · I-V CURVE and A B C D tiles with a question mark"
+  }
+ ]
+}

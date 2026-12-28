@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:08,269
+diode graph፦ current በድንገት የሚያሻቅበው ከ cut-in በኋላ ነው ወይስ ከ breakdown በኋላ?
+
+2
+00:00:08,533 --> 00:00:17,343
+የ2017 ማትሪክ ፊዚክስ — ጥያቄ 9። Semiconductor diode!
+
+3
+00:00:17,599 --> 00:00:27,559
+ስለ አንድ የተለመደ semiconductor diode የ current-voltage (I-V) ባሕሪ ትክክለኛው አረፍተ ነገር የትኛው ነው?
+
+4
+00:00:27,800 --> 00:00:39,740
+A ከ cut-in voltage በኋላ በፍጥነት የሚያሻቅበው ክፍል forward bias ነው · B ከ breakdown voltage በኋላ የሚያሻቅበው ክፍል forward bias ነው
+
+5
+00:00:40,000 --> 00:00:50,220
+C የ minority carriers current በ forward bias ይታያል · D የ majority carriers current በ reverse bias ይታያል
+
+6
+00:00:50,466 --> 00:00:58,056
+ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…
+
+7
+00:00:58,300 --> 00:01:10,200
+ወጥመዱ፦ A እና B ሁለቱም 'በፍጥነት ያሻቅባል' ይላሉ — ግን breakdown የሚከሰተው በየትኛው bias ነው?
+
+8
+00:01:10,466 --> 00:01:20,366
+diode = p-n junction · current ን በአንድ አቅጣጫ ብቻ ያሳልፋል
+
+9
+00:01:20,633 --> 00:01:30,323
+forward bias፦ p → (+), n → (−) · reverse bias፦ p → (−), n → (+)
+
+10
+00:01:30,566 --> 00:01:39,756
+I-V graph፦ ቀኝ (V > 0) = forward · ግራ (V < 0) = reverse
+
+11
+00:01:39,999 --> 00:01:47,319
+forward፦ ከ cut-in voltage በታች current በጣም ትንሽ ነው
+
+12
+00:01:47,566 --> 00:01:57,856
+V > cut-in (Si ≈ 0.7 V) → current በፍጥነት ያሻቅባል — forward bias region
+
+13
+00:01:58,099 --> 00:02:08,049
+forward current = majority carriers (p ውስጥ holes · n ውስጥ electrons)
+
+14
+00:02:08,366 --> 00:02:18,506
+reverse፦ barrier ይሰፋል → minority carriers ብቻ → በጣም ትንሽ leakage current (µA)
+
+15
+00:02:18,833 --> 00:02:28,113
+|V| > breakdown voltage → current በድንገት ይጨምራል — ግን በ reverse bias ክልል (ግራ ታች)!
+
+16
+00:02:28,433 --> 00:02:32,063
+ትክክለኛው መልስ፦ A · ከ cut-in voltage በኋላ በፍጥነት የሚያሻቅበው = forward bias region
+
+17
+00:02:32,299 --> 00:02:40,959
+B  breakdown የሚከሰተው በ reverse bias ነው እንጂ በ forward አይደለም
+
+18
+00:02:41,199 --> 00:02:49,159
+C  minority current = reverse bias · D  majority current = forward bias — ተገላብጠዋል
+
+19
+00:02:49,399 --> 00:02:58,249
+የፈተና ምክር፦ forward = majority + cut-in · reverse = minority + breakdown
+
+20
+00:02:58,499 --> 00:03:07,309
+ማጠቃለያ፦ cut-in በኋላ ፈጣን ጭማሪ → forward · breakdown → reverse · መልሱ A
+
+21
+00:03:07,566 --> 00:03:15,016
+ቀጣይ ክፍል፦ ጥያቄ 10 — diode በ AC circuit ውስጥ
+
+22
+00:03:15,266 --> 00:03:23,346
+መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!
