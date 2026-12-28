@@ -1,0 +1,160 @@
+{
+ "episode": "2017_english_q09_blame_homeless",
+ "series": "2017_english",
+ "question_no": 9,
+ "title_am": "2017 ማትሪክ እንግሊዝኛ · ጥያቄ 9 — Who the writer blames (the homeless themselves)",
+ "source": "Grade 12 national (university entrance) exam, English, 2017 E.C., Question 9 — verbatim from the series manifest series/2017_english.json (internal only)",
+ "question": {
+  "n": 9,
+  "stem": "According to the passage, which of the following is to blame for the life of a homeless person?",
+  "options": {
+   "A": "The homeless themselves",
+   "B": "The Republicans",
+   "C": "The bureaucratic infrastructure",
+   "D": "The government policy"
+  },
+  "key": null,
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "optAB",
+   "optCD",
+   "pause",
+   "trap",
+   "chain",
+   "parties",
+   "scapegoat",
+   "turn",
+   "support",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "tt_chain",
+   "tt_turn",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 9 እና ወጥመዱ (Question & trap)",
+  "chain": "የወቀሳ ሰንሰለቱ (The blame chain)",
+  "turn": "የጸሐፊው መልስ (The writer's view)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "ለቤት አልባ ሰው ሕይወት ተጠያቂው ማነው? government policy ወይስ the homeless themselves?",
+   "tts": "ለቤት አልባ ሰው ሕይወት ተጠያቂው፣ የመንግሥት ፖሊሲ ነው፣ ወይስ ቤት አልባዎቹ ራሳቸው ናቸው?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ እንግሊዝኛ — ጥያቄ 9",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ እንግሊዝኛ፣ ጥያቄ ቁጥር ዘጠኝ።"
+  },
+  "q1": {
+   "sub": "ያው የ homeless ምንባብ። በምንባቡ መሠረት (according to the passage) ለቤት አልባ ሰው ሕይወት ተጠያቂው (to blame) የትኛው ነው?",
+   "tts": "ያው የቤት አልባዎቹ ምንባብ። በምንባቡ መሠረት፣ ለቤት አልባ ሰው ሕይወት ተጠያቂው የትኛው ነው?"
+  },
+  "optAB": {
+   "sub": "A · The homeless themselves  ·  B · The Republicans",
+   "tts": "ኤ፣ ቤት አልባዎቹ ራሳቸው። ቢ፣ ሪፐብሊካኖቹ።"
+  },
+  "optCD": {
+   "sub": "C · The bureaucratic infrastructure  ·  D · The government policy",
+   "tts": "ሲ፣ የቢሮክራሲው መዋቅር። ዲ፣ የመንግሥት ፖሊሲ።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (B · C · D)፦ ሦስቱም ቃላት ምንባቡ ውስጥ አሉ — ግን ማን ነው የሚወቅሳቸው?",
+   "tts": "ወጥመዱ እዚህ ነው። ቢ፣ ሲ እና ዲ፣ ሦስቱም ምንባቡ ውስጥ ይገኛሉ። ግን፣ ማን ነው የሚወቅሳቸው?"
+  },
+  "chain": {
+   "sub": "¶2፦ advocates → government policy · politicians → legal system · courts → bureaucratic infrastructure",
+   "tts": "በአንቀጽ ሁለት፣ ተሟጋቾች ፖሊሲን፣ ፖለቲከኞች ሕጉን፣ ፍርድ ቤቶች ደግሞ ቢሮክራሲውን ይወቅሳሉ።"
+  },
+  "parties": {
+   "sub": "Democrats → Republicans · Republicans → Democrats · the public → economy, drugs…",
+   "tts": "ዴሞክራቶች ሪፐብሊካኖችን፣ ሪፐብሊካኖች ደግሞ ዴሞክራቶችን ይወቅሳሉ። ሕዝቡም፣ ኢኮኖሚውንና ዕፁን ይወቅሳል።"
+  },
+  "scapegoat": {
+   "sub": "'Everyone seems to have a scapegoat' — እነዚህ የሌሎች ሰዎች ወቀሳዎች ናቸው፣ የጸሐፊው አይደሉም",
+   "tts": "ጸሐፊው፣ ሁሉም ሰው ሌላ ተወቃሽ አለው ይላል። እነዚህ የሌሎች ሰዎች ወቀሳዎች ናቸው፣ የጸሐፊው አይደሉም።"
+  },
+  "turn": {
+   "sub": "'…the group most responsible … received the least blame. That group is the homeless themselves.'",
+   "tts": "ከዚያ ጸሐፊው ይዞራል። በጣም ተጠያቂው ቡድን፣ ትንሹን ወቀሳ አገኘ ይላል። ያ ቡድን፣ ቤት አልባዎቹ ራሳቸው ናቸው።"
+  },
+  "support": {
+   "sub": "¶3፦ 'many of them seem to have chosen the life styles they lead' · ¶6፦ 'content to remain as they are'",
+   "tts": "አንቀጽ ሦስትም፣ ብዙዎቹ አኗኗራቸውን የመረጡ ይመስላሉ ይላል። አንቀጽ ስድስትም፣ ባሉበት መቆየት ይረካሉ ይላል።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ A · The homeless themselves",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+  },
+  "why": {
+   "sub": "B · C · D ✗ ሌሎች ሰዎች የሚወቅሷቸው scapegoats ናቸው — የጸሐፊው መልስ አይደሉም",
+   "tts": "ቢ፣ ሲ እና ዲ፣ ሌሎች ሰዎች የሚወቅሷቸው ናቸው። የጸሐፊው መልስ ግን አይደሉም።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ 'According to the passage' → የጸሐፊውን ሀሳብ ከሌሎች ሰዎች አስተያየት ለዩ",
+   "tts": "የፈተና ምክር። በምንባቡ መሠረት ሲል፣ የጸሐፊውን ሀሳብ፣ ከሌሎች ሰዎች አስተያየት ለዩ።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ ሁሉም ሌላውን ይወቅሳል · ጸሐፊው ግን → the homeless themselves → A",
+   "tts": "ሁሉም ሌላውን ይወቅሳል። ጸሐፊው ግን፣ ቤት አልባዎቹን ራሳቸውን ይወቅሳል። መልሱ ኤ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 10",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስርን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 9፦ በምንባቡ መሠረት ለቤት አልባ ሰው ሕይወት ተጠያቂው ማነው?",
+   "tts": "ጥያቄ ዘጠኝ። በምንባቡ መሠረት፣ ተጠያቂው ማነው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_chain": {
+   "sub": "policy · legal system · bureaucracy · Republicans → ሌሎች ሰዎች የሚወቅሷቸው",
+   "tts": "ፖሊሲ፣ ሕግ፣ ቢሮክራሲ፣ ሪፐብሊካኖች። እነዚህ፣ ሌሎች ሰዎች የሚወቅሷቸው ናቸው።"
+  },
+  "tt_turn": {
+   "sub": "ጸሐፊው፦ 'That group is the homeless themselves.'",
+   "tts": "ጸሐፊው ግን፣ በጣም ተጠያቂዎቹ ቤት አልባዎቹ ራሳቸው ናቸው ይላል!"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ የጸሐፊው ሀሳብ ≠ የሌሎች ሰዎች አስተያየት!",
+   "tts": "አስታውሱ። የጸሐፊውን ሀሳብ፣ ከሌሎች አስተያየት ለዩ!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 10 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስር ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

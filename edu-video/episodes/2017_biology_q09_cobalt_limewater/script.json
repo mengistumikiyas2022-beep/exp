@@ -1,0 +1,152 @@
+{
+ "episode": "2017_biology_q09_cobalt_limewater",
+ "series": "2017_biology",
+ "question_no": 9,
+ "title_am": "2017 ማትሪክ ባዮሎጂ · ጥያቄ 9 — Tests on exhaled air: cobalt chloride & lime water",
+ "source": "Grade 12 national (university entrance) exam, Biology, 2017 E.C., Question 9 — verbatim from the series manifest series/2017_biology.json (internal only)",
+ "question": {
+  "n": 9,
+  "stem": "Three students carried out different experiments in exhaled air as indicated below.\nStudent I – uses cold glass and blue cobalt chloride paper\nStudent II – uses ice cubes\nStudent III – uses tube containing lime solution and straw\nBased on their setup, which student plans to demonstrate the presence of water vapour and carbon dioxide, respectively?",
+  "options": {
+   "A": "II and III",
+   "B": "I and II",
+   "C": "II and I",
+   "D": "I and III"
+  },
+  "key": "D",
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "q2",
+   "opts",
+   "pause",
+   "trap",
+   "cold",
+   "cobalt",
+   "ice",
+   "lime",
+   "caco3",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "cobalt",
+   "lime",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 9 እና ወጥመዱ (Question & trap)",
+  "cold": "የውሃ ትነት ፈተና (Water test)",
+  "lime": "የ CO₂ ፈተና (Lime water)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "ትንፋሻችን water vapour እና CO₂ እንዳለው እንዴት እናረጋግጣለን? 🧪",
+   "tts": "በትንፋሻችን ውስጥ፣ ውሃና ካርቦን ዳይኦክሳይድ መኖሩን፣ እንዴት እናረጋግጣለን?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ባዮሎጂ — ጥያቄ 9። Testing exhaled air!",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ባዮሎጂ፣ ጥያቄ ቁጥር ዘጠኝ።"
+  },
+  "q1": {
+   "sub": "I — ቀዝቃዛ መስታወት + ሰማያዊ cobalt chloride paper · II — ice cubes · III — lime solution ያለው tube + straw",
+   "tts": "አንደኛው፣ ቀዝቃዛ መስታወትና ኮባልት ክሎራይድ ወረቀት። ሁለተኛው፣ በረዶ። ሶስተኛው፣ የኖራ ውሃና ስትሮው።"
+  },
+  "q2": {
+   "sub": "water vapour እና carbon dioxide ን በቅደም ተከተል (respectively) ለማሳየት ያቀዱት የትኞቹ ተማሪዎች ናቸው?",
+   "tts": "የውሃ ትነትንና ካርቦን ዳይኦክሳይድን፣ በቅደም ተከተል የሚያሳዩት፣ የትኞቹ ተማሪዎች ናቸው?"
+  },
+  "opts": {
+   "sub": "A II እና III · B I እና II · C II እና I · D I እና III",
+   "tts": "ኤ፣ ሁለት እና ሶስት። ቢ፣ አንድ እና ሁለት። ሲ፣ ሁለት እና አንድ። ዲ፣ አንድ እና ሶስት።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (A)፦ ice cubes ላይም ጠብታ ይታያል — ግን ያ ውሃ ከትንፋሻችን ነው ወይስ ከበረዶው ራሱ?",
+   "tts": "ወጥመዱ እዚህ ነው። በረዶ ላይም ጠብታ ይታያል። ግን ያ ውሃ፣ ከትንፋሻችን ነው ወይስ ከበረዶው ራሱ?"
+  },
+  "cold": {
+   "sub": "Student I፦ ቀዝቃዛ መስታወት ላይ ስንተነፍስ water vapour ይጤዛል (condenses) → ጠብታዎች",
+   "tts": "በቀዝቃዛ መስታወት ላይ ስንተነፍስ፣ በትንፋሻችን ያለው የውሃ ትነት፣ ቀዝቅዞ ጠብታ ይሆናል።"
+  },
+  "cobalt": {
+   "sub": "blue cobalt chloride paper + ውሃ → pink (ሮዝ) · ይህ የውሃ ማረጋገጫ test ነው",
+   "tts": "ሰማያዊው ኮባልት ክሎራይድ ወረቀት፣ ውሃ ሲነካው ወደ ሮዝ ይቀየራል። ይህ የውሃ ማረጋገጫ ነው።"
+  },
+  "ice": {
+   "sub": "Student II፦ ice cubes ራሳቸው ውሃ ናቸው፣ ይቀልጣሉ → ውሃው ከትንፋሽ መሆኑን አያረጋግጡም · CO₂ ንም አያሳዩም",
+   "tts": "በረዶ ግን ራሱ ውሃ ነው፣ ይቀልጣልም። ስለዚህ ውሃው ከትንፋሻችን መሆኑን አያረጋግጥም።"
+  },
+  "lime": {
+   "sub": "Student III፦ በ straw ወደ lime water ስንተነፍስ → ወተት የመሰለ (milky) ይሆናል",
+   "tts": "ሶስተኛው ተማሪ፣ በስትሮው ወደ ኖራ ውሃ ይተነፍሳል። ውሃው እንደ ወተት ይደፈርሳል።"
+  },
+  "caco3": {
+   "sub": "CO₂ + Ca(OH)₂ → CaCO₃ (ነጭ ዝቃጭ) + H₂O · ይህ የ CO₂ ማረጋገጫ test ነው",
+   "tts": "ካርቦን ዳይኦክሳይድ ከኖራው ጋር፣ ነጭ ካልሲየም ካርቦኔት ይሰራል። ይህ የሱ ማረጋገጫ ነው።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ D · I (water vapour) እና III (CO₂)",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ዲ ነው።"
+  },
+  "why": {
+   "sub": "A ✗ ice cubes የውሃ ማረጋገጫ አይሆኑም · B ✗ C ✗ ice cubes CO₂ ን አያሳዩም (C ቅደም ተከተሉንም ገልብጧል)",
+   "tts": "ኤ፣ በረዶ የውሃ ማረጋገጫ አይሆንም። ቢ እና ሲ፣ በረዶ ካርቦን ዳይኦክሳይድን አያሳይም።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ water → blue cobalt chloride → pink · CO₂ → lime water → milky · 'respectively' = ቅደም ተከተል!",
+   "tts": "የፈተና ምክር። ውሃ፣ ኮባልት ክሎራይድን ሮዝ ያደርጋል። ካርቦን ዳይኦክሳይድ፣ የኖራ ውሃን ያደፈርሳል።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ I → water vapour (pink) · III → CO₂ (milky) → D",
+   "tts": "ኮባልት ክሎራይድ ሮዝ ሆነ፣ የኖራ ውሃ ደፈረሰ። መልሱ ዲ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 10 — ቀይ የደም ሴሎች እና ማዕድናት",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስርን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 9፦ water vapour እና CO₂ ን የሚያሳዩት የትኞቹ ሙከራዎች ናቸው?",
+   "tts": "ጥያቄ ዘጠኝ። ውሃንና ካርቦን ዳይኦክሳይድን፣ የሚያሳዩት የትኞቹ ሙከራዎች ናቸው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ cobalt chloride → ውሃ · lime water → CO₂!",
+   "tts": "አስታውሱ። ኮባልት ክሎራይድ ለውሃ፣ የኖራ ውሃ ለካርቦን ዳይኦክሳይድ!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 10 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስር ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

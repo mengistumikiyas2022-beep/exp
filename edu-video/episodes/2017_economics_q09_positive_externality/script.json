@@ -1,0 +1,156 @@
+{
+ "episode": "2017_economics_q09_positive_externality",
+ "series": "2017_economics",
+ "question_no": 9,
+ "title_am": "2017 ማትሪክ ኢኮኖሚክስ · ጥያቄ 9 — Positive externality (vaccination protects the neighbours)",
+ "source": "Grade 12 national (university entrance) exam, Economics, 2017 E.C., Question 9 — verbatim from the series manifest series/2017_economics.json (internal only)",
+ "question": {
+  "n": 9,
+  "stem": "Among the following alternatives, which one represents a positive externality?",
+  "options": {
+   "A": "Playing loud music in the neighborhood",
+   "B": "Smoking in public places",
+   "C": "Vaccination program in the neighborhood",
+   "D": "Overgrazing cows in the common pasture lands"
+  },
+  "key": null,
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "optAB",
+   "optCD",
+   "pause",
+   "trap",
+   "define",
+   "sign",
+   "vaccine",
+   "free",
+   "subsidy",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "tt_vaccine",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 9 (Question)",
+  "trap": "ወጥመዱ፦ ለማን ነው ጥሩው?",
+  "define": "Externality ምንድን ነው?",
+  "vaccine": "ክትባቱ፦ herd immunity",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "ከፍተኛ ሙዚቃ ለከፋቹ ደስ ይላል — ታዲያ positive externality ነው?",
+   "tts": "ከፍተኛ ሙዚቃ፣ ለከፋቹ ደስ ይላል። ታዲያ፣ አዎንታዊ ውጫዊ ተጽዕኖ ነው?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ኢኮኖሚክስ — ጥያቄ 9",
+   "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኢኮኖሚክስ፣ ጥያቄ ቁጥር ዘጠኝ።"
+  },
+  "q1": {
+   "sub": "ከሚከተሉት አማራጮች ውስጥ positive externality የሚወክለው የትኛው ነው?",
+   "tts": "ከሚከተሉት አማራጮች ውስጥ፣ አዎንታዊ ውጫዊ ተጽዕኖን የሚወክለው፣ የትኛው ነው?"
+  },
+  "optAB": {
+   "sub": "A · በሰፈር ውስጥ ከፍተኛ ሙዚቃ መክፈት · B · በሕዝብ ቦታዎች ማጨስ",
+   "tts": "ኤ፣ በሰፈር ውስጥ ከፍተኛ ሙዚቃ መክፈት። ቢ፣ በሕዝብ ቦታዎች ማጨስ።"
+  },
+  "optCD": {
+   "sub": "C · በሰፈር ውስጥ የክትባት ፕሮግራም · D · በጋራ የግጦሽ መሬት ላይ ከብቶችን ከመጠን በላይ ማሰማራት",
+   "tts": "ሲ፣ በሰፈር ውስጥ የክትባት ፕሮግራም። ዲ፣ በጋራ ግጦሽ መሬት ላይ፣ ከብቶችን ከመጠን በላይ ማሰማራት።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (A)፦ ሙዚቃው ለከፋቹ ደስ ይላል — ግን externality የሚለካው በሌሎች ሰዎች ላይ ነው",
+   "tts": "ወጥመዱ፣ ኤ ነው። ሙዚቃው ለከፋቹ ደስ ይላል። ግን ውጫዊ ተጽዕኖ፣ የሚለካው በሌሎች ሰዎች ላይ ነው።"
+  },
+  "define": {
+   "sub": "Externality = በድርጊቱ ያልተሳተፈ ሦስተኛ ወገን (third party) ላይ የሚደርስ፣ ያልተከፈለበት ተጽዕኖ",
+   "tts": "ውጫዊ ተጽዕኖ ማለት፣ በድርጊቱ ያልተሳተፈ ሦስተኛ ወገን ላይ የሚደርስ፣ ያልተከፈለበት ተጽዕኖ ነው።"
+  },
+  "sign": {
+   "sub": "Positive = ሦስተኛው ወገን ይጠቀማል (benefit) · Negative = ሦስተኛው ወገን ይጎዳል (cost)",
+   "tts": "ሦስተኛው ወገን ከተጠቀመ፣ አዎንታዊ ነው። ከተጎዳ ደግሞ፣ አሉታዊ ነው።"
+  },
+  "vaccine": {
+   "sub": "10 ሰዎች · 8ቱ ተከትበዋል → በሽታው መተላለፊያ ያጣል → ያልተከተቡት 2ቱም ይጠበቃሉ (herd immunity)",
+   "tts": "ከአስር ሰዎች ስምንቱ ሲከተቡ፣ በሽታው መተላለፊያ ያጣል። ያልተከተቡት ሁለቱም ይጠበቃሉ።"
+  },
+  "free": {
+   "sub": "ጎረቤቶቹ ምንም አልከፈሉም፣ ግን ተጠቅመዋል → positive externality ✓",
+   "tts": "ጎረቤቶቹ ምንም አልከፈሉም፣ ግን ተጠቅመዋል። ይህ ነው አዎንታዊ ውጫዊ ተጽዕኖ።"
+  },
+  "subsidy": {
+   "sub": "ገበያው positive externality ያለውን ነገር በቂ አያቀርብም → መንግሥት ክትባትን በነጻ ወይም በድጎማ (subsidy) ያቀርባል",
+   "tts": "ገበያው እንዲህ ያለውን ነገር በቂ አያቀርብም። ለዚህ ነው መንግሥት፣ ክትባትን በነጻ የሚሰጠው።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ C · Vaccination program in the neighborhood",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ ነው።"
+  },
+  "why": {
+   "sub": "A ✗ ጎረቤት እንቅልፍ ያጣል · B ✗ second-hand smoke ጤና ይጎዳል · D ✗ የጋራ መሬት ይራቆታል (tragedy of the commons) → ሦስቱም negative",
+   "tts": "ሙዚቃው የጎረቤትን እንቅልፍ ይነሳል። ጭሱ የሌሎችን ጤና ይጎዳል። ልቅ ግጦሹ የጋራ መሬቱን ያራቁታል።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ ሁልጊዜ ሦስተኛውን ወገን ተመልከቱ — ይጠቀማል? positive · ይጎዳል? negative",
+   "tts": "የፈተና ምክር። ሁልጊዜ ሦስተኛውን ወገን ተመልከቱ። ከተጠቀመ አዎንታዊ፣ ከተጎዳ አሉታዊ ነው።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ externality = በሦስተኛ ወገን ላይ · ክትባት ጎረቤትንም ይጠብቃል · መልሱ C",
+   "tts": "ውጫዊ ተጽዕኖ፣ በሦስተኛ ወገን ላይ ይደርሳል። ክትባት፣ ጎረቤትንም ይጠብቃል። መልሱ ሲ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 10",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስርን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 9፦ positive externality የትኛው ነው?",
+   "tts": "ጥያቄ ዘጠኝ። አዎንታዊ ውጫዊ ተጽዕኖ የትኛው ነው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_vaccine": {
+   "sub": "8ቱ ተከትበዋል → ያልተከተቡት 2ቱም ይጠበቃሉ — ሳይከፍሉ ተጠቀሙ",
+   "tts": "ስምንቱ ሲከተቡ፣ ያልተከተቡት ሁለቱም ይጠበቃሉ። ሳይከፍሉ ተጠቀሙ!"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ ሙዚቃ · ጭስ · ልቅ ግጦሽ = negative · ክትባት = positive",
+   "tts": "አስታውሱ። ሦስተኛው ወገን ከተጠቀመ፣ አዎንታዊ ነው!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 10 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስር ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

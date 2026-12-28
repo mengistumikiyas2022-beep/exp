@@ -1,0 +1,172 @@
+{
+ "episode": "2017_physics_q09_diode_iv",
+ "series": "2017_physics",
+ "question_no": 9,
+ "title_am": "2017 ማትሪክ ፊዚክስ · ጥያቄ 9 — Diode I-V curve: forward bias vs breakdown",
+ "source": "Grade 12 national (university entrance) exam, Physics, 2017 E.C., Question 9 — verbatim from the series manifest series/2017_physics.json (internal only)",
+ "question": {
+  "n": 9,
+  "stem": "Which one of the following statements is correct about the current-voltage (I-V) characteristics of a typical semiconductor diode?",
+  "options": {
+   "A": "The region of the I-V curve that rises very rapidly after the voltage exceeds the cut-in voltage is the forward bias region.",
+   "B": "The region of the I-V curve that increases very rapidly after the bias voltage exceeds the breakdown voltage is in the forward bias region.",
+   "C": "The current due to the minority charge carriers is represented in the forward bias region of the I-V curve.",
+   "D": "The current due to the majority charge carriers is represented in the reverse bias region of the I-V curve."
+  },
+  "key": "A",
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "opts1",
+   "opts2",
+   "pause",
+   "trap",
+   "diode",
+   "bias",
+   "graph",
+   "cutin",
+   "rise",
+   "majority",
+   "reverse",
+   "breakdown",
+   "answer",
+   "why_b",
+   "why_cd",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "rise",
+   "breakdown",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 9 እና ወጥመዱ (Question & trap)",
+  "diode": "Diode እና bias",
+  "graph": "I-V graph፦ forward vs reverse",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "diode graph፦ current በድንገት የሚያሻቅበው ከ cut-in በኋላ ነው ወይስ ከ breakdown በኋላ? ⚡",
+   "tts": "የዳዮድ ከረንት የሚያሻቅበው፣ ከካት ኢን በኋላ ነው ወይስ ከብሬክዳውን በኋላ?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ፊዚክስ — ጥያቄ 9። Semiconductor diode!",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ፊዚክስ፣ ጥያቄ ቁጥር ዘጠኝ።"
+  },
+  "q1": {
+   "sub": "ስለ አንድ የተለመደ semiconductor diode የ current-voltage (I-V) ባሕሪ ትክክለኛው አረፍተ ነገር የትኛው ነው?",
+   "tts": "ስለ ሴሚኮንዳክተር ዳዮድ፣ የከረንትና የቮልቴጅ ግራፍ፣ ትክክለኛው አረፍተ ነገር የትኛው ነው?"
+  },
+  "opts1": {
+   "sub": "A ከ cut-in voltage በኋላ በፍጥነት የሚያሻቅበው ክፍል forward bias ነው · B ከ breakdown voltage በኋላ የሚያሻቅበው ክፍል forward bias ነው",
+   "tts": "ኤ፣ ከካት ኢን በኋላ የሚያሻቅበው፣ ፎርዋርድ ባያስ ነው። ቢ፣ ከብሬክዳውን በኋላ የሚያሻቅበው፣ ፎርዋርድ ባያስ ነው።"
+  },
+  "opts2": {
+   "sub": "C የ minority carriers current በ forward bias ይታያል · D የ majority carriers current በ reverse bias ይታያል",
+   "tts": "ሲ፣ የማይኖሪቲ ከረንት፣ በፎርዋርድ ባያስ ይታያል። ዲ፣ የሜጀሪቲ ከረንት፣ በሪቨርስ ባያስ ይታያል።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ፦ A እና B ሁለቱም 'በፍጥነት ያሻቅባል' ይላሉ — ግን breakdown የሚከሰተው በየትኛው bias ነው?",
+   "tts": "ወጥመዱ እዚህ ነው። ኤም ቢም፣ ከረንቱ በፍጥነት ያሻቅባል ይላሉ። ግን ብሬክዳውን የሚከሰተው፣ በየትኛው በኩል ነው?"
+  },
+  "diode": {
+   "sub": "diode = p-n junction · current ን በአንድ አቅጣጫ ብቻ ያሳልፋል",
+   "tts": "ዳዮድ፣ የፒ እና የኤን ሴሚኮንዳክተሮች መገናኛ ነው። ከረንትን በአንድ አቅጣጫ ብቻ ያሳልፋል።"
+  },
+  "bias": {
+   "sub": "forward bias፦ p → (+), n → (−) · reverse bias፦ p → (−), n → (+)",
+   "tts": "ፒውን ከፖዘቲቭ ጋር ስናገናኝ፣ ፎርዋርድ ባያስ ይባላል። ስንገለብጠው ደግሞ፣ ሪቨርስ ባያስ።"
+  },
+  "graph": {
+   "sub": "I-V graph፦ ቀኝ (V > 0) = forward · ግራ (V < 0) = reverse",
+   "tts": "አሁን ግራፉን እንሳል። ቀኙ በኩል ፎርዋርድ ባያስ ነው፣ ግራው በኩል ደግሞ ሪቨርስ ባያስ።"
+  },
+  "cutin": {
+   "sub": "forward፦ ከ cut-in voltage በታች current በጣም ትንሽ ነው",
+   "tts": "በፎርዋርድ ባያስ፣ ከካት ኢን ቮልቴጅ በታች፣ ከረንቱ በጣም ትንሽ ነው።"
+  },
+  "rise": {
+   "sub": "V > cut-in (Si ≈ 0.7 V) → current በፍጥነት ያሻቅባል — forward bias region",
+   "tts": "ዜሮ ነጥብ ሰባት ቮልት ሲያልፍ ግን፣ ከረንቱ በፍጥነት ያሻቅባል። ይህ የፎርዋርድ ባያስ ክልል ነው።"
+  },
+  "majority": {
+   "sub": "forward current = majority carriers (p ውስጥ holes · n ውስጥ electrons)",
+   "tts": "ይህ ከረንት፣ የሜጀሪቲ ካሪየሮች ፍሰት ነው። በፒ ውስጥ ሆሎች፣ በኤን ውስጥ ደግሞ ኤሌክትሮኖች።"
+  },
+  "reverse": {
+   "sub": "reverse፦ barrier ይሰፋል → minority carriers ብቻ → በጣም ትንሽ leakage current (µA)",
+   "tts": "በሪቨርስ ባያስ ደግሞ፣ ባሪየሩ ይሰፋል። የሚፈሰው፣ የማይኖሪቲ ካሪየሮች ትንሽ ከረንት ብቻ ነው።"
+  },
+  "breakdown": {
+   "sub": "|V| > breakdown voltage → current በድንገት ይጨምራል — ግን በ reverse bias ክልል (ግራ ታች)!",
+   "tts": "ቮልቴጁ ብሬክዳውን ሲያልፍ፣ ከረንቱ በድንገት ይጨምራል። ይህ ግን፣ በሪቨርስ በኩል ነው።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ A · ከ cut-in voltage በኋላ በፍጥነት የሚያሻቅበው = forward bias region",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+  },
+  "why_b": {
+   "sub": "B ✗ breakdown የሚከሰተው በ reverse bias ነው እንጂ በ forward አይደለም",
+   "tts": "ቢ ስህተት ነው። ብሬክዳውን የሚከሰተው በሪቨርስ ባያስ ነው፣ በፎርዋርድ አይደለም።"
+  },
+  "why_cd": {
+   "sub": "C ✗ minority current = reverse bias · D ✗ majority current = forward bias — ተገላብጠዋል",
+   "tts": "ሲ እና ዲ ተገላብጠዋል። ማይኖሪቲ በሪቨርስ፣ ሜጀሪቲ ደግሞ በፎርዋርድ ነው።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ forward = majority + cut-in · reverse = minority + breakdown",
+   "tts": "የፈተና ምክር። ፎርዋርድ፣ ሜጀሪቲና ካት ኢን። ሪቨርስ ደግሞ፣ ማይኖሪቲና ብሬክዳውን።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ cut-in በኋላ ፈጣን ጭማሪ → forward · breakdown → reverse · መልሱ A",
+   "tts": "ከካት ኢን በኋላ ያለው ጭማሪ ፎርዋርድ ነው፣ ብሬክዳውን ደግሞ ሪቨርስ ነው። መልሱ ኤ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 10 — diode በ AC circuit ውስጥ",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስርን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 9፦ diode I-V graph — forward bias region የቱ ነው? cut-in ወይስ breakdown?",
+   "tts": "ጥያቄ ዘጠኝ። በዳዮድ ግራፍ ላይ፣ ፎርዋርድ ባያስ የቱ ነው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ cut-in → forward · breakdown → reverse!",
+   "tts": "አስታውሱ። ካት ኢን ፎርዋርድ ነው፣ ብሬክዳውን ደግሞ ሪቨርስ ነው!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 10 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስር ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

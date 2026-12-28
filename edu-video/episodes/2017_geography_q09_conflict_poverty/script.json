@@ -1,0 +1,151 @@
+{
+ "episode": "2017_geography_q09_conflict_poverty",
+ "series": "2017_geography",
+ "question_no": 9,
+ "title_am": "2017 ማትሪክ ጂኦግራፊ · ጥያቄ 9 — Conflict and poverty: a two-way vicious cycle",
+ "source": "Grade 12 national (university entrance) exam, Geography, 2017 E.C., Question 9 — verbatim from the series manifest series/2017_geography.json (internal only)",
+ "question": {
+  "n": 9,
+  "stem": "Which one of the following explains the link between conflict and poverty?",
+  "options": {
+   "A": "Poverty prevents conflict to thrive.",
+   "B": "Conflict can reduce the risk of poverty.",
+   "C": "Poverty and conflict have a one way link.",
+   "D": "Conflict and poverty are inseparable."
+  },
+  "key": null,
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "optAB",
+   "optCD",
+   "pause",
+   "trap",
+   "arrow1",
+   "arrow2",
+   "cycle",
+   "inseparable",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "tt_cycle",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 9 (Question)",
+  "trap": "ወጥመዱ፦ አንድ ቀስት ብቻ?",
+  "arrow1": "ሁለቱ ቀስቶች (Two-way link)",
+  "cycle": "አዙሪቱ (Vicious cycle)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "ግጭት ድህነትን ያመጣል — ድህነትስ በተራው ግጭትን ያመጣል ወይስ አያመጣም?",
+   "tts": "ግጭት ድህነትን ያመጣል። ግን ድህነትስ በተራው፣ ግጭትን ያመጣል ወይስ አያመጣም?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ጂኦግራፊ — ጥያቄ 9። ጥያቄ በጥያቄ እንቀጥላለን!",
+   "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ጂኦግራፊ፣ ጥያቄ ቁጥር ዘጠኝ። ጥያቄ በጥያቄ እንቀጥላለን።"
+  },
+  "q1": {
+   "sub": "በግጭት (conflict) እና በድህነት (poverty) መካከል ያለውን ትስስር የሚያብራራው የትኛው ነው?",
+   "tts": "በግጭትና በድህነት መካከል ያለውን ትስስር፣ የሚያብራራው የትኛው ነው?"
+  },
+  "optAB": {
+   "sub": "A · ድህነት ግጭት እንዳይስፋፋ ይከላከላል · B · ግጭት የድህነትን ስጋት ሊቀንስ ይችላል",
+   "tts": "ኤ፣ ድህነት ግጭት እንዳይስፋፋ ይከላከላል። ቢ፣ ግጭት የድህነትን ስጋት ሊቀንስ ይችላል።"
+  },
+  "optCD": {
+   "sub": "C · ድህነትና ግጭት የአንድ አቅጣጫ ትስስር (one way link) አላቸው · D · ግጭትና ድህነት የማይነጣጠሉ (inseparable) ናቸው",
+   "tts": "ሲ፣ ድህነትና ግጭት፣ የአንድ አቅጣጫ ትስስር አላቸው። ዲ፣ ግጭትና ድህነት፣ የማይነጣጠሉ ናቸው።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (C)፦ 'ግጭት ድህነትን ያመጣል' እውነት ነው — ግን ታሪኩ በአንድ ቀስት አያልቅም",
+   "tts": "ወጥመዱ፣ ሲ ነው። ግጭት ድህነትን ያመጣል፣ ይህ እውነት ነው። ግን ታሪኩ፣ በአንድ ቀስት አያልቅም።"
+  },
+  "arrow1": {
+   "sub": "ግጭት → ድህነት፦ እርሻ · መንገድ · ትምህርት ቤት ይወድማሉ · ሰዎች ይፈናቀላሉ · በጀት ወደ ጦር መሣሪያ ይዞራል",
+   "tts": "ግጭት፣ እርሻን፣ መንገድንና ትምህርት ቤትን ያወድማል። ሰዎችን ያፈናቅላል። በጀቱም፣ ወደ ጦር መሣሪያ ይዞራል።"
+  },
+  "arrow2": {
+   "sub": "ድህነት → ግጭት፦ ሥራ አጥነት · ለውስን መሬትና ውሃ ፉክክር · ቅሬታ (grievance)",
+   "tts": "ድህነትም፣ ግጭትን ይወልዳል። ሥራ አጥነት፣ ለውስን መሬትና ውሃ ፉክክር፣ እና ቅሬታ ይፈጥራል።"
+  },
+  "cycle": {
+   "sub": "ሁለቱ ቀስቶች ክብ ይሠራሉ → vicious cycle (የግጭት ወጥመድ · conflict trap)",
+   "tts": "ሁለቱ ቀስቶች ሲገናኙ፣ ክብ ይሠራሉ። ይህ፣ የማያቋርጥ አዙሪት ነው።"
+  },
+  "inseparable": {
+   "sub": "'Inseparable' = አንዱ ሌላውን ይመግባል — ሁልጊዜ አብረው ይጓዛሉ",
+   "tts": "የማይነጣጠሉ ማለት፣ አንዱ ሌላውን ይመግባል ማለት ነው። አብረው ይጓዛሉ።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ D · Conflict and poverty are inseparable",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ዲ ነው።"
+  },
+  "why": {
+   "sub": "A ✗ ድህነት ግጭትን ያባብሳል · B ✗ ግጭት ድህነትን ይጨምራል · C ✗ ትስስሩ ሁለት አቅጣጫ ነው",
+   "tts": "ድህነት ግጭትን ያባብሳል። ግጭት ድህነትን ይጨምራል። ትስስሩም ሁለት አቅጣጫ ነው።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ 'link' ወይም 'relationship' ሲጠየቅ — ሁለቱንም አቅጣጫ ፈትሹ (A → B? B → A?)",
+   "tts": "የፈተና ምክር። ትስስር ሲጠየቅ፣ ሁለቱንም አቅጣጫ ፈትሹ። ቀስቱ ወደ ኋላም ይሄዳል?"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ ግጭት → ድህነት · ድህነት → ግጭት · አዙሪት → D",
+   "tts": "ግጭት ድህነትን ያመጣል። ድህነትም ግጭትን ያመጣል። ይህ አዙሪት ነው፣ መልሱ ዲ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 10",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስርን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 9፦ ግጭትና ድህነት ምን ያገናኛቸዋል?",
+   "tts": "ጥያቄ ዘጠኝ። ግጭትና ድህነት ምን ያገናኛቸዋል?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_cycle": {
+   "sub": "ግጭት → ድህነት → ግጭት… = የማያቋርጥ አዙሪት (vicious cycle)",
+   "tts": "ግጭት ድህነትን ያመጣል፣ ድህነትም ግጭትን ያመጣል። የማያቋርጥ አዙሪት ነው!"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ ትስስር ሲጠየቅ ሁለቱንም አቅጣጫ ፈትሹ!",
+   "tts": "አስታውሱ። ሁለቱንም አቅጣጫ ፈትሹ!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 10 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስር ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "episode": "2017_sat_q09_fondly",
+ "series": "2017_sat",
+ "question_no": 9,
+ "title_am": "2017 ማትሪክ SAT · ጥያቄ 9 — FONDLY: the opposite is Hatred (not Affectionate!)",
+ "source": "Grade 12 national (university entrance) exam, SAT, 2017 E.C., Question 9 — verbatim from the series manifest series/2017_sat.json (internal only)",
+ "question": {
+  "n": 9,
+  "stem": "FONDLY",
+  "options": {
+   "A": "Hatred",
+   "B": "Agreeable",
+   "C": "Affectionate",
+   "D": "Sociable"
+  },
+  "key": "A",
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook1",
+   "hook2",
+   "intro",
+   "q1",
+   "opts",
+   "pause",
+   "trap",
+   "split",
+   "fond",
+   "meaning",
+   "flip",
+   "pos",
+   "others",
+   "answer",
+   "whynot",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook2",
+   "tt_q",
+   "opts",
+   "tt_pause",
+   "tt_split",
+   "tt_test",
+   "answer",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook1": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 9 (Question)",
+  "trap": "ወጥመዱ (The trap)",
+  "split": "ቃሉን መክፈል (FOND + LY)",
+  "flip": "ተቃራኒውን ማግኘት (Finding the opposite)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+ },
+ "cues": {
+  "hook1": {
+   "sub": "FONDLY ተቃራኒው Hatred ነው ወይስ Affectionate?",
+   "tts": "ፎንድሊ፣ ተቃራኒው ሄትሬድ ነው፣ ወይስ አፌክሽኔት?"
+  },
+  "hook2": {
+   "sub": "Affectionate ከ FONDLY ጋር በጣም ይቀራረባል… ግን ጥያቄው ምን ነው የሚጠይቀው?",
+   "tts": "አፌክሽኔት፣ ከፎንድሊ ጋር በጣም ይቀራረባል። ግን ጥያቄው፣ ምን ነው የሚጠይቀው?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ SAT — ጥያቄ 9። ጥያቄ በጥያቄ እንፈታለን!",
+   "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኤስ ኤ ቲ፣ ጥያቄ ቁጥር ዘጠኝ። ጥያቄ በጥያቄ እንፈታለን።"
+  },
+  "q1": {
+   "sub": "ለ FONDLY በትርጉም ተቃራኒ (opposite) የሆነውን ቃል ምረጡ",
+   "tts": "ፎንድሊ ለሚለው ቃል፣ በትርጉም ተቃራኒ የሆነውን ቃል ምረጡ።"
+  },
+  "opts": {
+   "sub": "A Hatred · B Agreeable · C Affectionate · D Sociable",
+   "tts": "ኤ፣ ሄትሬድ። ቢ፣ አግሪየብል። ሲ፣ አፌክሽኔት። ዲ፣ ሶሻብል።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (C)፦ Affectionate ትርጉሙ ከ FONDLY ጋር አንድ ነው — ተመሳሳይ (synonym) እንጂ ተቃራኒ አይደለም",
+   "tts": "ወጥመዱ ይህ ነው። አፌክሽኔት፣ ከፎንድሊ ጋር አንድ አይነት ትርጉም አለው። ተቃራኒ ሳይሆን፣ ተመሳሳይ ነው።"
+  },
+  "split": {
+   "sub": "ቃሉን እንክፈለው፦ FOND (መውደድ) + LY (በ… ሁኔታ)",
+   "tts": "ቃሉን ለሁለት እንክፈለው። ፎንድ፣ መውደድ ማለት ነው። ሊ ደግሞ፣ በዚያ ሁኔታ ማለት ነው።"
+  },
+  "fond": {
+   "sub": "'fond of' = መውደድ → 'I am fond of my grandmother' = አያቴን በጣም እወዳለሁ",
+   "tts": "ፎንድ ኦፍ ማለት፣ አንድን ሰው ወይም ነገር መውደድ ነው። ለምሳሌ፣ አያቴን በጣም እወዳለሁ።"
+  },
+  "meaning": {
+   "sub": "FONDLY = በፍቅር · በመውደድ (lovingly)",
+   "tts": "ስለዚህ፣ ፎንድሊ ማለት፣ በፍቅር፣ በመውደድ ማለት ነው።"
+  },
+  "flip": {
+   "sub": "የፍቅር ተቃራኒ → ጥላቻ = HATRED ✓",
+   "tts": "አሁን ተቃራኒውን እንፈልግ። የፍቅር ተቃራኒ፣ ጥላቻ ነው። ይህ ደግሞ፣ ሄትሬድ ነው።"
+  },
+  "pos": {
+   "sub": "ልብ በሉ፦ FONDLY adverb ነው፣ Hatred ግን noun — ቢሆንም በትርጉም ተቃራኒ የሆነው እሱ ብቻ ነው",
+   "tts": "ልብ በሉ። ፎንድሊ ተውሳከ ግሥ ነው፣ ሄትሬድ ግን ስም ነው። ቢሆንም፣ በትርጉም ተቃራኒ የሆነው እሱ ብቻ ነው።"
+  },
+  "others": {
+   "sub": "Agreeable = ተስማሚ · ደስ የሚል · Sociable = ተግባቢ — ሁለቱም አዎንታዊ ናቸው፣ ተቃራኒ አይደሉም ✗",
+   "tts": "አግሪየብል፣ ተስማሚ ማለት ነው። ሶሻብል፣ ተግባቢ ማለት ነው። ሁለቱም አዎንታዊ ናቸው፤ ተቃራኒ አይደሉም።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ A · Hatred",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+  },
+  "whynot": {
+   "sub": "C Affectionate → የ FONDLY ተመሳሳይ ቃል (synonym) ነው፣ ተቃራኒው አይደለም",
+   "tts": "አፌክሽኔት፣ የፎንድሊ ተመሳሳይ ቃል ነው። ተቃራኒው ግን አይደለም።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ መጀመሪያ መመሪያውን አንብቡ — ተመሳሳይ (synonym) ወይስ ተቃራኒ (opposite)?",
+   "tts": "የፈተና ምክር። መጀመሪያ መመሪያውን አንብቡ። ተመሳሳይ ነው የሚጠይቀው፣ ወይስ ተቃራኒ?"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ FOND = መውደድ → FONDLY = በፍቅር ↔ Hatred = ጥላቻ",
+   "tts": "ፎንድ፣ መውደድ ነው። ፎንድሊ፣ በፍቅር ማለት ነው። ተቃራኒው ሄትሬድ፣ ጥላቻ ነው።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 10",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስርን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "2017 ማትሪክ SAT ጥያቄ 9፦ FONDLY — ተቃራኒው (opposite)?",
+   "tts": "ጥያቄ ዘጠኝ። የፎንድሊ ተቃራኒ የትኛው ነው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_split": {
+   "sub": "FOND (መውደድ) + LY = በፍቅር (lovingly)",
+   "tts": "ፎንድ፣ መውደድ። ፎንድሊ፣ በፍቅር ማለት ነው!"
+  },
+  "tt_test": {
+   "sub": "Affectionate = ተመሳሳይ ✗ · Agreeable ✗ · Sociable ✗ · Hatred = ጥላቻ ✓",
+   "tts": "አፌክሽኔት ተመሳሳይ ነው። ተቃራኒው ግን ሄትሬድ፣ ጥላቻ ነው!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 10 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስር ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

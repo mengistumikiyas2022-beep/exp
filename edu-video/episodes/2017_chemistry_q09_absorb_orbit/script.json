@@ -1,0 +1,157 @@
+{
+ "episode": "2017_chemistry_q09_absorb_orbit",
+ "series": "2017_chemistry",
+ "question_no": 9,
+ "title_am": "2017 ማትሪክ ኬሚስትሪ · ጥያቄ 9 — Absorption: electron jumps to a larger orbit",
+ "source": "Grade 12 national (university entrance) exam, Chemistry, 2017 E.C., Question 9 — verbatim from the series manifest series/2017_chemistry.json (internal only)",
+ "question": {
+  "n": 9,
+  "stem": "Why do atoms absorb energy when their electrons undergo transitions from a lower energy to a higher energy level? This is because",
+  "options": {
+   "A": "The electrons of the atoms absorb energy when they go from higher to lower energy.",
+   "B": "The electrons of the atoms do not have allowable energy levels.",
+   "C": "The electrons of the atoms move from one orbit of higher radius to another one having lower radius.",
+   "D": "The electrons of the atoms move from one orbit of lower radius to another one having larger radius."
+  },
+  "key": "D",
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "opts1",
+   "opts2",
+   "pause",
+   "trap",
+   "bohr",
+   "radius",
+   "energy",
+   "absorb",
+   "emit",
+   "answer",
+   "why_ab",
+   "why_c",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "radius",
+   "absorb",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 9 እና ወጥመዱ (Question & trap)",
+  "bohr": "Bohr model፦ orbits እና energy",
+  "absorb": "Absorption vs emission",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "electron ወደ ከፍተኛ level ሲዘል energy ይወስዳል ወይስ ይለቃል? 🤔",
+   "tts": "ኤሌክትሮን ወደ ከፍተኛ ደረጃ ሲዘል፣ ኢነርጂ ይወስዳል ወይስ ይለቃል?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ኬሚስትሪ — ጥያቄ 9። Atomic structure & energy levels!",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ኬሚስትሪ፣ ጥያቄ ቁጥር ዘጠኝ።"
+  },
+  "q1": {
+   "sub": "electrons ከዝቅተኛ energy level ወደ ከፍተኛ ሲሸጋገሩ፣ atoms ለምን energy ይወስዳሉ (absorb)?",
+   "tts": "ኤሌክትሮኖች ከዝቅተኛ ወደ ከፍተኛ የኢነርጂ ደረጃ ሲሸጋገሩ፣ አቶሞች ለምን ኢነርጂ ይወስዳሉ?"
+  },
+  "opts1": {
+   "sub": "A ከከፍተኛ ወደ ዝቅተኛ energy ሲሄዱ energy ይወስዳሉ · B የተፈቀዱ (allowable) energy levels የላቸውም",
+   "tts": "ኤ፣ ከከፍተኛ ወደ ዝቅተኛ ሲሄዱ ኢነርጂ ይወስዳሉ። ቢ፣ የተፈቀዱ የኢነርጂ ደረጃዎች የላቸውም።"
+  },
+  "opts2": {
+   "sub": "C ከትልቅ radius orbit ወደ ትንሽ radius orbit ይሄዳሉ · D ከትንሽ radius orbit ወደ ትልቅ radius orbit ይሄዳሉ",
+   "tts": "ሲ፣ ከትልቅ ኦርቢት ወደ ትንሽ ኦርቢት ይሄዳሉ። ዲ፣ ከትንሽ ኦርቢት ወደ ትልቅ ኦርቢት ይሄዳሉ።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ፦ C እና D ተቃራኒዎች ናቸው — energy ሲጨምር orbit ይሰፋል ወይስ ያንሳል?",
+   "tts": "ወጥመዱ እዚህ ነው። ሲ እና ዲ ተቃራኒዎች ናቸው። ኢነርጂ ሲጨምር፣ ኦርቢቱ ይሰፋል ወይስ ያንሳል?"
+  },
+  "bohr": {
+   "sub": "Bohr model፦ electrons በተወሰኑ orbits (energy levels) ብቻ ይዞራሉ · n = 1, 2, 3 …",
+   "tts": "በቦር ሞዴል፣ ኤሌክትሮኖች በተወሰኑ ኦርቢቶች ብቻ ይዞራሉ። እነዚህ የኢነርጂ ደረጃዎች ናቸው።"
+  },
+  "radius": {
+   "sub": "n ሲጨምር orbit ይሰፋል · rₙ = n² × 0.053 nm → n = 1: 0.053 nm · n = 2: 0.212 nm",
+   "tts": "ኤን ሲጨምር፣ ኦርቢቱ ይሰፋል። ሁለተኛው ኦርቢት፣ ከመጀመሪያው አራት እጥፍ ይርቃል።"
+  },
+  "energy": {
+   "sub": "ከ nucleus መራቅ = የ nucleus መሳብን ማሸነፍ → ሩቅ orbit = ከፍተኛ energy (E₁ = −13.6 eV → E₂ = −3.4 eV)",
+   "tts": "ኤሌክትሮኑን ለማራቅ፣ የኒውክሊየሱን መሳብ ማሸነፍ አለብን። የራቀው ኦርቢት፣ ከፍተኛ ኢነርጂ አለው።"
+  },
+  "absorb": {
+   "sub": "absorption፦ photon (ΔE = E₂ − E₁ = 10.2 eV) ይወሰዳል → electron ወደ ትልቅ radius orbit ይዘላል",
+   "tts": "አቶሙ ትክክለኛውን ኢነርጂ ያለው ፎቶን ሲወስድ፣ ኤሌክትሮኑ ወደ ሰፊው ኦርቢት ይዘላል።"
+  },
+  "emit": {
+   "sub": "emission፦ ወደ ትንሽ orbit ሲመለስ → ያው ΔE እንደ ብርሃን (photon) ይለቀቃል",
+   "tts": "ወደ ትንሹ ኦርቢት ሲመለስ ደግሞ፣ ያንኑ ኢነርጂ፣ እንደ ብርሃን ይለቃል።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ D · ከትንሽ radius orbit ወደ ትልቅ radius orbit",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ዲ ነው።"
+  },
+  "why_ab": {
+   "sub": "A ✗ ከከፍተኛ ወደ ዝቅተኛ = emission (energy ይለቀቃል) · B ✗ electrons የተፈቀዱ (quantized) energy levels አሏቸው",
+   "tts": "ኤ፣ ከላይ ወደ ታች ሲሄዱ ኢነርጂ ይለቃሉ እንጂ አይወስዱም። ቢ፣ የተፈቀዱ ደረጃዎች አሉ።"
+  },
+  "why_c": {
+   "sub": "C ✗ ከትልቅ ወደ ትንሽ radius = emission — የ absorption ተቃራኒ",
+   "tts": "ሲ ደግሞ፣ ወደ ትንሽ ኦርቢት መውረድ ነው። ይህ ኢሚሽን ነው፣ የአብዞርፕሽን ተቃራኒ።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ ወደ ውጪ (ትልቅ radius) = absorb · ወደ ውስጥ (ትንሽ radius) = emit",
+   "tts": "የፈተና ምክር። ወደ ውጪ ሲዘል ኢነርጂ ይወስዳል፣ ወደ ውስጥ ሲመለስ ደግሞ ይለቃል።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ ትልቅ radius = ከፍተኛ energy → ለመውጣት energy ይወሰዳል → D",
+   "tts": "ትልቅ ኦርቢት ከፍተኛ ኢነርጂ ነው፣ ለመውጣት ኢነርጂ ይወሰዳል። መልሱ ዲ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 10 — የ 5s orbital quantum numbers",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስርን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 9፦ electron ወደ ከፍተኛ level ሲዘል atom ለምን energy ይወስዳል?",
+   "tts": "ጥያቄ ዘጠኝ። ኤሌክትሮን ወደ ላይ ሲዘል፣ ለምን ኢነርጂ ይወስዳል?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ ወደ ውጪ = absorb · ወደ ውስጥ = emit!",
+   "tts": "አስታውሱ። ወደ ውጪ ይወስዳል፣ ወደ ውስጥ ይለቃል!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 10 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስር ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}
