@@ -485,7 +485,7 @@ def build_mouth(key, d, smile, face, mats):
 
 
 # ---------------------------------------------------------------- the puppet
-def build_chombe():
+def build_chombe(separate_feet=False, mouth_keys=None):
     C = {}
     blue = (0.12, 0.38, 0.86)
     puppet = link(bpy.data.objects.new('Puppet', None))
@@ -499,11 +499,12 @@ def build_chombe():
         dict(co=(0, -0.004, 0.060), r=0.070, size=(1.05, 0.90, 0.85)),
         dict(co=(0, -0.034, 0.096), r=0.044, size=(1.30, 0.50, 0.58)),      # muzzle
         dict(co=(0, -0.016, 0.142), r=0.046, size=(1.05, 0.78, 0.62)),      # brow ridge
+    ] + ([] if separate_feet else [
         dict(co=(0.032, -0.018, 0.012), r=0.026, size=(0.95, 1.30, 0.55)),  # feet
         dict(co=(-0.032, -0.018, 0.012), r=0.026, size=(0.95, 1.30, 0.55)),
         dict(co=(0.028, -0.008, 0.030), r=0.022),                           # ankles
         dict(co=(-0.028, -0.008, 0.030), r=0.022),
-    ], threshold=0.32)
+    ]), threshold=0.32)
     body = to_mesh(body, 'Chombe')
     remesh(body, 0.0016, smooth_iter=4, lumps=0.0008, seed=1)
     body.parent = torso
@@ -603,6 +604,20 @@ def build_chombe():
         a.parent = sh
         assign(a, m_blue)
         C['arms'].append(dict(sh=sh, side=s))
+    # feet as their own lumps of clay, so they can step
+    C['feet'] = []
+    if separate_feet:
+        for s in (1, -1):
+            fm = metaball(f'FootMB{s}', [dict(co=(0, -0.010, 0.0), r=0.026, size=(0.95, 1.30, 0.55)),
+                                         dict(co=(-0.004 * s, 0.0, 0.018), r=0.022)], threshold=0.32)
+            ft = to_mesh(fm, f'Foot{s}')
+            remesh(ft, 0.0014, smooth_iter=4, lumps=0.0006, seed=40 + s)
+            fp = link(bpy.data.objects.new(f'FootPivot{s}', None))
+            fp.parent = puppet
+            fp.location = (0.032 * s, -0.008, 0.012)
+            ft.parent = fp
+            assign(ft, m_blue)
+            C['feet'].append(dict(piv=fp, side=s, base=tuple(fp.location)))
     # mouths
     mats = dict(inner=clay('ClayMouth', (0.20, 0.04, 0.05), rough=0.5, marks=0.3, var=0.05),
                 teeth=clay('ClayTeeth', (0.95, 0.94, 0.88), rough=0.42, marks=0.3, var=0.03),
@@ -611,12 +626,16 @@ def build_chombe():
     face = dict(body=body, co=C['mouth_co'])
     C['mouths'] = {}
     for key, d in MOUTHS.items():
+        if mouth_keys and key not in mouth_keys:
+            continue
         for sm_i, smv in enumerate((0.0, 0.85)):
             objs = build_mouth(key, d, smv, face, mats)
             for o in objs:
                 o.parent = torso
                 o.matrix_parent_inverse = torso.matrix_world.inverted()
             C['mouths'][(key, sm_i)] = objs
+    C['head'] = torso
+    C['m_main'] = m_blue
     return C
 
 
