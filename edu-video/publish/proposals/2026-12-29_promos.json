@@ -1,0 +1,58 @@
+{
+ "approved": {
+  "by": null,
+  "message_id": null,
+  "at": null
+ },
+ "items": [
+  {
+   "ep": "promo_010_coffee_smell",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-29T15:00:00Z"
+   }
+  },
+  {
+   "ep": "promo_011_rainbow",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-30T15:00:00Z"
+   }
+  },
+  {
+   "ep": "promo_012_free_movie",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2026-12-31T15:00:00Z"
+   }
+  },
+  {
+   "ep": "promo_013_onion_tears",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-01T15:00:00Z"
+   }
+  },
+  {
+   "ep": "promo_014_coin_toss",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-02T15:00:00Z"
+   }
+  },
+  {
+   "ep": "promo_015_day_length",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-03T15:00:00Z"
+   }
+  },
+  {
+   "ep": "promo_016_affect_effect",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-04T15:00:00Z"
+   }
+  }
+ ]
+}
