@@ -1,0 +1,53 @@
+{
+ "episode": "promo_021_water_glasses",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 21 — the fourth glass of water (diminishing marginal utility)",
+ "source": "Channel promo, no exam item. Economics (consumer behaviour): each extra unit consumed adds less satisfaction than the one before (marginal utility falls) while total utility still rises, more slowly.",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "ኳስ ተጫውታችሁ… በጣም ተጠምታችኋል",
+   "tts": "ኳስ ተጫውታችሁ፣ በጣም ተጠምታችኋል።"
+  },
+  "ask": {
+   "sub": "የመጀመሪያው ብርጭቆ ውሃ በጣም ያረካል… አራተኛውስ?",
+   "tts": "የመጀመሪያው ብርጭቆ ውሃ በጣም ያረካል። አራተኛውስ?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች፦ ያው ውሃ ነው፣ ያው እርካታ ይላሉ… አይደለም!",
+   "tts": "ብዙዎች፣ ያው ውሃ ነው፣ ያው እርካታ ይላሉ። አይደለም!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ እያንዳንዱ ተጨማሪ ብርጭቆ የሚጨምረው እርካታ ያንሳል — Diminishing Marginal Utility",
+   "tts": "በዓይን እንየው። እያንዳንዱ ተጨማሪ ብርጭቆ፣ የሚጨምረው እርካታ ያንሳል። ይህ ዳይሚኒሺንግ ማርጂናል ዩቲሊቲ ነው።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
+}

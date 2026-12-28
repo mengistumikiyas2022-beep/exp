@@ -1,0 +1,53 @@
+{
+ "episode": "promo_017_thunder_delay",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 17 — why thunder arrives after the lightning (speed of sound vs speed of light)",
+ "source": "Channel promo, no exam item. Physics (waves and sound): lightning and thunder are made at the same instant; light arrives almost at once (3 × 10^8 m/s) while sound in air travels about 340 m/s, so the thunder lags by about 3 s for every kilometre.",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "ክረምት ላይ መብረቅ ብልጭ ይላል… ነጎድጓዱ ግን ቆይቶ ይሰማል",
+   "tts": "ክረምት ላይ፣ መብረቅ ብልጭ ይላል። ነጎድጓዱ ግን፣ ቆይቶ ይሰማል።"
+  },
+  "ask": {
+   "sub": "መጀመሪያ ብርሃኑ፣ ከዚያ ድምፁ። ለምን?",
+   "tts": "መጀመሪያ ብርሃኑ፣ ከዚያ ድምፁ። ለምን?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች፦ ነጎድጓዱ ዘግይቶ ይፈጠራል ይላሉ… ግን ሁለቱም አብረው ነው የሚፈጠሩት!",
+   "tts": "ብዙዎች፣ ነጎድጓዱ ዘግይቶ ይፈጠራል ይላሉ። ግን ሁለቱም አብረው ነው የሚፈጠሩት!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ ብርሃን ወዲያው ይደርሳል፤ ድምፅ ግን በሰከንድ 340 m ገደማ ብቻ ይጓዛል — Speed of Sound",
+   "tts": "በዓይን እንየው። ብርሃን ወዲያው ይደርሳል። ድምፅ ግን፣ በሰከንድ ሦስት መቶ አርባ ሜትር ገደማ ብቻ ይጓዛል።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "episode": "promo_019_plant_window",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 19 — why a houseplant leans toward the window (phototropism, auxin)",
+ "source": "Channel promo, no exam item. Biology (plant responses): in a shoot lit from one side, auxin moves to the shaded side; cells there elongate more, so the stem bends toward the light (positive phototropism).",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "መስኮት አጠገብ ያለ አበባ… ቀስ በቀስ ወደ መስኮቱ ያዘነብላል",
+   "tts": "መስኮት አጠገብ ያለ አበባ፣ ቀስ በቀስ ወደ መስኮቱ ያዘነብላል።"
+  },
+  "ask": {
+   "sub": "ዓይን የለውም። ብርሃኑ ያለበትን እንዴት አወቀ?",
+   "tts": "ዓይን የለውም። ብርሃኑ ያለበትን እንዴት አወቀ?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች፦ ፀሐይዋ ትጎትተዋለች ይላሉ… አይደለም!",
+   "tts": "ብዙዎች፣ ፀሐይዋ ትጎትተዋለች ይላሉ። አይደለም!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ Auxin ሆርሞን ወደ ጥላው ጎን ይሄዳል፤ እዚያ ሴሎቹ ይረዝማሉ → ግንዱ ወደ ብርሃን ይታጠፋል — Phototropism",
+   "tts": "በዓይን እንየው። ኦክሲን ሆርሞን፣ ወደ ጥላው ጎን ይሄዳል። እዚያ ሴሎቹ ይረዝማሉ፤ ግንዱም ወደ ብርሃን ይታጠፋል።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
+}

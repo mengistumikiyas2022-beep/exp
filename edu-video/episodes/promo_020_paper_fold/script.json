@@ -1,0 +1,53 @@
+{
+ "episode": "promo_020_paper_fold",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 20 — folding a sheet of paper 20 times (geometric sequence, doubling)",
+ "source": "Channel promo, no exam item. Maths (sequences): each fold doubles the thickness, so after n folds a 0.1 mm sheet is 0.1 × 2^n mm thick; after 20 folds that is 2^20 = 1 048 576 layers, about 104.9 m (a thought experiment: real paper cannot be folded that many times).",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "ቀጭን የደብተር ወረቀት… 20 ጊዜ ማጠፍ ብንችልስ?",
+   "tts": "ቀጭን የደብተር ወረቀት፣ ሃያ ጊዜ ማጠፍ ብንችልስ?"
+  },
+  "ask": {
+   "sub": "አንዱ ወረቀት 0.1 mm ነው። ውፍረቱ ስንት ይደርሳል?",
+   "tts": "አንዱ ወረቀት፣ ዜሮ ነጥብ አንድ ሚሊ ሜትር ነው። ውፍረቱ ስንት ይደርሳል?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች፦ 20 × 0.1 mm = 2 mm ይላሉ… በጣም ተሳስተዋል!",
+   "tts": "ብዙዎች፣ ሁለት ሚሊ ሜትር ይላሉ። በጣም ተሳስተዋል!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ እያንዳንዱ ማጠፍ ውፍረቱን በእጥፍ ያሳድጋል → 2^20 = 1,048,576 ንብርብር ≈ 105 m — Geometric Sequence",
+   "tts": "በዓይን እንየው። እያንዳንዱ ማጠፍ ውፍረቱን በእጥፍ ያሳድጋል። ሃያ ጊዜ ሲታጠፍ፣ ከመቶ ሜትር በላይ ይሆናል።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
+}

@@ -8,3 +8,10 @@
 2017_economics_q09_positive_externality
 2017_geography_q09_conflict_poverty
 2017_history_q09_gult_system
+promo_017_thunder_delay
+promo_018_soda_fizz
+promo_019_plant_window
+promo_020_paper_fold
+promo_021_water_glasses
+promo_022_kiremt_rain
+promo_023_since_for

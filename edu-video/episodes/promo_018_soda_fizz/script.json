@@ -1,0 +1,53 @@
+{
+ "episode": "promo_018_soda_fizz",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 18 — where the bubbles come from when you open a soda (Henry's law)",
+ "source": "Channel promo, no exam item. Chemistry (solutions): CO2 is dissolved in the drink under pressure; opening the cap lowers the pressure, the gas becomes less soluble and comes out as bubbles. Henry's law: the solubility of a gas is proportional to its pressure above the liquid.",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "ለስላሳ ጠርሙስ ስትከፍቱ… ድንገት አረፋ ይፈልቃል",
+   "tts": "ለስላሳ ጠርሙስ ስትከፍቱ፣ ድንገት አረፋ ይፈልቃል።"
+  },
+  "ask": {
+   "sub": "ጠርሙሱ ተዘግቶ ሳለ ይህ ጋዝ የት ነበር?",
+   "tts": "ጠርሙሱ ተዘግቶ ሳለ፣ ይህ ጋዝ የት ነበር?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች፦ ጋዙ ስትከፍቱት ነው የሚፈጠረው ይላሉ… አይደለም!",
+   "tts": "ብዙዎች፣ ጋዙ ስትከፍቱት ነው የሚፈጠረው ይላሉ። አይደለም!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ CO2 በግፊት ፈሳሹ ውስጥ ሟሙቶ ነበር። ክዳኑ ሲከፈት ግፊቱ ይቀንሳል → ጋዙ አረፋ ሆኖ ይወጣል — Henry's Law",
+   "tts": "በዓይን እንየው። ጋዙ በግፊት ፈሳሹ ውስጥ ሟሙቶ ነበር። ክዳኑ ሲከፈት ግፊቱ ይቀንሳል፤ ጋዙም አረፋ ሆኖ ይወጣል።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
+}

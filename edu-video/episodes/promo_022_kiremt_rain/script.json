@@ -1,0 +1,53 @@
+{
+ "episode": "promo_022_kiremt_rain",
+ "series": "promo",
+ "title_am": "ማትሪክ በዓይን · Daily promo 22 — why Ethiopia's kiremt rain comes in the northern summer (ITCZ)",
+ "source": "Channel promo, no exam item. Geography (climate of Ethiopia): Ethiopia's main rains (kiremt, June to September, heaviest in July and August) fall in the northern-hemisphere summer, when the overhead sun is north of the equator and the rain belt (Inter-Tropical Convergence Zone, ITCZ) shifts north with it, bringing moist south-westerly winds.",
+ "voice_ref_cue": "brand",
+ "cues": {
+  "hook": {
+   "sub": "ሐምሌና ነሐሴ… ዶፍ ዝናብ። ክረምት እንለዋለን",
+   "tts": "ሐምሌና ነሐሴ ላይ፣ ዶፍ ዝናብ ይዘንባል። ክረምት እንለዋለን።"
+  },
+  "ask": {
+   "sub": "ይህ ዝናብ ለምን በዚህ ወቅት ይመጣል?",
+   "tts": "ይህ ዝናብ፣ ለምን በዚህ ወቅት ይመጣል?"
+  },
+  "wrong": {
+   "sub": "ብዙዎች፦ winter ስለሆነ ነው ይላሉ… ግን ያኔ ሰሜን ዓለም summer ላይ ነው!",
+   "tts": "ብዙዎች፣ ዊንተር ስለሆነ ነው ይላሉ። ግን ያኔ ሰሜን ዓለም በጋ ላይ ነው!"
+  },
+  "see": {
+   "sub": "በዓይን እንየው፦ ያኔ ፀሐይ ቀጥ ብላ የምታበራው ከኢኳተር በስተሰሜን ነው፤ የዝናብ ቀበቶው ይከተላታል — ITCZ",
+   "tts": "በዓይን እንየው። በክረምት፣ ፀሐይ ቀጥ ብላ የምታበራው በሰሜን ነው። የዝናብ ቀበቶው፣ አይ ቲ ሲ ዜድ፣ ይከተላታል።"
+  },
+  "brand": {
+   "sub": "ማትሪክ በዓይን — መልሱን ብቻ ሳይሆን ለምን እንደሆነ በዓይናችሁ ታያላችሁ",
+   "tts": "ማትሪክ በዓይን። መልሱን ብቻ ሳይሆን፣ ለምን እንደሆነ፣ በዓይናችሁ ታያላችሁ።"
+  },
+  "subjects": {
+   "sub": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English… በየቀኑ አዲስ ጥያቄ",
+   "tts": "ፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ እንግሊዝኛ፣ እና ሌሎችም። በየቀኑ፣ አዲስ ጥያቄ።"
+  },
+  "family": {
+   "sub": "ማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ላኩላቸው!",
+   "tts": "ማትሪክ የሚፈተን ልጅ፣ እህት፣ ወይም ወንድም አላችሁ? ይህንን ላኩላቸው።"
+  },
+  "cta": {
+   "sub": "Subscribe አድርጉ · ማትሪክ በዓይን",
+   "tts": "ሰብስክራይብ አድርጉ። ማትሪክ በዓይን።"
+  }
+ },
+ "timelines": {
+  "tiktok": [
+   "hook",
+   "ask",
+   "wrong",
+   "see",
+   "brand",
+   "subjects",
+   "family",
+   "cta"
+  ]
+ }
+}
