@@ -131,7 +131,10 @@ jobs:
         run: |
           git config user.name "youtube-hub"
           git config user.email "actions@users.noreply.github.com"
-          git add youtube-hub/store.enc youtube-hub/channels.json youtube-hub/ledger edu-video/publish/published.jsonl edu-video/publish/config.json 2>/dev/null || true
+          # add each record on its own: one missing path must not stop the others (a missing ledger once lost a sign-in)
+          for f in youtube-hub/store.enc youtube-hub/channels.json youtube-hub/ledger edu-video/publish/published.jsonl edu-video/publish/config.json; do
+            [ -e "$f" ] && git add "$f"
+          done
           if ! git diff --cached --quiet; then
             git commit -q -m "youtube-hub: ${{ steps.what.outputs.action }} ${{ steps.what.outputs.channel }}"
             for i in 1 2 3 4; do git pull --rebase -q origin claude/matric-publisher && git push -q origin HEAD:claude/matric-publisher && break; sleep 7; done
