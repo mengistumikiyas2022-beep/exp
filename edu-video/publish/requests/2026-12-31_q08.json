@@ -1,0 +1,80 @@
+{
+ "approved": {
+  "by": "Mike",
+  "message_id": "cmsg_017ib68MFWSjVKM38VLZKwWPSN4ouSL9wHpNnqikJrmbXb",
+  "at": "2026-12-28T17:05:55Z",
+  "what": "'Schedule them' to 'Should I schedule all 10?': the 10 Question 8 lessons, public at their slots Dec 31 16:00Z to Jan 2 18:00Z, with the titles shown in the task thread."
+ },
+ "items": [
+  {
+   "ep": "2017_physics_q08_plastic_insulator",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-31T16:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_chemistry_q08_wavelength_nm",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2026-12-31T18:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_biology_q08_exhaled_air",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2027-01-01T09:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_natural_q08_log_sqrt48",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2027-01-01T13:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_social_q08_mantissa",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2027-01-01T16:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_english_q08_so_reference",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2027-01-01T18:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_sat_q08_invincible",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2027-01-02T09:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_economics_q08_free_rider",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2027-01-02T13:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_geography_q08_poverty_meaning",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2027-01-02T16:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_history_q08_zagwe_succession",
+   "youtube_main": {
+    "privacy": "private",
+    "publish_at": "2027-01-02T18:00:00Z"
+   }
+  }
+ ]
+}
