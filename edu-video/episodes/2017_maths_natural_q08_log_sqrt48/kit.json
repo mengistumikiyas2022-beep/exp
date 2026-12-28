@@ -1,0 +1,88 @@
+{
+ "series": "2017_maths_natural",
+ "n": 8,
+ "topic_title": "Square root from a log table (log 48 → √48)",
+ "playlist_hook": "√48 ያለ calculator? በሶስት log ብቻ እናግኘው",
+ "titles": [
+  "2017 ማትሪክ ሒሳብ ጥያቄ 8 | √48 በ log ብቻ | Logarithm Table",
+  "√48 ያለ Calculator? 2017 ማትሪክ ሒሳብ Q8 · Logarithm በአማርኛ",
+  "Grade 12 Maths Entrance Exam 2017 Q8 | Square Root using Logarithms in Amharic"
+ ],
+ "desc_hook": "የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) ጥያቄ 8 — log 4.8 = 0.6812፣ log 6.93 = 0.8406 እና log 6.84 = 0.8351 ከተሰጠ፣ √48 ስንት ነው? ያለ calculator፣ በlog ሕጎች ብቻ! ብዙዎች ሆን ተብሎ የተሰጠውን 6.84 ይመርጣሉ… በlog ruler አኒሜሽን፣ ×10 = አንድ ደረጃ፣ √ = ግማሽ መንገድ መሆኑን በአማርኛ እናያለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Natural Science) · Question 8 — finding √48 from given common logarithms with log(ab) = log a + log b, log 10 = 1 and log √x = ½ log x, explained step by step in Amharic.",
+ "learn": [
+  "log(ab) = log a + log b እና log 10 = 1፦ ቁጥርን በ10 ማባዛት በlog ላይ +1 ነው",
+  "48 = 4.8 × 10 → log 48 = 0.6812 + 1 = 1.6812",
+  "log √x = ½ log x፦ ስኩዌር ሩት በlog ላይ ግማሽ ነው → 0.8406",
+  "የተገኘውን log ዋጋ ከተሰጠው ጋር ማዛመድ፦ 0.8406 = log 6.93",
+  "ማረጋገጫ፦ 6.93² ≈ 48.02 — ሆን ተብሎ የተሰጠው 6.84 ለምን ስህተት እንደሆነ"
+ ],
+ "next": "ጥያቄ 9",
+ "hashtags": [
+  "#ማትሪክ",
+  "#EntranceExam",
+  "#Maths",
+  "#Grade12",
+  "#Ethiopia",
+  "#ሒሳብ",
+  "#Logarithm",
+  "#EUEE"
+ ],
+ "tags": [
+  "2017 ማትሪክ",
+  "ማትሪክ ሒሳብ",
+  "2017 entrance exam",
+  "2017 entrance exam maths",
+  "grade 12 maths",
+  "grade 12 entrance exam",
+  "ethiopian entrance exam",
+  "ethiopian national exam",
+  "matric exam ethiopia",
+  "EUEE",
+  "logarithm",
+  "log table",
+  "square root using logarithms",
+  "laws of logarithms",
+  "common logarithm",
+  "ሎጋሪዝም በአማርኛ",
+  "ሒሳብ በአማርኛ",
+  "የ12ኛ ክፍል ፈተና",
+  "natural science maths"
+ ],
+ "pinned": "🧠 ቪዲዮውን ከማየታችሁ በፊት የመረጣችሁት የትኛው ነበር? A፣ B፣ C ወይስ D? 👇\nትክክል የመለሳችሁ ❤️ ስጡ። የተሳሳታችሁም አትጨነቁ — «×10 = log ላይ +1፣ √ = log ላይ ግማሽ» የሚለውን አስታውሱ!\nቀጣዩ፦ ጥያቄ 9 🔔",
+ "poll_text": "📝 2017 ማትሪክ ሒሳብ (Natural) · ጥያቄ 8\nlog 4.8 = 0.6812፣ log 6.93 = 0.8406፣ log 6.84 = 0.8351 ከተሰጠ፣ √48 ስንት ነው? 🤔 ምረጡና መልሱን በቪዲዮው እዩ 👇",
+ "poll_opts": [
+  "A · 6.83",
+  "B · 6.71",
+  "C · 6.93",
+  "D · 6.84"
+ ],
+ "reply": "ጥሩ ሙከራ ነው! 💪 ቪዲዮው ላይ log ruler-ን ተከታተሉ — የ1.6812 ግማሽ የት ያርፋል? 😉",
+ "shorts_title": "√48 በ log ብቻ? 🧮 2017 ማትሪክ ሒሳብ ጥያቄ 8 · Logarithm #Shorts",
+ "shorts_desc": "2017 ማትሪክ ሒሳብ ጥያቄ 8 — ያለ calculator √48 ስንት ነው? A፣ B፣ C ወይስ D? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+ "tiktok": "√48 ያለ calculator? 🧮 የ2017 ማትሪክ ሒሳብ ጥያቄ 8 — በሶስት log ብቻ! A፣ B፣ C ወይስ D? comment ላይ ጻፉ 👇 ጥያቄ 9 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok",
+ "telegram": "📚 የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) — ጥያቄ 8 ተፈታ!\n\n“Given that log 4.8 = 0.6812, log 6.93 = 0.8406 and log 6.84 = 0.8351, then what is the value of √48?”\nA. 6.83\nB. 6.71\nC. 6.93\nD. 6.84\nያለ calculator? 🤔 በlog ruler፣ ×10 = አንድ ደረጃ እና √ = ግማሽ መንገድ አኒሜሽን፣ በአማርኛ እዩ 👇\n▶️ [LINK]\n\n🔔 ሁሉንም የ2017 ሒሳብ ጥያቄዎች አንድ በአንድ እንፈታለን — ቻናሉን subscribe አድርጉ፣ ለጓደኞቻችሁም አጋሩ!",
+ "thumbs": [
+  {
+   "img": "thumb_A_trap.png",
+   "file": "thumb_A_trap.png",
+   "first": true,
+   "title": "A · √48 በሎግ ብቻ!",
+   "caption": "√48 = ? with 'በሎግ ብቻ!', the exam's three given logs with the decoy 'log 6.84 = 0.8351' circled in red, and a crossed-out calculator. The answer is not shown.",
+   "alt": "Thumbnail A: exam banner '2017 ማትሪክ | ENTRANCE EXAM | ሒሳብ · MATHS NATURAL | Q8', '√48 = ?', 'በሎግ ብቻ!', a card with log 4.8, log 6.93 and log 6.84 (circled), a crossed-out calculator"
+  },
+  {
+   "img": "thumb_B_versus.png",
+   "file": "thumb_B_versus.png",
+   "title": "B · 6.84 ? 6.93",
+   "caption": "6.84 ? 6.93, huge and equal, with '√48 = ?' and a crossed-out calculator; which one it is stays open.",
+   "alt": "Thumbnail B: exam banner, '6.84 ? 6.93' tiles, '√48 = ?' and a crossed-out calculator"
+  },
+  {
+   "img": "thumb_C_grid.png",
+   "file": "thumb_C_grid.png",
+   "title": "C · √48 ስንት ነው?",
+   "caption": "Exam-paper feel: four answer tiles with a question mark, none highlighted.",
+   "alt": "Thumbnail C: exam banner, '√48 = ?', 'ስንት ነው?', LOG TABLE and A B C D tiles with a question mark"
+  }
+ ]
+}

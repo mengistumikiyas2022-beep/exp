@@ -1,0 +1,88 @@
+{
+ "series": "2017_maths_social",
+ "n": 8,
+ "topic_title": "Characteristic and mantissa of log 0.00471",
+ "playlist_hook": "−3 ወይስ log 4.71? የlog ሁለቱን ክፍሎች እንለያቸው",
+ "titles": [
+  "2017 ማትሪክ ሒሳብ ጥያቄ 8 | Mantissa ማለት ምን? | Logarithm (Social)",
+  "Mantissa vs Characteristic — 2017 ማትሪክ ሒሳብ Q8 · Logarithm በአማርኛ",
+  "Grade 12 Maths Entrance Exam 2017 Q8 (Social) | Mantissa of log 0.00471 in Amharic"
+ ],
+ "desc_hook": "የ2017 ማትሪክ ሒሳብ (የማኅበራዊ ሳይንስ) ጥያቄ 8 — x = 0.00471 ከሆነ፣ የlog x mantissa የትኛው ነው? ብዙዎች −3 ይመርጣሉ… ግን እሱ characteristic ነው! የአስርዮሽ ነጥቡ ሲዘል፣ scientific notation፣ የnumber line አኒሜሽን እና «ተመሳሳይ አሃዝ → ተመሳሳይ mantissa» ሰንጠረዥ በአማርኛ እናያለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Social Science) · Question 8 — characteristic and mantissa of a common logarithm, using scientific notation and log(ab) = log a + log b, explained step by step in Amharic.",
+ "learn": [
+  "log x = characteristic (ሙሉ ቁጥር) + mantissa (0 ≤ m < 1)",
+  "scientific notation፦ 0.00471 = 4.71 × 10⁻³ (ነጥቡ 3 ቦታ ወደ ቀኝ ይዘላል)",
+  "log x = log 4.71 + (−3) → characteristic = −3 (3̄)፣ mantissa = log 4.71 ≈ 0.6730",
+  "471፣ 47.1፣ 4.71፣ 0.471፣ 0.00471 — ሁሉም ተመሳሳይ mantissa አላቸው",
+  "log 0.471 አሉታዊ ስለሆነ mantissa ሊሆን አይችልም"
+ ],
+ "next": "ጥያቄ 9",
+ "hashtags": [
+  "#ማትሪክ",
+  "#EntranceExam",
+  "#Maths",
+  "#Grade12",
+  "#Ethiopia",
+  "#ሒሳብ",
+  "#Logarithm",
+  "#EUEE"
+ ],
+ "tags": [
+  "2017 ማትሪክ",
+  "ማትሪክ ሒሳብ",
+  "2017 entrance exam",
+  "2017 entrance exam maths",
+  "grade 12 maths",
+  "grade 12 entrance exam",
+  "ethiopian entrance exam",
+  "ethiopian national exam",
+  "matric exam ethiopia",
+  "EUEE",
+  "mantissa",
+  "characteristic of logarithm",
+  "common logarithm",
+  "scientific notation",
+  "logarithm",
+  "ሎጋሪዝም በአማርኛ",
+  "ሒሳብ በአማርኛ",
+  "የ12ኛ ክፍል ፈተና",
+  "social science maths"
+ ],
+ "pinned": "🧠 ቪዲዮውን ከማየታችሁ በፊት የመረጣችሁት የትኛው ነበር? A፣ B፣ C ወይስ D? 👇\nትክክል የመለሳችሁ ❤️ ስጡ። የተሳሳታችሁም አትጨነቁ — «የአስሩ ኃይል = characteristic፣ የቀረው ቁጥር log = mantissa» የሚለውን አስታውሱ!\nቀጣዩ፦ ጥያቄ 9 🔔",
+ "poll_text": "📝 2017 ማትሪክ ሒሳብ (Social) · ጥያቄ 8\nx = 0.00471 ከሆነ፣ የlog x mantissa የትኛው ነው? 🤔 ምረጡና መልሱን በቪዲዮው እዩ 👇",
+ "poll_opts": [
+  "A · −3",
+  "B · 3",
+  "C · log 4.71",
+  "D · log 0.471"
+ ],
+ "reply": "ጥሩ ሙከራ ነው! 💪 ቪዲዮው ላይ የአስርዮሽ ነጥቡ ሲዘል ተከታተሉ — ስንት ቦታ ይዘላል? 😉",
+ "shorts_title": "Mantissa ወይስ Characteristic? 📐 2017 ማትሪክ ሒሳብ ጥያቄ 8 · Logarithm #Shorts",
+ "shorts_desc": "2017 ማትሪክ ሒሳብ (Social) ጥያቄ 8 — የlog 0.00471 mantissa የትኛው ነው? A፣ B፣ C ወይስ D? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+ "tiktok": "−3 ወይስ log 4.71? 📐 የ2017 ማትሪክ ሒሳብ (Social) ጥያቄ 8 — የlog 0.00471 mantissa የትኛው ነው? A፣ B፣ C ወይስ D? comment ላይ ጻፉ 👇 ጥያቄ 9 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok",
+ "telegram": "📚 የ2017 ማትሪክ ሒሳብ (የማኅበራዊ ሳይንስ) — ጥያቄ 8 ተፈታ!\n\n“If x = 0.00471, then which of the following gives the mantissa of log x?”\nA. −3\nB. 3\nC. log 4.71\nD. log 0.471\n−3 ወይስ log 4.71? 🤔 የአስርዮሽ ነጥቡ ሲዘል፣ characteristic እና mantissa በnumber line ላይ፣ በአማርኛ እዩ 👇\n▶️ [LINK]\n\n🔔 ሁሉንም የ2017 ሒሳብ ጥያቄዎች አንድ በአንድ እንፈታለን — ቻናሉን subscribe አድርጉ፣ ለጓደኞቻችሁም አጋሩ!",
+ "thumbs": [
+  {
+   "img": "thumb_A_trap.png",
+   "file": "thumb_A_trap.png",
+   "first": true,
+   "title": "A · ማንቲሳው የቱ?",
+   "caption": "log 0.00471 with 'ማንቲሳው የቱ?', the four printed options with the tempting A (−3) circled in red, and a two-part box with a '?' in each part. The answer is not shown.",
+   "alt": "Thumbnail A: exam banner '2017 ማትሪክ | ENTRANCE EXAM | ሒሳብ · MATHS SOCIAL | Q8', 'log 0.00471', 'ማንቲሳው የቱ?', MANTISSA, options card with −3 circled, two '?' boxes"
+  },
+  {
+   "img": "thumb_B_versus.png",
+   "file": "thumb_B_versus.png",
+   "title": "B · −3 ? log 4.71",
+   "caption": "−3 ? log 4.71, huge and equal, with 'MANTISSA = ?' and log 0.00471; which one it is stays open.",
+   "alt": "Thumbnail B: exam banner, '−3 ? log 4.71' tiles, 'MANTISSA = ?' and 'log 0.00471'"
+  },
+  {
+   "img": "thumb_C_grid.png",
+   "file": "thumb_C_grid.png",
+   "title": "C · ማንቲሳው የቱ?",
+   "caption": "Exam-paper feel: four answer tiles with a question mark, none highlighted.",
+   "alt": "Thumbnail C: exam banner, 'log 0.00471', 'ማንቲሳው የቱ?', two '?' boxes and A B C D tiles with a question mark"
+  }
+ ]
+}
