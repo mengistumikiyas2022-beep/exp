@@ -60,25 +60,37 @@ def process(img, m, vig, rng, frame):
     return np.clip(out, 0, 1)
 
 
+_M = {}
+
+
+def _one(args):
+    f, dst, scale, i = args
+    img = cv2.imread(f, cv2.IMREAD_UNCHANGED)[..., :3][..., ::-1]
+    img = img.astype(np.float32) / (65535.0 if img.dtype == np.uint16 else 255.0)
+    if scale and (img.shape[1], img.shape[0]) != scale:
+        img = cv2.resize(img, scale, interpolation=cv2.INTER_LANCZOS4)
+    key = (img.shape[1], img.shape[0])
+    if key not in _M:
+        _M[key] = maps(*key)
+    m, vig = _M[key]
+    frame = int(os.path.basename(f)[1:6]) if os.path.basename(f)[1:6].isdigit() else i
+    rng = np.random.default_rng(1000 + frame)
+    out = process(img, m, vig, rng, frame)
+    cv2.imwrite(os.path.join(dst, os.path.basename(f)), (out[..., ::-1] * 65535).astype(np.uint16))
+
+
 def main():
+    import multiprocessing as mp
     src, dst = sys.argv[1], sys.argv[2]
     scale = None
     if '--scale' in sys.argv:
         scale = tuple(int(x) for x in sys.argv[sys.argv.index('--scale') + 1].split('x'))
     os.makedirs(dst, exist_ok=True)
     files = sorted(glob.glob(os.path.join(src, '*.png')))
-    m = vig = None
-    for i, f in enumerate(files):
-        img = cv2.imread(f, cv2.IMREAD_UNCHANGED)[..., :3][..., ::-1]
-        img = img.astype(np.float32) / (65535.0 if img.dtype == np.uint16 else 255.0)
-        if scale and (img.shape[1], img.shape[0]) != scale:
-            img = cv2.resize(img, scale, interpolation=cv2.INTER_LANCZOS4)
-        if m is None:
-            m, vig = maps(img.shape[1], img.shape[0])
-        frame = int(os.path.basename(f)[1:6]) if os.path.basename(f)[1:6].isdigit() else i
-        rng = np.random.default_rng(1000 + frame)
-        out = process(img, m, vig, rng, frame)
-        cv2.imwrite(os.path.join(dst, os.path.basename(f)), (out[..., ::-1] * 65535).astype(np.uint16))
+    cv2.setNumThreads(1)
+    with mp.Pool(os.cpu_count() or 2) as pool:
+        for _ in pool.imap_unordered(_one, [(f, dst, scale, i) for i, f in enumerate(files)], chunksize=4):
+            pass
     print(f'lens pass: {len(files)} frames')
 
 

@@ -25,9 +25,8 @@ jobs:
           import sys, json
           film, j = json.load(open(sys.argv[1])), int(sys.argv[2])
           ev = list(range(0, sum(s['frames'] for s in film['shots']), 2))
-          # contiguous runs, so each job builds as few shots (scenes) as possible
-          k = -(-len(ev) // j)
-          print("chunks=" + json.dumps([{"i": i, "frames": ",".join(str(f) for f in ev[i * k:(i + 1) * k])} for i in range(j) if ev[i * k:(i + 1) * k]]))
+          # interleaved, so every job gets a fair share of the slow (busy) and quick shots
+          print("chunks=" + json.dumps([{"i": i, "frames": ",".join(str(f) for f in ev[i::j])} for i in range(j) if ev[i::j]]))
           PY
   render:
     needs: plan
