@@ -62,10 +62,17 @@ jobs:
           IN_CHANNEL: ${{ github.event.inputs.channel }}
           EVENT: ${{ github.event_name }}
           COMMITS: ${{ toJSON(github.event.commits) }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           action=publish; channel=""
           if [ "$EVENT" = workflow_dispatch ]; then action="$IN_ACTION"; channel="$IN_CHANNEL"; fi
           touched=$(python3 -c "import json,os;c=json.loads(os.environ.get('COMMITS') or 'null') or [];print(any('youtube-hub/do.txt' in x.get('added',[])+x.get('modified',[]) for x in c))")
+          if [ "$EVENT" = push ] && [ "$touched" != True ]; then
+            # the push payload often leaves out the file lists, so ask GitHub which files the push changed
+            gh api "repos/$GITHUB_REPOSITORY/compare/$BEFORE...$AFTER" --jq '.files[].filename' 2>/dev/null | grep -qx 'youtube-hub/do.txt' && touched=True
+          fi
           if [ "$EVENT" = push ] && [ "$touched" = True ]; then
             read -r action channel _ < <(grep -v '^#' youtube-hub/do.txt | grep . | tail -1)
           fi
