@@ -98,5 +98,20 @@
   "file": "next.wav",
   "dur": 7.45,
   "hash": "f566ee670e"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 6.87,
+  "hash": "a480669fa5"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 5.14,
+  "hash": "4fc043c23e"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 3.99,
+  "hash": "a070bfcec5"
  }
 }
