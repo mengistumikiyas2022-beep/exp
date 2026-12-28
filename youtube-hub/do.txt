@@ -1,3 +1,2 @@
-# One line like "add chombe" starts that sign-in action.
-add matric
-# retry 2033 (first sign-in was not saved)
+# One line like "add chombe" or "add-many 7" starts that sign-in action.
+add-many 7

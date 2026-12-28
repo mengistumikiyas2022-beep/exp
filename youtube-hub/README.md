@@ -75,3 +75,12 @@ Videos over 100 MB can't go in git; put them on a GitHub release of this repo an
 - Several channels with near-identical, mass-made videos can break YouTube's spam policy ("coordinated networks
   of channels", "high volumes of similar content with minimal changes"). Give each channel its own audience and
   its own made-for-that-channel videos.
+
+## Many channels at once
+
+`add-many 7` (in do.txt or the Run workflow button) starts 7 sign-in codes in one run. Use each code once at
+google.com/device and pick a different channel each time. Each channel is saved under its YouTube handle
+(for example `offsideollie`, `chombekidstv`) and added to channels.json by itself, with its own queue folder
+`youtube-hub/queue/<handle>/`. Picking a channel that's already saved just renews its sign-in.
+A YouTube sign-in always belongs to one channel, even when several channels sit on one Google account,
+so each channel needs its own code.

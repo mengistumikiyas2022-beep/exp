@@ -241,6 +241,7 @@ def my_channel(token):
         raise SystemExit("That Google account has no YouTube channel (or a different one was picked).")
     c = items[0]
     return {"channel_id": c["id"], "channel_title": c["snippet"]["title"],
+            "handle": c["snippet"].get("customUrl", ""),
             "uploads": c["contentDetails"]["relatedPlaylists"]["uploads"]}
 
 
@@ -300,6 +301,81 @@ def cmd_add(channel):
     save_channels(ch)
     summary(f"\n**Signed in:** `{channel}` = {info['channel_title']} ({info['channel_id']}). Saved; no more sign-ins "
             f"needed for this channel.")
+
+
+def _slug(info):
+    base = (info.get("handle") or info["channel_title"]).lstrip("@").lower()
+    base = "".join(ch for ch in base if ch.isalnum())
+    return base or info["channel_id"].lower()
+
+
+def cmd_add_many(count):
+    """Start several sign-in codes at once. Each code is used once, picking a different channel each time;
+    every channel is saved under its own handle (for example offsideollie), so codes and channels never need
+    to match up and new channels register themselves."""
+    client = tv_client()
+    if not client:
+        summary("## Can't start the sign-ins\nThe GitHub secret `YT_TV_CLIENT_JSON` isn't set.")
+        raise SystemExit(1)
+    count = max(1, min(int(count), 15))
+    codes = []
+    for _ in range(count):
+        d = post_form(DEVICE_URL, dict(client_id=client[0], scope=DEVICE_SCOPES))
+        codes.append(dict(d=d, wait=int(d.get("interval", 5)), next=time.time(), done=False))
+    url = codes[0]["d"].get("verification_url") or codes[0]["d"].get("verification_uri") or "https://www.google.com/device"
+    mins = int(codes[0]["d"].get("expires_in", 1800)) // 60
+    lines = "\n".join(f"{i + 1}. **{c['d']['user_code']}**" for i, c in enumerate(codes))
+    summary(f"## {count} sign-in codes\n\nOpen **{url}**, type one code, pick one channel, Allow. Repeat with the "
+            f"next code and a different channel.\n\n{lines}\n\nThe codes work for {mins} minutes. This run waits.")
+    deadline = time.time() + int(codes[0]["d"].get("expires_in", 1800))
+    store, ch = load_store(), channels()
+    known = {v.get("channel_id"): k for k, v in store.items() if v.get("channel_id")}
+    saved = []
+    while time.time() < deadline and not all(c["done"] for c in codes):
+        time.sleep(2)
+        for i, c in enumerate(codes):
+            if c["done"] or time.time() < c["next"]:
+                continue
+            c["next"] = time.time() + c["wait"]
+            try:
+                tok = post_form(TOKEN_URL, dict(client_id=client[0], client_secret=client[1],
+                                                device_code=c["d"]["device_code"],
+                                                grant_type="urn:ietf:params:oauth:grant-type:device_code"))
+            except ApiError as e:
+                err = json.loads(e.body).get("error") if e.body.startswith("{") else str(e.code)
+                if err == "authorization_pending":
+                    continue
+                if err == "slow_down":
+                    c["wait"] += 5
+                    continue
+                c["done"] = True
+                summary(f"Code {i + 1} ended: {err}.")
+                continue
+            c["done"] = True
+            mask(tok.get("access_token"))
+            mask(tok.get("refresh_token"))
+            if not tok.get("refresh_token"):
+                summary(f"Code {i + 1}: Google returned no refresh token.")
+                continue
+            try:
+                info = my_channel(tok["access_token"])
+            except SystemExit as e:
+                summary(f"Code {i + 1}: {e}")
+                continue
+            name = known.get(info["channel_id"]) or _slug(info)
+            store[name] = dict(client="tv", refresh_token=tok["refresh_token"], scope=tok.get("scope", DEVICE_SCOPES),
+                               channel_id=info["channel_id"], channel_title=info["channel_title"],
+                               handle=info.get("handle", ""), added=iso(now()))
+            known[info["channel_id"]] = name
+            ch.setdefault(name, {}).update(channel_id=info["channel_id"], title=info["channel_title"])
+            ch[name].setdefault("daily_cap", DEFAULT_CAP)
+            save_store(store)      # save after every sign-in, so nothing is lost if the run stops
+            save_channels(ch)
+            saved.append(f"`{name}` = {info['channel_title']}")
+            summary(f"Signed in with code {i + 1}: `{name}` = {info['channel_title']} ({info['channel_id']}). Saved.")
+    left = sum(1 for c in codes if not c["done"])
+    summary(f"\n**Saved {len(saved)} channel(s):** " + (", ".join(saved) or "none")
+            + (f". {left} code(s) weren't used." if left else "."))
 
 
 def cmd_import_legacy(channel):
@@ -514,12 +590,16 @@ def cmd_publish(hours, dry_run=False, max_per_run=8):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("action", choices=["add", "import-legacy", "status", "remove", "publish"])
+    ap.add_argument("action", choices=["add", "add-many", "import-legacy", "status", "remove", "publish"])
     ap.add_argument("channel", nargs="?")
     ap.add_argument("--hours", type=float, default=36)
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
-    if a.action in ("add", "import-legacy", "remove"):
+    if a.action == "add-many":
+        if not (a.channel or "").isdigit():
+            raise SystemExit("Say how many codes, like: add-many 7")
+        cmd_add_many(int(a.channel))
+    elif a.action in ("add", "import-legacy", "remove"):
         if not a.channel or not a.channel.replace("-", "").replace("_", "").isalnum():
             raise SystemExit("Give a short channel name, like matric or chombe.")
         {"add": cmd_add, "import-legacy": cmd_import_legacy, "remove": cmd_remove}[a.action](a.channel.lower())
