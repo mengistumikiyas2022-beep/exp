@@ -114,9 +114,30 @@ def auth(client_secret_path, repo=None):
     print("  YT_REFRESH_TOKEN  =", tok["refresh_token"])
 
 
+def _hub():
+    """The multi-channel YouTube hub (youtube-hub/hub.py), when this run has it checked out."""
+    hub_dir = ROOT.parent / "youtube-hub"
+    if os.environ.get("HUB_CHANNEL") and (hub_dir / "hub.py").exists():
+        sys.path.insert(0, str(hub_dir))
+        import hub  # noqa: E402
+        return hub
+    return None
+
+
 def access_token():
+    hub = _hub()
+    if hub:  # the hub's saved sign-in for this channel, falling back to the old YT_REFRESH_TOKEN secret
+        try:
+            return hub.access_token(os.environ["HUB_CHANNEL"])
+        except hub.SignInNeeded as e:
+            raise SystemExit(str(e))
     return _post_form(TOKEN_URL, dict(client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
                                       refresh_token=os.environ["YT_REFRESH_TOKEN"], grant_type="refresh_token"))["access_token"]
+
+
+def _can_caption():
+    hub = _hub()
+    return not hub or hub.has_scope(os.environ["HUB_CHANNEL"], "force-ssl")
 
 
 # ---------- upload ----------
@@ -168,20 +189,36 @@ def upload(part, privacy="private", publish_at=None, dry_run=True):
     vid = res["id"]
     out = {"video_id": vid, "url": f"https://youtu.be/{vid}", "privacy": res["status"]["privacyStatus"],
            "upload_status": res["status"].get("uploadStatus"), "publish_at": res["status"].get("publishAt")}
+    # The video is on YouTube now. A failed extra is noted, never allowed to mark the upload failed
+    # (that would upload the same video again on the next run).
+    notes = []
     if part.get("thumbnail"):
-        _call("POST", f"{UPLOAD}/thumbnails/set?videoId={vid}&uploadType=media", tok,
-              (ROOT / part["thumbnail"]).read_bytes(), "image/png")
-    if part.get("captions"):
-        boundary = "matric" + secrets.token_hex(8)
-        meta = json.dumps({"snippet": {"videoId": vid, "language": "am", "name": "አማርኛ", "isDraft": False}})
-        payload = (f"--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{meta}\r\n"
-                   f"--{boundary}\r\nContent-Type: application/octet-stream\r\n\r\n").encode() + \
-            (ROOT / part["captions"]).read_bytes() + f"\r\n--{boundary}--".encode()
-        _call("POST", f"{UPLOAD}/captions?part=snippet&uploadType=multipart", tok, payload,
-              f"multipart/related; boundary={boundary}")
+        try:
+            _call("POST", f"{UPLOAD}/thumbnails/set?videoId={vid}&uploadType=media", tok,
+                  (ROOT / part["thumbnail"]).read_bytes(), "image/png")
+        except SystemExit as e:
+            notes.append(f"thumbnail failed: {str(e)[:200]}")
+    if part.get("captions") and not _can_caption():
+        notes.append("captions skipped: this channel's sign-in can't upload captions")
+    elif part.get("captions"):
+        try:
+            boundary = "matric" + secrets.token_hex(8)
+            meta = json.dumps({"snippet": {"videoId": vid, "language": "am", "name": "አማርኛ", "isDraft": False}})
+            payload = (f"--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{meta}\r\n"
+                       f"--{boundary}\r\nContent-Type: application/octet-stream\r\n\r\n").encode() + \
+                (ROOT / part["captions"]).read_bytes() + f"\r\n--{boundary}--".encode()
+            _call("POST", f"{UPLOAD}/captions?part=snippet&uploadType=multipart", tok, payload,
+                  f"multipart/related; boundary={boundary}")
+        except SystemExit as e:
+            notes.append(f"captions failed: {str(e)[:200]}")
     if part.get("playlist"):
-        _call("POST", f"{API}/playlistItems?part=snippet", tok,
-              {"snippet": {"playlistId": part["playlist"], "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+        try:
+            _call("POST", f"{API}/playlistItems?part=snippet", tok,
+                  {"snippet": {"playlistId": part["playlist"], "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+        except SystemExit as e:
+            notes.append(f"playlist failed: {str(e)[:200]}")
+    if notes:
+        out["notes"] = notes
     return out
 
 
@@ -244,7 +281,7 @@ def ensure_playlists(series_names, dry_run=True):
 
 
 def _has_token():
-    return bool(os.environ.get("YT_REFRESH_TOKEN"))
+    return bool(os.environ.get("YT_REFRESH_TOKEN") or (os.environ.get("HUB_CHANNEL") and _hub()))
 
 
 def channel_playlists():

@@ -12,8 +12,7 @@ on:
     paths:
       - "edu-video/publish/requests/**.json"
       - "edu-video/publish/check.txt"   # touch to run a read-only channel listing
-  schedule:
-    - cron: "0 4 * * *"   # 07:00 in Addis Ababa
+  # No schedule here any more: youtube-hub.yml runs every 2 hours and uploads Matric's approved posts too.
   workflow_dispatch:
 
 concurrency:
@@ -33,6 +32,7 @@ jobs:
           ref: claude/matric-publisher
           filter: blob:none
           sparse-checkout: |
+            youtube-hub
             edu-video/publish
             edu-video/pipeline
             edu-video/series
@@ -65,6 +65,8 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_TV_CLIENT_JSON: ${{ secrets.YT_TV_CLIENT_JSON }}
+          HUB_CHANNEL: matric   # sign-in comes from youtube-hub's store, old secret as fallback
           TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
           TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
           TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
@@ -81,6 +83,8 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_TV_CLIENT_JSON: ${{ secrets.YT_TV_CLIENT_JSON }}
+          HUB_CHANNEL: matric   # sign-in comes from youtube-hub's store, old secret as fallback
         run: python3 publish/youtube.py list
 
       - name: Save the record of what went up
