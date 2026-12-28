@@ -1,0 +1,131 @@
+# One upload pipeline for every YouTube channel, on any number of Google accounts (youtube-hub/README.md).
+# - Every 2 hours: uploads whatever approved posts go public in the next 36 hours, for every channel,
+#   each scheduled with YouTube's own publish time, so a late run never makes a post late.
+# - action=add channel=<name>: one sign-in for a new channel (a code for google.com/device in the run's summary).
+# - action=status: shows which channels are signed in and how many uploads each had in the last 24 hours.
+# It never writes an approval: it only carries out request files that were committed after Mike said yes.
+# GitHub runs schedules and the Run button only from the default branch, so this file lives there too;
+# it always works from the claude/matric-publisher branch.
+name: youtube-hub
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "publish, add, status, import-legacy or remove"
+        default: publish
+        type: choice
+        options: [publish, add, status, import-legacy, remove]
+      channel:
+        description: "Channel short name for add / import-legacy / remove (for example chombe)"
+        default: ""
+  push:
+    branches: [claude/matric-publisher]
+    paths:
+      - "youtube-hub/do.txt"        # one line like "add chombe" starts that action
+      - "youtube-hub/queue/**.json" # a newly approved post for a hub channel
+
+concurrency:
+  group: matric-publish   # shared with matric-publish.yml, so two uploads never run at once
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  hub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_TV_CLIENT_JSON: ${{ secrets.YT_TV_CLIENT_JSON }}
+      HUB_CHANNEL: matric
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/matric-publisher
+          filter: blob:none
+          sparse-checkout: |
+            youtube-hub
+            edu-video/publish
+            edu-video/pipeline
+            edu-video/series
+
+      - name: What to do
+        id: what
+        env:
+          IN_ACTION: ${{ github.event.inputs.action }}
+          IN_CHANNEL: ${{ github.event.inputs.channel }}
+          EVENT: ${{ github.event_name }}
+          COMMITS: ${{ toJSON(github.event.commits) }}
+        run: |
+          action=publish; channel=""
+          if [ "$EVENT" = workflow_dispatch ]; then action="$IN_ACTION"; channel="$IN_CHANNEL"; fi
+          touched=$(python3 -c "import json,os;c=json.loads(os.environ.get('COMMITS') or 'null') or [];print(any('youtube-hub/do.txt' in x.get('added',[])+x.get('modified',[]) for x in c))")
+          if [ "$EVENT" = push ] && [ "$touched" = True ]; then
+            read -r action channel _ < <(grep -v '^#' youtube-hub/do.txt | grep . | tail -1)
+          fi
+          case "$action" in publish|add|status|import-legacy|remove) ;; *) echo "Unknown action $action"; exit 1;; esac
+          echo "action=$action" >> "$GITHUB_OUTPUT"
+          echo "channel=$channel" >> "$GITHUB_OUTPUT"
+          echo "Action: $action $channel"
+
+      - name: Sign-in work
+        if: steps.what.outputs.action != 'publish'
+        run: python3 youtube-hub/hub.py "${{ steps.what.outputs.action }}" "${{ steps.what.outputs.channel }}"
+
+      - name: Matric — find what's due
+        id: due
+        if: steps.what.outputs.action == 'publish'
+        working-directory: edu-video
+        run: |
+          eps=$(python3 -c "import sys;sys.path.insert(0,'publish');import run;print(' '.join(sorted({i[0]['ep'] for i in run.pending(36)})))")
+          echo "eps=$eps" >> "$GITHUB_OUTPUT"
+          [ -n "$eps" ] && echo "Due: $eps" || echo "Nothing due for Matric in the next 36 hours."
+
+      - name: Matric — fetch those episodes
+        if: steps.due.outputs.eps != ''
+        run: |
+          for ep in ${{ steps.due.outputs.eps }}; do
+            git sparse-checkout add "edu-video/episodes/$ep" "edu-video/out/$ep"
+          done
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Matric — upload
+        if: steps.due.outputs.eps != ''
+        continue-on-error: true
+        working-directory: edu-video
+        run: |
+          series=$(for ep in ${{ steps.due.outputs.eps }}; do python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('series') or '')" "episodes/$ep/kit.json"; done | sort -u | tr '\n' ' ')
+          [ -n "${series// }" ] && python3 publish/youtube.py ensure-playlists $series
+          python3 publish/run.py --pending 36
+
+      - name: Other channels — fetch files and upload
+        if: steps.what.outputs.action == 'publish'
+        continue-on-error: true
+        run: |
+          paths=$(python3 -c "
+          import sys; sys.path.insert(0,'youtube-hub'); import hub
+          print(' '.join(sorted({p for _,it,_,_ in hub.pending(36) for p in (it.get('file'),it.get('thumbnail'),it.get('captions')) if p and not p.startswith('https://')})))")
+          [ -n "$paths" ] && git sparse-checkout add $paths
+          python3 youtube-hub/hub.py publish --hours 36
+
+      - name: Channel check (read-only)
+        if: always() && steps.what.outputs.action != 'status'
+        continue-on-error: true
+        run: python3 youtube-hub/hub.py status
+
+      - name: Save records
+        if: always()
+        run: |
+          git config user.name "youtube-hub"
+          git config user.email "actions@users.noreply.github.com"
+          git add youtube-hub/store.enc youtube-hub/channels.json youtube-hub/ledger edu-video/publish/published.jsonl edu-video/publish/config.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "youtube-hub: ${{ steps.what.outputs.action }} ${{ steps.what.outputs.channel }}"
+            for i in 1 2 3 4; do git pull --rebase -q origin claude/matric-publisher && git push -q origin HEAD:claude/matric-publisher && break; sleep 7; done
+          fi
