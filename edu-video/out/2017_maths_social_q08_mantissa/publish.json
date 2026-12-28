@@ -1,0 +1,83 @@
+{
+ "ep": "2017_maths_social_q08_mantissa",
+ "youtube_main": {
+  "file": "out/2017_maths_social_q08_mantissa/2017_maths_social_q08_mantissa_youtube_16x9.mp4",
+  "thumbnail": "out/2017_maths_social_q08_mantissa/2017_maths_social_q08_mantissa_thumbnail.png",
+  "captions": "out/2017_maths_social_q08_mantissa/2017_maths_social_q08_mantissa_youtube_am.srt",
+  "seconds": 183.9,
+  "title": "2017 ማትሪክ ሒሳብ ጥያቄ 8 | Mantissa ማለት ምን? | Logarithm (Social)",
+  "description": "የ2017 ማትሪክ ሒሳብ (የማኅበራዊ ሳይንስ) ጥያቄ 8 — x = 0.00471 ከሆነ፣ የlog x mantissa የትኛው ነው? ብዙዎች −3 ይመርጣሉ… ግን እሱ characteristic ነው! የአስርዮሽ ነጥቡ ሲዘል፣ scientific notation፣ የnumber line አኒሜሽን እና «ተመሳሳይ አሃዝ → ተመሳሳይ mantissa» ሰንጠረዥ በአማርኛ እናያለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Social Science) · Question 8 — characteristic and mantissa of a common logarithm, using scientific notation and log(ab) = log a + log b, explained step by step in Amharic.\n\n📌 ጥያቄው (exact exam wording)\nIf x = 0.00471, then which of the following gives the mantissa of log x?\nA. -3\nB. 3\nC. log 4.71\nD. log 0.471\n\n⏸️ መልሱን ከማየታችሁ በፊት ቪዲዮውን አቁሙና ገምቱ — መልሳችሁን comment ላይ ጻፉ 👇\n\n⏱️ Chapters\n0:00 መግቢያ (Intro)\n0:20 ጥያቄ 8 እና ወጥመዱ (Question & trap)\n0:58 Characteristic እና mantissa\n1:11 ስሌቱ (Calculation)\n2:04 መልስ (Answer)\n2:24 የፈተና ምክር እና ማጠቃለያ (Tip & recap)\n\n🧠 በዚህ ቪዲዮ የምትማሩት\n• log x = characteristic (ሙሉ ቁጥር) + mantissa (0 ≤ m ＜ 1)\n• scientific notation፦ 0.00471 = 4.71 × 10⁻³ (ነጥቡ 3 ቦታ ወደ ቀኝ ይዘላል)\n• log x = log 4.71 + (−3) → characteristic = −3 (3̄)፣ mantissa = log 4.71 ≈ 0.6730\n• 471፣ 47.1፣ 4.71፣ 0.471፣ 0.00471 — ሁሉም ተመሳሳይ mantissa አላቸው\n• log 0.471 አሉታዊ ስለሆነ mantissa ሊሆን አይችልም\n\n▶️ ቀጣይ ክፍል፦ ጥያቄ 9\n🔔 Subscribe አድርጉና ደወሉን ተጫኑ — ሙሉውን ፈተና ጥያቄ በጥያቄ እንፈታለን፤ አንዱም እንዳያመልጣችሁ!\n📚 ሙሉ ተከታታይ፦ https://www.youtube.com/playlist?list=PLK0ltBNnMSts\n\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #ሒሳብ #Logarithm #EUEE",
+  "tags": [
+   "2017 ማትሪክ",
+   "ማትሪክ ሒሳብ",
+   "2017 entrance exam",
+   "2017 entrance exam maths",
+   "grade 12 maths",
+   "grade 12 entrance exam",
+   "ethiopian entrance exam",
+   "ethiopian national exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "mantissa",
+   "characteristic of logarithm",
+   "common logarithm",
+   "scientific notation",
+   "logarithm",
+   "ሎጋሪዝም በአማርኛ",
+   "ሒሳብ በአማርኛ",
+   "የ12ኛ ክፍል ፈተና",
+   "social science maths"
+  ],
+  "category_id": "27",
+  "language": "am",
+  "playlist": "PLK0ltBNnMSts"
+ },
+ "youtube_short": {
+  "file": "out/2017_maths_social_q08_mantissa/2017_maths_social_q08_mantissa_tiktok_9x16.mp4",
+  "seconds": 57.8,
+  "title": "Mantissa ወይስ Characteristic? 📐 2017 ማትሪክ ሒሳብ ጥያቄ 8 · Logarithm #Shorts",
+  "description": "2017 ማትሪክ ሒሳብ (Social) ጥያቄ 8 — የlog 0.00471 mantissa የትኛው ነው? A፣ B፣ C ወይስ D? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+  "tags": [
+   "2017 ማትሪክ",
+   "ማትሪክ ሒሳብ",
+   "2017 entrance exam",
+   "2017 entrance exam maths",
+   "grade 12 maths",
+   "grade 12 entrance exam",
+   "ethiopian entrance exam",
+   "ethiopian national exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "mantissa",
+   "characteristic of logarithm",
+   "common logarithm",
+   "scientific notation",
+   "logarithm",
+   "ሎጋሪዝም በአማርኛ",
+   "ሒሳብ በአማርኛ",
+   "የ12ኛ ክፍል ፈተና",
+   "social science maths"
+  ],
+  "category_id": "27",
+  "language": "am"
+ },
+ "tiktok": {
+  "file": "out/2017_maths_social_q08_mantissa/2017_maths_social_q08_mantissa_tiktok_9x16.mp4",
+  "seconds": 57.8,
+  "caption": "−3 ወይስ log 4.71? 📐 የ2017 ማትሪክ ሒሳብ (Social) ጥያቄ 8 — የlog 0.00471 mantissa የትኛው ነው? A፣ B፣ C ወይስ D? comment ላይ ጻፉ 👇 ጥያቄ 9 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok"
+ },
+ "checks": [
+  "Short is 3 min or less",
+  "Short is vertical",
+  "Shorts title length",
+  "TikTok caption length",
+  "TikTok length",
+  "description length",
+  "public-copy rule (description)",
+  "public-copy rule (short_desc)",
+  "public-copy rule (short_title)",
+  "public-copy rule (tiktok)",
+  "public-copy rule (title)",
+  "title length"
+ ]
+}

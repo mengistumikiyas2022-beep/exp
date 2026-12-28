@@ -1,0 +1,83 @@
+{
+ "ep": "2017_maths_natural_q08_log_sqrt48",
+ "youtube_main": {
+  "file": "out/2017_maths_natural_q08_log_sqrt48/2017_maths_natural_q08_log_sqrt48_youtube_16x9.mp4",
+  "thumbnail": "out/2017_maths_natural_q08_log_sqrt48/2017_maths_natural_q08_log_sqrt48_thumbnail.png",
+  "captions": "out/2017_maths_natural_q08_log_sqrt48/2017_maths_natural_q08_log_sqrt48_youtube_am.srt",
+  "seconds": 180.8,
+  "title": "2017 ማትሪክ ሒሳብ ጥያቄ 8 | √48 በ log ብቻ | Logarithm Table",
+  "description": "የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) ጥያቄ 8 — log 4.8 = 0.6812፣ log 6.93 = 0.8406 እና log 6.84 = 0.8351 ከተሰጠ፣ √48 ስንት ነው? ያለ calculator፣ በlog ሕጎች ብቻ! ብዙዎች ሆን ተብሎ የተሰጠውን 6.84 ይመርጣሉ… በlog ruler አኒሜሽን፣ ×10 = አንድ ደረጃ፣ √ = ግማሽ መንገድ መሆኑን በአማርኛ እናያለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Natural Science) · Question 8 — finding √48 from given common logarithms with log(ab) = log a + log b, log 10 = 1 and log √x = ½ log x, explained step by step in Amharic.\n\n📌 ጥያቄው (exact exam wording)\nGiven that log 4.8 = 0.6812, log 6.93 = 0.8406 and log 6.84 = 0.8351, then what is the value of √(48)?\nA. 6.83\nB. 6.71\nC. 6.93\nD. 6.84\n\n⏸️ መልሱን ከማየታችሁ በፊት ቪዲዮውን አቁሙና ገምቱ — መልሳችሁን comment ላይ ጻፉ 👇\n\n⏱️ Chapters\n0:00 መግቢያ (Intro)\n0:19 ጥያቄ 8 እና ወጥመዱ (Question & trap)\n1:00 የ log ሕጎች (Log rules)\n1:15 ስሌቱ (Calculation)\n1:58 ማረጋገጫ እና መልስ (Check & answer)\n2:24 የፈተና ምክር እና ማጠቃለያ (Tip & recap)\n\n🧠 በዚህ ቪዲዮ የምትማሩት\n• log(ab) = log a + log b እና log 10 = 1፦ ቁጥርን በ10 ማባዛት በlog ላይ +1 ነው\n• 48 = 4.8 × 10 → log 48 = 0.6812 + 1 = 1.6812\n• log √x = ½ log x፦ ስኩዌር ሩት በlog ላይ ግማሽ ነው → 0.8406\n• የተገኘውን log ዋጋ ከተሰጠው ጋር ማዛመድ፦ 0.8406 = log 6.93\n• ማረጋገጫ፦ 6.93² ≈ 48.02 — ሆን ተብሎ የተሰጠው 6.84 ለምን ስህተት እንደሆነ\n\n▶️ ቀጣይ ክፍል፦ ጥያቄ 9\n🔔 Subscribe አድርጉና ደወሉን ተጫኑ — ሙሉውን ፈተና ጥያቄ በጥያቄ እንፈታለን፤ አንዱም እንዳያመልጣችሁ!\n📚 ሙሉ ተከታታይ፦ https://www.youtube.com/playlist?list=PLc3EZanmpZVg\n\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #ሒሳብ #Logarithm #EUEE",
+  "tags": [
+   "2017 ማትሪክ",
+   "ማትሪክ ሒሳብ",
+   "2017 entrance exam",
+   "2017 entrance exam maths",
+   "grade 12 maths",
+   "grade 12 entrance exam",
+   "ethiopian entrance exam",
+   "ethiopian national exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "logarithm",
+   "log table",
+   "square root using logarithms",
+   "laws of logarithms",
+   "common logarithm",
+   "ሎጋሪዝም በአማርኛ",
+   "ሒሳብ በአማርኛ",
+   "የ12ኛ ክፍል ፈተና",
+   "natural science maths"
+  ],
+  "category_id": "27",
+  "language": "am",
+  "playlist": "PLc3EZanmpZVg"
+ },
+ "youtube_short": {
+  "file": "out/2017_maths_natural_q08_log_sqrt48/2017_maths_natural_q08_log_sqrt48_tiktok_9x16.mp4",
+  "seconds": 58.1,
+  "title": "√48 በ log ብቻ? 🧮 2017 ማትሪክ ሒሳብ ጥያቄ 8 · Logarithm #Shorts",
+  "description": "2017 ማትሪክ ሒሳብ ጥያቄ 8 — ያለ calculator √48 ስንት ነው? A፣ B፣ C ወይስ D? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+  "tags": [
+   "2017 ማትሪክ",
+   "ማትሪክ ሒሳብ",
+   "2017 entrance exam",
+   "2017 entrance exam maths",
+   "grade 12 maths",
+   "grade 12 entrance exam",
+   "ethiopian entrance exam",
+   "ethiopian national exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "logarithm",
+   "log table",
+   "square root using logarithms",
+   "laws of logarithms",
+   "common logarithm",
+   "ሎጋሪዝም በአማርኛ",
+   "ሒሳብ በአማርኛ",
+   "የ12ኛ ክፍል ፈተና",
+   "natural science maths"
+  ],
+  "category_id": "27",
+  "language": "am"
+ },
+ "tiktok": {
+  "file": "out/2017_maths_natural_q08_log_sqrt48/2017_maths_natural_q08_log_sqrt48_tiktok_9x16.mp4",
+  "seconds": 58.1,
+  "caption": "√48 ያለ calculator? 🧮 የ2017 ማትሪክ ሒሳብ ጥያቄ 8 — በሶስት log ብቻ! A፣ B፣ C ወይስ D? comment ላይ ጻፉ 👇 ጥያቄ 9 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok"
+ },
+ "checks": [
+  "Short is 3 min or less",
+  "Short is vertical",
+  "Shorts title length",
+  "TikTok caption length",
+  "TikTok length",
+  "description length",
+  "public-copy rule (description)",
+  "public-copy rule (short_desc)",
+  "public-copy rule (short_title)",
+  "public-copy rule (tiktok)",
+  "public-copy rule (title)",
+  "title length"
+ ]
+}

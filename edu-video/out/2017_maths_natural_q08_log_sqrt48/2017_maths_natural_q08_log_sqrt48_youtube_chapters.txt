@@ -1,0 +1,6 @@
+0:00 መግቢያ (Intro)
+0:19 ጥያቄ 8 እና ወጥመዱ (Question & trap)
+1:00 የ log ሕጎች (Log rules)
+1:15 ስሌቱ (Calculation)
+1:58 ማረጋገጫ እና መልስ (Check & answer)
+2:24 የፈተና ምክር እና ማጠቃለያ (Tip & recap)
