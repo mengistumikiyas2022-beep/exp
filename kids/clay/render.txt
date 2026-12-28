@@ -1,0 +1,1 @@
+kids/clay/shot_teach.json 1920x1080 64 16 t1
