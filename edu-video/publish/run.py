@@ -22,6 +22,7 @@ Leave a target out to skip it. publish_at is UTC; YouTube keeps the video privat
 import argparse
 import datetime as dt
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -95,6 +96,9 @@ def same_time(a, b, now=None):
 def record(row):
     with LEDGER.open("a") as f:
         f.write(json.dumps(row, ensure_ascii=False) + "\n")
+    # Stage the ledger right away. A workflow that checks out only some folders can't `git add` it later
+    # without --sparse, and a lost record means the same video is uploaded again on the next run.
+    subprocess.run(["git", "-C", str(HERE), "add", "--sparse", "-f", str(LEDGER)], capture_output=True)
 
 
 REQUESTS = HERE / "requests"
