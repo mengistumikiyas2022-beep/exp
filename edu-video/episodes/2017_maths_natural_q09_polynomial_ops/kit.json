@@ -1,0 +1,88 @@
+{
+ "series": "2017_maths_natural",
+ "n": 9,
+ "topic_title": "Polynomial operations (f + g, f − g, f·g, f ÷ g)",
+ "playlist_hook": "f − g ስትሰሩ ምልክቱን አትርሱ! ፖሊኖሚያል በአምድ",
+ "titles": [
+  "2017 ማትሪክ ሒሳብ ጥያቄ 9 | f(x) − g(x) ፖሊኖሚያል | Polynomial Operations",
+  "Polynomial መቀነስ ወጥመድ! 2017 ማትሪክ ሒሳብ Q9 · በአማርኛ",
+  "Grade 12 Maths 2017 Q9 | Adding & Subtracting Polynomials (Amharic)"
+ ],
+ "desc_hook": "የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) ጥያቄ 9 — f(x) = x³ + 2x + 1 እና g(x) = x² + 1 ከሆኑ፣ f + g፣ f − g፣ f·g እና f ÷ g ውስጥ ትክክለኛው የትኛው ነው? ብዙዎች ስንቀንስ የ g ምልክቶችን መገልበጥ ይረሳሉ… like terms በአምድ አሰላለፍ፣ ምልክት መገልበጥ፣ በbox method ማባዛት እና x = 0 / x = 1 አስገብቶ መፈተሽን በአኒሜሽን በአማርኛ እናያለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Natural Science) · Question 9 — adding, subtracting, multiplying and dividing polynomials f(x) = x³ + 2x + 1 and g(x) = x² + 1, with like terms lined up in columns, explained step by step in Amharic.",
+ "learn": [
+  "like terms፦ የሚደመሩት ተመሳሳይ ኃይል ያላቸው terms ብቻ ናቸው (x³ ከ x³፣ x² ከ x²)",
+  "ጎደሎ ኃይልን በ 0 መሙላት፦ f = x³ + 0x² + 2x + 1",
+  "f − g፦ የ g ሁሉም ምልክቶች ይገለበጣሉ → x³ − x² + 2x",
+  "f·g በbox method፦ x⁵ + 3x³ + x² + 2x + 1",
+  "x = 0 ወይም x = 1 አስገብቶ ምርጫዎችን በፍጥነት መፈተሽ"
+ ],
+ "next": "ጥያቄ 10",
+ "hashtags": [
+  "#ማትሪክ",
+  "#EntranceExam",
+  "#Maths",
+  "#Grade12",
+  "#Ethiopia",
+  "#ሒሳብ",
+  "#Polynomials",
+  "#EUEE"
+ ],
+ "tags": [
+  "2017 ማትሪክ",
+  "ማትሪክ ሒሳብ",
+  "2017 entrance exam",
+  "2017 entrance exam maths",
+  "grade 12 maths",
+  "grade 12 entrance exam",
+  "ethiopian entrance exam",
+  "ethiopian national exam",
+  "matric exam ethiopia",
+  "EUEE",
+  "polynomials",
+  "polynomial operations",
+  "subtracting polynomials",
+  "multiplying polynomials",
+  "like terms",
+  "ፖሊኖሚያል በአማርኛ",
+  "ሒሳብ በአማርኛ",
+  "የ12ኛ ክፍል ፈተና",
+  "natural science maths"
+ ],
+ "pinned": "🧠 ቪዲዮውን ከማየታችሁ በፊት የመረጣችሁት የትኛው ነበር? A፣ B፣ C ወይስ D? 👇\nትክክል የመለሳችሁ ❤️ ስጡ። የተሳሳታችሁም አትጨነቁ — «ስትቀንሱ የ g ሁሉንም ምልክቶች ገልብጡ» የሚለውን አስታውሱ!\nቀጣዩ፦ ጥያቄ 10 🔔",
+ "poll_text": "📝 2017 ማትሪክ ሒሳብ (Natural) · ጥያቄ 9\nf(x) = x³ + 2x + 1 እና g(x) = x² + 1 ከሆኑ፣ ከሚከተሉት ትክክለኛው የትኛው ነው? 🤔 ምረጡና መልሱን በቪዲዮው እዩ 👇",
+ "poll_opts": [
+  "A · f/g = (x² + 1)/(x − 1)",
+  "B · f + g = x³ + x²",
+  "C · f − g = x³ − x² + 2x",
+  "D · fg = x⁵ + x³ + x² − 2x − 1"
+ ],
+ "reply": "ጥሩ ሙከራ ነው! 💪 ቪዲዮው ላይ የአምዶቹን ቀለሞች ተከታተሉ — የ g ምልክቶች ሲገለበጡ +1 እና −1 ምን ይሆናሉ? 😉",
+ "shorts_title": "f − g ወጥመድ! ➖ 2017 ማትሪክ ሒሳብ ጥያቄ 9 · Polynomials #Shorts",
+ "shorts_desc": "2017 ማትሪክ ሒሳብ ጥያቄ 9 — f(x) = x³ + 2x + 1፣ g(x) = x² + 1፦ ትክክለኛው ስሌት የትኛው ነው? A፣ B፣ C ወይስ D? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+ "tiktok": "f − g ስትሰሩ ምልክቱን ትረሳላችሁ? ➖ የ2017 ማትሪክ ሒሳብ ጥያቄ 9 — ፖሊኖሚያሎች በአምድ! A፣ B፣ C ወይስ D? comment ላይ ጻፉ 👇 ጥያቄ 10 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok",
+ "telegram": "📚 የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) — ጥያቄ 9 ተፈታ!\n\n“Let f(x) = x³ + 2x + 1 and g(x) = x² + 1 be given two polynomial functions. Then which of the following is true?”\nA. f(x)/g(x) = (x² + 1)/(x − 1)\nB. f(x) + g(x) = x³ + x²\nC. f(x) − g(x) = x³ − x² + 2x\nD. f(x)g(x) = x⁵ + x³ + x² − 2x − 1\nlike terms በአምድ፣ ምልክት መገልበጥ እና በbox method ማባዛት — በአኒሜሽን፣ በአማርኛ እዩ 👇\n▶️ [LINK]\n\n🔔 ሁሉንም የ2017 ሒሳብ ጥያቄዎች አንድ በአንድ እንፈታለን — ቻናሉን subscribe አድርጉ፣ ለጓደኞቻችሁም አጋሩ!",
+ "thumbs": [
+  {
+   "img": "thumb_A_trap.png",
+   "file": "thumb_A_trap.png",
+   "first": true,
+   "title": "A · f − g = ? ምልክቱ!",
+   "caption": "'f − g = ?' with a yellow minus and 'ምልክቱ!', next to an exam card with f, g and 'f(x) − g(x) = ?' where the minus is circled in red. No option or result is shown.",
+   "alt": "Thumbnail A: exam banner '2017 ማትሪክ | ENTRANCE EXAM | ሒሳብ · MATHS NATURAL | Q9', 'f − g = ?', 'ምልክቱ!', a card with f(x) = x³ + 2x + 1, g(x) = x² + 1 and f(x) − g(x) = ? (minus circled)"
+  },
+  {
+   "img": "thumb_B_versus.png",
+   "file": "thumb_B_versus.png",
+   "title": "B · +1 ? −1",
+   "caption": "'+1 ? −1' tiles above '−(x² + 1)': which sign does the 1 get? Left open.",
+   "alt": "Thumbnail B: exam banner, '+1 ? −1' tiles and '−(x² + 1)'"
+  },
+  {
+   "img": "thumb_C_grid.png",
+   "file": "thumb_C_grid.png",
+   "title": "C · f ± g የትኛው ትክክል?",
+   "caption": "Exam-paper feel: 'f ± g', 'የትኛው ትክክል?', POLYNOMIALS and four answer tiles with a question mark, none highlighted.",
+   "alt": "Thumbnail C: exam banner, 'f ± g', 'የትኛው ትክክል?', POLYNOMIALS and A B C D tiles with a question mark"
+  }
+ ]
+}

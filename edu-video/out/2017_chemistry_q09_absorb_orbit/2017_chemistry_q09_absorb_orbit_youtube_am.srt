@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:07,400
+electron ወደ ከፍተኛ level ሲዘል energy ይወስዳል ወይስ ይለቃል?
+
+2
+00:00:07,733 --> 00:00:16,773
+የ2017 ማትሪክ ኬሚስትሪ — ጥያቄ 9። Atomic structure & energy levels!
+
+3
+00:00:17,033 --> 00:00:27,203
+electrons ከዝቅተኛ energy level ወደ ከፍተኛ ሲሸጋገሩ፣ atoms ለምን energy ይወስዳሉ (absorb)?
+
+4
+00:00:27,466 --> 00:00:37,396
+A ከከፍተኛ ወደ ዝቅተኛ energy ሲሄዱ energy ይወስዳሉ · B የተፈቀዱ (allowable) energy levels የላቸውም
+
+5
+00:00:37,633 --> 00:00:47,383
+C ከትልቅ radius orbit ወደ ትንሽ radius orbit ይሄዳሉ · D ከትንሽ radius orbit ወደ ትልቅ radius orbit ይሄዳሉ
+
+6
+00:00:47,633 --> 00:00:55,223
+ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…
+
+7
+00:00:55,466 --> 00:01:05,396
+ወጥመዱ፦ C እና D ተቃራኒዎች ናቸው — energy ሲጨምር orbit ይሰፋል ወይስ ያንሳል?
+
+8
+00:01:05,633 --> 00:01:15,723
+Bohr model፦ electrons በተወሰኑ orbits (energy levels) ብቻ ይዞራሉ · n = 1, 2, 3 …
+
+9
+00:01:16,033 --> 00:01:24,863
+n ሲጨምር orbit ይሰፋል · rₙ = n² × 0.053 nm → n = 1: 0.053 nm · n = 2: 0.212 nm
+
+10
+00:01:25,166 --> 00:01:35,926
+ከ nucleus መራቅ = የ nucleus መሳብን ማሸነፍ → ሩቅ orbit = ከፍተኛ energy (E₁ = −13.6 eV → E₂ = −3.4 eV)
+
+11
+00:01:36,233 --> 00:01:45,663
+absorption፦ photon (ΔE = E₂ − E₁ = 10.2 eV) ይወሰዳል → electron ወደ ትልቅ radius orbit ይዘላል
+
+12
+00:01:45,966 --> 00:01:53,466
+emission፦ ወደ ትንሽ orbit ሲመለስ → ያው ΔE እንደ ብርሃን (photon) ይለቀቃል
+
+13
+00:01:53,799 --> 00:01:57,429
+ትክክለኛው መልስ፦ D · ከትንሽ radius orbit ወደ ትልቅ radius orbit
+
+14
+00:01:57,666 --> 00:02:06,756
+A  ከከፍተኛ ወደ ዝቅተኛ = emission (energy ይለቀቃል) · B  electrons የተፈቀዱ (quantized) energy levels አሏቸው
+
+15
+00:02:06,999 --> 00:02:15,669
+C  ከትልቅ ወደ ትንሽ radius = emission — የ absorption ተቃራኒ
+
+16
+00:02:15,933 --> 00:02:24,503
+የፈተና ምክር፦ ወደ ውጪ (ትልቅ radius) = absorb · ወደ ውስጥ (ትንሽ radius) = emit
+
+17
+00:02:24,766 --> 00:02:32,526
+ማጠቃለያ፦ ትልቅ radius = ከፍተኛ energy → ለመውጣት energy ይወሰዳል → D
+
+18
+00:02:32,766 --> 00:02:40,216
+ቀጣይ ክፍል፦ ጥያቄ 10 — የ 5s orbital quantum numbers
+
+19
+00:02:40,466 --> 00:02:48,546
+መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!

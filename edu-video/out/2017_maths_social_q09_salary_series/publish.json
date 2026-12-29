@@ -1,0 +1,81 @@
+{
+ "ep": "2017_maths_social_q09_salary_series",
+ "youtube_main": {
+  "file": "out/2017_maths_social_q09_salary_series/2017_maths_social_q09_salary_series_youtube_16x9.mp4",
+  "thumbnail": "out/2017_maths_social_q09_salary_series/2017_maths_social_q09_salary_series_thumbnail.png",
+  "captions": "out/2017_maths_social_q09_salary_series/2017_maths_social_q09_salary_series_youtube_am.srt",
+  "seconds": 189.0,
+  "title": "2017 ማትሪክ ሒሳብ ጥያቄ 9 | የ8 ዓመት ደመወዝ ድምር | Arithmetic Series (Social)",
+  "description": "የ2017 ማትሪክ ሒሳብ (የማኅበራዊ ሳይንስ) ጥያቄ 9 — ዲባቤ በወር 30,000 ብር ትቀጠራለች፣ ደመወዟ በየዓመቱ በ3,000 ይጨምራል። በ8 ዓመት በአጠቃላይ ስንት ታገኛለች? ብዙዎች 324,000 ይመርጣሉ… ግን አንድ ዓመት 12 ወር አለው! የደመወዝ ደረጃዎች፣ የGauss ጥንዶች ዘዴ እና የ8 × 12 የወሮች ሰንጠረዥ አኒሜሽን በአማርኛ እናያለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Social Science) · Question 9 — sum of an arithmetic sequence (Sₙ = n/2 (a₁ + aₙ)) applied to a yearly salary raise, with the month-versus-year trap explained step by step in Amharic.\n\n📌 ጥያቄው (exact exam wording)\nDibabe was hired in an elementary school with a monthly salary of Birr 30,000. The agreement was to raise her salary every year by Birr 3,000. What is the total amount of money that Dibabe will earn at the end of the 8th year in Birr?\nA. 2,964,000\nB. 3,888,000\nC. 2,976,000\nD. 324,000\n\n⏸️ መልሱን ከማየታችሁ በፊት ቪዲዮውን አቁሙና ገምቱ — መልሳችሁን comment ላይ ጻፉ 👇\n\n⏱️ Chapters\n0:00 መግቢያ (Intro)\n0:21 ጥያቄ 9 እና ወጥመዱ (Question & trap)\n1:14 Arithmetic sequence\n1:34 የወር ድምር (Sum)\n1:53 × 12 እና ማረጋገጫ (× 12 & check)\n2:18 መልስ (Answer)\n2:35 የፈተና ምክር እና ማጠቃለያ (Tip & recap)\n\n🧠 በዚህ ቪዲዮ የምትማሩት\n• የወር ደመወዝ፦ 30,000፣ 33,000፣ … → arithmetic sequence (a₁ = 30,000፣ d = 3,000፣ n = 8)\n• a₈ = a₁ + 7d = 51,000 ብር በወር\n• Gauss ጥንዶች፦ a₁ + a₈ = 81,000 · 4 ጥንዶች → S₈ = 324,000\n• 324,000 ከየዓመቱ አንድ ወር ብቻ ነው → × 12 = 3,888,000 ብር\n• ማረጋገጫ፦ ዓመታዊ ደመወዝ 360,000 → 612,000 · 4 × 972,000 = 3,888,000\n• A እና C ለምን ይሳሳታሉ፦ ጭማሪውን በዓመት 3,000 ብቻ ማድረግ እና (n − 1)d ፈንታ nd መጠቀም\n\n▶️ ቀጣይ ክፍል፦ ጥያቄ 10\n🔔 Subscribe አድርጉና ደወሉን ተጫኑ — ሙሉውን ፈተና ጥያቄ በጥያቄ እንፈታለን፤ አንዱም እንዳያመልጣችሁ!\n📚 ሙሉ ተከታታይ፦ https://www.youtube.com/playlist?list=PLK0ltBNnMSts\n\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #ሒሳብ #ArithmeticSeries #EUEE",
+  "tags": [
+   "2017 ማትሪክ",
+   "ማትሪክ ሒሳብ",
+   "2017 entrance exam",
+   "2017 entrance exam maths",
+   "grade 12 maths",
+   "grade 12 entrance exam",
+   "ethiopian entrance exam",
+   "ethiopian national exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "arithmetic series",
+   "arithmetic sequence",
+   "sum of arithmetic series",
+   "salary word problem",
+   "sequence and series",
+   "ሒሳብ በአማርኛ",
+   "የ12ኛ ክፍል ፈተና",
+   "social science maths"
+  ],
+  "category_id": "27",
+  "language": "am",
+  "playlist": "PLK0ltBNnMSts"
+ },
+ "youtube_short": {
+  "file": "out/2017_maths_social_q09_salary_series/2017_maths_social_q09_salary_series_tiktok_9x16.mp4",
+  "seconds": 51.6,
+  "title": "324,000 ወይስ ×12? 💰 2017 ማትሪክ ሒሳብ ጥያቄ 9 · Arithmetic Series #Shorts",
+  "description": "2017 ማትሪክ ሒሳብ (Social) ጥያቄ 9 — በወር 30,000 ብር፣ በየዓመቱ +3,000። በ8 ዓመት ጠቅላላ ስንት? A፣ B፣ C ወይስ D? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+  "tags": [
+   "2017 ማትሪክ",
+   "ማትሪክ ሒሳብ",
+   "2017 entrance exam",
+   "2017 entrance exam maths",
+   "grade 12 maths",
+   "grade 12 entrance exam",
+   "ethiopian entrance exam",
+   "ethiopian national exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "arithmetic series",
+   "arithmetic sequence",
+   "sum of arithmetic series",
+   "salary word problem",
+   "sequence and series",
+   "ሒሳብ በአማርኛ",
+   "የ12ኛ ክፍል ፈተና",
+   "social science maths"
+  ],
+  "category_id": "27",
+  "language": "am"
+ },
+ "tiktok": {
+  "file": "out/2017_maths_social_q09_salary_series/2017_maths_social_q09_salary_series_tiktok_9x16.mp4",
+  "seconds": 51.6,
+  "caption": "በወር 30,000፣ በየዓመቱ +3,000 — በ8 ዓመት ስንት? 💰 የ2017 ማትሪክ ሒሳብ (Social) ጥያቄ 9። A፣ B፣ C ወይስ D? comment ላይ ጻፉ 👇 ጥያቄ 10 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok"
+ },
+ "checks": [
+  "Short is 3 min or less",
+  "Short is vertical",
+  "Shorts title length",
+  "TikTok caption length",
+  "TikTok length",
+  "description length",
+  "public-copy rule (description)",
+  "public-copy rule (short_desc)",
+  "public-copy rule (short_title)",
+  "public-copy rule (tiktok)",
+  "public-copy rule (title)",
+  "title length"
+ ]
+}

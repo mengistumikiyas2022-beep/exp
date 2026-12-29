@@ -1,0 +1,88 @@
+{
+ "series": "2017_maths_social",
+ "n": 9,
+ "topic_title": "Total salary over 8 years (arithmetic series × 12)",
+ "playlist_hook": "324,000 ወይስ 3,888,000? ወርን ከዓመት አትሳሳቱ",
+ "titles": [
+  "2017 ማትሪክ ሒሳብ ጥያቄ 9 | የ8 ዓመት ደመወዝ ድምር | Arithmetic Series (Social)",
+  "Arithmetic Series ወጥመድ — 2017 ማትሪክ ሒሳብ Q9 · × 12 አትርሱ!",
+  "EUEE 2017 Maths Q9 (Social) | Salary Arithmetic Series in Amharic"
+ ],
+ "desc_hook": "የ2017 ማትሪክ ሒሳብ (የማኅበራዊ ሳይንስ) ጥያቄ 9 — ዲባቤ በወር 30,000 ብር ትቀጠራለች፣ ደመወዟ በየዓመቱ በ3,000 ይጨምራል። በ8 ዓመት በአጠቃላይ ስንት ታገኛለች? ብዙዎች 324,000 ይመርጣሉ… ግን አንድ ዓመት 12 ወር አለው! የደመወዝ ደረጃዎች፣ የGauss ጥንዶች ዘዴ እና የ8 × 12 የወሮች ሰንጠረዥ አኒሜሽን በአማርኛ እናያለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Social Science) · Question 9 — sum of an arithmetic sequence (Sₙ = n/2 (a₁ + aₙ)) applied to a yearly salary raise, with the month-versus-year trap explained step by step in Amharic.",
+ "learn": [
+  "የወር ደመወዝ፦ 30,000፣ 33,000፣ … → arithmetic sequence (a₁ = 30,000፣ d = 3,000፣ n = 8)",
+  "a₈ = a₁ + 7d = 51,000 ብር በወር",
+  "Gauss ጥንዶች፦ a₁ + a₈ = 81,000 · 4 ጥንዶች → S₈ = 324,000",
+  "324,000 ከየዓመቱ አንድ ወር ብቻ ነው → × 12 = 3,888,000 ብር",
+  "ማረጋገጫ፦ ዓመታዊ ደመወዝ 360,000 → 612,000 · 4 × 972,000 = 3,888,000",
+  "A እና C ለምን ይሳሳታሉ፦ ጭማሪውን በዓመት 3,000 ብቻ ማድረግ እና (n − 1)d ፈንታ nd መጠቀም"
+ ],
+ "next": "ጥያቄ 10",
+ "hashtags": [
+  "#ማትሪክ",
+  "#EntranceExam",
+  "#Maths",
+  "#Grade12",
+  "#Ethiopia",
+  "#ሒሳብ",
+  "#ArithmeticSeries",
+  "#EUEE"
+ ],
+ "tags": [
+  "2017 ማትሪክ",
+  "ማትሪክ ሒሳብ",
+  "2017 entrance exam",
+  "2017 entrance exam maths",
+  "grade 12 maths",
+  "grade 12 entrance exam",
+  "ethiopian entrance exam",
+  "ethiopian national exam",
+  "matric exam ethiopia",
+  "EUEE",
+  "arithmetic series",
+  "arithmetic sequence",
+  "sum of arithmetic series",
+  "salary word problem",
+  "sequence and series",
+  "ሒሳብ በአማርኛ",
+  "የ12ኛ ክፍል ፈተና",
+  "social science maths"
+ ],
+ "pinned": "🧠 ቪዲዮውን ከማየታችሁ በፊት የመረጣችሁት የትኛው ነበር? A፣ B፣ C ወይስ D? 👇\nትክክል የመለሳችሁ ❤️ ስጡ። የተሳሳታችሁም አትጨነቁ — «ወር ነው ወይስ ዓመት? የወር ድምሩን በ12 አባዙ» የሚለውን አስታውሱ!\nቀጣዩ፦ ጥያቄ 10 🔔",
+ "poll_text": "📝 2017 ማትሪክ ሒሳብ (Social) · ጥያቄ 9\nበወር 30,000 ብር፣ ደመወዙ በየዓመቱ በ3,000 ይጨምራል። በ8ኛው ዓመት መጨረሻ ጠቅላላ ገቢው ስንት ነው? 🤔 ምረጡና መልሱን በቪዲዮው እዩ 👇",
+ "poll_opts": [
+  "A · 2,964,000",
+  "B · 3,888,000",
+  "C · 2,976,000",
+  "D · 324,000"
+ ],
+ "reply": "ጥሩ ሙከራ ነው! 💪 ቪዲዮው ላይ የወሮቹን ሰንጠረዥ ተከታተሉ — አንድ ዓመት ስንት ወር አለው? 😉",
+ "shorts_title": "324,000 ወይስ ×12? 💰 2017 ማትሪክ ሒሳብ ጥያቄ 9 · Arithmetic Series #Shorts",
+ "shorts_desc": "2017 ማትሪክ ሒሳብ (Social) ጥያቄ 9 — በወር 30,000 ብር፣ በየዓመቱ +3,000። በ8 ዓመት ጠቅላላ ስንት? A፣ B፣ C ወይስ D? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+ "tiktok": "በወር 30,000፣ በየዓመቱ +3,000 — በ8 ዓመት ስንት? 💰 የ2017 ማትሪክ ሒሳብ (Social) ጥያቄ 9። A፣ B፣ C ወይስ D? comment ላይ ጻፉ 👇 ጥያቄ 10 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok",
+ "telegram": "📚 የ2017 ማትሪክ ሒሳብ (የማኅበራዊ ሳይንስ) — ጥያቄ 9 ተፈታ!\n\n“Dibabe was hired in an elementary school with a monthly salary of Birr 30,000. The agreement was to raise her salary every year by Birr 3,000. What is the total amount of money that Dibabe will earn at the end of the 8th year in Birr?”\nA. 2,964,000\nB. 3,888,000\nC. 2,976,000\nD. 324,000\n324,000 ወይስ በ12 ማባዛት? 🤔 የደመወዝ ደረጃዎች፣ የGauss ጥንዶች እና የወሮች ሰንጠረዥ በአማርኛ እዩ 👇\n▶️ [LINK]\n\n🔔 ሁሉንም የ2017 ሒሳብ ጥያቄዎች አንድ በአንድ እንፈታለን — ቻናሉን subscribe አድርጉ፣ ለጓደኞቻችሁም አጋሩ!",
+ "thumbs": [
+  {
+   "img": "thumb_A_trap.png",
+   "file": "thumb_A_trap.png",
+   "first": true,
+   "title": "A · 8 ዓመት ስንት?",
+   "caption": "30,000 / ወር and +3,000 / ዓመት with '8 ዓመት ስንት?', the four printed options with the tempting D (324,000) circled in red, and a rising staircase of 8 salary bars. The answer is not shown.",
+   "alt": "Thumbnail A: exam banner '2017 ማትሪክ | ENTRANCE EXAM | ሒሳብ · MATHS SOCIAL | Q9', '30,000 / ወር', '+3,000 / ዓመት', '8 ዓመት ስንት?', options card with 324,000 circled, 8 rising bars"
+  },
+  {
+   "img": "thumb_B_versus.png",
+   "file": "thumb_B_versus.png",
+   "title": "B · ወር ? ዓመት",
+   "caption": "The trap, huge: ወር ? ዓመት (month or year), with the two numbers of the question; which one matters stays open.",
+   "alt": "Thumbnail B: exam banner, 'ወር ? ዓመት' tiles, '30,000 / ወር' and '+3,000 / ዓመት'"
+  },
+  {
+   "img": "thumb_C_grid.png",
+   "file": "thumb_C_grid.png",
+   "title": "C · 8 ዓመት ስንት?",
+   "caption": "Exam-paper feel: four answer tiles with a question mark, none highlighted.",
+   "alt": "Thumbnail C: exam banner, '30,000 / ወር', '+3,000 / ዓመት', '8 ዓመት ስንት?', small salary bars and A B C D tiles with a question mark"
+  }
+ ]
+}
