@@ -73,5 +73,50 @@
   "file": "pos.wav",
   "dur": 10.85,
   "hash": "bf2f8fc261"
+ },
+ "others": {
+  "file": "others.wav",
+  "dur": 10.87,
+  "hash": "cc95d48c67"
+ },
+ "whynot": {
+  "file": "whynot.wav",
+  "dur": 7.05,
+  "hash": "0e37518e7c"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.22,
+  "hash": "f08b896985"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 8.04,
+  "hash": "e5c05a6378"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.45,
+  "hash": "f566ee670e"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 4.66,
+  "hash": "a718881f32"
+ },
+ "tt_split": {
+  "file": "tt_split.wav",
+  "dur": 4.5,
+  "hash": "a86e9adfe4"
+ },
+ "tt_test": {
+  "file": "tt_test.wav",
+  "dur": 6.35,
+  "hash": "1c316266cd"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 3.99,
+  "hash": "a070bfcec5"
  }
 }
