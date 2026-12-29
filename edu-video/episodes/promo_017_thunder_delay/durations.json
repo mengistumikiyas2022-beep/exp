@@ -18,5 +18,25 @@
   "file": "cta.wav",
   "dur": 4.16,
   "hash": "fab55487ee"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 6.71,
+  "hash": "286e6d3795"
+ },
+ "ask": {
+  "file": "ask.wav",
+  "dur": 4.0,
+  "hash": "313c174a5f"
+ },
+ "wrong": {
+  "file": "wrong.wav",
+  "dur": 8.56,
+  "hash": "e83cf0d867"
+ },
+ "see": {
+  "file": "see.wav",
+  "dur": 11.25,
+  "hash": "43bcff9618"
  }
 }
