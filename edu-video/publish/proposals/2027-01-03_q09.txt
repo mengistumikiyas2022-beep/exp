@@ -1,0 +1,10 @@
+2027-01-03T09:30:00Z 2017_physics_q09_diode_iv | 2017 ማትሪክ ፊዚክስ ጥያቄ 9 | Diode I-V Curve · Forward vs Reverse Bias
+2027-01-03T13:30:00Z 2017_chemistry_q09_absorb_orbit | 2017 ማትሪክ ኬሚስትሪ ጥያቄ 9 | Electron energy ሲወስድ orbit ይሰፋል ወይስ ያንሳል? Bohr Model በአማርኛ
+2027-01-03T16:00:00Z 2017_biology_q09_cobalt_limewater | 2017 ማትሪክ ባዮሎጂ ጥያቄ 9 | ትንፋሻችን ውስጥ ውሃና CO₂ — የትኛው ሙከራ ያረጋግጣል? በአማርኛ
+2027-01-03T18:00:00Z 2017_maths_natural_q09_polynomial_ops | 2017 ማትሪክ ሒሳብ ጥያቄ 9 | f(x) − g(x) ፖሊኖሚያል | Polynomial Operations
+2027-01-04T09:30:00Z 2017_maths_social_q09_salary_series | 2017 ማትሪክ ሒሳብ ጥያቄ 9 | የ8 ዓመት ደመወዝ ድምር | Arithmetic Series (Social)
+2027-01-04T13:30:00Z 2017_english_q09_blame_homeless | 2017 ማትሪክ እንግሊዝኛ ጥያቄ 9 | ተጠያቂው ማነው? | According to the Passage
+2027-01-04T16:00:00Z 2017_sat_q09_fondly | 2017 ማትሪክ SAT ጥያቄ 9 | FONDLY ተቃራኒ ቃል (Antonym) በአማርኛ
+2027-01-04T18:00:00Z 2017_economics_q09_positive_externality | 2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 9 | Positive Externality የትኛው ነው? | ውጫዊ ተጽዕኖ
+2027-01-05T09:30:00Z 2017_geography_q09_conflict_poverty | 2017 ማትሪክ ጂኦግራፊ ጥያቄ 9 | ግጭትና ድህነት ምን ያገናኛቸዋል? | Grade 12
+2027-01-05T13:30:00Z 2017_history_q09_gult_system | 2017 ማትሪክ ታሪክ ጥያቄ 9 | የጉልት ሥርዓት ለምን ተቀበለ? | Grade 12 History
