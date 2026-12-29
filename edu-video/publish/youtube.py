@@ -135,6 +135,17 @@ def access_token():
                                       refresh_token=os.environ["YT_REFRESH_TOKEN"], grant_type="refresh_token"))["access_token"]
 
 
+def _old_token():
+    """Access token from the older YT_REFRESH_TOKEN sign-in, or None if it's missing or no longer works."""
+    if not os.environ.get("YT_REFRESH_TOKEN"):
+        return None
+    try:
+        return _post_form(TOKEN_URL, dict(client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
+                                          refresh_token=os.environ["YT_REFRESH_TOKEN"], grant_type="refresh_token"))["access_token"]
+    except (SystemExit, Exception):
+        return None
+
+
 def _can_caption():
     hub = _hub()
     return not hub or hub.has_scope(os.environ["HUB_CHANNEL"], "force-ssl")
@@ -198,16 +209,19 @@ def upload(part, privacy="private", publish_at=None, dry_run=True):
                   (ROOT / part["thumbnail"]).read_bytes(), "image/png")
         except SystemExit as e:
             notes.append(f"thumbnail failed: {str(e)[:200]}")
+    cap_tok = tok
     if part.get("captions") and not _can_caption():
-        notes.append("captions skipped: this channel's sign-in can't upload captions")
-    elif part.get("captions"):
+        cap_tok = _old_token()  # the older sign-in can add captions while it lasts
+        if not cap_tok:
+            notes.append("captions skipped: this channel's sign-in can't upload captions")
+    if part.get("captions") and cap_tok:
         try:
             boundary = "matric" + secrets.token_hex(8)
             meta = json.dumps({"snippet": {"videoId": vid, "language": "am", "name": "አማርኛ", "isDraft": False}})
             payload = (f"--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{meta}\r\n"
                        f"--{boundary}\r\nContent-Type: application/octet-stream\r\n\r\n").encode() + \
                 (ROOT / part["captions"]).read_bytes() + f"\r\n--{boundary}--".encode()
-            _call("POST", f"{UPLOAD}/captions?part=snippet&uploadType=multipart", tok, payload,
+            _call("POST", f"{UPLOAD}/captions?part=snippet&uploadType=multipart", cap_tok, payload,
                   f"multipart/related; boundary={boundary}")
         except SystemExit as e:
             notes.append(f"captions failed: {str(e)[:200]}")
