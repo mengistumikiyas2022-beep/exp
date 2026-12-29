@@ -1,0 +1,35 @@
+{
+ "ep": "promo_021_water_glasses",
+ "youtube_short": {
+  "file": "out/promo_021_water_glasses/promo_021_water_glasses_9x16.mp4",
+  "captions": "out/promo_021_water_glasses/promo_021_water_glasses_am.srt",
+  "seconds": 58.1,
+  "title": "አራተኛው ብርጭቆ ውሃ እንደ መጀመሪያው ያረካል? 💧 Marginal Utility · ማትሪክ በዓይን #Shorts",
+  "description": "ውሃው ያው ነው፤ እርካታው ግን አይደለም። በዓይን ስታዩት Diminishing Marginal Utility አይረሳችሁም።\nበማትሪክ በዓይን በየቀኑ አንድ የማትሪክ ጥያቄ እንፈታለን፤ መልሱን ብቻ ሳይሆን ለምን እንደሆነ በምስል ታያላችሁ።\n\nፊዚክስ፣ ኬሚስትሪ፣ ባዮሎጂ፣ ሒሳብ፣ English፣ SAT፣ ኢኮኖሚክስ፣ ጂኦግራፊ፣ ታሪክ።\n\nማትሪክ የሚፈተን ልጅ፣ እህት ወይም ወንድም አላችሁ? ይህንን ላኩላቸው 👇\n🔔 Subscribe አድርጉ።\n\n#ማትሪክ #EntranceExam #EUEE #Grade12 #Ethiopia #Economics #Shorts",
+  "tags": [
+   "ማትሪክ",
+   "ማትሪክ በዓይን",
+   "ማትሪክ ጥያቄና መልስ",
+   "entrance exam",
+   "ethiopian entrance exam",
+   "grade 12 entrance exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "grade 12",
+   "ethiopia",
+   "marginal utility",
+   "law of diminishing marginal utility",
+   "economics grade 12"
+  ],
+  "category_id": "27",
+  "language": "am"
+ },
+ "checks": [
+  "Short is 3 min or less",
+  "Short is vertical",
+  "Short title length",
+  "description length",
+  "public-copy rule (shorts_desc)",
+  "public-copy rule (shorts_title)"
+ ]
+}
