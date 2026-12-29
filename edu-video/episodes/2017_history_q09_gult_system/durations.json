@@ -18,5 +18,95 @@
   "file": "tt_pause.wav",
   "dur": 2.1,
   "hash": "67b1fb623d"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 9.91,
+  "hash": "e6d49075c5"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 11.61,
+  "hash": "b4579d78a8"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 10.48,
+  "hash": "c2b8cf6e07"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 8.99,
+  "hash": "d6527a89eb"
+ },
+ "opts2": {
+  "file": "opts2.wav",
+  "dur": 8.85,
+  "hash": "01a301ac73"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.59,
+  "hash": "5f5acddcb7"
+ },
+ "empire": {
+  "file": "empire.wav",
+  "dur": 11.88,
+  "hash": "66ad325dc5"
+ },
+ "grant": {
+  "file": "grant.wav",
+  "dur": 10.53,
+  "hash": "e0bc14acfe"
+ },
+ "service": {
+  "file": "service.wav",
+  "dur": 8.39,
+  "hash": "bbe9d0c542"
+ },
+ "rist": {
+  "file": "rist.wav",
+  "dur": 8.87,
+  "hash": "390679f7a7"
+ },
+ "control": {
+  "file": "control.wav",
+  "dur": 6.16,
+  "hash": "68330e0728"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 9.66,
+  "hash": "8ba38ec716"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.33,
+  "hash": "8dc5a82d97"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 6.72,
+  "hash": "9b6f95aa31"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.45,
+  "hash": "f566ee670e"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 7.4,
+  "hash": "4fab3af876"
+ },
+ "tt_gult": {
+  "file": "tt_gult.wav",
+  "dur": 9.04,
+  "hash": "a6dc63eab7"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 3.99,
+  "hash": "a070bfcec5"
  }
 }
