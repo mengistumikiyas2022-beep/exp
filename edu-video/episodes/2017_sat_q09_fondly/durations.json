@@ -18,5 +18,60 @@
   "file": "tt_pause.wav",
   "dur": 2.1,
   "hash": "67b1fb623d"
+ },
+ "hook1": {
+  "file": "hook1.wav",
+  "dur": 5.33,
+  "hash": "97a7620ba7"
+ },
+ "hook2": {
+  "file": "hook2.wav",
+  "dur": 8.37,
+  "hash": "cdf294c9aa"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 9.24,
+  "hash": "7e8d41ba67"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 6.39,
+  "hash": "bdbc0a33e3"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 5.47,
+  "hash": "3367befc44"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 11.05,
+  "hash": "6a10684d4a"
+ },
+ "split": {
+  "file": "split.wav",
+  "dur": 8.91,
+  "hash": "750608dbb7"
+ },
+ "fond": {
+  "file": "fond.wav",
+  "dur": 9.3,
+  "hash": "a7ccd27d91"
+ },
+ "meaning": {
+  "file": "meaning.wav",
+  "dur": 5.55,
+  "hash": "bbc11fffb0"
+ },
+ "flip": {
+  "file": "flip.wav",
+  "dur": 8.38,
+  "hash": "c4ad778e8c"
+ },
+ "pos": {
+  "file": "pos.wav",
+  "dur": 10.85,
+  "hash": "bf2f8fc261"
  }
 }

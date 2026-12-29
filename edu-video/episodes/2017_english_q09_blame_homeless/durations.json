@@ -18,5 +18,105 @@
   "file": "tt_pause.wav",
   "dur": 2.1,
   "hash": "67b1fb623d"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 9.75,
+  "hash": "6a6686c3c1"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 9.19,
+  "hash": "cb9443c0ee"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 10.08,
+  "hash": "0de7a05bcc"
+ },
+ "optAB": {
+  "file": "optAB.wav",
+  "dur": 4.5,
+  "hash": "6e307f7964"
+ },
+ "optCD": {
+  "file": "optCD.wav",
+  "dur": 4.92,
+  "hash": "32316ef20b"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.37,
+  "hash": "6f3def001c"
+ },
+ "chain": {
+  "file": "chain.wav",
+  "dur": 10.29,
+  "hash": "f0ab125663"
+ },
+ "parties": {
+  "file": "parties.wav",
+  "dur": 11.99,
+  "hash": "a34aaef73e"
+ },
+ "scapegoat": {
+  "file": "scapegoat.wav",
+  "dur": 11.01,
+  "hash": "9d638a2918"
+ },
+ "turn": {
+  "file": "turn.wav",
+  "dur": 11.64,
+  "hash": "fab35997e2"
+ },
+ "support": {
+  "file": "support.wav",
+  "dur": 12.08,
+  "hash": "7ec50551a5"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 8.01,
+  "hash": "ef9845b5d9"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.19,
+  "hash": "330916f0bd"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 8.84,
+  "hash": "c89bf870e8"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 7.45,
+  "hash": "f566ee670e"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 5.05,
+  "hash": "6885595121"
+ },
+ "tt_chain": {
+  "file": "tt_chain.wav",
+  "dur": 8.2,
+  "hash": "b902a385e7"
+ },
+ "tt_turn": {
+  "file": "tt_turn.wav",
+  "dur": 6.98,
+  "hash": "c08ccec106"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 5.68,
+  "hash": "2be2899775"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 3.99,
+  "hash": "a070bfcec5"
  }
 }
