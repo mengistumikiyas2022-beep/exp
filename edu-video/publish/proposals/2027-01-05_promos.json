@@ -1,0 +1,58 @@
+{
+ "approved": {
+  "by": null,
+  "message_id": null,
+  "at": null
+ },
+ "items": [
+  {
+   "ep": "promo_017_thunder_delay",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-05T15:00:00Z"
+   }
+  },
+  {
+   "ep": "promo_018_soda_fizz",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-06T15:00:00Z"
+   }
+  },
+  {
+   "ep": "promo_019_plant_window",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-07T15:00:00Z"
+   }
+  },
+  {
+   "ep": "promo_020_paper_fold",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-08T15:00:00Z"
+   }
+  },
+  {
+   "ep": "promo_021_water_glasses",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-09T15:00:00Z"
+   }
+  },
+  {
+   "ep": "promo_022_kiremt_rain",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-10T15:00:00Z"
+   }
+  },
+  {
+   "ep": "promo_023_since_for",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-11T15:00:00Z"
+   }
+  }
+ ]
+}
