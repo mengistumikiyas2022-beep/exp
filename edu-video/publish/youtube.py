@@ -146,6 +146,23 @@ def _old_token():
         return None
 
 
+def caption_token():
+    """A token that can add captions: the hub's if it has the scope, else the older sign-in's, else None."""
+    if _can_caption():
+        return access_token()
+    return _old_token()
+
+
+def add_captions(video_id, srt_bytes, tok):
+    boundary = "matric" + secrets.token_hex(8)
+    meta = json.dumps({"snippet": {"videoId": video_id, "language": "am", "name": "አማርኛ", "isDraft": False}})
+    payload = (f"--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{meta}\r\n"
+               f"--{boundary}\r\nContent-Type: application/octet-stream\r\n\r\n").encode() + \
+        srt_bytes + f"\r\n--{boundary}--".encode()
+    _call("POST", f"{UPLOAD}/captions?part=snippet&uploadType=multipart", tok, payload,
+          f"multipart/related; boundary={boundary}")
+
+
 def _can_caption():
     hub = _hub()
     return not hub or hub.has_scope(os.environ["HUB_CHANNEL"], "force-ssl")

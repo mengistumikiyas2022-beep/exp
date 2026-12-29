@@ -169,6 +169,46 @@ def run(items, dry_run, request_name):
     return results, failed
 
 
+def backfill_captions():
+    """Add Amharic captions to uploads that went up without them (the sign-in of the day couldn't add them)."""
+    rows_ = rows()
+    fixed = {(r["ep"], r.get("for")) for r in rows_ if r.get("target") == "captions" and r.get("ok")}
+    todo = []
+    for r in rows_:
+        res = r.get("result") or {}
+        if r.get("ok") and res.get("video_id") and any("captions skipped" in n for n in res.get("notes", [])) \
+                and (r["ep"], r["target"]) not in fixed and r["target"] in ("youtube_main", "youtube_short"):
+            todo.append(r)
+    if not todo:
+        return
+    tok = youtube.caption_token()
+    if not tok:
+        print(f"Captions still missing on {len(todo)} uploads; no sign-in that can add them.")
+        return
+    for r in todo:
+        ep, vid = r["ep"], r["result"]["video_id"]
+        meta_ = subprocess.run(["git", "-C", str(HERE), "show", f"HEAD:edu-video/out/{ep}/publish.json"], capture_output=True)
+        try:
+            cands = ["edu-video/" + json.loads(meta_.stdout)[r["target"]]["captions"]]
+        except Exception:
+            cands = [f"edu-video/out/{ep}/{ep}_youtube_am.srt"] if r["target"] == "youtube_main" else \
+                [f"edu-video/out/{ep}/{ep}_am.srt", f"edu-video/out/{ep}/{ep}_tiktok_am.srt"]
+        for rel in cands:
+            got = subprocess.run(["git", "-C", str(HERE), "show", f"HEAD:{rel}"], capture_output=True)
+            if not got.returncode and got.stdout:
+                break
+        if got.returncode or not got.stdout:
+            print(f"captions for {ep}: no subtitle file")
+            continue
+        try:
+            youtube.add_captions(vid, got.stdout, tok)
+            record({"ep": ep, "target": "captions", "for": r["target"], "ok": True, "result": {"video_id": vid},
+                    "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")})
+            print(f"captions added: {ep} ({vid})")
+        except SystemExit as e:
+            print(f"captions for {ep} failed: {str(e)[:200]}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("request", nargs="?")
@@ -178,6 +218,11 @@ def main():
                     help="upload whatever approved requests have going public in the next HOURS (the daily run)")
     a = ap.parse_args()
     if a.pending is not None:
+        if not a.dry_run:
+            try:
+                backfill_captions()
+            except Exception as e:  # never let this stop the uploads
+                print(f"caption backfill skipped: {e}")
         todo, failed = pending(a.pending), False
         if not todo:
             print("Nothing due.")
