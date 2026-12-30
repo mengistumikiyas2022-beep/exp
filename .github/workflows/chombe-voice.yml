@@ -1,0 +1,54 @@
+# Makes the Chombe Kids Amharic narration with the same free voice model as the Matric lessons,
+# and prints what the model cards say about the licence. Commits kids-voice/out back to this branch.
+name: chombe-voice
+on:
+  push:
+    branches: [claude/matric-publisher]
+    paths:
+      - "kids-voice/*.py"
+      - "kids-voice/*.json"
+      - ".github/workflows/chombe-voice.yml"
+permissions:
+  contents: write
+concurrency:
+  group: chombe-voice
+  cancel-in-progress: false
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/matric-publisher
+          filter: blob:none
+          sparse-checkout: kids-voice
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q omnivoice soundfile librosa transformers accelerate huggingface_hub
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-voice-v1
+      - name: Licence check (read-only)
+        continue-on-error: true
+        run: |
+          python kids-voice/licence_check.py
+          pip show omnivoice | grep -iE "^(name|version|license|home-page)"
+      - name: Narrate
+        env:
+          HF_HUB_DISABLE_XET: "1"
+        run: timeout 9600 python kids-voice/tts_chombe.py || echo "stopped early; the next run continues"
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "chombe-voice"
+          git config user.email "actions@users.noreply.github.com"
+          git add kids-voice/out 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Chombe Kids narration [skip ci]"
+            for i in 1 2 3 4; do git pull --rebase -q origin claude/matric-publisher && git push -q origin HEAD:claude/matric-publisher && break; sleep 7; done
+          fi
