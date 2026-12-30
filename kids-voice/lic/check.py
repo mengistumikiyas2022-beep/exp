@@ -13,3 +13,4 @@ for rid in ["african-low-resource/omnivoice-amharic", "Lab-et/omnivoice-amharic"
                 print(f"  {i}: {line[:220]}")
     except Exception as e:
         print("  could not read:", type(e).__name__, str(e)[:200])
+# rerun
