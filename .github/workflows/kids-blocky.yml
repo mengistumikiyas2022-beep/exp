@@ -54,13 +54,13 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 > /dev/null
-          pip install -q bpy==5.3.1 numpy soundfile
+          pip install -q bpy==5.3.1 numpy soundfile pillow
       - name: Render
         run: |
           cd kids/blocky
           nproc
           python ${{ matrix.chunk.mod }}.py -- frames "${{ matrix.chunk.frames }}" ../../frames --res ${{ matrix.chunk.res }} --samples ${{ matrix.chunk.samples }} 2>&1 | grep -E "^frame|Error|Traceback|line [0-9]+" || true
-          ls ../../frames | wc -l
+          N=$(ls ../../frames | wc -l); echo "rendered $N"; [ "$N" -gt 0 ]
       - uses: actions/upload-artifact@v4
         with: { name: "f-${{ matrix.chunk.mod }}-${{ matrix.chunk.i }}", path: frames, retention-days: 5 }
   cut:
