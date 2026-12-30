@@ -1,0 +1,106 @@
+name: kids-blocky
+# Renders the Chombe's Block World films (kids/blocky: our own procedural block world, box-rig characters,
+# made with code in Blender) on free runners, adds the lens pass, mixes the soundtrack, draws the Amharic
+# title and end cards and commits a review mp4 to this branch. Posts nothing anywhere.
+# Input: kids/blocky/render.txt, one film per line -> "<module> <frames> <WxH> <samples> <jobs> <tag>"
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/chombe-kids]
+    paths: [kids/blocky/render.txt]
+permissions:
+  contents: write
+concurrency: { group: kids-blocky, cancel-in-progress: false }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      chunks: ${{ steps.p.outputs.chunks }}
+      films: ${{ steps.p.outputs.films }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'PY'
+          import json
+          chunks, films = [], []
+          for line in open('kids/blocky/render.txt'):
+              p = line.split()
+              if len(p) < 6 or line.startswith('#'):
+                  continue
+              mod, n, res, samples, jobs, tag = p[0], int(p[1]), p[2], p[3], int(p[4]), p[5]
+              films.append({"mod": mod, "res": res, "samples": samples, "tag": tag})
+              # interleaved, so every job gets a fair share of the busy and the quiet shots
+              for i in range(jobs):
+                  fr = list(range(1 + i, n + 1, jobs))
+                  if fr:
+                      chunks.append({"mod": mod, "i": i, "res": res, "samples": samples, "frames": ",".join(map(str, fr))})
+          print("chunks=" + json.dumps(chunks))
+          print("films=" + json.dumps(films))
+          PY
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(needs.plan.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 > /dev/null
+          pip install -q bpy==5.3.1 numpy soundfile
+      - name: Render
+        run: |
+          cd kids/blocky
+          nproc
+          python ${{ matrix.chunk.mod }}.py -- frames "${{ matrix.chunk.frames }}" ../../frames --res ${{ matrix.chunk.res }} --samples ${{ matrix.chunk.samples }} 2>&1 | grep -E "^frame|Error|Traceback|line [0-9]+" || true
+          ls ../../frames | wc -l
+      - uses: actions/upload-artifact@v4
+        with: { name: "f-${{ matrix.chunk.mod }}-${{ matrix.chunk.i }}", path: frames, retention-days: 5 }
+  cut:
+    needs: [plan, render]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        film: ${{ fromJSON(needs.plan.outputs.films) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 > /dev/null
+          pip install -q numpy opencv-python-headless soundfile pillow bpy==5.3.1
+      - uses: actions/download-artifact@v4
+        with: { pattern: "f-${{ matrix.film.mod }}-*", path: frames, merge-multiple: true }
+      - name: Lens pass, sound, cards and cut
+        run: |
+          MOD=${{ matrix.film.mod }}; TAG=${{ matrix.film.tag }}
+          NAME=${MOD}_${TAG}
+          ls frames | wc -l
+          (cd kids/blocky && python $MOD.py -- meta ../../meta.json)
+          python kids/pixar3d/lens.py frames lensed --scale 1920x1080
+          mkdir -p kids/samples/blocky
+          python kids/blocky/film_audio.py meta.json soundtrack.wav kids/blocky/voice/$MOD
+          python kids/blocky/film_cut.py meta.json lensed soundtrack.wav "kids/samples/blocky/${NAME}.mp4"
+          ls -la kids/samples/blocky/${NAME}.mp4
+          python3 - > stills.txt <<'PY'
+          import json
+          m = json.load(open('meta.json'))
+          for s in m['shots']:
+              print(int((s['t0'] + s['t1']) / 2 * m['fps']) + 1)
+          PY
+          for f in $(cat stills.txt); do P=$(printf "lensed/f%05d.png" $f); [ -f "$P" ] && ffmpeg -y -loglevel error -i "$P" -vf scale=960:-1 -q:v 3 "kids/samples/blocky/${NAME}_f$f.jpg"; done
+          cp meta.json kids/samples/blocky/${NAME}_meta.json
+          git config user.name "chombe-bot"; git config user.email "actions@users.noreply.github.com"
+          git add kids/samples/blocky
+          git commit -m "Kids blocky film: ${NAME}" && for k in 1 2 3; do git pull --rebase -q origin claude/chombe-kids && git push origin HEAD:claude/chombe-kids && break; sleep 5; done
