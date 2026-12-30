@@ -123,6 +123,11 @@ class Track:
         dist = lerp(d[i], d[i + 1], f)
         yw = yaw[i] + angdiff(yaw[i], yaw[i + 1]) * f
         w = lerp(wk[i], wk[i + 1], f)
+        carry = getattr(self, 'carry', None)
+        if carry:                     # standing on something that moves (a platform): offset without walking
+            dx, dy = carry(t)
+            x += dx
+            y += dy
         return x, y, dist, yw, w
 
     def footfalls(self, T_end):
@@ -135,7 +140,8 @@ class Track:
         prev = 0
         for i, t in enumerate(ts):
             n = int(d[i] / (st / 2))
-            if n != prev and wk[i] > 0.3:
+            air = getattr(self, 'air', None)
+            if n != prev and wk[i] > 0.3 and not (air and air(t)):
                 out.append(round(float(t), 3))
             prev = n
         return out
@@ -297,6 +303,35 @@ class Track:
         return x, y, z, yaw
 
 
+class ZPath:
+    """Height over time for a character that jumps between platforms: segments (t0, t1, z0, z1, arc)."""
+
+    def __init__(self, z0):
+        self.z0 = z0
+        self.segs = []
+
+    def seg(self, t0, t1, z0, z1, h=0.0, ease=False):
+        self.segs.append((t0, t1, z0, z1, h, ease))
+        self.segs.sort(key=lambda s: s[0])
+        return self
+
+    def __call__(self, t):
+        z = self.z0
+        for (t0, t1, z0, z1, h, ease) in self.segs:
+            if t < t0:
+                break
+            if t < t1:
+                u = (t - t0) / max(t1 - t0, 1e-6)
+                if ease == 'fall':
+                    return lerp(z0, z1, u * u)
+                return lerp(z0, z1, ss(u) if ease else u) + 4 * h * u * (1 - u)
+            z = z1
+        return z
+
+    def air(self, t):
+        return any(t0 <= t < t1 for (t0, t1, *_r) in self.segs)
+
+
 # ---------------------------------------------------------------- props
 class Prop:
     """A single block whose motion is a list of segments (t0, t1, fn(u, t) -> (loc, rot_xyz_deg, scale))."""
@@ -425,6 +460,8 @@ class Burst:
         'confetti': dict(cols=[(0.95, 0.25, 0.3), (1.0, 0.82, 0.2), (0.3, 0.75, 0.4), (0.25, 0.55, 0.95),
                                (0.7, 0.4, 0.92)], emit=0.6, n=60, speed=3.5, g=2.5, life=2.6, size=0.09, up=3.0),
         'hearts': dict(cols=[(0.98, 0.35, 0.50)], emit=2.0, n=6, speed=0.5, g=-0.8, life=1.6, size=0.12, up=0.4),
+        'puff': dict(cols=[(1, 1, 1), (0.93, 0.95, 1.0)], emit=0.0, n=16, speed=1.6, g=-0.2, life=1.0,
+                     size=0.22, up=0.5),
         'drips': dict(cols=[(0.55, 0.80, 1.0), (0.85, 0.95, 1.0)], emit=0.0, n=18, speed=2.6, g=8.0, life=0.6,
                       size=0.07, up=0.6),
     }
@@ -544,7 +581,7 @@ class Film:
                     talk.append((round(t0, 3), round(min(t1, t0 + 0.6), 3), tr.c.name, 'x_' + kind))
         return dict(title=self.title, seconds=self.T, fps=FPS, frames=int(round(self.T * FPS)), talk=sorted(talk),
                     sfx=sorted(self.sfx), narr=sorted(self.narr), cards=self.cards, music=self.music,
-                    steps=sorted(steps),
+                    steps=sorted(steps), ambient=getattr(self, 'ambient', 'meadow'), river=getattr(self, 'river', True),
                     shots=[dict(name=s.name, t0=s.t0, t1=s.t1) for s in self.shots])
 
 

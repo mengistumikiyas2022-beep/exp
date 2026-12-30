@@ -132,6 +132,49 @@ def fx(name):
         return F3.fade(F3.load('applause_small'), 0.05, 0.8) * 0.7
     if name == 'door':
         return creak() * 0.6
+    if name == 'boing':
+        n = int(SR * 0.7)
+        tt = np.arange(n) / SR
+        f = 180 + 260 * np.exp(-tt * 5) * (1 + 0.35 * np.sin(tt * 2 * np.pi * 11))
+        ph = np.cumsum(2 * np.pi * f / SR)
+        s = (np.sin(ph) + 0.3 * np.sin(2 * ph)) * np.exp(-tt * 4.5)
+        return F3.fade(s, 0.003, 0.1) * 0.55
+    if name == 'jump':
+        w = F3.speed(F3.load('whoosh_fast'), 1.6)[:int(0.35 * SR)]
+        return F3.norm(F3.fade(w, 0.005, 0.12), 0.3)
+    if name == 'land':
+        s = F3.load('step_hard')
+        k = int(np.argmax(np.abs(s) > 0.3 * np.abs(s).max()))
+        s = F3.fade(s[max(0, k - 200):k + int(0.25 * SR)], 0.002, 0.08)
+        th = thunk()[:len(s)]
+        s[:len(th)] += F3.norm(th, 1.0)[:len(s)] * 0.5
+        return F3.norm(s, 0.45)
+    if name == 'checkpoint':
+        out = np.zeros(int(SR * 0.9))
+        for k, d in enumerate((0, 4, 7, 12)):
+            g = FA.glock(FA.deg([0, 2, 4, 7][k], 79), 0.6, 0.5)
+            s = int(k * 0.08 * SR)
+            out[s:s + len(g)] += g[:len(out) - s]
+        return F3.norm(out, 0.4)
+    if name == 'star':
+        out = np.zeros(int(SR * 2.4))
+        for k, d in enumerate((0, 2, 4, 7, 9, 11, 14)):
+            g = FA.glock(FA.deg(d, 79), 1.4, 0.45)
+            s = int(k * 0.09 * SR)
+            out[s:s + len(g)] += g[:len(out) - s]
+        sp = F3.load('sparkle')
+        out[:len(sp)] += sp[:len(out)] * 0.6
+        return F3.norm(out, 0.5)
+    if name == 'blink':
+        n = int(SR * 0.6)
+        tt = np.arange(n) / SR
+        s = np.sin(2 * np.pi * 1320 * tt) * (np.sin(2 * np.pi * 8 * tt) > 0) * np.exp(-tt * 2)
+        return F3.fade(s, 0.003, 0.05) * 0.12
+    if name == 'vanish':
+        s = F3.speed(F3.load('zip'), 1.3)
+        return F3.norm(F3.fade(s[:int(0.4 * SR)], 0.005, 0.15), 0.35)
+    if name == 'slide':
+        return F3.norm(F3.load('slide_whoosh'), 0.4)
     if name == 'gasp':
         b = F3.load('breath')
         return F3.fade(F3.speed(b, 1.5)[:int(0.4 * SR)], 0.01, 0.15) * 0.8
@@ -284,8 +327,15 @@ def main():
 
     bed = FA.Score(n)
     b = F3.bed(n)
-    bed.add(0, b, 0.9, -0.1)
-    bed.add(0, b[::-1].copy(), 0.6, 0.2)
+    if meta.get('ambient') == 'sky':
+        bed.add(0, b, 0.35, -0.1)
+        wnd = FA.bp_fast(F3.load('amb_wind'), 90, 6000)
+        reps = int(np.ceil(n / len(wnd))) + 1
+        wl = np.concatenate([wnd, wnd[::-1]] * reps)[:n]
+        bed.add(0, wl, 0.16, 0.0)
+    else:
+        bed.add(0, b, 0.9, -0.1)
+        bed.add(0, b[::-1].copy(), 0.6, 0.2)
     if meta.get('river', True):
         r = river(n)
         bed.add(0, r, 0.10, 0.25)

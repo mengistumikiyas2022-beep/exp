@@ -37,7 +37,8 @@ def bounce(u):
     return 1 - math.cos(u * math.pi * 2.5) * math.exp(-u * 5.0)
 
 
-def text_row(draw, text, cx, cy, size, t, t_in, colours, wave=8, stroke=None, fill_seq=True, step=0.07):
+def text_row(draw, text, cx, cy, size, t, t_in, colours, wave=8, stroke=None, fill_seq=True, step=0.07,
+             stroke_col=(255, 255, 255)):
     f = font(size)
     stroke = stroke if stroke is not None else max(4, size // 9)
     widths = [draw.textlength(ch, font=f) for ch in text]
@@ -55,7 +56,7 @@ def text_row(draw, text, cx, cy, size, t, t_in, colours, wave=8, stroke=None, fi
                 draw.text((x + size * 0.05, cy + dy + size * 0.07), ch, font=f, fill=(20, 14, 40, 110), anchor='lm',
                           stroke_width=stroke, stroke_fill=(20, 14, 40, 110))
                 draw.text((x, cy + dy), ch, font=f, fill=col + (255,), anchor='lm',
-                          stroke_width=stroke, stroke_fill=(255, 255, 255, 255))
+                          stroke_width=stroke, stroke_fill=stroke_col + (255,))
             k += 1
         x += w + 0.04 * size
     return total
@@ -64,7 +65,29 @@ def text_row(draw, text, cx, cy, size, t, t_in, colours, wave=8, stroke=None, fi
 def card_image(kind, text, W, H, t, t0, t1, title=None):
     img = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    if kind == 'title':
+    if kind.startswith('badge'):
+        # a floor badge, top left: a pill in the floor's colour slides in, the words drop in
+        col = RAINBOW[int(kind[5:] or 0) % 6]
+        size = int(H * 0.055)
+        f = font(size)
+        tw = d.textlength(text, font=f)
+        pw, ph = tw + size * 1.6, size * 1.75
+        u = min(1.0, max(0.0, (t - t0) / 0.45))
+        x0 = W * 0.035 - (1 - bounce(u)) * (pw + W * 0.05)
+        y0 = H * 0.06
+        sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(sh)
+        sd.rounded_rectangle((x0 + size * 0.08, y0 + size * 0.12, x0 + pw + size * 0.08, y0 + ph + size * 0.12),
+                             radius=int(ph / 2), fill=(20, 14, 40, 110))
+        sd.rounded_rectangle((x0, y0, x0 + pw, y0 + ph), radius=int(ph / 2), fill=col + (255,),
+                             outline=(255, 255, 255, 255), width=max(3, size // 9))
+        img = Image.alpha_composite(img, sh)
+        d = ImageDraw.Draw(img)
+        if u > 0.3:
+            dark = tuple(int(c * 0.45) for c in col)
+            text_row(d, text, x0 + pw / 2, y0 + ph / 2, size, t, t0 + 0.25, [(255, 255, 255)], wave=2,
+                     stroke=max(3, size // 12), step=0.03, stroke_col=dark)
+    elif kind == 'title':
         text_row(d, text, W / 2, H * 0.36, int(H * 0.15), t, t0 + 0.2, RAINBOW)
         sub = 'ጮምቤ ልጆች'
         text_row(d, sub, W / 2, H * 0.56, int(H * 0.06), t, t0 + 1.0, [(255, 214, 102)], wave=3)
