@@ -84,6 +84,72 @@ def river(n):
     return F3.norm(x, 0.5)
 
 
+def growl(f0, dur, glide=0.0, grit=0.6):
+    """A big friendly cartoon roar: a low buzzy voice with noisy breath, pitch gliding by `glide` octaves."""
+    n = int(SR * dur)
+    t = np.arange(n) / SR
+    u = t / dur
+    f = f0 * 2 ** (glide * u) * (1 + 0.04 * np.sin(2 * np.pi * 9 * t)) * (1 + 0.12 * np.sin(np.pi * u))
+    ph = np.cumsum(f) / SR
+    saw = 2 * (ph % 1.0) - 1
+    v = FA.bp_fast(saw, 180, 900) + 0.5 * FA.bp_fast(saw, 1100, 2400)
+    br = FA.bp_fast(FA.noise(n), 300, 2500) * (0.6 + 0.4 * np.sin(2 * np.pi * 23 * t))
+    env = np.minimum(1, t / 0.08) * np.clip((dur - t) / (0.45 * dur), 0, 1) ** 0.8
+    return F3.norm((v + grit * br) * env, 0.75)
+
+
+def squeak(f0=2200, dur=0.16, up=0.45):
+    n = int(SR * dur)
+    t = np.arange(n) / SR
+    f = f0 * (1 + up * np.sin(np.pi * t / dur))
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.25 * np.sin(4 * np.pi * np.cumsum(f) / SR)
+    return F3.fade(s, 0.008, 0.04) * 0.25
+
+
+def nibble():
+    out = np.zeros(int(SR * 0.3))
+    for k in range(3):
+        m = int(SR * 0.025)
+        c = FA.bp_fast(FA.noise(m), 2500, 7000) * np.exp(-np.arange(m) / SR * 160)
+        i = int(SR * 0.09 * k)
+        out[i:i + m] += c * (1 - 0.2 * k)
+    return F3.norm(out, 0.35)
+
+
+def snap():
+    m = int(SR * 0.25)
+    t = np.arange(m) / SR
+    crack = FA.bp_fast(FA.noise(m), 1200, 6000) * np.exp(-t * 55)
+    twang = np.sin(2 * np.pi * (240 - 120 * t) * t) * np.exp(-t * 14)
+    return F3.norm(crack + 0.35 * twang, 0.6)
+
+
+def snore():
+    n = int(SR * 1.9)
+    t = np.arange(n) / SR
+    inh = np.clip(np.sin(np.pi * t / 1.1), 0, 1) * (t < 1.1)
+    exh = np.clip(np.sin(np.pi * (t - 1.2) / 0.7), 0, 1) * (t > 1.2)
+    f = 62 * (1 + 0.1 * np.sin(2 * np.pi * 3 * t))
+    buzz = FA.bp_fast(2 * ((np.cumsum(f) / SR) % 1.0) - 1, 80, 700) * (np.sin(2 * np.pi * 31 * t) > -0.3)
+    air = FA.bp_fast(FA.noise(n), 400, 1800)
+    return F3.norm(inh * (buzz + 0.4 * air) + exh * 0.5 * air, 0.4)
+
+
+def rustle(dur=0.9):
+    n = int(SR * dur)
+    t = np.arange(n) / SR
+    am = np.abs(np.convolve(rng.standard_normal(n), np.ones(600) / 600, 'same'))
+    x = FA.bp_fast(FA.noise(n), 900, 5000) * am / (am.max() + 1e-6)
+    return F3.norm(F3.fade(x * np.minimum(1, (dur - t) / 0.3), 0.02, 0.1), 0.4)
+
+
+def ha_laugh(f0=150, n=5):
+    out = []
+    for k in range(n):
+        out.append(np.concatenate([syllable(f0 * (1.05 - 0.04 * k), 0.13, (700, 1150), -0.15), np.zeros(int(SR * 0.07))]))
+    return F3.norm(np.concatenate(out), 0.55)
+
+
 def fx(name):
     if name == 'pop':
         return F3.load('pop') * 0.7
@@ -178,11 +244,33 @@ def fx(name):
     if name == 'gasp':
         b = F3.load('breath')
         return F3.fade(F3.speed(b, 1.5)[:int(0.4 * SR)], 0.01, 0.15) * 0.8
+    if name == 'roar':
+        return growl(120, 1.5, 0.15)
+    if name == 'roar_sad':
+        return growl(105, 1.6, -0.45, 0.4) * 0.85
+    if name == 'roar_happy':
+        return growl(130, 1.1, 0.5, 0.4)
+    if name == 'squeak':
+        return np.concatenate([squeak(2300, 0.12), np.zeros(int(SR * 0.04)), squeak(2700, 0.15)])
+    if name == 'squeak2':
+        return squeak(2500, 0.2, 0.6)
+    if name == 'nibble':
+        return nibble()
+    if name == 'snap':
+        return snap()
+    if name == 'snore':
+        return snore()
+    if name == 'yawn':
+        return F3.norm(syllable(170, 1.3, (650, 1100), -0.45), 0.45)
+    if name == 'rustle':
+        return rustle()
+    if name == 'laugh':
+        return ha_laugh()
     return np.zeros(10)
 
 
 # ---------------------------------------------------------------- babble
-VOICE = {'Chombe': (340, 1.0), 'Bubu': (265, 0.85), 'Ayat': (230, 0.7)}
+VOICE = {'Chombe': (340, 1.0), 'Bubu': (265, 0.85), 'Ayat': (230, 0.7), 'Anbesa': (140, 0.9), 'Ayit': (700, 0.8)}
 VOWELS = [(800, 1200), (400, 2000), (300, 2300), (500, 900), (350, 800)]
 
 
@@ -297,6 +385,18 @@ def section(S, t0, t1, mood):
             S.add(t + k * b, FA.bass(FA.deg([0, 4, 0, 4, 3, 2, 1, 4][k % 8], 36), b * 0.6, 0.9), 0.26, 0)
             if k % 2 == 1:
                 S.add(t + k * b, FA.brass(FA.deg([4, 2, 3, 1][(k // 2) % 4], 60), b * 0.4, 0.5), 0.10, 0.2)
+    elif mood == 'tense':
+        b = 60 / 88
+        t, k = t0 + 0.2, 0
+        while t < t1 - 0.1:
+            d = [5, 5, 4, 4, 5, 5, 3, 4][k % 8]
+            S.add(t, FA.bass(FA.deg(d, 36), b * 0.8, 0.9), 0.24, 0)
+            if k % 4 == 2:
+                S.add(t, FA.pluck_fast(FA.deg(d + 2, 60), b * 1.6, 0.6), 0.10, 0.2)
+            if k % 8 == 7:
+                S.add(t + b / 2, FA.glock(FA.deg(d + 4, 79), b, 0.4), 0.05, -0.2)
+            t += b
+            k += 1
     elif mood == 'build':
         melody(S, t0 + 0.5, t1, 116, 'marimba', 0.18)
         chords(S, t0 + 0.5, t1, 116, 'marimba', 0.15)

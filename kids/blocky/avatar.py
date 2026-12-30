@@ -282,6 +282,106 @@ def build_grandma():
     return c
 
 
+def build_lion(scale=1.3):
+    """Anbesa, the lion: golden fur, a big blocky mane in two shades, a tufted tail. Built at Chombe's size,
+    then scaled up."""
+    c = Char('Anbesa')
+    gold = (0.92, 0.66, 0.26)
+    cream = (0.99, 0.88, 0.64)
+    mane = (0.62, 0.30, 0.10)
+    mane2 = (0.78, 0.42, 0.14)
+    mg = part_material('li_gold', gold)
+    mc = part_material('li_cream', cream)
+    mm = part_material('li_mane', mane, sheen=0.5)
+    mm2 = part_material('li_mane2', mane2, sheen=0.5)
+    c.pivot('hips', 'root', (0, 0, 0.62))
+    c.add('pelvis', 'hips', (0.80, 0.56, 0.24), (0, 0, 0), mg)
+    c.pivot('body', 'hips', (0, 0, 0.05))
+    c.add('torso', 'body', (0.86, 0.60, 0.62), (0, 0, 0.31), mg)
+    c.add('belly', 'body', (0.54, 0.02, 0.46), (0, -0.305, 0.27), mc)
+    c.pivot('tail', 'body', (0, 0.30, 0.10))
+    c.add('tailbox', 'tail', (0.10, 0.62, 0.10), (0, 0.31, 0), mg)
+    c.add('tuft', 'tail', (0.20, 0.20, 0.20), (0, 0.64, 0), mm)
+    c.set('tail', 30, 0, 0)
+    c.pivot('head', 'body', (0, -0.02, 0.62))
+    c.add('mane', 'head', (1.30, 0.40, 1.20), (0, 0.24, 0.40), mm)
+    c.add('mane_top', 'head', (1.04, 0.62, 0.26), (0, 0.06, 0.92), mm2)
+    c.add('mane_chin', 'head', (0.96, 0.50, 0.24), (0, -0.04, -0.06), mm2)
+    for sd, s in (('L', 1), ('R', -1)):
+        c.add(f'mane_side.{sd}', 'head', (0.24, 0.62, 0.98), (s * 0.55, 0.02, 0.40), mm2)
+        c.pivot(f'ear.{sd}', 'head', (s * 0.40, 0.10, 1.02))
+        c.add(f'earbox.{sd}', f'ear.{sd}', (0.24, 0.12, 0.20), (0, 0, 0.08), mg)
+        c.add(f'earin.{sd}', f'ear.{sd}', (0.13, 0.02, 0.11), (0, -0.065, 0.07),
+              part_material('li_earin', (0.86, 0.50, 0.40), flat=True))
+    c.add('skull', 'head', (0.86, 0.72, 0.74), (0, 0, 0.40), mg)
+    c.add('snout', 'head', (0.48, 0.24, 0.30), (0, -0.46, 0.17), mc)
+    c.add('nose', 'head', (0.22, 0.04, 0.10), (0, -0.585, 0.27), part_material('li_nose', (0.30, 0.14, 0.12), flat=True))
+    face(c, 'head', 0.86, 0.50, 0.21, eye=(0.24, 0.27), front=-0.36, skin=gold, brow_col=(0.45, 0.20, 0.06),
+         mouth_z=0.10, mouth_w=0.30)
+    c.piv['mouth'].location = (0, -0.585, 0.09)
+    for sd, s in (('L', 1), ('R', -1)):
+        c.pivot(f'arm.{sd}', 'body', (s * 0.54, 0, 0.52))
+        c.add(f'armbox.{sd}', f'arm.{sd}', (0.26, 0.28, 0.50), (0, 0, -0.23), mg)
+        c.add(f'hand.{sd}', f'arm.{sd}', (0.30, 0.32, 0.14), (0, -0.01, -0.52), mc)
+        c.pivot(f'leg.{sd}', 'hips', (s * 0.22, 0, -0.06))
+        c.add(f'legbox.{sd}', f'leg.{sd}', (0.32, 0.34, 0.50), (0, 0, -0.25), mg)
+        c.add(f'foot.{sd}', f'leg.{sd}', (0.34, 0.42, 0.12), (0, -0.04, -0.51), mc)
+    c.root.scale = (scale, scale, scale)
+    c.height = 2.3 * scale
+    c.hip_h = 0.62
+    c.leg_len = 0.56
+    return c
+
+
+def build_mouse(scale=0.42):
+    """Ayit, the little mouse: grey fur, big round pink-lined ears, a long tail, whiskers. Built at Bubu's size,
+    then scaled down."""
+    c = Char('Ayit')
+    grey = (0.60, 0.60, 0.66)
+    light = (0.90, 0.88, 0.88)
+    pink = (0.96, 0.62, 0.68)
+    mg = part_material('mo_grey', grey)
+    ml = part_material('mo_light', light)
+    mp = part_material('mo_pink', pink, sheen=0.1)
+    c.pivot('hips', 'root', (0, 0, 0.62))
+    c.add('pelvis', 'hips', (0.56, 0.46, 0.20), (0, 0, 0), mg)
+    c.pivot('body', 'hips', (0, 0, 0.05))
+    c.add('torso', 'body', (0.58, 0.48, 0.58), (0, 0, 0.29), mg)
+    c.add('belly', 'body', (0.36, 0.02, 0.42), (0, -0.245, 0.26), ml)
+    c.pivot('tail', 'body', (0, 0.25, 0.04))
+    c.add('tail1', 'tail', (0.08, 0.60, 0.08), (0, 0.30, 0), mp)
+    c.add('tail2', 'tail', (0.07, 0.07, 0.40), (0, 0.58, 0.18), mp)
+    c.set('tail', 10, 0, 0)
+    c.pivot('head', 'body', (0, -0.02, 0.58))
+    c.add('skull', 'head', (0.70, 0.64, 0.62), (0, 0, 0.33), mg)
+    c.add('snout', 'head', (0.34, 0.26, 0.24), (0, -0.40, 0.16), ml)
+    c.add('nose', 'head', (0.12, 0.05, 0.10), (0, -0.54, 0.22), mp)
+    for sd, s in (('L', 1), ('R', -1)):
+        c.pivot(f'ear.{sd}', 'head', (s * 0.34, 0.04, 0.62))
+        c.add(f'earbox.{sd}', f'ear.{sd}', (0.46, 0.08, 0.46), (s * 0.08, 0, 0.20), mg)
+        c.add(f'earin.{sd}', f'ear.{sd}', (0.30, 0.02, 0.30), (s * 0.08, -0.05, 0.20), mp)
+        c.set(f'ear.{sd}', 0, s * -12, 0)
+        for k, dz in enumerate((0.02, -0.04)):
+            c.add(f'whisk{k}.{sd}', 'head', (0.34, 0.012, 0.012), (s * 0.30, -0.45, 0.18 + dz),
+                  part_material('mo_whisk', (0.20, 0.18, 0.20), flat=True), bevel=0.0)
+    face(c, 'head', 0.70, 0.43, 0.165, eye=(0.22, 0.27), front=-0.33, skin=grey, mouth_z=0.08, mouth_w=0.16)
+    c.piv['mouth'].location = (0, -0.53, 0.07)
+    # two front teeth under the mouth
+    c.add('teeth', 'mouth', (0.10, 0.02, 0.07), (0, -0.01, -0.05), part_material('mo_teeth', (0.99, 0.99, 0.95), flat=True))
+    for sd, s in (('L', 1), ('R', -1)):
+        c.pivot(f'arm.{sd}', 'body', (s * 0.36, 0, 0.48))
+        c.add(f'armbox.{sd}', f'arm.{sd}', (0.15, 0.17, 0.44), (0, 0, -0.20), mg)
+        c.add(f'hand.{sd}', f'arm.{sd}', (0.16, 0.18, 0.09), (0, 0, -0.45), mp)
+        c.pivot(f'leg.{sd}', 'hips', (s * 0.16, 0, -0.05))
+        c.add(f'legbox.{sd}', f'leg.{sd}', (0.19, 0.21, 0.50), (0, 0, -0.24), mg)
+        c.add(f'foot.{sd}', f'leg.{sd}', (0.21, 0.30, 0.10), (0, -0.04, -0.53), mp)
+    c.root.scale = (scale, scale, scale)
+    c.height = 2.0 * scale
+    c.hip_h = 0.62
+    c.leg_len = 0.58
+    return c
+
+
 # ---------------------------------------------------------------- acting
 def pose(c, t, walk=0.0, phase=0.0, arms=None, look=(0, 0), blink=0.0, mouth=0.0, smile=0.0,
          brows=0.0, head=(0, 0, 0), lean=0.0, jump=0.0, bob=True):

@@ -18,7 +18,7 @@ import avatar as A
 import blocks as B
 
 FPS = 24
-STRIDE = {'Chombe': 0.95, 'Bubu': 1.05, 'Ayat': 0.85}
+STRIDE = {'Chombe': 0.95, 'Bubu': 1.05, 'Ayat': 0.85, 'Anbesa': 1.35, 'Ayit': 0.40}
 
 
 def ss(u):
@@ -153,6 +153,7 @@ class Track:
         P = dict(walk=walk, phase=phase, arms=None, look=(0, 0), blink=0.0, mouth=0.0, smile=0.25, brows=0.0,
                  head=[0, 0, 0], lean=0.0, jump=0.0)
         zoff, yaw_off, body_rz = 0.0, 0.0, 0.0
+        sit_e = 0.0
         arms = {}
         target = None
         for (t0, t1, kind, p) in self.acts:
@@ -253,15 +254,62 @@ class Track:
             elif kind == 'look':
                 target = (p['target'], e)
             elif kind == 'sit':
-                zoff -= 0.45 * e
-                for sd in ('L', 'R'):
-                    c.set(f'leg.{sd}', -80 * e, 0, 0)
+                zoff -= p.get('drop', 0.45) * e
+                sit_e = max(sit_e, e)
             elif kind == 'yaw':
                 yaw_off += angdiff(0, p['v']) * e
             elif kind == 'nod':
                 P['head'][0] += e * 14 * math.sin((t - t0) * 9)
             elif kind == 'headshake':
                 P['head'][2] += e * 22 * math.sin((t - t0) * 9)
+            elif kind == 'asleep':      # eyes shut, head drooped, slow breathing
+                P['blink'] = max(P['blink'], e)
+                P['head'][0] += e * (14 + 3 * math.sin(t * 1.6))
+                P['lean'] += e * (4 + 2 * math.sin(t * 1.6))
+                P['smile'] = lerp(P['smile'], 0.2, e)
+                for sd, s in (('L', 1), ('R', -1)):
+                    arms[sd] = (-10 * e, 0, s * 12 * e)
+            elif kind == 'yawn':
+                sw = math.sin(min(u, 1) * math.pi)
+                P['mouth'] = max(P['mouth'], e * sw)
+                P['blink'] = max(P['blink'], 0.9 * sw * e)
+                P['head'][0] -= 14 * sw * e
+                for sd, s in (('L', 1), ('R', -1)):
+                    arms[sd] = (-160 * sw * e, 0, s * 30 * sw * e)
+            elif kind == 'roar':
+                sw = math.sin(min(u * 1.6, 1) * math.pi * 0.5)
+                P['mouth'] = max(P['mouth'], e * (0.85 + 0.15 * math.sin(t * 30)))
+                P['brows'] = lerp(P['brows'], p.get('brows', 0.9), e)
+                P['smile'] = lerp(P['smile'], -0.2, e)
+                P['head'][0] -= 16 * e * sw
+                P['lean'] -= 6 * e
+                if p.get('arms', True):
+                    for sd, s in (('L', 1), ('R', -1)):
+                        arms[sd] = (-110 * e, 0, s * 40 * e)
+            elif kind == 'chew':        # fast nibbling
+                P['mouth'] = max(P['mouth'], e * (0.35 + 0.35 * abs(math.sin(t * 22))))
+                P['head'][0] += e * (10 + 6 * math.sin(t * 22))
+                for sd, s in (('L', 1), ('R', -1)):
+                    arms[sd] = (-75 * e, 0, s * -10 * e)
+                P['brows'] = lerp(P['brows'], 0.5, e)
+            elif kind == 'plead':
+                P['brows'] = lerp(P['brows'], -0.9, e)
+                P['smile'] = lerp(P['smile'], -0.3, e)
+                P['head'][2] += 10 * e
+                for sd, s in (('L', 1), ('R', -1)):
+                    arms[sd] = (-80 * e, 0, s * -25 * e)
+            elif kind == 'laugh':
+                P['mouth'] = max(P['mouth'], e * (0.5 + 0.4 * abs(math.sin(t * 12))))
+                P['smile'] = max(P['smile'], e)
+                P['head'][0] -= e * (10 + 5 * math.sin(t * 12))
+                P['blink'] = max(P['blink'], 0.7 * e)
+                arms['L'] = (-30 * e, 0, 20 * e)
+                arms['R'] = (-30 * e, 0, -20 * e)
+            elif kind == 'reach':      # one paw forward at chest height (holding something)
+                sd = p.get('side', 'R')
+                s = 1 if sd == 'L' else -1
+                rx = p['rxfn'](t) if 'rxfn' in p else p.get('rx', 85)
+                arms[sd] = (-rx * e, 0, s * p.get('rz', -18) * e)
             elif kind == 'sleepy':
                 P['blink'] = max(P['blink'], 0.6 * e)
             elif kind == 'eyes':
@@ -295,6 +343,9 @@ class Track:
         if arms:
             for sd, (rx, ry, rz) in arms.items():
                 c.set(f'arm.{sd}', rx, ry, rz)
+        if sit_e:
+            for sd, s in (('L', 1), ('R', -1)):
+                c.set(f'leg.{sd}', -82 * sit_e, 0, s * 8 * sit_e)
         if body_rz:
             e0 = c.piv['body'].rotation_euler
             c.piv['body'].rotation_euler = (e0[0], e0[1], e0[2] + math.radians(body_rz))
