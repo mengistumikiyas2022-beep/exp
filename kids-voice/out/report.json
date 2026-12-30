@@ -414,5 +414,213 @@
   "max_len_s": 4.85,
   "sped_up": 1.0,
   "fits": true
+ },
+ "film_c/04.wav": {
+  "voice": "storyteller",
+  "raw_s": 3.39,
+  "dur_s": 3.39,
+  "max_len_s": 5.85,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/05.wav": {
+  "voice": "storyteller",
+  "raw_s": 3.64,
+  "dur_s": 3.25,
+  "max_len_s": 3.25,
+  "sped_up": 1.12,
+  "fits": true
+ },
+ "film_c/06.wav": {
+  "voice": "storyteller",
+  "raw_s": 3.34,
+  "dur_s": 3.34,
+  "max_len_s": 5.65,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/07.wav": {
+  "voice": "storyteller",
+  "raw_s": 3.42,
+  "dur_s": 3.42,
+  "max_len_s": 4.25,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/08.wav": {
+  "voice": "storyteller",
+  "raw_s": 4.23,
+  "dur_s": 4.23,
+  "max_len_s": 4.25,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/09.wav": {
+  "voice": "storyteller",
+  "raw_s": 2.53,
+  "dur_s": 2.53,
+  "max_len_s": 3.15,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/10.wav": {
+  "voice": "storyteller",
+  "raw_s": 1.88,
+  "dur_s": 1.88,
+  "max_len_s": 2.55,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/11.wav": {
+  "voice": "storyteller",
+  "raw_s": 2.31,
+  "dur_s": 2.31,
+  "max_len_s": 3.85,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/12.wav": {
+  "voice": "storyteller",
+  "raw_s": 3.18,
+  "dur_s": 3.18,
+  "max_len_s": 4.05,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/13.wav": {
+  "voice": "storyteller",
+  "raw_s": 2.49,
+  "dur_s": 2.35,
+  "max_len_s": 2.35,
+  "sped_up": 1.06,
+  "fits": true
+ },
+ "film_c/14.wav": {
+  "voice": "storyteller",
+  "raw_s": 2.03,
+  "dur_s": 2.03,
+  "max_len_s": 2.55,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/15.wav": {
+  "voice": "storyteller",
+  "raw_s": 1.51,
+  "dur_s": 1.51,
+  "max_len_s": 2.25,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/16.wav": {
+  "voice": "storyteller",
+  "raw_s": 2.23,
+  "dur_s": 2.23,
+  "max_len_s": 2.45,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/17.wav": {
+  "voice": "storyteller",
+  "raw_s": 1.77,
+  "dur_s": 1.77,
+  "max_len_s": 5.15,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/18.wav": {
+  "voice": "storyteller",
+  "raw_s": 2.26,
+  "dur_s": 2.26,
+  "max_len_s": 2.55,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/19.wav": {
+  "voice": "storyteller",
+  "raw_s": 3.72,
+  "dur_s": 3.7,
+  "max_len_s": 3.7,
+  "sped_up": 1.01,
+  "fits": true
+ },
+ "film_c/20.wav": {
+  "voice": "storyteller",
+  "raw_s": 1.42,
+  "dur_s": 1.42,
+  "max_len_s": 2.55,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/21.wav": {
+  "voice": "storyteller",
+  "raw_s": 1.44,
+  "dur_s": 1.44,
+  "max_len_s": 2.45,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/22.wav": {
+  "voice": "storyteller",
+  "raw_s": 1.37,
+  "dur_s": 1.37,
+  "max_len_s": 3.55,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/23.wav": {
+  "voice": "storyteller",
+  "raw_s": 1.43,
+  "dur_s": 1.2,
+  "max_len_s": 1.2,
+  "sped_up": 1.19,
+  "fits": true
+ },
+ "film_c/24.wav": {
+  "voice": "storyteller",
+  "raw_s": 2.03,
+  "dur_s": 2.03,
+  "max_len_s": 5.45,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/25.wav": {
+  "voice": "storyteller",
+  "raw_s": 3.09,
+  "dur_s": 3.09,
+  "max_len_s": 3.45,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/26.wav": {
+  "voice": "storyteller",
+  "raw_s": 4.03,
+  "dur_s": 4.03,
+  "max_len_s": 6.05,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/27.wav": {
+  "voice": "storyteller",
+  "raw_s": 1.78,
+  "dur_s": 1.78,
+  "max_len_s": 1.85,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/28.wav": {
+  "voice": "grandma",
+  "raw_s": 4.01,
+  "dur_s": 4.01,
+  "max_len_s": 5.85,
+  "sped_up": 1.0,
+  "fits": true
+ },
+ "film_c/29.wav": {
+  "voice": "storyteller",
+  "raw_s": 2.75,
+  "dur_s": 2.75,
+  "max_len_s": 5.25,
+  "sped_up": 1.0,
+  "fits": true
  }
 }
