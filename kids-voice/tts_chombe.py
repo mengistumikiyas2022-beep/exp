@@ -3,6 +3,7 @@ Two designed voices (made once, then cloned for every line so they stay the same
   storyteller: warm narrator for all three films
   grandma:     Grandma Ayat's own lines in film_c (The Lion and the Mouse)
 Each clip is trimmed and, if longer than its slot (max_len_s), gently sped up (at most 1.25x).
+Run again to continue; finished clips are skipped.
 Writes kids-voice/out/<film>/NN.wav and kids-voice/out/report.json.
 """
 import json, os, sys, time
