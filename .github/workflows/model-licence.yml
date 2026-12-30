@@ -1,0 +1,21 @@
+# Read-only: prints what the voice model cards say about licence and base model.
+name: model-licence
+on:
+  push:
+    branches: [claude/matric-publisher]
+    paths: ["kids-voice/lic/**"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/matric-publisher
+          filter: blob:none
+          sparse-checkout: kids-voice/lic
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q huggingface_hub && python kids-voice/lic/check.py && pip download -q --no-deps omnivoice -d /tmp/ov && ls /tmp/ov && (cd /tmp/ov && for f in *; do unzip -p "$f" '*/METADATA' 2>/dev/null | grep -iE "^(Name|Version|License|Classifier: License|Home-page|Project-URL)" ; done)
