@@ -1,0 +1,6 @@
+0:00 መግቢያ (Intro)
+0:18 ጥያቄ 10 እና ወጥመዱ (Question & trap)
+0:52 Invertible ⇔ det ≠ 0
+1:00 Determinant ማስላት (Cofactor expansion)
+1:52 መልስ (Answer)
+2:07 የፈተና ምክር እና ማጠቃለያ (Tip & recap)

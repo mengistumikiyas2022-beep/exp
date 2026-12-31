@@ -1,0 +1,81 @@
+{
+ "ep": "2017_maths_social_q10_invertible_det",
+ "youtube_main": {
+  "file": "out/2017_maths_social_q10_invertible_det/2017_maths_social_q10_invertible_det_youtube_16x9.mp4",
+  "thumbnail": "out/2017_maths_social_q10_invertible_det/2017_maths_social_q10_invertible_det_thumbnail.png",
+  "captions": "out/2017_maths_social_q10_invertible_det/2017_maths_social_q10_invertible_det_youtube_am.srt",
+  "seconds": 163.9,
+  "title": "2017 ማትሪክ ሒሳብ ጥያቄ 10 | Invertible Matrix & Determinant | 3×3 በአማርኛ (Social)",
+  "description": "የ2017 ማትሪክ ሒሳብ (የማኅበራዊ ሳይንስ) ጥያቄ 10 — ይህ 3 × 3 matrix ለየትኛው x invertible ነው? x ≠ −1፣ x ≠ 4፣ x ≠ 0 ወይስ x ≠ 3? ብዙዎች ዋናውን ሰያፍ (diagonal) ብቻ አባዝተው 3x ያገኛሉ… ግን matrix ው triangular አይደለም! በመጀመሪያው row የ cofactor expansion ሰርተን፣ det = x − 4 መሆኑን፣ እና x = 4 ላይ ብቻ ዜሮ እንደሚሆን በአኒሜሽን በአማርኛ እናያለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Social Science) · Question 10 — a square matrix is invertible exactly when its determinant is not zero; cofactor expansion along row 1 gives det = x − 4, explained step by step in Amharic.\n\n📌 ጥያቄው (exact exam wording)\nFor what value of x is the matrix [ 1  0  1  ;  2x+1  3  0  ;  1  -1  x ] invertible?\nA. {x ∈ ℝ: x ≠ -1}\nB. {x ∈ ℝ: x ≠ 4}\nC. {x ∈ ℝ: x ≠ 0}\nD. {x ∈ ℝ: x ≠ 3}\n\n⏸️ መልሱን ከማየታችሁ በፊት ቪዲዮውን አቁሙና ገምቱ — መልሳችሁን comment ላይ ጻፉ 👇\n\n⏱️ Chapters\n0:00 መግቢያ (Intro)\n0:18 ጥያቄ 10 እና ወጥመዱ (Question & trap)\n0:52 Invertible ⇔ det ≠ 0\n1:00 Determinant ማስላት (Cofactor expansion)\n1:52 መልስ (Answer)\n2:07 የፈተና ምክር እና ማጠቃለያ (Tip & recap)\n\n🧠 በዚህ ቪዲዮ የምትማሩት\n• ካሬ (square) matrix invertible ነው ⇔ det ≠ 0\n• Cofactor expansion በ row 1፦ det = 1·M₁₁ − 0·M₁₂ + 1·M₁₃ (ዜሮ ያለበት ተርም ይጠፋል)\n• M₁₁ = 3·x − 0·(−1) = 3x · M₁₃ = (2x + 1)(−1) − 3·1 = −2x − 4\n• det = 3x − 2x − 4 = x − 4 → x = 4 ላይ ብቻ ዜሮ ይሆናል\n• ማረጋገጫ፦ x = 4 → 12 − 12 = 0\n• ወጥመዱ፦ ዋናውን ሰያፍ ብቻ ማባዛት (1·3·x) ለ triangular matrix ብቻ ነው የሚሰራው\n\n▶️ ቀጣይ ክፍል፦ ጥያቄ 11\n🔔 Subscribe አድርጉና ደወሉን ተጫኑ — ሙሉውን ፈተና ጥያቄ በጥያቄ እንፈታለን፤ አንዱም እንዳያመልጣችሁ!\n📚 ሙሉ ተከታታይ፦ https://www.youtube.com/playlist?list=PLK0ltBNnMSts\n\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #ሒሳብ #Determinant #EUEE",
+  "tags": [
+   "2017 ማትሪክ",
+   "ማትሪክ ሒሳብ",
+   "2017 entrance exam",
+   "2017 entrance exam maths",
+   "grade 12 maths",
+   "grade 12 entrance exam",
+   "ethiopian entrance exam",
+   "ethiopian national exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "determinant",
+   "invertible matrix",
+   "3x3 determinant",
+   "cofactor expansion",
+   "inverse of a matrix",
+   "ሒሳብ በአማርኛ",
+   "የ12ኛ ክፍል ፈተና",
+   "social science maths"
+  ],
+  "category_id": "27",
+  "language": "am",
+  "playlist": "PLK0ltBNnMSts"
+ },
+ "youtube_short": {
+  "file": "out/2017_maths_social_q10_invertible_det/2017_maths_social_q10_invertible_det_tiktok_9x16.mp4",
+  "seconds": 55.9,
+  "title": "ሰያፉን ብቻ አታባዙ! 2017 ማትሪክ ሒሳብ ጥያቄ 10 · Determinant #Shorts",
+  "description": "2017 ማትሪክ ሒሳብ (Social) ጥያቄ 10 — ይህ 3 × 3 matrix ለየትኛው x invertible ነው? A፣ B፣ C ወይስ D? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+  "tags": [
+   "2017 ማትሪክ",
+   "ማትሪክ ሒሳብ",
+   "2017 entrance exam",
+   "2017 entrance exam maths",
+   "grade 12 maths",
+   "grade 12 entrance exam",
+   "ethiopian entrance exam",
+   "ethiopian national exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "determinant",
+   "invertible matrix",
+   "3x3 determinant",
+   "cofactor expansion",
+   "inverse of a matrix",
+   "ሒሳብ በአማርኛ",
+   "የ12ኛ ክፍል ፈተና",
+   "social science maths"
+  ],
+  "category_id": "27",
+  "language": "am"
+ },
+ "tiktok": {
+  "file": "out/2017_maths_social_q10_invertible_det/2017_maths_social_q10_invertible_det_tiktok_9x16.mp4",
+  "seconds": 55.9,
+  "caption": "ይህ matrix ለየትኛው x inverse ይኖረዋል? 🤔 የ2017 ማትሪክ ሒሳብ (Social) ጥያቄ 10 — determinant በ row 1! A፣ B፣ C ወይስ D? comment ላይ ጻፉ 👇 ጥያቄ 11 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok"
+ },
+ "checks": [
+  "Short is 3 min or less",
+  "Short is vertical",
+  "Shorts title length",
+  "TikTok caption length",
+  "TikTok length",
+  "description length",
+  "public-copy rule (description)",
+  "public-copy rule (short_desc)",
+  "public-copy rule (short_title)",
+  "public-copy rule (tiktok)",
+  "public-copy rule (title)",
+  "title length"
+ ]
+}
