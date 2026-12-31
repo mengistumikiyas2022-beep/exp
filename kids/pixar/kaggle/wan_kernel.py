@@ -91,21 +91,30 @@ if clips:
     except Exception: pass
     wp.enable_model_cpu_offload()
     log["wan_load_sec"] = round(time.time() - t); save()
-    W, H = JOBS.get("w", 960), JOBS.get("h", 544)
+    # Sizes to try, biggest first; on a T4 the first may run out of memory, then the next is used and
+    # remembered for the rest of the run. Each entry: width, height, frames (24 fps).
+    LADDER = [tuple(x) for x in JOBS.get("ladder", [[960, 544, 121], [832, 480, 81], [704, 400, 81]])]
     for j in clips:
         if time.time() - T0 > JOBS.get("budget_sec", 4.5 * 3600):
             log["clips"].append({"name": j["name"], "ok": False, "error": "skipped: time budget"}); save(); continue
-        t = time.time()
-        try:
-            src = f"{OUT}/keys/{j['key']}.png" if "key" in j else j["image"]
-            img = load_image(src).convert("RGB").resize((W, H))
-            g = torch.Generator("cpu").manual_seed(j.get("seed", 42))
-            fr = wp(image=img, prompt=j["prompt"], negative_prompt=NEG, generator=g, width=W, height=H,
-                    num_frames=j.get("frames", 121), num_inference_steps=j.get("steps", JOBS.get("steps", 30)),
-                    guidance_scale=5.0).frames[0]
-            export_to_video(fr, f"{OUT}/{j['name']}.mp4", fps=24)
-            log["clips"].append({"name": j["name"], "ok": True, "sec": round(time.time() - t)})
-        except Exception as e:
-            traceback.print_exc(); log["clips"].append({"name": j["name"], "ok": False, "error": str(e)[:300]}); free()
+        t = time.time(); errs = []
+        src = f"{OUT}/keys/{j['key']}.png" if "key" in j else j["image"]
+        while LADDER:
+            W, H, F = LADDER[0]
+            try:
+                img = load_image(src).convert("RGB").resize((W, H))
+                g = torch.Generator("cpu").manual_seed(j.get("seed", 42))
+                fr = wp(image=img, prompt=j["prompt"], negative_prompt=NEG, generator=g, width=W, height=H,
+                        num_frames=j.get("frames", F), num_inference_steps=j.get("steps", JOBS.get("steps", 30)),
+                        guidance_scale=5.0).frames[0]
+                export_to_video(fr, f"{OUT}/{j['name']}.mp4", fps=24)
+                log["clips"].append({"name": j["name"], "ok": True, "sec": round(time.time() - t), "size": [W, H, F], "tried": errs})
+                break
+            except torch.OutOfMemoryError as e:
+                errs.append([W, H, F, "oom"]); LADDER.pop(0); free()
+            except Exception as e:
+                traceback.print_exc(); log["clips"].append({"name": j["name"], "ok": False, "error": str(e)[:300], "tried": errs}); free(); break
+        else:
+            log["clips"].append({"name": j["name"], "ok": False, "error": "out of memory at every size", "tried": errs})
         print(log["clips"][-1], flush=True); save()
 log["total_sec"] = round(time.time() - T0); save()
