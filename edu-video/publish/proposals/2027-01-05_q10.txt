@@ -1,0 +1,8 @@
+2027-01-05T16:00:00Z 2017_chemistry_q10_5s_quantum | 2017 ማትሪክ ኬሚስትሪ ጥያቄ 10 | የ 5s Orbital Quantum Numbers (n, l, m_l, m_s) በአማርኛ
+2027-01-05T18:00:00Z 2017_biology_q10_iron_rbc | 2017 ማትሪክ ባዮሎጂ ጥያቄ 10 | ቀይ የደም ሴሎች ሲያንሱ — iron ወይስ calcium? በአማርኛ
+2027-01-06T09:30:00Z 2017_maths_natural_q10_relative_complement | 2017 ማትሪክ ሒሳብ ጥያቄ 10 | Relative Complement B \ A | Sets በአማርኛ
+2027-01-06T13:30:00Z 2017_maths_social_q10_invertible_det | 2017 ማትሪክ ሒሳብ ጥያቄ 10 | Invertible Matrix & Determinant | 3×3 በአማርኛ (Social)
+2027-01-06T16:00:00Z 2017_sat_q10_subordinate | 2017 ማትሪክ SAT ጥያቄ 10 | SUBORDINATE ተመሳሳይ ቃል (Synonym) በአማርኛ
+2027-01-06T18:00:00Z 2017_economics_q10_asymmetric_information | 2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 10 | Asymmetric Information ምንድን ነው? | ያልተመጣጠነ መረጃ
+2027-01-07T09:30:00Z 2017_geography_q10_globalization_tariffs | 2017 ማትሪክ ጂኦግራፊ ጥያቄ 10 | Globalization በታዳጊ አገሮች እንዴት ይገለጻል? | Grade 12
+2027-01-07T13:30:00Z 2017_history_q10_sultanates_relations | 2017 ማትሪክ ታሪክ ጥያቄ 10 | የሙስሊም ሱልጣኔቶች ግንኙነት ምን ይመስል ነበር? | Grade 12 History
