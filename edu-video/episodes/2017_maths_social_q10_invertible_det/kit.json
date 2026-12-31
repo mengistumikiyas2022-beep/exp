@@ -1,0 +1,88 @@
+{
+ "series": "2017_maths_social",
+ "n": 10,
+ "topic_title": "When is a 3×3 matrix invertible? (det = x − 4)",
+ "playlist_hook": "ሰያፉን ብቻ አታባዙ! det ዜሮ የሚሆነው መቼ ነው?",
+ "titles": [
+  "2017 ማትሪክ ሒሳብ ጥያቄ 10 | Invertible Matrix & Determinant | 3×3 በአማርኛ (Social)",
+  "Determinant ወጥመድ — 2017 ማትሪክ ሒሳብ Q10 · ሰያፉን ብቻ አታባዙ!",
+  "EUEE 2017 Maths Q10 (Social) | When Is a 3×3 Matrix Invertible? det = x − 4 (Amharic)"
+ ],
+ "desc_hook": "የ2017 ማትሪክ ሒሳብ (የማኅበራዊ ሳይንስ) ጥያቄ 10 — ይህ 3 × 3 matrix ለየትኛው x invertible ነው? x ≠ −1፣ x ≠ 4፣ x ≠ 0 ወይስ x ≠ 3? ብዙዎች ዋናውን ሰያፍ (diagonal) ብቻ አባዝተው 3x ያገኛሉ… ግን matrix ው triangular አይደለም! በመጀመሪያው row የ cofactor expansion ሰርተን፣ det = x − 4 መሆኑን፣ እና x = 4 ላይ ብቻ ዜሮ እንደሚሆን በአኒሜሽን በአማርኛ እናያለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Social Science) · Question 10 — a square matrix is invertible exactly when its determinant is not zero; cofactor expansion along row 1 gives det = x − 4, explained step by step in Amharic.",
+ "learn": [
+  "ካሬ (square) matrix invertible ነው ⇔ det ≠ 0",
+  "Cofactor expansion በ row 1፦ det = 1·M₁₁ − 0·M₁₂ + 1·M₁₃ (ዜሮ ያለበት ተርም ይጠፋል)",
+  "M₁₁ = 3·x − 0·(−1) = 3x · M₁₃ = (2x + 1)(−1) − 3·1 = −2x − 4",
+  "det = 3x − 2x − 4 = x − 4 → x = 4 ላይ ብቻ ዜሮ ይሆናል",
+  "ማረጋገጫ፦ x = 4 → 12 − 12 = 0",
+  "ወጥመዱ፦ ዋናውን ሰያፍ ብቻ ማባዛት (1·3·x) ለ triangular matrix ብቻ ነው የሚሰራው"
+ ],
+ "next": "ጥያቄ 11",
+ "hashtags": [
+  "#ማትሪክ",
+  "#EntranceExam",
+  "#Maths",
+  "#Grade12",
+  "#Ethiopia",
+  "#ሒሳብ",
+  "#Determinant",
+  "#EUEE"
+ ],
+ "tags": [
+  "2017 ማትሪክ",
+  "ማትሪክ ሒሳብ",
+  "2017 entrance exam",
+  "2017 entrance exam maths",
+  "grade 12 maths",
+  "grade 12 entrance exam",
+  "ethiopian entrance exam",
+  "ethiopian national exam",
+  "matric exam ethiopia",
+  "EUEE",
+  "determinant",
+  "invertible matrix",
+  "3x3 determinant",
+  "cofactor expansion",
+  "inverse of a matrix",
+  "ሒሳብ በአማርኛ",
+  "የ12ኛ ክፍል ፈተና",
+  "social science maths"
+ ],
+ "pinned": "🧠 ቪዲዮውን ከማየታችሁ በፊት የመረጣችሁት የትኛው ነበር? A፣ B፣ C ወይስ D? 👇\nትክክል የመለሳችሁ ❤️ ስጡ። የተሳሳታችሁም አትጨነቁ — «invertible ⇔ det ≠ 0፣ ዜሮ ያለበትን row ምረጡ» የሚለውን አስታውሱ!\nቀጣዩ፦ ጥያቄ 11 🔔",
+ "poll_text": "📝 2017 ማትሪክ ሒሳብ (Social) · ጥያቄ 10\nmatrix (1 0 1 · 2x+1 3 0 · 1 −1 x) ለየትኛው x invertible ነው? 🤔 ምረጡና መልሱን በቪዲዮው እዩ 👇",
+ "poll_opts": [
+  "A · x ≠ −1",
+  "B · x ≠ 4",
+  "C · x ≠ 0",
+  "D · x ≠ 3"
+ ],
+ "reply": "ጥሩ ሙከራ ነው! 💪 ቪዲዮው ላይ የ row 1 expansion ን ተከታተሉ — ዋናውን ሰያፍ ብቻ ማባዛት በቂ ነው? 😉",
+ "shorts_title": "ሰያፉን ብቻ አታባዙ! 2017 ማትሪክ ሒሳብ ጥያቄ 10 · Determinant #Shorts",
+ "shorts_desc": "2017 ማትሪክ ሒሳብ (Social) ጥያቄ 10 — ይህ 3 × 3 matrix ለየትኛው x invertible ነው? A፣ B፣ C ወይስ D? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+ "tiktok": "ይህ matrix ለየትኛው x inverse ይኖረዋል? 🤔 የ2017 ማትሪክ ሒሳብ (Social) ጥያቄ 10 — determinant በ row 1! A፣ B፣ C ወይስ D? comment ላይ ጻፉ 👇 ጥያቄ 11 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok",
+ "telegram": "📚 የ2017 ማትሪክ ሒሳብ (የማኅበራዊ ሳይንስ) — ጥያቄ 10 ተፈታ!\n\n“For what value of x is the matrix (1 0 1 / 2x+1 3 0 / 1 −1 x) invertible?”\nA. {x ∈ ℝ : x ≠ −1}\nB. {x ∈ ℝ : x ≠ 4}\nC. {x ∈ ℝ : x ≠ 0}\nD. {x ∈ ℝ : x ≠ 3}\nዋናውን ሰያፍ ብቻ ማባዛት ወጥመድ ነው! 🤔 የ row 1 cofactor expansion እና የ det = x − 4 ግራፍ በአኒሜሽን፣ በአማርኛ እዩ 👇\n▶️ [LINK]\n\n🔔 ሁሉንም የ2017 ሒሳብ ጥያቄዎች አንድ በአንድ እንፈታለን — ቻናሉን subscribe አድርጉ፣ ለጓደኞቻችሁም አጋሩ!",
+ "thumbs": [
+  {
+   "img": "thumb_A_trap.png",
+   "file": "thumb_A_trap.png",
+   "first": true,
+   "title": "A · x ≠ ? inverse መቼ?",
+   "caption": "'x ≠ ?' (x yellow) and 'inverse መቼ?' next to a white exam-paper card with the 3×3 matrix, both x entries in yellow. No value of x is shown.",
+   "alt": "Thumbnail A: exam banner '2017 ማትሪክ | ENTRANCE EXAM | ሒሳብ · MATHS SOCIAL | Q10', 'x ≠ ?', 'inverse መቼ?', the matrix (1 0 1 · 2x+1 3 0 · 1 −1 x) on a white card"
+  },
+  {
+   "img": "thumb_B_versus.png",
+   "file": "thumb_B_versus.png",
+   "title": "B · x ≠ 0 ? x ≠ 4",
+   "caption": "Two identical dark tiles 'x ≠ 0' and 'x ≠ 4' with a yellow '?' between them, over 'det = 0 መቼ?'. Neither tile is marked.",
+   "alt": "Thumbnail B: exam banner, 'x ≠ 0 ? x ≠ 4' tiles and 'det = 0 መቼ?'"
+  },
+  {
+   "img": "thumb_C_grid.png",
+   "file": "thumb_C_grid.png",
+   "title": "C · A⁻¹ = ? የትኛው ትክክል?",
+   "caption": "Exam-paper feel: 'A⁻¹ = ?', 'የትኛው ትክክል?', MATRIX and four answer tiles with a question mark, none highlighted.",
+   "alt": "Thumbnail C: exam banner, 'A⁻¹ = ?', 'የትኛው ትክክል?', MATRIX and A B C D tiles with a question mark"
+  }
+ ]
+}
