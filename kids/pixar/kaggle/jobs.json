@@ -2,8 +2,28 @@
  "w": 960,
  "h": 544,
  "steps": 30,
- "budget_sec": 14400,
+ "budget_sec": 16560,
  "keys": [
+  {
+   "name": "k02_run",
+   "prompt": "Bubu, a caramel-brown baby goat with a cream muzzle, small curved horns, a tiny goatee and a red-and-green knitted scarf runs away mischievously along the cobblestone path holding a kite string in his mouth, the red and yellow kite trailing behind, a sunny Ethiopian hillside village with round thatched tukuls, pastel pink and mint houses with teal doors, purple jacaranda trees, pink bougainvillea, yellow Meskel daisies, eucalyptus hills and a cobblestone path",
+   "seed": 12
+  },
+  {
+   "name": "k03_stuck",
+   "prompt": "A red and yellow kite tangled high in the purple branches of a big jacaranda tree, its string hanging down, low angle, a sunny Ethiopian hillside village with round thatched tukuls, pastel pink and mint houses with teal doors, purple jacaranda trees, pink bougainvillea, yellow Meskel daisies, eucalyptus hills and a cobblestone path",
+   "seed": 13
+  },
+  {
+   "name": "k04_cry",
+   "prompt": "Close-up of Abeba, a 6-year-old Ethiopian girl with curly hair puffs tied with yellow ribbons, in a white habesha dress with a colourful tibeb border crying, big tears on her cheeks, looking up sadly at a tree, soft background of a sunny Ethiopian hillside village with round thatched tukuls, pastel pink and mint houses with teal doors, purple jacaranda trees, pink bougainvillea, yellow Meskel daisies, eucalyptus hills and a cobblestone path",
+   "seed": 14
+  },
+  {
+   "name": "k05_guilty",
+   "prompt": "Close-up of Bubu, a caramel-brown baby goat with a cream muzzle, small curved horns, a tiny goatee and a red-and-green knitted scarf looking guilty and sad, ears drooping, head low, soft blurred village background",
+   "seed": 15
+  },
   {
    "name": "w2_wide",
    "prompt": "Wide establishing shot of a sunny Ethiopian hillside village with round thatched tukuls, pastel pink and mint houses with teal doors, purple jacaranda trees, pink bougainvillea, yellow Meskel daisies, eucalyptus hills and a cobblestone path. Abeba, a 6-year-old Ethiopian girl with curly hair puffs tied with yellow ribbons, in a white habesha dress with a colourful tibeb border flies a red and yellow kite while Dawit, a 7-year-old Ethiopian boy with short curly hair in an orange t-shirt and blue shorts and Yonas, a small 5-year-old Ethiopian boy in a green striped shirt and beige shorts with a gap-tooth smile run beside her and Bubu, a caramel-brown baby goat with a cream muzzle, small curved horns, a tiny goatee and a red-and-green knitted scarf trots behind",
@@ -41,6 +61,54 @@
   }
  ],
  "clips": [
+  {
+   "name": "c_k02_run",
+   "key": "k02_run",
+   "prompt": "the goat gallops forward playfully, kite bouncing behind, camera tracks alongside",
+   "seed": 12
+  },
+  {
+   "name": "c_k03_stuck",
+   "key": "k03_stuck",
+   "prompt": "the kite flutters stuck in the branches, leaves sway in the breeze, slow tilt up",
+   "seed": 13
+  },
+  {
+   "name": "c_k04_cry",
+   "key": "k04_cry",
+   "prompt": "the girl sobs softly, tears roll down, her lip trembles, gentle slow push in",
+   "seed": 14
+  },
+  {
+   "name": "c_k05_guilty",
+   "key": "k05_guilty",
+   "prompt": "the little goat lowers his head and slowly looks up with sorry eyes, ears droop",
+   "seed": 15
+  },
+  {
+   "name": "c_bubu_v1",
+   "image": "https://raw.githubusercontent.com/mengistumikiyas2022-beep/exp/claude/chombe-kids/kids/assets/newlook/bubu_v1.jpg",
+   "prompt": "the little goat grins cheekily and wiggles his head, scarf flutters",
+   "seed": 5
+  },
+  {
+   "name": "c_kids_v1",
+   "image": "https://raw.githubusercontent.com/mengistumikiyas2022-beep/exp/claude/chombe-kids/kids/assets/newlook/kids_v1.jpg",
+   "prompt": "the three children laugh and wave at the camera, breeze in the flowers",
+   "seed": 5
+  },
+  {
+   "name": "c_abeba_kite_v1",
+   "image": "https://raw.githubusercontent.com/mengistumikiyas2022-beep/exp/claude/chombe-kids/kids/assets/newlook/abeba_kite_v1.jpg",
+   "prompt": "the girl runs holding the kite string, the kite rises into the sky",
+   "seed": 5
+  },
+  {
+   "name": "c_bubu_sorry_v1",
+   "image": "https://raw.githubusercontent.com/mengistumikiyas2022-beep/exp/claude/chombe-kids/kids/assets/newlook/bubu_sorry_v1.jpg",
+   "prompt": "the goat says sorry, bows his head shyly then looks up hopefully",
+   "seed": 5
+  },
   {
    "name": "c_w2_wide",
    "key": "w2_wide",
