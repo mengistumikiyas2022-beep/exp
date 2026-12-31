@@ -1,60 +1,81 @@
-"""Runs on a free Kaggle GPU (T4). Makes Chombe clips with Wan 2.2 image-to-video.
+"""Runs on a free Kaggle GPU (T4). Makes the new-look Chombe key frames and clips.
 JOBS is filled in by the GitHub workflow from kids/pixar/kaggle/jobs.json.
-mode "a14b": Wan 2.2 14B (the model behind test 1), 4-bit GGUF + 4-step Lightning LoRA.
-mode "ti2v5b": Wan 2.2 5B at 720p, plainer but lighter. If a14b fails it falls back to it."""
-import json, os, subprocess, sys, time, traceback
+
+Weights come only from ModelScope, the model makers' own official hub (Wan-AI and Tongyi-MAI),
+never from huggingface.co.
+  stage 1 "keys":  Z-Image-Turbo (Tongyi-MAI) text-to-image key frames, 8 steps.
+  stage 2 "clips": Wan 2.2 TI2V-5B (Wan-AI) image-to-video. A clip's start image is either
+                   "key": a key frame from stage 1, or "image": a URL (e.g. raw.githubusercontent).
+Every step is timed into out/log.json so the test day has real numbers."""
+import json, os, subprocess, sys, time, traceback, gc
 JOBS = json.loads(r'''__JOBS__''')
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers>=0.35", "transformers",
-                "accelerate", "peft", "gguf", "ftfy", "sentencepiece", "imageio", "imageio-ffmpeg"], check=True)
+T0 = time.time()
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers>=0.36", "transformers",
+                "accelerate", "modelscope", "ftfy", "sentencepiece", "imageio", "imageio-ffmpeg"], check=True)
 import torch
-from diffusers import WanImageToVideoPipeline
+from modelscope import snapshot_download
 from diffusers.utils import export_to_video, load_image
-os.makedirs("/kaggle/working/out", exist_ok=True)
+OUT = "/kaggle/working/out"; os.makedirs(f"{OUT}/keys", exist_ok=True)
+CACHE = "/kaggle/temp/ms"; os.makedirs(CACHE, exist_ok=True)
 DT = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
 print("gpu", torch.cuda.get_device_name(0), "dtype", DT, flush=True)
+log = {"setup_sec": round(time.time() - T0), "keys": [], "clips": []}
+def save(): json.dump(log, open(f"{OUT}/log.json", "w"), indent=1)
+
+def fetch(repo):
+    t = time.time(); p = snapshot_download(repo, cache_dir=CACHE)
+    log.setdefault("downloads", {})[repo] = round(time.time() - t); save(); return p
+
+STYLE = ("high quality 3D animated children's film still, soft warm lighting, glossy Pixar-like render, "
+         "rich colour, shallow depth of field, cute expressive characters")
+
+# stage 1: key frames
+keys = JOBS.get("keys", [])
+if keys:
+    from diffusers import ZImagePipeline
+    zp = ZImagePipeline.from_pretrained(fetch("Tongyi-MAI/Z-Image-Turbo"), torch_dtype=DT)
+    zp.enable_model_cpu_offload()
+    for k in keys:
+        t = time.time()
+        try:
+            g = torch.Generator("cpu").manual_seed(k.get("seed", 7))
+            im = zp(prompt=f"{k['prompt']}. {STYLE}", width=k.get("w", 1280), height=k.get("h", 720),
+                    num_inference_steps=9, guidance_scale=0.0, generator=g).images[0]
+            im.save(f"{OUT}/keys/{k['name']}.png")
+            log["keys"].append({"name": k["name"], "ok": True, "sec": round(time.time() - t)})
+        except Exception as e:
+            traceback.print_exc(); log["keys"].append({"name": k["name"], "ok": False, "error": str(e)[:300]})
+        print(log["keys"][-1], flush=True); save()
+    del zp; gc.collect(); torch.cuda.empty_cache()
+
+# stage 2: clips
 NEG = ("blurry, low quality, distorted, deformed, extra limbs, static, frozen, text, watermark, ugly, "
-       "jitter, flicker, off-model, extra eyes")
-
-def load_a14b():
-    from diffusers import WanTransformer3DModel, GGUFQuantizationConfig
-    base = "Wan-AI/Wan2.2-I2V-A14B-Diffusers"
-    q = GGUFQuantizationConfig(compute_dtype=DT)
-    g = "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/blob/main/"
-    t1 = WanTransformer3DModel.from_single_file(g + "HighNoise/Wan2.2-I2V-A14B-HighNoise-Q4_K_M.gguf",
-         quantization_config=q, config=base, subfolder="transformer", torch_dtype=DT)
-    t2 = WanTransformer3DModel.from_single_file(g + "LowNoise/Wan2.2-I2V-A14B-LowNoise-Q4_K_M.gguf",
-         quantization_config=q, config=base, subfolder="transformer_2", torch_dtype=DT)
-    p = WanImageToVideoPipeline.from_pretrained(base, transformer=t1, transformer_2=t2, torch_dtype=DT)
-    lr = "lightx2v/Wan2.2-Lightning"; sub = "Wan2.2-I2V-A14B-4steps-lora-rank64-Seko-V1"
-    p.load_lora_weights(lr, weight_name=f"{sub}/high_noise_model.safetensors", adapter_name="hi")
-    p.load_lora_weights(lr, weight_name=f"{sub}/low_noise_model.safetensors", adapter_name="lo",
-                        load_into_transformer_2=True)
-    p.enable_model_cpu_offload()
-    return p, dict(num_inference_steps=4, guidance_scale=1.0, guidance_scale_2=1.0, width=832, height=480,
-                   num_frames=81, fps=16)
-
-def load_5b():
-    p = WanImageToVideoPipeline.from_pretrained("Wan-AI/Wan2.2-TI2V-5B-Diffusers", torch_dtype=DT)
-    p.enable_model_cpu_offload()
-    return p, dict(num_inference_steps=30, guidance_scale=5.0, width=1280, height=704, num_frames=97, fps=24)
-
-mode = JOBS.get("mode", "a14b")
-try:
-    pipe, cfg = load_a14b() if mode == "a14b" else load_5b()
-except Exception:
-    traceback.print_exc(); print("a14b failed, using ti2v5b", flush=True); mode = "ti2v5b"; pipe, cfg = load_5b()
-log = []
-for j in JOBS["jobs"]:
+       "jitter, flicker, off-model, extra eyes, morphing faces")
+clips = JOBS.get("clips", JOBS.get("jobs", []))
+if clips:
+    from diffusers import WanImageToVideoPipeline
     t = time.time()
-    try:
-        img = load_image(j["image"]).convert("RGB").resize((cfg["width"], cfg["height"]))
-        kw = {k: v for k, v in cfg.items() if k != "fps"}
-        if "frames" in j: kw["num_frames"] = j["frames"]
-        g = torch.Generator("cpu").manual_seed(j.get("seed", 42))
-        fr = pipe(image=img, prompt=j["prompt"], negative_prompt=NEG, generator=g, **kw).frames[0]
-        export_to_video(fr, f"/kaggle/working/out/{j['name']}.mp4", fps=cfg["fps"])
-        log.append({"name": j["name"], "ok": True, "mode": mode, "sec": round(time.time() - t)})
-    except Exception as e:
-        traceback.print_exc(); log.append({"name": j["name"], "ok": False, "error": str(e)[:300]})
-    print(log[-1], flush=True)
-    json.dump(log, open("/kaggle/working/out/log.json", "w"), indent=1)
+    wp = WanImageToVideoPipeline.from_pretrained(fetch("Wan-AI/Wan2.2-TI2V-5B-Diffusers"), torch_dtype=DT)
+    wp.vae.to(torch.float32)
+    try: wp.vae.enable_tiling()
+    except Exception: pass
+    wp.enable_model_cpu_offload()
+    log["wan_load_sec"] = round(time.time() - t); save()
+    W, H = JOBS.get("w", 960), JOBS.get("h", 544)
+    for j in clips:
+        if time.time() - T0 > JOBS.get("budget_sec", 4.5 * 3600):
+            log["clips"].append({"name": j["name"], "ok": False, "error": "skipped: time budget"}); save(); continue
+        t = time.time()
+        try:
+            src = f"{OUT}/keys/{j['key']}.png" if "key" in j else j["image"]
+            img = load_image(src).convert("RGB").resize((W, H))
+            g = torch.Generator("cpu").manual_seed(j.get("seed", 42))
+            fr = wp(image=img, prompt=j["prompt"], negative_prompt=NEG, generator=g, width=W, height=H,
+                    num_frames=j.get("frames", 121), num_inference_steps=j.get("steps", JOBS.get("steps", 30)),
+                    guidance_scale=5.0).frames[0]
+            export_to_video(fr, f"{OUT}/{j['name']}.mp4", fps=24)
+            log["clips"].append({"name": j["name"], "ok": True, "sec": round(time.time() - t)})
+        except Exception as e:
+            traceback.print_exc(); log["clips"].append({"name": j["name"], "ok": False, "error": str(e)[:300]})
+        print(log["clips"][-1], flush=True); save()
+log["total_sec"] = round(time.time() - T0); save()

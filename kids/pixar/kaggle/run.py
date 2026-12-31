@@ -18,9 +18,9 @@ while True:
     print(int(time.time() - t0), s.strip(), flush=True)
     if any(w in s.lower() for w in ("complete", "error", "cancel")): break
     if time.time() - t0 > 5.5 * 3600: sys.exit("timed out waiting")
-out = "kids/samples/pixar/got/kaggle"; os.makedirs(out, exist_ok=True)
+out = "kids/samples/newlook/" + time.strftime("%Y%m%d-%H%M"); os.makedirs(out, exist_ok=True)
 subprocess.run(["kaggle", "kernels", "output", slug, "-p", "/tmp/kout", "--force"], check=False)
 for root, _, files in os.walk("/tmp/kout"):
     for f in files:
-        if f.endswith((".mp4", ".json", ".log")): shutil.copy(os.path.join(root, f), out)
+        if f.endswith((".mp4", ".json", ".log", ".png")): shutil.copy(os.path.join(root, f), out)
 print(os.listdir(out))

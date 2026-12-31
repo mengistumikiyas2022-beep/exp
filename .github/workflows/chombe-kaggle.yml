@@ -31,5 +31,5 @@ jobs:
         if: env.HAVE_KAGGLE == '1'
         run: |
           git config user.name chombe-kids; git config user.email actions@users.noreply.github.com
-          git add kids/samples/pixar/got && git commit -qm "Chombe clips from Kaggle" || exit 0
+          git add kids/samples/newlook && git commit -qm "Chombe new-look test from Kaggle" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase origin claude/chombe-kids && git push -q origin HEAD:claude/chombe-kids && break; sleep 7; done
