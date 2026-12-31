@@ -25,8 +25,11 @@ jobs:
         with: { python-version: "3.11" }
       - name: Run on Kaggle
         if: env.HAVE_KAGGLE == '1'
-        env: { KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}", KAGGLE_KEY: "${{ secrets.KAGGLE_KEY }}" }
-        run: pip install -q kaggle && python kids/pixar/kaggle/run.py
+        env: { KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}", K: "${{ secrets.KAGGLE_KEY }}" }
+        run: |
+          # new Kaggle tokens start with KGAT_ and go in KAGGLE_API_TOKEN; old keys go in KAGGLE_KEY
+          case "$K" in KGAT_*) export KAGGLE_API_TOKEN="$K" ;; *) export KAGGLE_KEY="$K" ;; esac
+          pip install -q -U kaggle && python kids/pixar/kaggle/run.py
       - name: Save
         if: env.HAVE_KAGGLE == '1'
         run: |
