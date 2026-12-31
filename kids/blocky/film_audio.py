@@ -471,13 +471,13 @@ def main():
                 d = np.interp(np.arange(0, len(d), sr / SR), np.arange(len(d)), d)
             nar.add(t, F3.norm(d, 0.9), 1.0, 0.0)
             s0, s1 = int(t * SR), min(n, int((t + len(d) / SR) * SR))
-            duck[max(0, s0 - int(0.25 * SR)):s1 + int(0.3 * SR)] = 0.4
+            duck[max(0, s0 - int(0.25 * SR)):s1 + int(0.3 * SR)] = 0.28
             have += 1
     k = int(0.25 * SR)
     duck = np.convolve(duck, np.ones(k) / k, 'same')
     # babble steps back under a narrator line too
-    L = bed.L * (0.6 + 0.4 * duck) + mus.L * duck + fxs.L + vox.L * (0.5 + 0.5 * duck) + nar.L
-    R = bed.R * (0.6 + 0.4 * duck) + mus.R * duck + fxs.R + vox.R * (0.5 + 0.5 * duck) + nar.R
+    L = bed.L * (0.4 + 0.6 * duck) + mus.L * duck + fxs.L * (0.55 + 0.45 * duck) + vox.L * (0.4 + 0.6 * duck) + nar.L * 1.15
+    R = bed.R * (0.4 + 0.6 * duck) + mus.R * duck + fxs.R * (0.55 + 0.45 * duck) + vox.R * (0.4 + 0.6 * duck) + nar.R * 1.15
     st = np.stack([L, R], 1)
     ref = np.percentile(np.abs(st), 99.95)
     st = np.tanh(st / max(ref, 1e-9) * 0.7) * 0.92
