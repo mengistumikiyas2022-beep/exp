@@ -1,0 +1,88 @@
+{
+ "series": "2017_maths_natural",
+ "n": 10,
+ "topic_title": "Relative complement of sets (B \\ A on the number line)",
+ "playlist_hook": "B \\ A ስትሰሩ ጫፉን ፈትሹ! 1 ይቀራል ወይስ ይወጣል?",
+ "titles": [
+  "2017 ማትሪክ ሒሳብ ጥያቄ 10 | Relative Complement B \\ A | Sets በአማርኛ",
+  "Sets ወጥመድ! ≤ ወይስ <? 2017 ማትሪክ ሒሳብ Q10 · በአማርኛ",
+  "Grade 12 Maths 2017 Q10 | Relative Complement of Sets on a Number Line (Amharic)"
+ ],
+ "desc_hook": "የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) ጥያቄ 10 — A = {x | 1 ≤ x ≤ 10} እና B = {x | −1 ≤ x ≤ 10} ከሆኑ፣ የ A relative complement ከ B አንጻር (B \\ A) ምንድን ነው? C እና D የሚለያዩት በአንድ ምልክት ብቻ ነው፦ ≤ ወይስ <… ቁጥር 1 ይቀራል ወይስ ይወጣል? number line ላይ A ን ከ B አንስተን፣ ጫፎቹን አንድ በአንድ ፈትሸን፣ በአኒሜሽን በአማርኛ እናያለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Natural Science) · Question 10 — the relative complement B \\ A of two intervals, worked out on a number line with closed and open endpoints, explained step by step in Amharic.",
+ "learn": [
+  "relative complement of A with respect to B፦ B \\ A = {x | x ∈ B እና x ∉ A}",
+  "intervals በ number line ላይ፦ ● ጫፉ ይካተታል፣ ○ ጫፉ አይካተትም",
+  "A ን ከ B ማንሳት፦ [−1, 10] − [1, 10] = [−1, 1)",
+  "ጫፎችን መፈተሽ፦ 1 ∈ A ስለሆነ ይወጣል፣ −1 ∉ A ስለሆነ ይቀራል",
+  "∅ የሚሆነው A \\ B ነው (A ⊂ B) — ቅደም ተከተሉ ወሳኝ ነው"
+ ],
+ "next": "ጥያቄ 11",
+ "hashtags": [
+  "#ማትሪክ",
+  "#EntranceExam",
+  "#Maths",
+  "#Grade12",
+  "#Ethiopia",
+  "#ሒሳብ",
+  "#Sets",
+  "#EUEE"
+ ],
+ "tags": [
+  "2017 ማትሪክ",
+  "ማትሪክ ሒሳብ",
+  "2017 entrance exam",
+  "2017 entrance exam maths",
+  "grade 12 maths",
+  "grade 12 entrance exam",
+  "ethiopian entrance exam",
+  "ethiopian national exam",
+  "matric exam ethiopia",
+  "EUEE",
+  "relative complement",
+  "set difference",
+  "sets and intervals",
+  "number line intervals",
+  "open and closed intervals",
+  "ስብስብ በአማርኛ",
+  "ሒሳብ በአማርኛ",
+  "የ12ኛ ክፍል ፈተና",
+  "natural science maths"
+ ],
+ "pinned": "🧠 ቪዲዮውን ከማየታችሁ በፊት የመረጣችሁት የትኛው ነበር? A፣ B፣ C ወይስ D? 👇\nትክክል የመለሳችሁ ❤️ ስጡ። የተሳሳታችሁም አትጨነቁ — «ጫፉ A ውስጥ ካለ፣ ከ B \\ A ይወጣል» የሚለውን አስታውሱ!\nቀጣዩ፦ ጥያቄ 11 🔔",
+ "poll_text": "📝 2017 ማትሪክ ሒሳብ (Natural) · ጥያቄ 10\nA = {x | 1 ≤ x ≤ 10} እና B = {x | −1 ≤ x ≤ 10} ከሆኑ፣ የ A relative complement ከ B አንጻር ምንድን ነው? 🤔 ምረጡና መልሱን በቪዲዮው እዩ 👇",
+ "poll_opts": [
+  "A · {x | −1 ≤ x ≤ 0}",
+  "B · ∅",
+  "C · {x | −1 ≤ x ≤ 1}",
+  "D · {x | −1 ≤ x < 1}"
+ ],
+ "reply": "ጥሩ ሙከራ ነው! 💪 ቪዲዮው ላይ x = 1 ን ተከታተሉ — 1 የ A አባል ነው ወይስ አይደለም? 😉",
+ "shorts_title": "≤ ወይስ <? ወጥመድ! 2017 ማትሪክ ሒሳብ ጥያቄ 10 · Sets #Shorts",
+ "shorts_desc": "2017 ማትሪክ ሒሳብ ጥያቄ 10 — A = [1, 10]፣ B = [−1, 10]፦ B \\ A ምንድን ነው? A፣ B፣ C ወይስ D? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+ "tiktok": "ከ B ውስጥ A ን ስናወጣ ቁጥር 1 ይቀራል ወይስ ይወጣል? 🤔 የ2017 ማትሪክ ሒሳብ ጥያቄ 10 — relative complement በ number line! A፣ B፣ C ወይስ D? comment ላይ ጻፉ 👇 ጥያቄ 11 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok",
+ "telegram": "📚 የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) — ጥያቄ 10 ተፈታ!\n\n“Let A = {x | 1 ≤ x ≤ 10} and B = {x | −1 ≤ x ≤ 10} be two sets of real numbers. What is the relative complement of A with respect to B?”\nA. {x | −1 ≤ x ≤ 0}\nB. ∅\nC. {x | −1 ≤ x ≤ 1}\nD. {x | −1 ≤ x < 1}\nnumber line ላይ A ን ከ B አንስተን ጫፎቹን አንድ በአንድ እንፈትሻለን — በአኒሜሽን፣ በአማርኛ እዩ 👇\n▶️ [LINK]\n\n🔔 ሁሉንም የ2017 ሒሳብ ጥያቄዎች አንድ በአንድ እንፈታለን — ቻናሉን subscribe አድርጉ፣ ለጓደኞቻችሁም አጋሩ!",
+ "thumbs": [
+  {
+   "img": "thumb_A_trap.png",
+   "file": "thumb_A_trap.png",
+   "first": true,
+   "title": "A · B \\ A = ? 1 ይቀራል?",
+   "caption": "'B \\ A = ?' (B blue, A orange) and '1 ይቀራል?', next to a white card with a number line: the piece from −1 to 1 with a filled dot at −1 and a yellow dashed ring with '?' at x = 1. The endpoint is left undecided.",
+   "alt": "Thumbnail A: exam banner '2017 ማትሪክ | ENTRANCE EXAM | ሒሳብ · MATHS NATURAL | Q10', 'B \\ A = ?', '1 ይቀራል?', a number line from −2 to 3 with the segment −1 to 1 and a question-mark ring at 1"
+  },
+  {
+   "img": "thumb_B_versus.png",
+   "file": "thumb_B_versus.png",
+   "title": "B · ≤ ? <",
+   "caption": "'≤ ? <' tiles above '{x | −1 ≤ x □ 1}': which symbol fills the box? Left open.",
+   "alt": "Thumbnail B: exam banner, '≤ ? <' tiles and '{x | −1 ≤ x □ 1}'"
+  },
+  {
+   "img": "thumb_C_grid.png",
+   "file": "thumb_C_grid.png",
+   "title": "C · B \\ A የትኛው ትክክል?",
+   "caption": "Exam-paper feel: 'B \\ A = ?', 'የትኛው ትክክል?', SETS and four answer tiles with a question mark, none highlighted.",
+   "alt": "Thumbnail C: exam banner, 'B \\ A = ?', 'የትኛው ትክክል?', SETS and A B C D tiles with a question mark"
+  }
+ ]
+}
