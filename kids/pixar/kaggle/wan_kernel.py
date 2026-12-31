@@ -8,6 +8,7 @@ never from huggingface.co.
                    "key": a key frame from stage 1, or "image": a URL (e.g. raw.githubusercontent).
 Every step is timed into out/log.json so the test day has real numbers."""
 import json, os, subprocess, sys, time, traceback, gc
+os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
 JOBS = json.loads(r'''__JOBS__''')
 T0 = time.time()
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers>=0.36", "transformers",
@@ -16,23 +17,30 @@ import torch
 from modelscope import snapshot_download
 from diffusers.utils import export_to_video, load_image
 OUT = "/kaggle/working/out"; os.makedirs(f"{OUT}/keys", exist_ok=True)
-CACHE = "/kaggle/temp/ms"; os.makedirs(CACHE, exist_ok=True)
+CACHE = "/tmp/ms"; os.makedirs(CACHE, exist_ok=True)
 DT = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
-print("gpu", torch.cuda.get_device_name(0), "dtype", DT, flush=True)
-log = {"setup_sec": round(time.time() - T0), "keys": [], "clips": []}
+NGPU = torch.cuda.device_count()
+print("gpu", torch.cuda.get_device_name(0), "x", NGPU, "dtype", DT, flush=True)
+log = {"setup_sec": round(time.time() - T0), "gpus": NGPU, "dtype": str(DT), "keys": [], "clips": []}
+def free():
+    gc.collect(); torch.cuda.empty_cache()
 def save(): json.dump(log, open(f"{OUT}/log.json", "w"), indent=1)
 
 LOCAL = {"Tongyi-MAI/Z-Image-Turbo": "chombe-zimage", "Wan-AI/Wan2.2-TI2V-5B-Diffusers": "chombe-wan5b"}
 def local(repo):
-    """Rebuild a model folder from the private Kaggle dataset staged by chombe-stage-weights."""
-    import glob
+    """Copy a model folder from the private Kaggle dataset (staged by chombe-stage-weights) to local
+    disk first. The datasets are gcsfuse mounts: big sequential reads run at 400-700 MB/s, but loading
+    straight from them (mmap, random reads) took ~2.8 h per model on Dec 31."""
+    import glob, shutil
+    from concurrent.futures import ThreadPoolExecutor
     for m in glob.glob("/kaggle/input/**/manifest.json", recursive=True):
         base = os.path.dirname(m)
         if json.load(open(m)).get("repo") == repo:
-            dst = f"/kaggle/temp/models/{LOCAL[repo]}"
-            for name, rel in json.load(open(m))["files"].items():
-                q = os.path.join(dst, rel); os.makedirs(os.path.dirname(q), exist_ok=True)
-                if not os.path.exists(q): os.symlink(os.path.join(base, name), q)
+            dst = f"/tmp/models/{LOCAL[repo]}"
+            def cp(item):
+                name, rel = item; q = os.path.join(dst, rel); os.makedirs(os.path.dirname(q), exist_ok=True)
+                if not os.path.exists(q): shutil.copyfile(os.path.join(base, name), q)
+            with ThreadPoolExecutor(8) as ex: list(ex.map(cp, json.load(open(m))["files"].items()))
             return dst
     return None
 
@@ -46,32 +54,38 @@ STYLE = ("high quality 3D animated children's film still, soft warm lighting, gl
          "rich colour, shallow depth of field, cute expressive characters")
 
 # stage 1: key frames
-keys = JOBS.get("keys", [])
+keys = JOBS.get("keys", [])[:JOBS.get("test_keys", 999)]
 if keys:
     from diffusers import ZImagePipeline
-    zp = ZImagePipeline.from_pretrained(fetch("Tongyi-MAI/Z-Image-Turbo"), torch_dtype=DT)
-    zp.enable_model_cpu_offload()
+    zsrc = fetch("Tongyi-MAI/Z-Image-Turbo"); t = time.time()
+    zp = None
+    if NGPU > 1:
+        try: zp = ZImagePipeline.from_pretrained(zsrc, torch_dtype=DT, device_map="balanced"); log["zimage_mode"] = "balanced"
+        except Exception as e: traceback.print_exc(); log["zimage_balanced_error"] = str(e)[:300]; free()
+    if zp is None:
+        zp = ZImagePipeline.from_pretrained(zsrc, torch_dtype=DT); zp.enable_model_cpu_offload(); log["zimage_mode"] = "cpu_offload"
+    log["zimage_load_sec"] = round(time.time() - t); save(); print(log, flush=True)
     for k in keys:
         t = time.time()
         try:
             g = torch.Generator("cpu").manual_seed(k.get("seed", 7))
-            im = zp(prompt=f"{k['prompt']}. {STYLE}", width=k.get("w", 1280), height=k.get("h", 720),
+            im = zp(prompt=f"{k['prompt']}. {STYLE}", width=k.get("w", JOBS.get("key_w", 1024)), height=k.get("h", JOBS.get("key_h", 576)),
                     num_inference_steps=9, guidance_scale=0.0, generator=g).images[0]
             im.save(f"{OUT}/keys/{k['name']}.png")
             log["keys"].append({"name": k["name"], "ok": True, "sec": round(time.time() - t)})
         except Exception as e:
-            traceback.print_exc(); log["keys"].append({"name": k["name"], "ok": False, "error": str(e)[:300]})
+            traceback.print_exc(); log["keys"].append({"name": k["name"], "ok": False, "error": str(e)[:300]}); free()
         print(log["keys"][-1], flush=True); save()
-    del zp; gc.collect(); torch.cuda.empty_cache()
+    del zp; free()
 
 # stage 2: clips
 NEG = ("blurry, low quality, distorted, deformed, extra limbs, static, frozen, text, watermark, ugly, "
        "jitter, flicker, off-model, extra eyes, morphing faces")
-clips = JOBS.get("clips", JOBS.get("jobs", []))
+clips = JOBS.get("clips", JOBS.get("jobs", []))[:JOBS.get("test_clips", 999)]
 if clips:
     from diffusers import WanImageToVideoPipeline
-    t = time.time()
-    wp = WanImageToVideoPipeline.from_pretrained(fetch("Wan-AI/Wan2.2-TI2V-5B-Diffusers"), torch_dtype=DT)
+    wsrc = fetch("Wan-AI/Wan2.2-TI2V-5B-Diffusers"); t = time.time()
+    wp = WanImageToVideoPipeline.from_pretrained(wsrc, torch_dtype=DT)
     wp.vae.to(torch.float32)
     try: wp.vae.enable_tiling()
     except Exception: pass
@@ -92,6 +106,6 @@ if clips:
             export_to_video(fr, f"{OUT}/{j['name']}.mp4", fps=24)
             log["clips"].append({"name": j["name"], "ok": True, "sec": round(time.time() - t)})
         except Exception as e:
-            traceback.print_exc(); log["clips"].append({"name": j["name"], "ok": False, "error": str(e)[:300]})
+            traceback.print_exc(); log["clips"].append({"name": j["name"], "ok": False, "error": str(e)[:300]}); free()
         print(log["clips"][-1], flush=True); save()
 log["total_sec"] = round(time.time() - T0); save()

@@ -2,7 +2,7 @@
  "w": 960,
  "h": 544,
  "steps": 30,
- "budget_sec": 16560,
+ "budget_sec": 5400,
  "keys": [
   {
    "name": "k02_run",
@@ -151,5 +151,9 @@
    "prompt": "the girl smiles, blinks and waves goodbye happily",
    "seed": 27
   }
- ]
+ ],
+ "test_keys": 1,
+ "test_clips": 1,
+ "key_w": 1024,
+ "key_h": 576
 }
