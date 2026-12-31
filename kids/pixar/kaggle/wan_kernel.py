@@ -85,7 +85,11 @@ clips = JOBS.get("clips", JOBS.get("jobs", []))[:JOBS.get("test_clips", 999)]
 if clips:
     from diffusers import WanImageToVideoPipeline
     wsrc = fetch("Wan-AI/Wan2.2-TI2V-5B-Diffusers"); t = time.time()
-    wp = WanImageToVideoPipeline.from_pretrained(wsrc, torch_dtype=DT)
+    # T4 (compute 7.5) has no memory-efficient attention for bfloat16, so attention falls back to the
+    # full matrix and runs out of memory at any clip size; float16 keeps the efficient kernel.
+    WDT = torch.float16 if torch.cuda.get_device_capability(0)[0] < 8 else DT
+    log["wan_dtype"] = str(WDT)
+    wp = WanImageToVideoPipeline.from_pretrained(wsrc, torch_dtype=WDT)
     wp.vae.to(torch.float32)
     try: wp.vae.enable_tiling()
     except Exception: pass
@@ -111,9 +115,10 @@ if clips:
                 log["clips"].append({"name": j["name"], "ok": True, "sec": round(time.time() - t), "size": [W, H, F], "tried": errs})
                 break
             except torch.OutOfMemoryError as e:
-                errs.append([W, H, F, "oom"]); LADDER.pop(0); free()
+                errs.append([W, H, F, str(e)[:160]]); LADDER.pop(0)
             except Exception as e:
                 traceback.print_exc(); log["clips"].append({"name": j["name"], "ok": False, "error": str(e)[:300], "tried": errs}); free(); break
+            free()  # outside the except block, so the failed step's tensors can really be released
         else:
             log["clips"].append({"name": j["name"], "ok": False, "error": "out of memory at every size", "tried": errs})
         print(log["clips"][-1], flush=True); save()
