@@ -1,0 +1,199 @@
+{
+ "film": "kite",
+ "title": "Bubu and the kite",
+ "seconds": 119.4,
+ "lines": [
+  {
+   "n": 0,
+   "file": "00.wav",
+   "start_s": 0.3,
+   "max_len_s": 4.64,
+   "text": "በአበባ መንደር ፀሐይ ደምቃ ወጣች።",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 1,
+   "file": "01.wav",
+   "start_s": 5.34,
+   "max_len_s": 4.64,
+   "text": "አበባ፣ ዳዊትና ዮናስ ለመጫወት ወጡ።",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 2,
+   "file": "02.wav",
+   "start_s": 10.38,
+   "max_len_s": 4.64,
+   "text": "ጮምቤም እየዘለለ መጣ!",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 3,
+   "file": "03.wav",
+   "start_s": 15.42,
+   "max_len_s": 4.64,
+   "text": "አበባ ቀይና ቢጫ ካይቷን ወደ ሰማይ አበረረች።",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 4,
+   "file": "04.wav",
+   "start_s": 20.46,
+   "max_len_s": 4.64,
+   "text": "ቡቡ ግን ካይቱን አይቶ በተንኮል ሳቀ።",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 5,
+   "file": "05.wav",
+   "start_s": 25.5,
+   "max_len_s": 4.64,
+   "text": "\"የኔ ነው!\" ብሎ ገመዱን ይዞ ሮጠ።",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 6,
+   "file": "06.wav",
+   "start_s": 30.54,
+   "max_len_s": 4.64,
+   "text": "ወይኔ! ካይቱ ዛፉ ላይ ተያዘ።",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 7,
+   "file": "07.wav",
+   "start_s": 35.58,
+   "max_len_s": 4.64,
+   "text": "አበባ በጣም አዘነች፤ አለቀሰች።",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 8,
+   "file": "08.wav",
+   "start_s": 40.62,
+   "max_len_s": 4.64,
+   "text": "ቡቡ አበባን አየ፤ ልቡ አዘነ።",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 9,
+   "file": "09.wav",
+   "start_s": 45.66,
+   "max_len_s": 4.64,
+   "text": "ጮምቤ በቀስታ \"ቡቡ፣ ስናጠፋ ይቅርታ እንጠይቃለን\" አለው።",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 10,
+   "file": "10.wav",
+   "start_s": 50.7,
+   "max_len_s": 4.64,
+   "text": "\"አበባ፣ ይቅርታ!\"",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 11,
+   "file": "11.wav",
+   "start_s": 55.74,
+   "max_len_s": 3.6,
+   "text": "\"እሺ ቡቡ፤ ግን ካይቴን ማን ያወርዳል?\"",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 12,
+   "file": "12.wav",
+   "start_s": 59.74,
+   "max_len_s": 4.64,
+   "text": "ጮምቤ ቡቡን ወደ ላይ አነሳው።",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 13,
+   "file": "13.wav",
+   "start_s": 64.78,
+   "max_len_s": 3.6,
+   "text": "\"ትንሽ ብቻ... ደረስኩበት!\"",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 14,
+   "file": "14.wav",
+   "start_s": 68.78,
+   "max_len_s": 4.64,
+   "text": "ቡቡ ካይቱን ለአበባ መለሰላት።",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 15,
+   "file": "15.wav",
+   "start_s": 73.82,
+   "max_len_s": 3.6,
+   "text": "\"አመሰግናለሁ ቡቡ!\"",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 16,
+   "file": "16.wav",
+   "start_s": 77.82,
+   "max_len_s": 4.64,
+   "text": "ሁሉም በደስታ ጮኹ!",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 17,
+   "file": "17.wav",
+   "start_s": 82.86,
+   "max_len_s": 4.64,
+   "text": "ይቅርታ ማለት ጓደኝነትን ያጠነክራል።",
+   "how": "sung softly, happy chorus"
+  },
+  {
+   "n": 18,
+   "file": "18.wav",
+   "start_s": 87.9,
+   "max_len_s": 5.2,
+   "text": "ይቅርታ፣ አመሰግናለሁ፣",
+   "how": "sung softly, happy chorus"
+  },
+  {
+   "n": 19,
+   "file": "19.wav",
+   "start_s": 93.5,
+   "max_len_s": 5.2,
+   "text": "እንዋደዳለን፣ እንጫወታለን!",
+   "how": "sung softly, happy chorus"
+  },
+  {
+   "n": 20,
+   "file": "20.wav",
+   "start_s": 99.1,
+   "max_len_s": 5.2,
+   "text": "ይቅርታ፣ አመሰግናለሁ፣",
+   "how": "sung softly, happy chorus"
+  },
+  {
+   "n": 21,
+   "file": "21.wav",
+   "start_s": 104.7,
+   "max_len_s": 5.53,
+   "text": "እንዋደዳለን፣ እንጫወታለን!",
+   "how": "sung softly, happy chorus"
+  },
+  {
+   "n": 22,
+   "file": "22.wav",
+   "start_s": 110.63,
+   "max_len_s": 3.6,
+   "text": "ካይቱም እንደገና ወደ ሰማይ በረረ።",
+   "how": "warm storyteller"
+  },
+  {
+   "n": 23,
+   "file": "23.wav",
+   "start_s": 114.63,
+   "max_len_s": 4.64,
+   "text": "በሚቀጥለው ታሪክ እንገናኝ!",
+   "how": "warm storyteller"
+  }
+ ]
+}

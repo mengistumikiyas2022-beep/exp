@@ -53,7 +53,7 @@ def main():
         print("voice ready:", name, flush=True)
     rp = OUT / "report.json"
     report = json.loads(rp.read_text()) if rp.exists() else {}
-    for film in ("film_a", "film_b", "film_c"):
+    for film in ("film_a", "film_b", "film_c", "kite"):
         data = json.loads((HERE / f"{film}_lines.json").read_text())
         (OUT / film).mkdir(exist_ok=True)
         for ln in data["lines"]:
