@@ -89,7 +89,7 @@ def end_card(path, subj_am, qn):
     y = pill(d, y, "Matric QA  ·  @Matricexamqa", font(54), INK, RED) + 40
     y = centered(d, y, "YouTube ላይ ፈልጉ፦", font(40, False), (160, 168, 180))
     y = centered(d, y, f"Matric QA {subj_am} ጥያቄ {qn}", font(52), YEL) + 30
-    y = centered(d, y, "ሊንኩ ፕሮፋይላችን ላይ ነው", font(46), INK)
+    y = centered(d, y, "በየቀኑ 4 አዲስ ትምህርቶች · Subscribe ያድርጉ", font(46), INK)
     centered(d, y + 10, "መልሳችሁን comment ላይ ጻፉ", font(40, False), (160, 168, 180))
     im.save(path)
 
@@ -142,7 +142,12 @@ def make(ep, yt_id):
     hook = s["cues"][s["timelines"]["tiktok"][0]]["sub"]
     kit = json.loads((epd / "kit.json").read_text())
     tags = " ".join(dict.fromkeys(["#ማትሪክ", "#Matric", "#Ethiopia", "#EUEE", "#Grade12"] + kit.get("hashtags", [])[2:4] + ["#fyp"]))
-    cap = (f"{hook}\nመልሱና ሙሉ ማብራሪያው YouTube ላይ ነው 👉 Matric QA (ሊንኩ bio ላይ)\n"
+    ctas = ["መልሱና ሙሉ ማብራሪያው YouTube ላይ ነው 👉 Matric QA (@Matricexamqa)",
+            "መልሱን ማወቅ ይፈልጋሉ? ሙሉ ትምህርቱ YouTube ላይ ነው 👉 Matric QA",
+            "ሙሉውን ማብራሪያ YouTube ላይ ይመልከቱ 👉 @Matricexamqa",
+            "ትክክለኛው መልስ ከነምክንያቱ YouTube ላይ ነው 👉 Matric QA"]
+    cta = ctas[sum(map(ord, ep)) % len(ctas)]
+    cap = (f"{hook}\n{cta}\n"
            f"YouTube ላይ ፈልጉ፦ Matric QA {subj_am} ጥያቄ {qn}\nመልሳችሁን comment ላይ ጻፉ 👇\n{tags}")
     assert not BANNED.search(cap), cap
     secs = float(sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(out)))
