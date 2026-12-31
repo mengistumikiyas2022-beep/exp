@@ -1,0 +1,162 @@
+{
+ "episode": "2017_maths_social_q10_invertible_det",
+ "series": "2017_maths_social",
+ "question_no": 10,
+ "title_am": "2017 ማትሪክ ሒሳብ (Social) · ጥያቄ 10 — When is a 3×3 matrix invertible? (det = x − 4)",
+ "source": "Grade 12 national (university entrance) exam, Mathematics (Social Science), 2017 E.C., Question 10 — verbatim from the series manifest series/2017_maths_social.json (internal only)",
+ "question": {
+  "n": 10,
+  "stem": "For what value of $x$ is the matrix $\\begin{pmatrix} 1 & 0 & 1 \\\\ 2x+1 & 3 & 0 \\\\ 1 & -1 & x \\end{pmatrix}$ invertible?",
+  "options": {
+   "A": "$\\{x \\in \\mathbb{R}: x \\neq -1\\}$",
+   "B": "$\\{x \\in \\mathbb{R}: x \\neq 4\\}$",
+   "C": "$\\{x \\in \\mathbb{R}: x \\neq 0\\}$",
+   "D": "$\\{x \\in \\mathbb{R}: x \\neq 3\\}$"
+  },
+  "key": null,
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "opts",
+   "pause",
+   "trap",
+   "inv",
+   "row1",
+   "t1",
+   "t3",
+   "det",
+   "zero",
+   "check",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "inv",
+   "tt_det",
+   "zero",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 10 እና ወጥመዱ (Question & trap)",
+  "inv": "Invertible ⇔ det ≠ 0",
+  "row1": "Determinant ማስላት (Cofactor expansion)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "x ≠ −1 · x ≠ 4 · x ≠ 0 · x ≠ 3 — ይህ matrix inverse የሚኖረው መቼ ነው? 🤔",
+   "tts": "ይህ ማትሪክስ ኢንቨርስ የሚኖረው፣ ኤክስ የትኛው ቁጥር ካልሆነ ነው?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ሒሳብ (Social) — ጥያቄ 10። Determinant & inverse!",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ሒሳብ፣ የማኅበራዊ ሳይንስ፣ ጥያቄ ቁጥር አስር።"
+  },
+  "q1": {
+   "sub": "matrix (1 0 1 · 2x+1 3 0 · 1 −1 x) ለየትኛው x invertible ነው?",
+   "tts": "ይህ ሶስት በሶስት ማትሪክስ፣ ለየትኞቹ የኤክስ እሴቶች ኢንቨርቲብል ነው?"
+  },
+  "opts": {
+   "sub": "A x ≠ −1 · B x ≠ 4 · C x ≠ 0 · D x ≠ 3",
+   "tts": "ኤ፣ ኤክስ አሉታዊ አንድ ያልሆነ። ቢ፣ አራት ያልሆነ። ሲ፣ ዜሮ ያልሆነ። ዲ፣ ሶስት ያልሆነ።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (C)፦ diagonal ን ብቻ ማባዛት → 1 · 3 · x → x ≠ 0? ግን matrix ው triangular አይደለም!",
+   "tts": "ወጥመዱ እዚህ ነው። ዋናውን ሰያፍ ብቻ አባዝቶ፣ ኤክስ ዜሮ አይሁን ማለት ቀላል ይመስላል።"
+  },
+  "inv": {
+   "sub": "square matrix invertible ⇔ det ≠ 0",
+   "tts": "ካሬ ማትሪክስ ኢንቨርስ የሚኖረው፣ ዲተርሚናንቱ ዜሮ ካልሆነ ብቻ ነው።"
+  },
+  "row1": {
+   "sub": "በ row 1 እንዘርጋ (cofactor expansion)፦ መሃሉ entry 0 ነው → ሁለት terms ብቻ",
+   "tts": "በመጀመሪያው ረድፍ እንዘርጋው። መሃሉ ዜሮ ስለሆነ፣ ሁለት ተርሞች ብቻ ይቀራሉ።"
+  },
+  "t1": {
+   "sub": "+1 × det(3 0 · −1 x) = 3·x − 0·(−1) = 3x",
+   "tts": "የመጀመሪያው ተርም፣ ሶስት ኤክስ ሲቀነስ ዜሮ፣ ማለትም ሶስት ኤክስ ነው።"
+  },
+  "t3": {
+   "sub": "+1 × det(2x+1 3 · 1 −1) = (2x+1)(−1) − 3·1 = −2x − 4",
+   "tts": "ሶስተኛው ተርም፣ አሉታዊ ሁለት ኤክስ ሲቀነስ አንድ፣ ሲቀነስ ሶስት፣ ማለትም አሉታዊ ሁለት ኤክስ ሲቀነስ አራት ነው።"
+  },
+  "det": {
+   "sub": "det = 3x + (−2x − 4) = x − 4",
+   "tts": "ሲደመሩ፣ ዲተርሚናንቱ ኤክስ ሲቀነስ አራት ይሆናል።"
+  },
+  "zero": {
+   "sub": "x − 4 = 0 ⇔ x = 4 → x = 4 ላይ ብቻ singular (inverse የለውም)",
+   "tts": "ኤክስ አራት ሲሆን፣ ዲተርሚናንቱ ዜሮ ይሆናል። ስለዚህ ኤክስ አራት መሆን የለበትም።"
+  },
+  "check": {
+   "sub": "ማረጋገጫ፦ x = 4 → (1 0 1 · 9 3 0 · 1 −1 4) → det = 1(12) + 1(−9 − 3) = 12 − 12 = 0 ✓",
+   "tts": "እናረጋግጥ። ኤክስ አራት ሲሆን፣ አስራ ሁለት ሲቀነስ አስራ ሁለት፣ ዜሮ ይመጣል።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ B · {x ∈ ℝ : x ≠ 4}",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+  },
+  "why": {
+   "sub": "A ✗ x = −1 → det = −5 · C ✗ x = 0 → det = −4 · D ✗ x = 3 → det = −1 — ሁሉም ≠ 0 (invertible ናቸው)",
+   "tts": "በአሉታዊ አንድ ዲተርሚናንቱ አሉታዊ አምስት ነው። በዜሮ አሉታዊ አራት ነው። በሶስት አሉታዊ አንድ ነው።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ ዜሮ ያለበትን row/column ምረጡ · invertible ⇔ det ≠ 0 · ያገኛችሁትን x መልሳችሁ ፈትሹ",
+   "tts": "የፈተና ምክር። ዜሮ ያለበትን ረድፍ ምረጡ። ከዚያ ያገኛችሁትን እሴት፣ መልሳችሁ አስገብታችሁ ፈትሹ።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ det = x − 4 · x ≠ 4 → B",
+   "tts": "ዲተርሚናንቱ ኤክስ ሲቀነስ አራት ነው፣ ኤክስ አራት መሆን የለበትም። መልሱ ቢ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 11 — የኳስ (sphere) surface area",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ አንድን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 10፦ ይህ matrix ለየትኛው x invertible ነው?",
+   "tts": "ጥያቄ አስር። ይህ ማትሪክስ፣ ለየትኛው ኤክስ ኢንቨርቲብል ነው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_det": {
+   "sub": "row 1፦ det = 1·(3x) + 1·(−2x − 4) = x − 4",
+   "tts": "በመጀመሪያው ረድፍ ስንዘረጋ፣ ዲተርሚናንቱ ኤክስ ሲቀነስ አራት ይሆናል።"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ invertible ⇔ det ≠ 0!",
+   "tts": "አስታውሱ። ዲተርሚናንቱ ዜሮ መሆን የለበትም!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 11 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ አንድ ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

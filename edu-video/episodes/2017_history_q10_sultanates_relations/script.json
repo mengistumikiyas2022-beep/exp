@@ -1,0 +1,151 @@
+{
+ "episode": "2017_history_q10_sultanates_relations",
+ "series": "2017_history",
+ "question_no": 10,
+ "title_am": "2017 ማትሪክ ታሪክ · ጥያቄ 10 — Muslim sultanates: competition and conflict over the trade routes",
+ "source": "Grade 12 national (university entrance) exam, History, 2017 E.C., Question 10 — verbatim from the series manifest series/2017_history.json (internal only)",
+ "question": {
+  "n": 10,
+  "stem": "What was the nature of relation between Muslim Sultanates and other entities in the southern Ethiopia in the medieval period? It characterized by",
+  "options": {
+   "A": "competition and conflict.",
+   "B": "commercial in nature.",
+   "C": "weak and insignificant.",
+   "D": "military alliance over others."
+  },
+  "key": null,
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "opts",
+   "opts2",
+   "pause",
+   "trap",
+   "map",
+   "route",
+   "among",
+   "christian",
+   "climax",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "tt_route",
+   "answer",
+   "why",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 10 እና ወጥመዱ (Question & trap)",
+  "map": "ሱልጣኔቶቹና የንግድ መስመሩ (Sultanates & the trade route)",
+  "among": "ፉክክርና ግጭት (Competition & conflict)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "የደቡብ ሙስሊም ሱልጣኔቶች ግንኙነት፦ ንግድ ብቻ ነበር ወይስ ፉክክርና ግጭት?",
+   "tts": "የደቡብ ሙስሊም ሱልጣኔቶች ግንኙነት፣ ንግድ ብቻ ነበር፣ ወይስ ፉክክርና ግጭት?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ታሪክ — ጥያቄ 10። ጥያቄ በጥያቄ እንቀጥላለን!",
+   "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ታሪክ፣ ጥያቄ ቁጥር አስር። ጥያቄ በጥያቄ እንቀጥላለን።"
+  },
+  "q1": {
+   "sub": "በመካከለኛው ዘመን (medieval period) በሙስሊም ሱልጣኔቶችና በደቡብ ኢትዮጵያ በነበሩ ሌሎች አካላት መካከል የነበረው ግንኙነት ምን አይነት ነበር?",
+   "tts": "በመካከለኛው ዘመን፣ በሙስሊም ሱልጣኔቶችና በሌሎች አካላት መካከል፣ የነበረው ግንኙነት ምን ይመስል ነበር?"
+  },
+  "opts": {
+   "sub": "A · ፉክክርና ግጭት (competition and conflict) · B · የንግድ ባሕርይ ያለው (commercial in nature)",
+   "tts": "ኤ፣ በፉክክርና በግጭት። ቢ፣ በንግድ ባሕርይ።"
+  },
+  "opts2": {
+   "sub": "C · ደካማና ትርጉም የለሽ (weak and insignificant) · D · በሌሎች ላይ የጦር ኅብረት (military alliance)",
+   "tts": "ሲ፣ ደካማና ትርጉም የለሽ። ዲ፣ በሌሎች ላይ የተፈጠረ የጦር ኅብረት።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (B)፦ ሱልጣኔቶቹ በንግድ ሀብታም ነበሩ — ግን ንግዱ ራሱ የፉክክሩ ምክንያት ነበር",
+   "tts": "ወጥመዱ፣ ቢ ነው። ሱልጣኔቶቹ በንግድ ሀብታም ነበሩ። ግን ንግዱ ራሱ፣ የፉክክሩ ምክንያት ነበር።"
+  },
+  "map": {
+   "sub": "ሱልጣኔቶቹ፦ ሸዋ · ይፋት · ደዋሮ · ባሌ · ሐድያ · ፈጠጋር · አዳል",
+   "tts": "ሱልጣኔቶቹ፣ ሸዋ፣ ይፋት፣ ደዋሮ፣ ባሌ፣ ሐድያና አዳል ነበሩ።"
+  },
+  "route": {
+   "sub": "ሁሉም ከዘይላ (Zeila) ወደ መሐል አገር በሚወስደው የንግድ መስመር ላይ ነበሩ",
+   "tts": "ሁሉም፣ ከዘይላ ወደ መሐል አገር በሚወስደው፣ የንግድ መስመር ላይ ነበሩ።"
+  },
+  "among": {
+   "sub": "በራሳቸው መካከል ፉክክር፦ በ1285 (እ.ኤ.አ.) የይፋት ሱልጣኔት የሸዋን ሱልጣኔት ተቆጣጠረ",
+   "tts": "በራሳቸውም መካከል ተፎካከሩ። ለምሳሌ፣ ይፋት የሸዋን ሱልጣኔት ተቆጣጠረ።"
+  },
+  "christian": {
+   "sub": "ከክርስቲያን መንግሥቱ ጋር፦ የንግድ መስመሩንና ግብሩን ለመቆጣጠር ተደጋጋሚ ጦርነት (ዐምደ ጽዮን · ዳዊት · ዘርዓ ያዕቆብ)",
+   "tts": "ከክርስቲያን መንግሥቱ ጋርም፣ የንግድ መስመሩን ለመቆጣጠር፣ ተደጋጋሚ ጦርነት ተካሄደ።"
+  },
+  "climax": {
+   "sub": "ፉክክሩ በ16ኛው ክፍለ ዘመን በአዳሉ ኢማም አሕመድ (ግራኝ) ጦርነት ጫፍ ደረሰ",
+   "tts": "ይህ ፉክክር፣ በአስራ ስድስተኛው ክፍለ ዘመን፣ በኢማም አሕመድ ጦርነት ጫፍ ደረሰ።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ A · competition and conflict",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+  },
+  "why": {
+   "sub": "B ✗ ንግድ የፉክክሩ ምክንያት እንጂ የግንኙነቱ ባሕርይ አልነበረም · C ✗ ሱልጣኔቶቹ ጠንካራና ሀብታም ነበሩ · D ✗ ቋሚ ኅብረት አልነበረም — እርስ በርስም ይዋጉ ነበር",
+   "tts": "ንግዱ ምክንያቱ እንጂ ባሕርዩ አልነበረም። ሱልጣኔቶቹ ጠንካራና ሀብታም ነበሩ። እርስ በርስም ይዋጉ ነበር።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ 'nature of relation' ሲጠየቅ — ምክንያቱን (trade) ሳይሆን ባሕርዩን (conflict) ፈልጉ",
+   "tts": "የፈተና ምክር። ንግዱ ምክንያቱ ነው። ጥያቄው ግን፣ የግንኙነቱን ባሕርይ ይጠይቃል።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ የዘይላ የንግድ መስመር → ፉክክር → ግጭት → A",
+   "tts": "የንግድ መስመሩ ተፈላጊ ነበር። ይህ ፉክክርን ወለደ። ፉክክሩ ግጭት ሆነ፣ መልሱ ኤ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 11",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ አንድን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 10፦ የሙስሊም ሱልጣኔቶች ግንኙነት ምን ይመስል ነበር?",
+   "tts": "ጥያቄ አስር። የሙስሊም ሱልጣኔቶች ግንኙነት፣ ምን ይመስል ነበር?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_route": {
+   "sub": "የዘይላ የንግድ መስመር = ሽልማቱ → ሱልጣኔቶቹና የክርስቲያን መንግሥቱ ተፎካከሩ፣ ተዋጉም",
+   "tts": "የንግድ መስመሩ ሽልማቱ ነበር። ለእሱ ሲሉ ተፎካከሩ፣ ተዋጉም!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 11 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ አንድ ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

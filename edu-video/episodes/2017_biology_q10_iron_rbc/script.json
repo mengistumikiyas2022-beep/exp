@@ -1,0 +1,147 @@
+{
+ "episode": "2017_biology_q10_iron_rbc",
+ "series": "2017_biology",
+ "question_no": 10,
+ "title_am": "2017 ማትሪክ ባዮሎጂ · ጥያቄ 10 — Iron, hemoglobin and red blood cells",
+ "source": "Grade 12 national (university entrance) exam, Biology, 2017 E.C., Question 10 — verbatim from the series manifest series/2017_biology.json (internal only)",
+ "question": {
+  "n": 10,
+  "stem": "If your body cannot make enough red blood cells, which one of the following mineral-rich foods can correct this problem?",
+  "options": {
+   "A": "Iron-rich food",
+   "B": "Calcium-rich food",
+   "C": "Iodine-rich food",
+   "D": "Sodium-rich food"
+  },
+  "key": "A",
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "q2",
+   "opts",
+   "pause",
+   "trap",
+   "rbc",
+   "heme",
+   "anemia",
+   "foods",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "rbc",
+   "heme",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 10 እና ወጥመዱ (Question & trap)",
+  "rbc": "Hemoglobin እና iron",
+  "anemia": "የደም ማነስ እና ምግቦች (Anaemia & foods)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "ቀይ የደም ሴሎች ሲያንሱ — iron ወይስ calcium? 🩸",
+   "tts": "ሰውነታችን በቂ ቀይ የደም ሴሎች ካልሰራ፣ የሚያስፈልገው አይረን ነው ወይስ ካልሲየም?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ባዮሎጂ — ጥያቄ 10። Minerals & red blood cells!",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ባዮሎጂ፣ ጥያቄ ቁጥር አስር።"
+  },
+  "q1": {
+   "sub": "ሰውነታችሁ በቂ ቀይ የደም ሴሎች (red blood cells) መስራት ካልቻለ…",
+   "tts": "ሰውነታችሁ በቂ ቀይ የደም ሴሎችን መስራት ካልቻለ፣"
+  },
+  "q2": {
+   "sub": "ችግሩን የሚያስተካክለው የትኛው ማዕድን (mineral) የበዛበት ምግብ ነው?",
+   "tts": "ችግሩን የሚያስተካክለው፣ የትኛው ማዕድን የበዛበት ምግብ ነው?"
+  },
+  "opts": {
+   "sub": "A Iron-rich food · B Calcium-rich food · C Iodine-rich food · D Sodium-rich food",
+   "tts": "ኤ፣ አይረን የበዛበት ምግብ። ቢ፣ ካልሲየም የበዛበት። ሲ፣ አዮዲን የበዛበት። ዲ፣ ሶዲየም የበዛበት።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (B)፦ red blood cells የሚሰሩት bone marrow (የአጥንት መቅኒ) ውስጥ ነው — ታዲያ calcium ነው? 🦴",
+   "tts": "ወጥመዱ እዚህ ነው። ቀይ የደም ሴሎች የሚሰሩት በአጥንት መቅኒ ውስጥ ነው። ታዲያ ካልሲየም ነው?"
+  },
+  "rbc": {
+   "sub": "እያንዳንዱ red blood cell በ hemoglobin የተሞላ ነው — oxygen ን የሚሸከመው ፕሮቲን",
+   "tts": "እያንዳንዱ ቀይ የደም ሴል፣ በሂሞግሎቢን የተሞላ ነው። ኦክሲጅንን የሚሸከመው እሱ ነው።"
+  },
+  "heme": {
+   "sub": "1 hemoglobin = 4 heme groups · በእያንዳንዱ heme መሃል 1 Fe²⁺ (iron) → 1 O₂ ይይዛል",
+   "tts": "በሂሞግሎቢን ውስጥ፣ አራት የሂም ክፍሎች አሉ። በእያንዳንዳቸው መሃል ያለው አይረን፣ ኦክሲጅንን ይይዛል።"
+  },
+  "anemia": {
+   "sub": "iron ሲጎድል → በቂ hemoglobin አይሰራም → ቀይ የደም ሴሎች ያንሳሉ = iron-deficiency anaemia (የደም ማነስ)",
+   "tts": "አይረን ሲጎድል፣ በቂ ሂሞግሎቢን አይሰራም። ይህ የደም ማነስ ነው፣ አኒሚያ ይባላል።"
+  },
+  "foods": {
+   "sub": "iron የበዛባቸው ምግቦች፦ ጉበት · ቀይ ስጋ · ምስር · ባቄላ · ጤፍ · ቆስጣ (spinach)",
+   "tts": "አይረን የበዛባቸው ምግቦች፣ ጉበት፣ ቀይ ስጋ፣ ምስር፣ ባቄላ፣ ጤፍና ቆስጣ ናቸው።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ A · Iron-rich food",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+  },
+  "why": {
+   "sub": "B ✗ calcium → አጥንት፣ ጥርስ፣ blood clotting · C ✗ iodine → thyroid hormone (goitre) · D ✗ sodium → የፈሳሽ ሚዛን፣ nerves",
+   "tts": "ካልሲየም ለአጥንትና ለጥርስ ነው። አዮዲን ለታይሮይድ ሆርሞን ነው። ሶዲየም ለፈሳሽ ሚዛንና ለነርቭ ነው።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ ማዕድኑን ከሥራው ጋር አጣምሩ · Fe → ደም · Ca → አጥንት · I → thyroid · Na → ፈሳሽ",
+   "tts": "የፈተና ምክር። እያንዳንዱን ማዕድን፣ ከሥራው ጋር አጣምሩ። አይረን ለደም፣ ካልሲየም ለአጥንት።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ red blood cell → hemoglobin → iron → A",
+   "tts": "ቀይ የደም ሴል ሂሞግሎቢን ይዟል፣ ሂሞግሎቢን አይረን ይፈልጋል። መልሱ ኤ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 11 — scientific names እንዴት ይጻፋሉ?",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ አንድን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 10፦ ቀይ የደም ሴሎች ሲያንሱ የትኛው ማዕድን ያስፈልጋል?",
+   "tts": "ጥያቄ አስር። ቀይ የደም ሴሎች ሲያንሱ፣ የትኛው ማዕድን ያስፈልጋል?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ iron → hemoglobin → ቀይ የደም ሴሎች!",
+   "tts": "አስታውሱ። አይረን ከሌለ፣ በቂ ሂሞግሎቢን የለም!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 11 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ አንድ ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

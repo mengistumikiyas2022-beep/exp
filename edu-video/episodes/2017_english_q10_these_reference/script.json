@@ -1,0 +1,152 @@
+{
+ "episode": "2017_english_q10_these_reference",
+ "series": "2017_english",
+ "question_no": 10,
+ "title_am": "2017 ማትሪክ እንግሊዝኛ · ጥያቄ 10 — What 'These' refers to (poor agricultural practices)",
+ "source": "Grade 12 national (university entrance) exam, English, 2017 E.C., Question 10 — verbatim from the series manifest series/2017_english.json (internal only)",
+ "question": {
+  "n": 10,
+  "stem": "What does 'These' in paragraph 2 refer to?",
+  "options": {
+   "A": "soil conservation",
+   "B": "preservation of forests",
+   "C": "improper terracing",
+   "D": "poor agricultural practices"
+  },
+  "key": null,
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "optAB",
+   "optCD",
+   "pause",
+   "trap",
+   "plural",
+   "count",
+   "swap",
+   "examples",
+   "umbrella",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "plural",
+   "count",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 10 እና ወጥመዱ (Question & trap)",
+  "plural": "ደንብ 1፦ Singular ወይስ plural?",
+  "swap": "ደንብ 2፦ ተኩትና ፈትሹ (Substitute & check)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "'These' — አንድ ነገርን ነው ወይስ ብዙ ነገሮችን የሚያመለክተው? 🤔",
+   "tts": "ዚዝ የሚለው ቃል፣ አንድ ነገርን ነው ወይስ ብዙ ነገሮችን የሚያመለክተው?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ እንግሊዝኛ — ጥያቄ 10",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ እንግሊዝኛ፣ ጥያቄ ቁጥር አስር።"
+  },
+  "q1": {
+   "sub": "አዲስ ምንባብ — ስለ soil erosion (የአፈር መሸርሸር) እና ደኖች። በአንቀጽ 2 'These' ምንን ያመለክታል (refer to)?",
+   "tts": "አዲስ ምንባብ፣ ስለ አፈር መሸርሸርና ስለ ደኖች። በአንቀጽ ሁለት፣ ዚዝ የሚለው ቃል ምንን ያመለክታል?"
+  },
+  "optAB": {
+   "sub": "A · soil conservation  ·  B · preservation of forests",
+   "tts": "ኤ፣ የአፈር ጥበቃ። ቢ፣ የደኖች ጥበቃ።"
+  },
+  "optCD": {
+   "sub": "C · improper terracing  ·  D · poor agricultural practices",
+   "tts": "ሲ፣ የተሳሳተ የእርከን አሰራር። ዲ፣ ደካማ የግብርና ልምዶች።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ፦ አራቱም ምርጫዎች ከምንባቡ ርዕስ ጋር ይገናኛሉ — ግን 'These' ን የሚተካው የትኛው ነው?",
+   "tts": "ወጥመዱ እዚህ ነው። አራቱም ምርጫዎች ከምንባቡ ርዕስ ጋር ይገናኛሉ። ግን ዚዝን የሚተካው የትኛው ነው?"
+  },
+  "plural": {
+   "sub": "ደንብ 1፦ 'These' = plural (ብዙ ቁጥር) pronoun → የሚያመለክተውም plural noun መሆን አለበት",
+   "tts": "የመጀመሪያው ደንብ። ዚዝ ብዙ ቁጥር ነው። ስለዚህ የሚያመለክተውም፣ ብዙ ቁጥር ያለው ስም መሆን አለበት።"
+  },
+  "count": {
+   "sub": "conservation (1) · preservation (1) · terracing (1) · practices (ብዙ ✓)",
+   "tts": "ኮንሰርቬሽን አንድ ነው። ፕሪዘርቬሽንና ቴራሲንግም አንድ ናቸው። ፕራክቲሰስ ግን ብዙ ቁጥር ነው።"
+  },
+  "swap": {
+   "sub": "ደንብ 2፦ 'These' ን በመልሱ ተኩትና ዓረፍተ ነገሩን እንደገና አንብቡት — ትርጉም ይሰጣል?",
+   "tts": "ሁለተኛው ደንብ። ዚዝን በመልሱ ተኩትና፣ ዓረፍተ ነገሩን እንደገና አንብቡት። ትርጉም ከሰጠ ትክክል ነው።"
+  },
+  "examples": {
+   "sub": "cultivating easily eroded hillsides · improper terracing → ምሳሌዎች ናቸው፤ ሁለቱም poor agricultural practices ናቸው",
+   "tts": "ተዳፋት ቦታዎችን ማረስና የተሳሳተ እርከን፣ ሁለቱም የደካማ ግብርና ልምዶች ምሳሌዎች ናቸው።"
+  },
+  "umbrella": {
+   "sub": "'These' = poor agricultural practices — ምሳሌዎቹን ሁሉ የሚጠቀልለው plural ስም",
+   "tts": "ስለዚህ ዚዝ፣ ሁሉንም ምሳሌዎች የሚጠቀልለውን፣ ደካማ የግብርና ልምዶችን ያመለክታል።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ D · poor agricultural practices",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ዲ ነው።"
+  },
+  "why": {
+   "sub": "A ✗ soil conservation — singular · B ✗ preservation of forests — singular · C ✗ improper terracing — singular፣ አንድ ምሳሌ ብቻ",
+   "tts": "የአፈር ጥበቃ ነጠላ ቁጥር ነው። የደን ጥበቃም ነጠላ ቁጥር ነው። የተሳሳተ እርከን አንድ ምሳሌ ብቻ ነው።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ reference ጥያቄ → ቁጥሩን (singular/plural) አዛምዱ · ወደ ኋላ አንብቡ · ተኩትና ፈትሹ",
+   "tts": "የፈተና ምክር። ቁጥሩን አዛምዱ፣ ወደ ኋላ አንብቡ፣ ተኩትና ፈትሹ።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ 'These' = plural · plural የሆነው ምርጫ አንድ ብቻ · poor agricultural practices → D",
+   "tts": "ዚዝ ብዙ ቁጥር ነው፣ ብዙ ቁጥር ያለው ምርጫ አንድ ብቻ ነው። መልሱ ዲ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 11 — 'desolation' ማለት ምን ማለት ነው?",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ አንድን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 10፦ በአንቀጽ 2 'These' ምንን ያመለክታል?",
+   "tts": "ጥያቄ አስር። በአንቀጽ ሁለት፣ ዚዝ ምንን ያመለክታል?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ These / Those → plural ስም ፈልጉ!",
+   "tts": "አስታውሱ። ዚዝ ብዙ ቁጥር ነው፣ ብዙ ቁጥር ያለው ስም ፈልጉ!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 11 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ አንድ ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

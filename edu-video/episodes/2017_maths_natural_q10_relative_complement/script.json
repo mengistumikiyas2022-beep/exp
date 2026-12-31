@@ -1,0 +1,157 @@
+{
+ "episode": "2017_maths_natural_q10_relative_complement",
+ "series": "2017_maths_natural",
+ "question_no": 10,
+ "title_am": "2017 ማትሪክ ሒሳብ (Natural) · ጥያቄ 10 — Relative complement B \\ A of intervals",
+ "source": "Grade 12 national (university entrance) exam, Mathematics (Natural Science), 2017 E.C., Question 10 — verbatim from the series manifest series/2017_maths_natural.json (internal only)",
+ "question": {
+  "n": 10,
+  "stem": "Let $A = \\{x|1 \\leq x \\leq 10\\}$ and $B = \\{x|-1 \\leq x \\leq 10\\}$ be two sets of real numbers. What is the relative complement of $A$ with respect to $B$?",
+  "options": {
+   "A": "$\\{x|-1 \\leq x \\leq 0\\}$",
+   "B": "$\\emptyset$",
+   "C": "$\\{x|-1 \\leq x \\leq 1\\}$",
+   "D": "$\\{x|-1 \\leq x < 1\\}$"
+  },
+  "key": "D",
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "q2",
+   "opts1",
+   "opts2",
+   "pause",
+   "trap",
+   "define",
+   "line",
+   "remove",
+   "endpoint",
+   "result",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "remove",
+   "endpoint",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 10 እና ወጥመዱ (Question & trap)",
+  "define": "Relative complement ምንድን ነው?",
+  "line": "Number line ላይ (On the number line)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "B ውስጥ A ን ስናወጣ — x = 1 ይቀራል ወይስ ይወጣል? 🤔",
+   "tts": "ከስብስብ ቢ ውስጥ ስብስብ ኤን ስናወጣ፣ ቁጥር አንድ ይቀራል ወይስ ይወጣል?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ሒሳብ (Natural) — ጥያቄ 10። Relative complement!",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ሒሳብ፣ የተፈጥሮ ሳይንስ፣ ጥያቄ ቁጥር አስር።"
+  },
+  "q1": {
+   "sub": "A = {x | 1 ≤ x ≤ 10} እና B = {x | −1 ≤ x ≤ 10} የ real numbers ስብስቦች ናቸው።",
+   "tts": "ስብስብ ኤ ከአንድ እስከ አስር፣ ስብስብ ቢ ደግሞ ከአሉታዊ አንድ እስከ አስር ያሉ ሪል ቁጥሮች ናቸው።"
+  },
+  "q2": {
+   "sub": "የ A relative complement ከ B አንጻር (with respect to B) ምንድን ነው?",
+   "tts": "የስብስብ ኤ ሬላቲቭ ኮምፕሊመንት፣ ከስብስብ ቢ አንጻር ምንድን ነው?"
+  },
+  "opts1": {
+   "sub": "A {x | −1 ≤ x ≤ 0} · B ∅",
+   "tts": "ምርጫ ኤ፣ ከአሉታዊ አንድ እስከ ዜሮ። ምርጫ ቢ፣ ባዶ ስብስብ።"
+  },
+  "opts2": {
+   "sub": "C {x | −1 ≤ x ≤ 1} · D {x | −1 ≤ x < 1}",
+   "tts": "ምርጫ ሲ፣ ከአሉታዊ አንድ እስከ አንድ፣ አንድን ጨምሮ። ምርጫ ዲ፣ አንድን ሳይጨምር።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ፦ C እና D የሚለያዩት በአንድ ምልክት ብቻ ነው — ≤ 1 ወይስ < 1?",
+   "tts": "ወጥመዱ እዚህ ነው። ሲ እና ዲ የሚለያዩት፣ በአንድ ምልክት ብቻ ነው። ቁጥር አንድ ይካተታል ወይስ አይካተትም?"
+  },
+  "define": {
+   "sub": "relative complement of A with respect to B = B \\ A = {x | x ∈ B እና x ∉ A}",
+   "tts": "የኤ ሬላቲቭ ኮምፕሊመንት ከቢ አንጻር፣ ቢ ውስጥ ያሉ፣ ግን ኤ ውስጥ የሌሉ አባላት ናቸው።"
+  },
+  "line": {
+   "sub": "number line፦ B = [−1, 10] · A = [1, 10] · ሁለቱም ጫፎች ተዘግተዋል (●)",
+   "tts": "በቁጥር መስመር ላይ እናሳያቸው። ቢ ከአሉታዊ አንድ እስከ አስር፣ ኤ ከአንድ እስከ አስር ነው።"
+  },
+  "remove": {
+   "sub": "A ን ከ B ላይ እናንሳ → የሚቀረው ከ −1 እስከ 1 ያለው ቁራጭ ብቻ",
+   "tts": "ኤን ከቢ ላይ ስናነሳ፣ ከአሉታዊ አንድ እስከ አንድ ያለው ቁራጭ ብቻ ይቀራል።"
+  },
+  "endpoint": {
+   "sub": "x = 1፦ 1 ≤ 1 → 1 ∈ A → አብሮ ይወጣል (○) · x = −1፦ −1 ∉ A → ይቀራል (●)",
+   "tts": "ግን ቁጥር አንድ፣ ኤ ውስጥ ነው፣ ስለዚህ አብሮ ይወጣል። አሉታዊ አንድ ግን ኤ ውስጥ ስለሌለ ይቀራል።"
+  },
+  "result": {
+   "sub": "B \\ A = {x | −1 ≤ x < 1} = [−1, 1)",
+   "tts": "ስለዚህ መልሱ፣ ከአሉታዊ አንድ ጀምሮ፣ ከአንድ በታች ያሉ ቁጥሮች ናቸው።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ D · {x | −1 ≤ x < 1}",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ዲ ነው።"
+  },
+  "why": {
+   "sub": "A ✗ በ 0 እና 1 መካከል ያሉት (እንደ 0.5) ጎድለዋል · B ✗ ∅ = A \\ B (A ⊂ B) · C ✗ 1 ∈ A ስለሆነ መውጣት አለበት",
+   "tts": "ምርጫ ኤ ከዜሮ እስከ አንድ ያሉትን ይረሳል። ባዶ ስብስብ ኤ ሲቀነስ ቢ ነው። ምርጫ ሲ አንድን ያስገባል።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ B \\ A → ከ B ጀምሩ፣ A ን አውጡ · ጫፎቹን (endpoints) አንድ በአንድ ፈትሹ",
+   "tts": "የፈተና ምክር። ከቢ ጀምሩ፣ ኤን አውጡ። ከዚያ ጫፎቹን አንድ በአንድ ፈትሹ።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ B ውስጥ ያሉ፣ A ውስጥ የሌሉ · 1 ∈ A → ይወጣል · [−1, 1) → D",
+   "tts": "ቢ ውስጥ ያሉ ግን ኤ ውስጥ የሌሉ፣ አንድ ኤ ውስጥ ስለሆነ ይወጣል። መልሱ ዲ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 11 — local minimum እና local maximum",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ አንድን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 10፦ A = [1, 10] · B = [−1, 10] → B \\ A ምንድን ነው?",
+   "tts": "ጥያቄ አስር። ከቢ ውስጥ ኤን ስናወጣ፣ ምን ይቀራል?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ ጫፉ A ውስጥ ካለ → ከ B \\ A ይወጣል (○)!",
+   "tts": "አስታውሱ። ጫፉ ኤ ውስጥ ካለ፣ አብሮ ይወጣል!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 11 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ አንድ ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

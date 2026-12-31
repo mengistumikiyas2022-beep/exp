@@ -1,0 +1,157 @@
+{
+ "episode": "2017_sat_q10_subordinate",
+ "series": "2017_sat",
+ "question_no": 10,
+ "title_am": "2017 ማትሪክ SAT · ጥያቄ 10 — SUBORDINATE: synonym is Inferior (not Superior!)",
+ "source": "Grade 12 national (university entrance) exam, SAT, 2017 E.C., Question 10 — verbatim from the series manifest series/2017_sat.json (internal only)",
+ "question": {
+  "n": 10,
+  "stem": "SUBORDINATE",
+  "options": {
+   "A": "Soldier",
+   "B": "Inferior",
+   "C": "Superior",
+   "D": "Retainer"
+  },
+  "key": "B",
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook1",
+   "hook2",
+   "intro",
+   "q1",
+   "opts",
+   "pause",
+   "trap",
+   "split",
+   "meaning",
+   "example",
+   "ladder",
+   "retainer",
+   "answer",
+   "whynot",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook1",
+   "tt_q",
+   "opts",
+   "tt_pause",
+   "tt_split",
+   "tt_test",
+   "answer",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook1": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 10 (Question)",
+  "trap": "ወጥመዱ (The trap)",
+  "split": "ቃሉን መክፈል (SUB + ORDIN)",
+  "ladder": "የደረጃ መሰላል (Rank ladder)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+ },
+ "cues": {
+  "hook1": {
+   "sub": "SUBORDINATE — Inferior ነው ወይስ Superior?",
+   "tts": "ሰቦርዲኔት፣ ኢንፊሪየር ነው፣ ወይስ ሱፒሪየር?"
+  },
+  "hook2": {
+   "sub": "ሁለቱም ቃላት በአማራጮቹ ውስጥ አሉ — አንዱ ተመሳሳይ፣ ሌላው ተቃራኒ። ጥያቄው የሚፈልገው የትኛውን ነው?",
+   "tts": "ሁለቱም በአማራጮቹ ውስጥ አሉ። አንዱ ተመሳሳይ ነው፣ ሌላው ደግሞ ተቃራኒ። ጥያቄው የሚፈልገው የትኛውን ነው?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ SAT — ጥያቄ 10። ጥያቄ በጥያቄ እንፈታለን!",
+   "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኤስ ኤ ቲ፣ ጥያቄ ቁጥር አስር። ጥያቄ በጥያቄ እንፈታለን።"
+  },
+  "q1": {
+   "sub": "ለ SUBORDINATE በትርጉም በጣም የሚቀርበውን ቃል (synonym · closest in meaning) ምረጡ",
+   "tts": "ሰቦርዲኔት ለሚለው ቃል፣ በትርጉም በጣም የሚቀርበውን ቃል ምረጡ።"
+  },
+  "opts": {
+   "sub": "A Soldier · B Inferior · C Superior · D Retainer",
+   "tts": "ኤ፣ ሶልጀር። ቢ፣ ኢንፊሪየር። ሲ፣ ሱፒሪየር። ዲ፣ ሪቴይነር።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (C)፦ ባለፉት ሁለት ጥያቄዎች ተቃራኒ ፈልገን ነበር — Superior ግን የ SUBORDINATE ተቃራኒ ነው",
+   "tts": "ወጥመዱ፣ ሲ ነው። ባለፉት ሁለት ጥያቄዎች፣ ተቃራኒ ፈልገን ነበር። ሱፒሪየር ግን፣ የሰቦርዲኔት ተቃራኒ ነው።"
+  },
+  "split": {
+   "sub": "ቃሉን እንክፈለው፦ SUB (በታች · under) + ORDIN (ደረጃ · order · rank) + -ATE",
+   "tts": "ቃሉን እንክፈለው። ሰብ፣ በታች ማለት ነው። ኦርዲን ደግሞ፣ ደረጃ ማለት ነው።"
+  },
+  "meaning": {
+   "sub": "SUBORDINATE = በደረጃ ዝቅ ያለ · የበታች (lower in rank)",
+   "tts": "ስለዚህ፣ ሰቦርዲኔት ማለት፣ በደረጃ ዝቅ ያለ፣ የበታች ማለት ነው።"
+  },
+  "example": {
+   "sub": "ምሳሌ፦ 'The manager gave tasks to the subordinates.' = አለቃው ለበታቾቹ ሥራ ሰጠ",
+   "tts": "ለምሳሌ፣ አለቃው ለበታቾቹ ሥራ ሰጠ። እነዚህ በታቾች፣ ሰቦርዲኔቶች ናቸው።"
+  },
+  "ladder": {
+   "sub": "የደረጃ መሰላል፦ SUPERIOR ↑ የበላይ · SUBORDINATE ↓ = INFERIOR ↓ የበታች",
+   "tts": "በደረጃ መሰላል ላይ፣ ሱፒሪየር ከላይ ነው። ሰቦርዲኔትና ኢንፊሪየር፣ ሁለቱም ከታች ናቸው።"
+  },
+  "retainer": {
+   "sub": "Retainer = የመኳንንት አገልጋይ ወይም ተከታይ — የበታች ሰው አይነት ነው፣ ግን ትርጉሙ ጠባብ ነው",
+   "tts": "ሪቴይነር፣ የመኳንንት አገልጋይ ወይም ተከታይ ነው። የበታች ሰው አይነት ቢሆንም፣ ትርጉሙ ጠባብ ነው።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ B · Inferior",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+  },
+  "whynot": {
+   "sub": "A Soldier ✗ ሙያ እንጂ ደረጃ አይደለም · C Superior ✗ ተቃራኒው ነው · D Retainer ✗ አንድ አይነት አገልጋይ ብቻ",
+   "tts": "ሶልጀር ሙያ እንጂ ደረጃ አይደለም። ሱፒሪየር ተቃራኒው ነው። ሪቴይነር አንድ አይነት አገልጋይ ብቻ ነው።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ መመሪያውን አንብቡ — synonym ከሆነ Inferior · opposite ከሆነ Superior",
+   "tts": "የፈተና ምክር። መመሪያውን አንብቡ። ተመሳሳይ ከተጠየቀ ኢንፊሪየር፣ ተቃራኒ ከተጠየቀ ሱፒሪየር ነው።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ SUB = በታች · SUBORDINATE = የበታች · ተመሳሳዩ Inferior",
+   "tts": "ሰብ፣ በታች ነው። ሰቦርዲኔት፣ የበታች ማለት ነው። ተመሳሳዩ፣ ኢንፊሪየር ነው።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 11",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ አንድን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "2017 ማትሪክ SAT ጥያቄ 10፦ SUBORDINATE — በትርጉም የሚቀርበው (synonym)?",
+   "tts": "ጥያቄ አስር። ለሰቦርዲኔት፣ በትርጉም የሚቀርበው የትኛው ነው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_split": {
+   "sub": "SUB (በታች) → SUBORDINATE = የበታች (lower in rank)",
+   "tts": "ሰብ ማለት በታች ነው። ሰቦርዲኔት፣ የበታች ማለት ነው!"
+  },
+  "tt_test": {
+   "sub": "Superior = ተቃራኒ ✗ · Soldier ✗ · Retainer ✗ · Inferior = የበታች ✓",
+   "tts": "ሱፒሪየር ተቃራኒው ነው። ተመሳሳዩ ግን ኢንፊሪየር፣ የበታች ነው!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 11 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ አንድ ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "episode": "2017_chemistry_q10_5s_quantum",
+ "series": "2017_chemistry",
+ "question_no": 10,
+ "title_am": "2017 ማትሪክ ኬሚስትሪ · ጥያቄ 10 — Quantum numbers of a 5s orbital",
+ "source": "Grade 12 national (university entrance) exam, Chemistry, 2017 E.C., Question 10 — verbatim from the series manifest series/2017_chemistry.json (internal only)",
+ "question": {
+  "n": 10,
+  "stem": "What are the quantum numbers for the 5s orbital?",
+  "options": {
+   "A": "$n=5,\\ l=0,\\ m_l=0,\\ m_s=\\pm\\frac{1}{2}$",
+   "B": "$n=5,\\ l=2,\\ m_l=-2,\\ m_s=\\pm\\frac{1}{2}$",
+   "C": "$n=5,\\ l=1,\\ m_l=-2,\\ m_s=\\pm\\frac{1}{2}$",
+   "D": "$n=5,\\ l=0,\\ m_l=-1,\\ m_s=\\pm\\frac{1}{2}$"
+  },
+  "key": "A",
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "opts1",
+   "opts2",
+   "pause",
+   "trap",
+   "n_shell",
+   "l_shape",
+   "ml_range",
+   "sphere",
+   "ms_spin",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "l_shape",
+   "ml_range",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 10 እና ወጥመዱ (Question & trap)",
+  "n_shell": "n እና l (Shell & subshell)",
+  "ml_range": "m_l እና m_s",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "5s orbital፦ l = 0 ወይስ l = 2? m_l = 0 ወይስ −1? 🤔",
+   "tts": "ለአምስት ኤስ ኦርቢታል፣ የሚሰራው የትኛው የኤልና የኤም ኤል ጥምረት ነው?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ኬሚስትሪ — ጥያቄ 10። Quantum numbers!",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ኬሚስትሪ፣ ጥያቄ ቁጥር አስር።"
+  },
+  "q1": {
+   "sub": "ለ 5s orbital ትክክለኛዎቹ quantum numbers የትኞቹ ናቸው?",
+   "tts": "ለአምስት ኤስ ኦርቢታል፣ ትክክለኛዎቹ ኳንተም ቁጥሮች የትኞቹ ናቸው?"
+  },
+  "opts1": {
+   "sub": "A n = 5, l = 0, m_l = 0 · B n = 5, l = 2, m_l = −2",
+   "tts": "ኤ፣ ኤን አምስት፣ ኤል ዜሮ፣ ኤም ኤል ዜሮ። ቢ፣ ኤን አምስት፣ ኤል ሁለት፣ ኤም ኤል አሉታዊ ሁለት።"
+  },
+  "opts2": {
+   "sub": "C n = 5, l = 1, m_l = −2 · D n = 5, l = 0, m_l = −1 · (m_s = ±½ በአራቱም)",
+   "tts": "ሲ፣ ኤን አምስት፣ ኤል አንድ፣ ኤም ኤል አሉታዊ ሁለት። ዲ፣ ኤን አምስት፣ ኤል ዜሮ፣ ኤም ኤል አሉታዊ አንድ።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (D)፦ n = 5 እና l = 0 ትክክል ይመስላሉ — ግን m_l = −1 ከ l = 0 ጋር ይሄዳል?",
+   "tts": "ወጥመዱ እዚህ ነው። ዲ፣ ኤል ዜሮ ብሎ በትክክል ይጀምራል። ግን ኤም ኤል አሉታዊ አንድ መሆን ይችላል?"
+  },
+  "n_shell": {
+   "sub": "n = principal quantum number (shell) · 5s → n = 5",
+   "tts": "ኤን፣ ዋናው ኳንተም ቁጥር ነው፣ የሼሉን ደረጃ ይነግረናል። አምስት ኤስ ማለት፣ ኤን አምስት ነው።"
+  },
+  "l_shape": {
+   "sub": "l = subshell (ቅርጽ) · s → 0 · p → 1 · d → 2 · f → 3",
+   "tts": "ኤል፣ የሰብሼሉን ዓይነት ይነግረናል። ኤስ ዜሮ፣ ፒ አንድ፣ ዲ ሁለት፣ ኤፍ ሶስት ነው።"
+  },
+  "ml_range": {
+   "sub": "m_l = −l … 0 … +l · l = 0 → m_l = 0 ብቻ · l = 1 → −1, 0, +1",
+   "tts": "ኤም ኤል፣ ከአሉታዊ ኤል እስከ አዎንታዊ ኤል ይሄዳል። ኤል ዜሮ ሲሆን፣ ኤም ኤል ዜሮ ብቻ ነው።"
+  },
+  "sphere": {
+   "sub": "ለዚህ ነው s subshell አንድ ብቻ (sphere ቅርጽ ያለው) orbital ያለው",
+   "tts": "ለዚህ ነው፣ የኤስ ሰብሼል፣ ክብ ቅርጽ ያለው አንድ ኦርቢታል ብቻ ያለው።"
+  },
+  "ms_spin": {
+   "sub": "m_s = +½ ወይም −½ · የ electron spin — ለማንኛውም orbital",
+   "tts": "ኤም ኤስ ደግሞ፣ የኤሌክትሮኑ ስፒን ነው። አዎንታዊ ወይም አሉታዊ ግማሽ ይሆናል።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ A · n = 5, l = 0, m_l = 0, m_s = ±½",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+  },
+  "why": {
+   "sub": "B ✗ l = 2 = d subshell (5d) · C ✗ l = 1 → m_l −1, 0, +1 ብቻ · D ✗ l = 0 → m_l = 0 ብቻ",
+   "tts": "ኤል ሁለት የዲ ሰብሼል ነው። ኤል አንድ ሲሆን አሉታዊ ሁለት አይፈቀድም። ኤል ዜሮ ሲሆን ኤም ኤል ዜሮ ብቻ ነው።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ ፊደሉ l ን ይነግራል (s 0 · p 1 · d 2 · f 3) · |m_l| ≤ l",
+   "tts": "የፈተና ምክር። ከፊደሉ ኤልን አግኙ። ኤም ኤል ደግሞ፣ ከኤል መብለጥ አይችልም።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ s → l = 0 · m_l = 0 ብቻ → A",
+   "tts": "ኤስ ማለት ኤል ዜሮ ነው፣ ኤም ኤልም ዜሮ ብቻ ነው። መልሱ ኤ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 11 — የ helium ሁለቱ electrons quantum numbers",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ አንድን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 10፦ የ 5s orbital quantum numbers የትኞቹ ናቸው?",
+   "tts": "ጥያቄ አስር። የአምስት ኤስ ኦርቢታል፣ ኳንተም ቁጥሮች የትኞቹ ናቸው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ s → l = 0 → m_l = 0!",
+   "tts": "አስታውሱ። ኤስ ማለት ኤል ዜሮ፣ ኤም ኤልም ዜሮ ነው!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 11 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ አንድ ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

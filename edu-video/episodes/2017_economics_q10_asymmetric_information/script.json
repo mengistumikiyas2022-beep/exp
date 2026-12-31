@@ -1,0 +1,161 @@
+{
+ "episode": "2017_economics_q10_asymmetric_information",
+ "series": "2017_economics",
+ "question_no": 10,
+ "title_am": "2017 ማትሪክ ኢኮኖሚክስ · ጥያቄ 10 — Asymmetric information: one side knows more (the used car)",
+ "source": "Grade 12 national (university entrance) exam, Economics, 2017 E.C., Question 10 — verbatim from the series manifest series/2017_economics.json (internal only)",
+ "question": {
+  "n": 10,
+  "stem": "Asymmetric information is a situation when;",
+  "options": {
+   "A": "buyers and sellers have different types of information.",
+   "B": "buyers and sellers have the same type of information.",
+   "C": "buyers and sellers want to be free riders.",
+   "D": "buyers and sellers lack agreement on the price."
+  },
+  "key": null,
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "optAB",
+   "optCD",
+   "pause",
+   "trap",
+   "split",
+   "define",
+   "car",
+   "scale",
+   "insurance",
+   "signal",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "tt_car",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 10 (Question)",
+  "trap": "ወጥመዱ፦ symmetric ወይስ asymmetric?",
+  "define": "Asymmetric information ምንድን ነው?",
+  "car": "ያገለገለ መኪና (The used car)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "Asymmetric information — ገዢና ሻጭ አንድ አይነት መረጃ አላቸው ወይስ የተለያየ?",
+   "tts": "ኤሲሜትሪክ ኢንፎርሜሽን ሲባል፣ ገዢና ሻጭ አንድ አይነት መረጃ አላቸው፣ ወይስ የተለያየ?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ኢኮኖሚክስ — ጥያቄ 10",
+   "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኢኮኖሚክስ፣ ጥያቄ ቁጥር አስር።"
+  },
+  "q1": {
+   "sub": "Asymmetric information (ያልተመጣጠነ መረጃ) የሚባለው የትኛው ሁኔታ ሲፈጠር ነው?",
+   "tts": "ያልተመጣጠነ መረጃ የሚባለው፣ የትኛው ሁኔታ ሲፈጠር ነው?"
+  },
+  "optAB": {
+   "sub": "A · ገዢና ሻጭ የተለያየ አይነት መረጃ ሲኖራቸው · B · ገዢና ሻጭ አንድ አይነት መረጃ ሲኖራቸው",
+   "tts": "ኤ፣ ገዢና ሻጭ የተለያየ መረጃ ሲኖራቸው። ቢ፣ ገዢና ሻጭ አንድ አይነት መረጃ ሲኖራቸው።"
+  },
+  "optCD": {
+   "sub": "C · ገዢና ሻጭ ነጻ ተጠቃሚ (free rider) መሆን ሲፈልጉ · D · ገዢና ሻጭ በዋጋው ላይ ሳይስማሙ ሲቀሩ",
+   "tts": "ሲ፣ ገዢና ሻጭ ነጻ ተጠቃሚ መሆን ሲፈልጉ። ዲ፣ ገዢና ሻጭ በዋጋው ላይ ሳይስማሙ ሲቀሩ።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (B)፦ symmetric እና asymmetric ይመሳሰላሉ — ግን 'a-' ትርጉሙን ይገለብጠዋል",
+   "tts": "ወጥመዱ፣ ቢ ነው። ሲሜትሪክና ኤሲሜትሪክ ይመሳሰላሉ። ግን ትርጉማቸው ተቃራኒ ነው።"
+  },
+  "split": {
+   "sub": "symmetric = የተመጣጠነ · እኩል → a- (አይደለም) + symmetric = ያልተመጣጠነ",
+   "tts": "ሲሜትሪክ፣ የተመጣጠነ ወይም እኩል ማለት ነው። ኤሲሜትሪክ ደግሞ፣ ያልተመጣጠነ ማለት ነው።"
+  },
+  "define": {
+   "sub": "Asymmetric information = በአንድ ግብይት ውስጥ አንዱ ወገን ከሌላው የበለጠ ወይም የተሻለ መረጃ ሲኖረው",
+   "tts": "በአንድ ግብይት ውስጥ፣ አንዱ ወገን ከሌላው የበለጠ መረጃ ሲኖረው፣ ያልተመጣጠነ መረጃ ይባላል።"
+  },
+  "car": {
+   "sub": "ምሳሌ፦ ያገለገለ መኪና — ሻጩ የሞተሩን ችግር ያውቃል፣ ገዢው ግን አያውቅም",
+   "tts": "ለምሳሌ፣ ያገለገለ መኪና። ሻጩ የሞተሩን ችግር ያውቃል። ገዢው ግን አያውቅም።"
+  },
+  "scale": {
+   "sub": "የመረጃ ሚዛን፦ ሻጭ = ብዙ መረጃ · ገዢ = ትንሽ መረጃ → ሚዛኑ ያዘነብላል",
+   "tts": "የመረጃው ሚዛን፣ ወደ ሻጩ ያዘነብላል። ይህ ነው ያልተመጣጠነ መረጃ።"
+  },
+  "insurance": {
+   "sub": "በተገላቢጦሽም ይሆናል፦ የጤና መድን (insurance) የሚገዛ ሰው ስለ ጤናው ከመድን ድርጅቱ የበለጠ ያውቃል",
+   "tts": "በተገላቢጦሽም ይሆናል። መድን የሚገዛ ሰው፣ ስለ ራሱ ጤና ከድርጅቱ የበለጠ ያውቃል።"
+  },
+  "signal": {
+   "sub": "ውጤቱ፦ ገዢዎች ይጠራጠራሉ (adverse selection) → ሻጮች ዋስትና (warranty) በመስጠት ጥራታቸውን ያሳያሉ",
+   "tts": "ስለዚህ ገዢዎች ይጠራጠራሉ። ጥሩ ሻጮች ደግሞ፣ ዋስትና በመስጠት ጥራታቸውን ያሳያሉ።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ A · buyers and sellers have different types of information",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ኤ ነው።"
+  },
+  "why": {
+   "sub": "B ✗ ይህ symmetric information ነው · C ✗ free rider የሕዝብ ዕቃ (public goods) ችግር ነው · D ✗ በዋጋ አለመስማማት ድርድር ብቻ ነው",
+   "tts": "አንድ አይነት መረጃ የተመጣጠነ ነው። ነጻ ተጠቃሚነት የሕዝብ ዕቃ ችግር ነው። በዋጋ አለመስማማት ድርድር ነው።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ 'ማን የበለጠ ያውቃል?' ብላችሁ ጠይቁ — አንዱ ወገን ብቻ ካወቀ → asymmetric",
+   "tts": "የፈተና ምክር። ማን የበለጠ ያውቃል ብላችሁ ጠይቁ። አንዱ ወገን ብቻ ካወቀ፣ ያልተመጣጠነ መረጃ ነው።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ asymmetric = ያልተመጣጠነ · አንዱ ወገን የበለጠ ያውቃል · መልሱ A",
+   "tts": "ኤሲሜትሪክ፣ ያልተመጣጠነ ነው። አንዱ ወገን፣ የበለጠ ያውቃል። መልሱ ኤ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 11",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ አንድን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 10፦ asymmetric information ምንድን ነው?",
+   "tts": "ጥያቄ አስር። ያልተመጣጠነ መረጃ ምንድን ነው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_car": {
+   "sub": "ያገለገለ መኪና፦ ሻጩ ችግሩን ያውቃል · ገዢው አያውቅም → የተለያየ መረጃ",
+   "tts": "ያገለገለ መኪና ሻጩ ችግሩን ያውቃል፣ ገዢው ግን አያውቅም። መረጃቸው የተለያየ ነው!"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ 'ማን የበለጠ ያውቃል?' → asymmetric information",
+   "tts": "አስታውሱ። ማን የበለጠ ያውቃል ብላችሁ ጠይቁ!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 11 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ አንድ ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

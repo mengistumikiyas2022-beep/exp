@@ -1,0 +1,166 @@
+{
+ "episode": "2017_geography_q10_globalization_tariffs",
+ "series": "2017_geography",
+ "question_no": 10,
+ "title_am": "2017 ማትሪክ ጂኦግራፊ · ጥያቄ 10 — Globalization in developing countries: the tariff wall comes down",
+ "source": "Grade 12 national (university entrance) exam, Geography, 2017 E.C., Question 10 — verbatim from the series manifest series/2017_geography.json (internal only)",
+ "question": {
+  "n": 10,
+  "stem": "Which of the following is the manifestation of globalization in developing countries?",
+  "options": {
+   "A": "It helps developing countries setup their industries in developed countries.",
+   "B": "It encourages developing countries to remove tariff restriction from their market.",
+   "C": "In the past developing countries shared similar economic integration with other countries.",
+   "D": "It reduces trade relations of developing countries by creating trade barriers."
+  },
+  "key": null,
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "optA",
+   "optB",
+   "optC",
+   "optD",
+   "pause",
+   "trap",
+   "fdi",
+   "park",
+   "define",
+   "tariff",
+   "liberal",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "tt_wall",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 10 (Question)",
+  "trap": "ወጥመዱ፦ የተገለበጠው አቅጣጫ",
+  "define": "Globalization ምንድን ነው?",
+  "tariff": "የታሪፍ ግድግዳ (Tariff wall)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "Globalization፦ የታሪፍ ግድግዳን ያወርዳል ወይስ ፋብሪካዎችን ወደ ሀብታም አገሮች ይልካል?",
+   "tts": "ግሎባላይዜሽን፣ የታሪፍ ግድግዳን ያወርዳል፣ ወይስ ፋብሪካዎችን ወደ ሀብታም አገሮች ይልካል?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ጂኦግራፊ — ጥያቄ 10። ጥያቄ በጥያቄ እንቀጥላለን!",
+   "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ጂኦግራፊ፣ ጥያቄ ቁጥር አስር። ጥያቄ በጥያቄ እንቀጥላለን።"
+  },
+  "q1": {
+   "sub": "በታዳጊ አገሮች (developing countries) ላይ የሚታየው የ globalization መገለጫ (manifestation) የትኛው ነው?",
+   "tts": "በታዳጊ አገሮች ላይ የሚታየው፣ የግሎባላይዜሽን መገለጫ የትኛው ነው?"
+  },
+  "optA": {
+   "sub": "A · ታዳጊ አገሮች ኢንዱስትሪያቸውን በበለጸጉ አገሮች (developed countries) እንዲያቋቁሙ ይረዳል",
+   "tts": "ኤ፣ ታዳጊ አገሮች ኢንዱስትሪያቸውን፣ በበለጸጉ አገሮች እንዲያቋቁሙ ይረዳል።"
+  },
+  "optB": {
+   "sub": "B · ታዳጊ አገሮች ከገበያቸው የታሪፍ (tariff) ገደብ እንዲያነሱ ያበረታታል",
+   "tts": "ቢ፣ ታዳጊ አገሮች ከገበያቸው፣ የታሪፍ ገደብ እንዲያነሱ ያበረታታል።"
+  },
+  "optC": {
+   "sub": "C · ቀደም ሲል ታዳጊ አገሮች ከሌሎች አገሮች ጋር ተመሳሳይ የኢኮኖሚ ውህደት (integration) ነበራቸው",
+   "tts": "ሲ፣ ቀደም ሲል ታዳጊ አገሮች፣ ከሌሎች አገሮች ጋር ተመሳሳይ የኢኮኖሚ ውህደት ነበራቸው።"
+  },
+  "optD": {
+   "sub": "D · የንግድ እንቅፋቶችን (trade barriers) በመፍጠር የታዳጊ አገሮችን የንግድ ግንኙነት ይቀንሳል",
+   "tts": "ዲ፣ የንግድ እንቅፋቶችን በመፍጠር፣ የታዳጊ አገሮችን የንግድ ግንኙነት ይቀንሳል።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (A)፦ 'ኢንዱስትሪ ማቋቋም' ጥሩ ይመስላል — ግን አቅጣጫው ተገልብጧል",
+   "tts": "ወጥመዱ፣ ኤ ነው። ኢንዱስትሪ ማቋቋም ጥሩ ይመስላል። ግን አቅጣጫው ተገልብጧል።"
+  },
+  "fdi": {
+   "sub": "በእውነቱ፦ የበለጸጉ አገሮች ኩባንያዎች (multinationals · FDI) ናቸው በታዳጊ አገሮች ፋብሪካ የሚከፍቱት",
+   "tts": "በእውነቱ፣ የበለጸጉ አገሮች ኩባንያዎች ናቸው፣ በታዳጊ አገሮች ፋብሪካ የሚከፍቱት።"
+  },
+  "park": {
+   "sub": "ምሳሌ፦ በሀዋሳ ኢንዱስትሪ ፓርክ የውጭ ኩባንያዎች ልብስ ያመርታሉ",
+   "tts": "ለምሳሌ፣ በሀዋሳ ኢንዱስትሪ ፓርክ፣ የውጭ ኩባንያዎች ልብስ ያመርታሉ።"
+  },
+  "define": {
+   "sub": "Globalization = አገሮች በንግድ፣ በኢንቨስትመንት፣ በቴክኖሎጂና በባህል እየተሳሰሩ መምጣታቸው",
+   "tts": "ግሎባላይዜሽን ማለት፣ አገሮች በንግድ፣ በኢንቨስትመንትና በቴክኖሎጂ፣ እየተሳሰሩ መምጣታቸው ነው።"
+  },
+  "tariff": {
+   "sub": "Tariff = ከውጭ በሚገባ ዕቃ ላይ የሚጣል ቀረጥ — ንግድን እንደ ግድግዳ ያግዳል",
+   "tts": "ታሪፍ ማለት፣ ከውጭ በሚገባ ዕቃ ላይ የሚጣል ቀረጥ ነው። ንግድን እንደ ግድግዳ ያግዳል።"
+  },
+  "liberal": {
+   "sub": "Globalization → trade liberalization፦ ታዳጊ አገሮች ታሪፍ እንዲቀንሱና ገበያቸውን እንዲከፍቱ ያበረታታል",
+   "tts": "ግሎባላይዜሽን፣ ታዳጊ አገሮች ታሪፍ እንዲቀንሱና፣ ገበያቸውን እንዲከፍቱ ያበረታታል።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ B · It encourages developing countries to remove tariff restriction from their market",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+  },
+  "why": {
+   "sub": "A ✗ ፋብሪካዎቹ የሚመጡት ወደ ታዳጊ አገሮች ነው · C ✗ ስለ ያለፈ ጊዜ ነው እንጂ የአሁን መገለጫ አይደለም · D ✗ globalization እንቅፋትን ያነሳል እንጂ አይፈጥርም",
+   "tts": "ፋብሪካዎቹ የሚመጡት ወደ ታዳጊ አገሮች ነው። ያለፈው ጊዜ መገለጫ አይሆንም። ግሎባላይዜሽን እንቅፋትን ያነሳል።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ globalization = መከፈትና መተሳሰር — 'barrier ይፈጥራል' ወይም 'ንግድ ይቀንሳል' የሚል አማራጭ ተቃራኒ ነው",
+   "tts": "የፈተና ምክር። ግሎባላይዜሽን ድንበሮችን ይከፍታል። እንቅፋት ይፈጥራል የሚል አማራጭ፣ ተቃራኒ ነው።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ globalization = መተሳሰር · የታሪፍ ግድግዳ ይወርዳል · መልሱ B",
+   "tts": "ግሎባላይዜሽን፣ አገሮችን ያስተሳስራል። የታሪፍ ግድግዳው ይወርዳል። መልሱ ቢ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 11",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ አንድን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 10፦ globalization በታዳጊ አገሮች እንዴት ይገለጻል?",
+   "tts": "ጥያቄ አስር። ግሎባላይዜሽን በታዳጊ አገሮች፣ እንዴት ይገለጻል?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_wall": {
+   "sub": "የታሪፍ ግድግዳ ↓ → ገበያ ይከፈታል = trade liberalization",
+   "tts": "የታሪፍ ግድግዳው ይወርዳል፣ ገበያውም ይከፈታል!"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ globalization እንቅፋትን ያነሳል · ፋብሪካ የሚመጣው ወደ ታዳጊ አገሮች ነው",
+   "tts": "አስታውሱ። ግሎባላይዜሽን እንቅፋትን ያነሳል!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 11 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ አንድ ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}
