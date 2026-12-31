@@ -1,0 +1,51 @@
+{
+ "setup_sec": 83,
+ "gpus": 2,
+ "dtype": "torch.bfloat16",
+ "keys": [
+  {
+   "name": "k02_run",
+   "ok": true,
+   "sec": 149
+  }
+ ],
+ "clips": [
+  {
+   "name": "c_k02_run",
+   "ok": false,
+   "error": "out of memory at every size",
+   "tried": [
+    [
+     960,
+     544,
+     121,
+     "oom"
+    ],
+    [
+     832,
+     480,
+     81,
+     "oom"
+    ],
+    [
+     704,
+     400,
+     81,
+     "oom"
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "Tongyi-MAI/Z-Image-Turbo": "kaggle dataset",
+  "Wan-AI/Wan2.2-TI2V-5B-Diffusers": "kaggle dataset"
+ },
+ "downloads": {
+  "Tongyi-MAI/Z-Image-Turbo": 170,
+  "Wan-AI/Wan2.2-TI2V-5B-Diffusers": 144
+ },
+ "zimage_mode": "balanced",
+ "zimage_load_sec": 152,
+ "wan_load_sec": 102,
+ "total_sec": 883
+}
