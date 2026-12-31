@@ -73,5 +73,40 @@
   "file": "climax.wav",
   "dur": 8.51,
   "hash": "879a9ac819"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 11.39,
+  "hash": "75c2399602"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 8.59,
+  "hash": "0f98353248"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 8.34,
+  "hash": "fb624f9dc9"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 8.1,
+  "hash": "b13571c60c"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 6.8,
+  "hash": "6297191ee3"
+ },
+ "tt_route": {
+  "file": "tt_route.wav",
+  "dur": 6.31,
+  "hash": "99ec42e1f0"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.58,
+  "hash": "3dd11913f2"
  }
 }
