@@ -1,6 +1,6 @@
 # One-time: copy the two model folders from ModelScope (the makers' official hub) into private
 # Kaggle datasets in Mike's own account, so the Kaggle GPU job reads them from local disk instead of
-# downloading ~45 GB from ModelScope at 100-300 kB/s (the Dec 31 test lost 3 hours that way).
+# downloading ~60 GB from ModelScope at 100-300 kB/s (the Dec 31 test lost 3 hours that way).
 # Posts nothing. Needs the KAGGLE_USERNAME and KAGGLE_KEY secrets Mike already added.
 name: chombe-stage-weights
 on:
@@ -32,5 +32,7 @@ jobs:
         env: { KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}", K: "${{ secrets.KAGGLE_KEY }}", REPO: "${{ matrix.repo }}", SLUG: "${{ matrix.slug }}" }
         run: |
           case "$K" in KGAT_*) export KAGGLE_API_TOKEN="$K" ;; *) export KAGGLE_KEY="$K" ;; esac
-          pip install -q -U kaggle modelscope
+          sudo apt-get install -y -q aria2 >/dev/null
+          pip install -q -U kaggle
+          set -o pipefail
           python kids/pixar/kaggle/stage_weights.py | tee -a $GITHUB_STEP_SUMMARY

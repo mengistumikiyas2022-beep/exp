@@ -1,23 +1,40 @@
-"""Download one ModelScope repo, flatten it (Kaggle datasets keep no sub-folders) with a manifest,
-and upload it as a private Kaggle dataset. Prints timings."""
-import json, os, subprocess, time, shutil
+"""Download one ModelScope repo with aria2c (16 connections per file, resumes after drops, retries),
+flatten it (Kaggle datasets keep no sub-folders) with a manifest, and upload it as a private
+Kaggle dataset. Prints timings. Fails loudly if any file is missing or the wrong size."""
+import json, os, subprocess, time, shutil, urllib.request
 repo, slug, user = os.environ["REPO"], os.environ["SLUG"], os.environ["KAGGLE_USERNAME"]
-from modelscope import snapshot_download
-t = time.time()
-src = snapshot_download(repo, cache_dir="/mnt/w/ms", max_workers=8)
-dl = time.time() - t
-flat = "/mnt/w/flat"; shutil.rmtree(flat, ignore_errors=True); os.makedirs(flat)
-man, size, n = {}, 0, 0
-for root, _, files in os.walk(src):
+api = f"https://modelscope.cn/api/v1/models/{repo}/repo/files?Revision=master&Recursive=true"
+files = [f for f in json.load(urllib.request.urlopen(api, timeout=120))["Data"]["Files"]
+         if f["Type"] == "blob" and not f["Path"].startswith(("assets/", ".")) and not f["Path"].endswith(".md")]
+total = sum(f["Size"] for f in files)
+print(f"- {repo}: {len(files)} files, {total/1e9:.1f} GB to fetch", flush=True)
+dst = "/mnt/w/dl"; os.makedirs(dst, exist_ok=True)
+with open("/mnt/w/list.txt", "w") as fh:
     for f in files:
-        p = os.path.join(root, f); rel = os.path.relpath(p, src)
-        if rel.startswith(".") or "/." in rel: continue
-        n += 1; name = f"{n:03d}_{f}"; man[name] = rel
-        size += os.path.getsize(p); os.rename(os.path.realpath(p), os.path.join(flat, name))
+        fh.write(f"https://modelscope.cn/models/{repo}/resolve/master/{f['Path']}\n  out={f['Path']}\n")
+t = time.time()
+for attempt in range(1, 6):
+    r = subprocess.run(["aria2c", "-i", "/mnt/w/list.txt", "-d", dst, "-x16", "-s16", "-k8M", "-j4", "-c",
+                        "--max-tries=0", "--retry-wait=5", "--timeout=60", "--connect-timeout=30",
+                        "--auto-file-renaming=false", "--allow-overwrite=true", "--file-allocation=none",
+                        "--summary-interval=300", "--console-log-level=warn"])
+    bad = [f["Path"] for f in files if not os.path.exists(f"{dst}/{f['Path']}")
+           or os.path.getsize(f"{dst}/{f['Path']}") != f["Size"]
+           or os.path.exists(f"{dst}/{f['Path']}.aria2")]
+    print(f"- pass {attempt}: aria2c exit {r.returncode}, {len(bad)} files not finished", flush=True)
+    if not bad: break
+else:
+    raise SystemExit(f"download incomplete: {bad}")
+dl = time.time() - t
+print(f"- ModelScope download {dl/60:.1f} min ({total/max(dl,1)/1e6:.1f} MB/s)", flush=True)
+flat = "/mnt/w/flat"; shutil.rmtree(flat, ignore_errors=True); os.makedirs(flat)
+man = {}
+for n, f in enumerate(files, 1):
+    name = f"{n:03d}_{os.path.basename(f['Path'])}"; man[name] = f["Path"]
+    os.rename(f"{dst}/{f['Path']}", f"{flat}/{name}")
 json.dump({"repo": repo, "files": man}, open(f"{flat}/manifest.json", "w"), indent=1)
 json.dump({"title": slug, "id": f"{user}/{slug}", "licenses": [{"name": "other"}]},
           open(f"{flat}/dataset-metadata.json", "w"))
-print(f"- {repo}: {n} files, {size/1e9:.1f} GB, ModelScope download {dl/60:.1f} min ({size/max(dl,1)/1e6:.1f} MB/s)", flush=True)
 t = time.time()
 r = subprocess.run(["kaggle", "datasets", "create", "-p", flat], capture_output=True, text=True)
 out = r.stdout + r.stderr
