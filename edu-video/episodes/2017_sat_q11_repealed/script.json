@@ -1,0 +1,157 @@
+{
+ "episode": "2017_sat_q11_repealed",
+ "series": "2017_sat",
+ "question_no": 11,
+ "title_am": "2017 ማትሪክ SAT · ጥያቄ 11 — REPEALED: synonym is cancelled (not renewed!)",
+ "source": "Grade 12 national (university entrance) exam, SAT, 2017 E.C., Question 11 — verbatim from the series manifest series/2017_sat.json (internal only)",
+ "question": {
+  "n": 11,
+  "stem": "The government has just repealed the law segregating public facilities so that there will be no longer discrimination",
+  "options": {
+   "A": "signed",
+   "B": "cancelled",
+   "C": "approved",
+   "D": "renewed"
+  },
+  "key": "B",
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook1",
+   "hook2",
+   "intro",
+   "q1",
+   "q2",
+   "opts",
+   "pause",
+   "trap",
+   "split",
+   "meaning",
+   "clue",
+   "cycle",
+   "answer",
+   "whynot",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook1",
+   "tt_q",
+   "opts",
+   "tt_pause",
+   "tt_split",
+   "tt_test",
+   "answer",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook1": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 11 (Question)",
+  "trap": "ወጥመዱ (The trap)",
+  "split": "ቃሉን መክፈል (RE + PEAL)",
+  "clue": "የዐረፍተ ነገሩ ፍንጭ (The clue)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ቀጣይ (Tip & next)"
+ },
+ "cues": {
+  "hook1": {
+   "sub": "REPEALED — cancelled ነው ወይስ renewed?",
+   "tts": "ሪፒልድ፣ ካንስልድ ነው፣ ወይስ ሪኒውድ?"
+  },
+  "hook2": {
+   "sub": "ሁለቱም በአማራጮቹ ውስጥ አሉ — አንዱ ሕጉን ያጠፋል፣ ሌላው ያድሰዋል። ፍንጩ በዐረፍተ ነገሩ ውስጥ ተደብቋል!",
+   "tts": "ሁለቱም በአማራጮቹ ውስጥ አሉ። አንዱ ሕጉን ያጠፋል፣ ሌላው ደግሞ ያድሰዋል። ፍንጩ፣ በዐረፍተ ነገሩ ውስጥ ተደብቋል።"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ SAT — ጥያቄ 11። ጥያቄ በጥያቄ እንፈታለን!",
+   "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኤስ ኤ ቲ፣ ጥያቄ ቁጥር አስራ አንድ። ጥያቄ በጥያቄ እንፈታለን።"
+  },
+  "q1": {
+   "sub": "ዐረፍተ ነገሩ፦ 'The government has just REPEALED the law segregating public facilities…' (segregating = በዘር መለያየት)",
+   "tts": "ዐረፍተ ነገሩ እንዲህ ይላል። መንግሥት፣ የሕዝብ መገልገያዎችን በዘር የሚለያየውን ሕግ፣ አሁን ሪፒልድ አድርጓል።"
+  },
+  "q2": {
+   "sub": "'…so that there will be no longer discrimination' — ለ REPEALED በትርጉም በጣም የሚቀርበውን ቃል (synonym) ምረጡ",
+   "tts": "ዓላማውም፣ ከዚህ በኋላ መድልዎ እንዳይኖር ነው። ሪፒልድ ለሚለው ቃል፣ በትርጉም በጣም የሚቀርበውን ቃል ምረጡ።"
+  },
+  "opts": {
+   "sub": "A signed · B cancelled · C approved · D renewed",
+   "tts": "ኤ፣ ሳይንድ። ቢ፣ ካንስልድ። ሲ፣ አፕሩቭድ። ዲ፣ ሪኒውድ።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (D)፦ REPEALED እና RENEWED ሁለቱም በ RE- ይጀምራሉ — ግን ትርጉማቸው ተቃራኒ ነው",
+   "tts": "ወጥመዱ፣ ዲ ነው። ሪፒልድና ሪኒውድ፣ ሁለቱም በሪ ይጀምራሉ። ግን ትርጉማቸው ተቃራኒ ነው።"
+  },
+  "split": {
+   "sub": "ቃሉን እንክፈለው፦ RE (ወደ ኋላ · back) + PEAL (መጥራት · call, እንደ appeal) → 'መልሶ መጥራት'",
+   "tts": "ቃሉን እንክፈለው። ሪ፣ እዚህ ላይ ወደ ኋላ ማለት ነው። ፒል ደግሞ፣ መጥራት ማለት ነው።"
+  },
+  "meaning": {
+   "sub": "REPEAL = አንድን ሕግ በይፋ መሻር · መሰረዝ (officially cancel a law)",
+   "tts": "ስለዚህ ሪፒል ማለት፣ አንድን ሕግ መልሶ መጥራት፣ ማለትም በይፋ መሻር ወይም መሰረዝ ነው።"
+  },
+  "clue": {
+   "sub": "ፍንጩ፦ '…so that there will be no longer discrimination' → መድልዎ እንዲቀር የሚለያየው ሕግ መጥፋት አለበት",
+   "tts": "ፍንጩ በመጨረሻው ክፍል ነው። ዓላማው መድልዎ እንዳይኖር ነው። ስለዚህ የሚለያየው ሕግ፣ መሰረዝ አለበት።"
+  },
+  "cycle": {
+   "sub": "የሕግ ዑደት፦ signed (ተፈረመ) · approved (ጸደቀ) · renewed (ታደሰ) → ሕጉ ይቀጥላል · repealed (ተሻረ) → ሕጉ ይጠፋል",
+   "tts": "የሕግን ዑደት እንየው። ሳይንድ፣ አፕሩቭድና ሪኒውድ፣ ሕጉን ያቆያሉ። ሪፒልድ ግን፣ ሕጉን ያጠፋዋል።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ B · cancelled",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+  },
+  "whynot": {
+   "sub": "A signed ✗ ሕጉን ሥራ ላይ ያውላል · C approved ✗ ሕጉን ያጸድቃል · D renewed ✗ ሕጉን ያድሳል",
+   "tts": "ሳይንድ ሕጉን ሥራ ላይ ያውላል። አፕሩቭድ ሕጉን ያጸድቃል። ሪኒውድ ሕጉን ያድሳል።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ ቃሉን ባታውቁት እንኳ ዐረፍተ ነገሩን አንብቡ — 'no longer discrimination' ዓላማውን ይነግራችኋል",
+   "tts": "የፈተና ምክር። ቃሉን ባታውቁት እንኳ፣ ዐረፍተ ነገሩ ፍንጭ ይሰጣችኋል። ዓላማውን ፈልጉ።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ RE = ወደ ኋላ · REPEAL = መሻር · ተመሳሳዩ cancelled",
+   "tts": "ሪ፣ ወደ ኋላ ነው። ሪፒል፣ መሻር ማለት ነው። ተመሳሳዩ፣ ካንስልድ ነው።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 12 — BODY የሚለው ቃል",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "2017 ማትሪክ SAT ጥያቄ 11፦ 'The government has just REPEALED the law…' — በትርጉም የሚቀርበው (synonym)?",
+   "tts": "ጥያቄ አስራ አንድ። መንግሥት ሕጉን ሪፒልድ አድርጓል። በትርጉም የሚቀርበው የትኛው ነው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_split": {
+   "sub": "RE (ወደ ኋላ) + PEAL (መጥራት) → REPEAL = ሕጉን መሻር",
+   "tts": "ሪ ወደ ኋላ፣ ፒል መጥራት ነው። ሪፒል፣ ሕጉን መሻር ማለት ነው!"
+  },
+  "tt_test": {
+   "sub": "no longer discrimination → ሕጉ ይሰረዛል · renewed ✗ · approved ✗ · signed ✗ · cancelled ✓",
+   "tts": "መድልዎ እንዲቀር፣ ሕጉ መሰረዝ አለበት። ተመሳሳዩ ካንስልድ ነው!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 12 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "episode": "2017_economics_q11_education_signal",
+ "series": "2017_economics",
+ "question_no": 11,
+ "title_am": "2017 ማትሪክ ኢኮኖሚክስ · ጥያቄ 11 — More education/training: a signal to the employer (not an externality)",
+ "source": "Grade 12 national (university entrance) exam, Economics, 2017 E.C., Question 11 — verbatim from the series manifest series/2017_economics.json (internal only)",
+ "question": {
+  "n": 11,
+  "stem": "When an individual builds on their skills by acquiring more education/training, the individual is trying to",
+  "options": {
+   "A": "free ride the employer.",
+   "B": "screen the employer.",
+   "C": "create externality for the employer.",
+   "D": "signal to the employer."
+  },
+  "key": null,
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "optAB",
+   "optCD",
+   "pause",
+   "trap",
+   "hidden",
+   "human",
+   "define",
+   "diploma",
+   "screen",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "tt_signal",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 11 (Question)",
+  "trap": "ወጥመዱ፦ externality ወይስ signal?",
+  "hidden": "አሠሪው የማያየው ችሎታ (Hidden ability)",
+  "define": "Signaling ምንድን ነው?",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "ተጨማሪ ትምህርት ስትማሩ — ለአሠሪው ምልክት (signal) እየላካችሁ ነው ወይስ externality እየፈጠራችሁ?",
+   "tts": "ተጨማሪ ትምህርት ስትማሩ፣ ለአሠሪው ምልክት እየላካችሁ ነው፣ ወይስ ውጫዊ ተጽዕኖ እየፈጠራችሁ?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ኢኮኖሚክስ — ጥያቄ 11",
+   "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ኢኮኖሚክስ፣ ጥያቄ ቁጥር አስራ አንድ።"
+  },
+  "q1": {
+   "sub": "አንድ ሰው ተጨማሪ ትምህርት ወይም ሥልጠና (education/training) በመውሰድ ክህሎቱን ሲያሳድግ፣ ለአሠሪው (employer) ምን ለማድረግ እየሞከረ ነው?",
+   "tts": "አንድ ሰው፣ ተጨማሪ ትምህርትና ሥልጠና በመውሰድ ክህሎቱን ሲያሳድግ፣ ለአሠሪው ምን ለማድረግ እየሞከረ ነው?"
+  },
+  "optAB": {
+   "sub": "A · ከአሠሪው በነጻ ለመጠቀም (free ride) · B · አሠሪውን ለማጣራት (screen)",
+   "tts": "ኤ፣ ከአሠሪው በነጻ ለመጠቀም። ቢ፣ አሠሪውን ለማጣራት።"
+  },
+  "optCD": {
+   "sub": "C · ለአሠሪው ውጫዊ ተጽዕኖ (externality) ለመፍጠር · D · ለአሠሪው ምልክት (signal) ለመስጠት",
+   "tts": "ሲ፣ ለአሠሪው ውጫዊ ተጽዕኖ ለመፍጠር። ዲ፣ ለአሠሪው ምልክት ለመስጠት።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (C)፦ ትምህርት ለኅብረተሰቡ positive externality ይፈጥራል — ጥያቄው ግን የግለሰቡን ዓላማ ይጠይቃል",
+   "tts": "ወጥመዱ፣ ሲ ነው። ትምህርት ለኅብረተሰቡ፣ በጎ ውጫዊ ተጽዕኖ ይፈጥራል። ጥያቄው ግን፣ የግለሰቡን ዓላማ ይጠይቃል።"
+  },
+  "hidden": {
+   "sub": "ችግሩ፦ አሠሪው የሥራ ፈላጊውን እውነተኛ ችሎታ (productivity) ማየት አይችልም — asymmetric information (ጥያቄ 10)",
+   "tts": "ችግሩ ይህ ነው። አሠሪው፣ የሥራ ፈላጊውን እውነተኛ ችሎታ ማየት አይችልም። ይህ ያልተመጣጠነ መረጃ ነው።"
+  },
+  "human": {
+   "sub": "ትምህርትና ሥልጠና = በሰው ኃይል ላይ የሚደረግ ኢንቨስትመንት (human capital) → ክህሎትና ምርታማነት ይጨምራሉ",
+   "tts": "ትምህርትና ሥልጠና፣ በሰው ኃይል ላይ የሚደረግ ኢንቨስትመንት ነው። ክህሎትንና ምርታማነትን ይጨምራል።"
+  },
+  "define": {
+   "sub": "Signaling = ብዙ መረጃ ያለው ወገን (ሥራ ፈላጊው) ጥራቱን ለማሳየት የሚወስደው እርምጃ",
+   "tts": "ሲግናሊንግ ማለት፣ ብዙ መረጃ ያለው ወገን፣ ጥራቱን ለማሳየት የሚወስደው እርምጃ ነው።"
+  },
+  "diploma": {
+   "sub": "ዲግሪ · ዲፕሎማ · ሰርተፊኬት (certificate) = አሠሪው የሚያየው ምልክት፦ 'ችሎታ አለኝ'",
+   "tts": "ዲግሪና ሰርተፊኬት፣ አሠሪው በዓይኑ የሚያየው ምልክት ነው። ችሎታ አለኝ ብለው ይናገራሉ።"
+  },
+  "screen": {
+   "sub": "Screening ተቃራኒው ነው፦ መረጃ የጎደለው ወገን (አሠሪው) በፈተናና በቃለ መጠይቅ (interview) ያጣራል",
+   "tts": "ስክሪኒንግ ደግሞ ተቃራኒው ነው። መረጃ የጎደለው አሠሪው፣ በፈተናና በቃለ መጠይቅ ያጣራል።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ D · signal to the employer",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ዲ ነው።"
+  },
+  "why": {
+   "sub": "A ✗ free rider ሳይከፍል ይጠቀማል — እዚህ ወጪውን ግለሰቡ ራሱ ይከፍላል · B ✗ ማጣራት (screening) የአሠሪው ሥራ ነው · C ✗ externality ለሦስተኛ ወገን የሚደርስ ያልታሰበ ውጤት ነው",
+   "tts": "ወጪውን ራሱ ስለሚከፍል ነጻ ተጠቃሚ አይደለም። ማጣራት የአሠሪው ሥራ ነው። ውጫዊ ተጽዕኖ ያልታሰበ ውጤት ነው።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ 'እርምጃውን ማን ወሰደ?' — የሚያውቀው ወገን ካሳየ → signal · የማያውቀው ወገን ካጣራ → screen",
+   "tts": "የፈተና ምክር። እርምጃውን ማን ወሰደ ብላችሁ ጠይቁ። የሚያውቀው ካሳየ ሲግናል፣ የማያውቀው ካጣራ ስክሪኒንግ ነው።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ አሠሪው ችሎታን አያይም · ትምህርት = signal · መልሱ D",
+   "tts": "አሠሪው ችሎታን በቀጥታ አያይም። ትምህርት ምልክት ይሆናል። መልሱ ዲ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 12 — የሸማቾች ጥበቃ (consumer protection) ለምን ያስፈልጋል?",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 11፦ ተጨማሪ ትምህርት ስትማሩ ለአሠሪው ምን እያደረጋችሁ ነው?",
+   "tts": "ጥያቄ አስራ አንድ። ተጨማሪ ትምህርት ስትማሩ፣ ለአሠሪው ምን እያደረጋችሁ ነው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_signal": {
+   "sub": "አሠሪው ችሎታችሁን አያይም → ዲግሪና ሰርተፊኬት = ምልክት (signal)",
+   "tts": "አሠሪው ችሎታችሁን ማየት አይችልም። ዲግሪያችሁ ግን፣ ምልክት ይልክለታል!"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ የሚያውቀው ያሳያል = signal · የማያውቀው ያጣራል = screen",
+   "tts": "አስታውሱ። የሚያውቀው ያሳያል፣ የማያውቀው ያጣራል!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 12 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

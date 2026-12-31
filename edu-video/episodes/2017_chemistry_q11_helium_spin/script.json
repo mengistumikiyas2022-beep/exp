@@ -1,0 +1,161 @@
+{
+ "episode": "2017_chemistry_q11_helium_spin",
+ "series": "2017_chemistry",
+ "question_no": 11,
+ "title_am": "2017 ማትሪክ ኬሚስትሪ · ጥያቄ 11 — Quantum numbers of helium's two electrons (Pauli)",
+ "source": "Grade 12 national (university entrance) exam, Chemistry, 2017 E.C., Question 11 — verbatim from the series manifest series/2017_chemistry.json (internal only)",
+ "question": {
+  "n": 11,
+  "stem": "Which of the following is CORRECT about the set of quantum numbers assigned to the two electrons of the helium atom?",
+  "options": {
+   "A": "The magnetic quantum numbers of both electrons are different.",
+   "B": "The second electron occupies the same orbital as the first with the opposite spin quantum number.",
+   "C": "The second electron occupies the same orbital as the first with the same spin quantum number.",
+   "D": "Both electrons have the same four quantum numbers."
+  },
+  "key": "B",
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "opts1",
+   "opts2",
+   "pause",
+   "trap",
+   "config",
+   "shared",
+   "pauli",
+   "spin",
+   "box",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "tt_shared",
+   "tt_pauli",
+   "spin",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 11 እና ወጥመዱ (Question & trap)",
+  "config": "He 1s² (Shared n, l, m_l)",
+  "pauli": "Pauli exclusion principle",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "የ helium ሁለተኛው electron — ተመሳሳይ spin ወይስ ተቃራኒ spin? 🤔",
+   "tts": "የሂሊየም ሁለተኛው ኤሌክትሮን፣ እንደመጀመሪያው ተመሳሳይ ስፒን ነው ያለው ወይስ ተቃራኒ?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ኬሚስትሪ — ጥያቄ 11። Helium እና Pauli!",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ኬሚስትሪ፣ ጥያቄ ቁጥር አስራ አንድ።"
+  },
+  "q1": {
+   "sub": "ለ helium atom ሁለቱ electrons ስለተሰጡት quantum numbers ትክክለኛው የትኛው ነው?",
+   "tts": "ለሂሊየም አቶም ሁለት ኤሌክትሮኖች፣ ስለተሰጡት ኳንተም ቁጥሮች፣ ትክክለኛው የትኛው ነው?"
+  },
+  "opts1": {
+   "sub": "A Magnetic quantum numbers are different · B Same orbital, opposite spin",
+   "tts": "ኤ፣ የሁለቱም ማግኔቲክ ኳንተም ቁጥሮች ይለያያሉ። ቢ፣ በዚያው ኦርቢታል፣ በተቃራኒ ስፒን ይገባል።"
+  },
+  "opts2": {
+   "sub": "C Same orbital, same spin · D Both have the same four quantum numbers",
+   "tts": "ሲ፣ በዚያው ኦርቢታል፣ በተመሳሳይ ስፒን ይገባል። ዲ፣ ሁለቱም አራቱንም ኳንተም ቁጥሮች ይጋራሉ።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (D)፦ ሁለቱም አንድ orbital ውስጥ ናቸው — ታዲያ አራቱም quantum numbers አንድ ናቸው?",
+   "tts": "ወጥመዱ እዚህ ነው። ሁለቱም ኤሌክትሮኖች፣ አንድ ኦርቢታል ውስጥ ናቸው። ታዲያ አራቱም ቁጥሮች አንድ ናቸው?"
+  },
+  "config": {
+   "sub": "He፦ Z = 2 → 1s² · ሁለቱም electrons 1s orbital ውስጥ",
+   "tts": "ሂሊየም ሁለት ኤሌክትሮኖች አሉት። ሁለቱም፣ አንድ ኤስ ኦርቢታል ውስጥ ይገባሉ።"
+  },
+  "shared": {
+   "sub": "1s → n = 1, l = 0, m_l = 0 — ለሁለቱም electrons አንድ ነው",
+   "tts": "አንድ ኤስ ማለት፣ ኤን አንድ፣ ኤል ዜሮ፣ ኤም ኤል ዜሮ ነው። ይህ ለሁለቱም አንድ ነው።"
+  },
+  "pauli": {
+   "sub": "Pauli exclusion principle፦ በአንድ atom ውስጥ ሁለት electrons አራቱንም quantum numbers ሊጋሩ አይችሉም",
+   "tts": "የፖሊ መርህ ይህን ይላል። በአንድ አቶም ውስጥ፣ ሁለት ኤሌክትሮኖች፣ አራቱንም ቁጥሮች መጋራት አይችሉም።"
+  },
+  "spin": {
+   "sub": "ስለዚህ m_s ይለያል → (1, 0, 0, +½) እና (1, 0, 0, −½) ↑↓",
+   "tts": "ስለዚህ ስፒኑ መለየት አለበት። አንዱ አዎንታዊ ግማሽ፣ ሌላው አሉታዊ ግማሽ ነው።"
+  },
+  "box": {
+   "sub": "1s [↑↓] — አንድ orbital ቢበዛ 2 electrons ይይዛል፣ በተቃራኒ spin",
+   "tts": "ለዚህ ነው፣ አንድ ኦርቢታል፣ ቢበዛ ሁለት ኤሌክትሮኖችን ብቻ የሚይዘው።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ B · same orbital, opposite spin quantum number",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+  },
+  "why": {
+   "sub": "A ✗ ሁለቱም m_l = 0 (1s) · C ✗ same spin → Pauli ይጥሳል · D ✗ አራቱም አንድ → Pauli ይጥሳል",
+   "tts": "ሁለቱም ኤሌክትሮኖች ኤም ኤል ዜሮ አላቸው። ተመሳሳይ ስፒን የፖሊን መርህ ይጥሳል። አራቱም አንድ መሆን አይችሉም።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ አንድ orbital ውስጥ → n, l, m_l አንድ · m_s ተቃራኒ (↑↓)",
+   "tts": "የፈተና ምክር። በአንድ ኦርቢታል ያሉ ኤሌክትሮኖች፣ ሶስቱን ቁጥሮች ይጋራሉ። ስፒናቸው ግን ተቃራኒ ነው።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ He 1s² · same orbital · opposite spin → B",
+   "tts": "ሁለቱም አንድ ኤስ ውስጥ ናቸው፣ ስፒናቸው ተቃራኒ ነው። መልሱ ቢ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 12 — electrons በመጋራት የሚፈጠረው bond",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 11፦ የ helium ሁለቱ electrons — ምን ይጋራሉ፣ ምን ይለያሉ?",
+   "tts": "ጥያቄ አስራ አንድ። የሂሊየም ሁለቱ ኤሌክትሮኖች፣ በምን ይለያያሉ?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_shared": {
+   "sub": "He 1s² → ሁለቱም n = 1, l = 0, m_l = 0",
+   "tts": "ሁለቱም አንድ ኤስ ውስጥ ናቸው። ሶስቱ ቁጥሮች አንድ ናቸው።"
+  },
+  "tt_pauli": {
+   "sub": "Pauli፦ አራቱም quantum numbers አንድ ሊሆኑ አይችሉም",
+   "tts": "የፖሊ መርህ ግን፣ አራቱም አንድ እንዲሆኑ አይፈቅድም።"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ አንድ orbital → ↑↓ ተቃራኒ spin!",
+   "tts": "አስታውሱ። በአንድ ኦርቢታል፣ ስፒናቸው ተቃራኒ ነው!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 12 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

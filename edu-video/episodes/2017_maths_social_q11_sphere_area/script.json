@@ -1,0 +1,152 @@
+{
+ "episode": "2017_maths_social_q11_sphere_area",
+ "series": "2017_maths_social",
+ "question_no": 11,
+ "title_am": "2017 ማትሪክ ሒሳብ (Social) · ጥያቄ 11 — Surface area of a ball (sphere, r = 25 cm)",
+ "source": "Grade 12 national (university entrance) exam, Mathematics (Social Science), 2017 E.C., Question 11 — verbatim from the series manifest series/2017_maths_social.json (internal only)",
+ "question": {
+  "n": 11,
+  "stem": "What is the surface area (in cm$^2$) of leather material required to make a spherical shape ball of radius 25cm?",
+  "options": {
+   "A": "$625\\pi$",
+   "B": "$2500\\pi$",
+   "C": "$100\\pi$",
+   "D": "$1250\\ sphere$"
+  },
+  "key": null,
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "opts1",
+   "opts2",
+   "pause",
+   "trap",
+   "surface",
+   "formula",
+   "orange",
+   "calc",
+   "approx",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "formula",
+   "calc",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 11 እና ወጥመዱ (Question & trap)",
+  "surface": "Surface area of a sphere (4πr²)",
+  "calc": "ስሌቱ (r = 25 cm)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "ራዲየሱ 25 cm የሆነ ኳስ — 625π ወይስ 2500π cm² ቆዳ? ⚽",
+   "tts": "ራዲየሱ ሃያ አምስት ሴንቲሜትር ለሆነ ኳስ፣ ምን ያህል ቆዳ ያስፈልጋል?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ሒሳብ (Social) — ጥያቄ 11። Sphere surface area!",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ሒሳብ፣ የማኅበራዊ ሳይንስ፣ ጥያቄ ቁጥር አስራ አንድ።"
+  },
+  "q1": {
+   "sub": "ራዲየሱ 25 cm የሆነ spherical ኳስ ለመስራት ስንት cm² ቆዳ ያስፈልጋል?",
+   "tts": "ራዲየሱ ሃያ አምስት ሴንቲሜትር የሆነ ኳስ ለመስራት፣ ስንት ስኩዌር ሴንቲሜትር ቆዳ ያስፈልጋል?"
+  },
+  "opts1": {
+   "sub": "A 625π · B 2500π",
+   "tts": "ኤ፣ ስድስት መቶ ሃያ አምስት ፓይ። ቢ፣ ሁለት ሺህ አምስት መቶ ፓይ።"
+  },
+  "opts2": {
+   "sub": "C 100π · D 1250 sphere",
+   "tts": "ሲ፣ መቶ ፓይ። ዲ፣ አንድ ሺህ ሁለት መቶ ሃምሳ።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (A)፦ πr² = 625π — ግን ይህ የአንድ ጠፍጣፋ ክብ (circle) ስፋት አይደለም?",
+   "tts": "ወጥመዱ እዚህ ነው። ፓይ አር ስኩዌር፣ ስድስት መቶ ሃያ አምስት ፓይ ይሰጣል። ግን ይህ ሙሉውን ኳስ ይሸፍናል?"
+  },
+  "surface": {
+   "sub": "የሚያስፈልገው ቆዳ = የኳሱ ውጫዊ ገጽ (surface area) — volume አይደለም",
+   "tts": "የሚያስፈልገው ቆዳ፣ የኳሱ ውጫዊ ገጽ ስፋት ነው። ይህ ሰርፌስ ኤሪያ ይባላል።"
+  },
+  "formula": {
+   "sub": "Sphere surface area፦ A = 4πr² = 4 × (የትልቁ ክብ ስፋት πr²)",
+   "tts": "የኳስ ሰርፌስ ኤሪያ፣ አራት ፓይ አር ስኩዌር ነው። ማለትም፣ የአራት ትላልቅ ክቦች ስፋት ነው።"
+  },
+  "orange": {
+   "sub": "ምሳሌ፦ የብርቱካን ልጣጭ በትክክል 4 ትላልቅ ክቦችን ይሞላል 🍊",
+   "tts": "የብርቱካን ልጣጭ ብንገልጥ፣ በትክክል አራት ትላልቅ ክቦችን ይሞላል።"
+  },
+  "calc": {
+   "sub": "r = 25 → r² = 625 → A = 4π × 625 = 2500π cm²",
+   "tts": "አር ስኩዌር ስድስት መቶ ሃያ አምስት ነው። በአራት ፓይ ሲባዛ፣ ሁለት ሺህ አምስት መቶ ፓይ ይሆናል።"
+  },
+  "approx": {
+   "sub": "2500π ≈ 7854 cm² (ከ 0.78 m² በላይ ቆዳ)",
+   "tts": "ይህ በግምት፣ ሰባት ሺህ ስምንት መቶ ሃምሳ አራት ስኩዌር ሴንቲሜትር ቆዳ ነው።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ B · 2500π cm²",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+  },
+  "why": {
+   "sub": "A ✗ πr² = አንድ ክብ ብቻ · C ✗ 4πr = 100π (r² አልተደረገም) · D ✗ π የለውም · 1250π = 2πr² የግማሽ ኳስ ገጽ ብቻ",
+   "tts": "ኤ የአንድ ክብ ስፋት ብቻ ነው። ሲ ራዲየሱን ስኩዌር ማድረግ ረስቷል። ዲ ፓይ የለውም የግማሽ ኳስ ገጽም ብቻ ነው።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ ቆዳ · ቀለም · ልጣጭ → surface area (4πr²) · ይዘት → volume (4⁄3 πr³)",
+   "tts": "የፈተና ምክር። ቆዳ ወይም ቀለም ሲጠየቅ ሰርፌስ ኤሪያ ነው። ይዘት ሲጠየቅ ደግሞ ቮልዩም ነው።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ 4πr² · 4π × 625 = 2500π → B",
+   "tts": "የኳስ ገጽ አራት ፓይ አር ስኩዌር ነው፣ ሁለት ሺህ አምስት መቶ ፓይ ይሆናል። መልሱ ቢ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 12 — የ investment ችግርን በ linear programming መግለጽ",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 11፦ r = 25 cm የሆነ ኳስ — ስንት cm² ቆዳ?",
+   "tts": "ጥያቄ አስራ አንድ። ለዚህ ኳስ፣ ስንት ቆዳ ያስፈልጋል?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ የኳስ ገጽ = 4πr²!",
+   "tts": "አስታውሱ። የኳስ ገጽ፣ አራት ፓይ አር ስኩዌር ነው!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 12 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

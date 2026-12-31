@@ -1,0 +1,151 @@
+{
+ "episode": "2017_geography_q11_trade_imbalance",
+ "series": "2017_geography",
+ "question_no": 11,
+ "title_am": "2017 ማትሪክ ጂኦግራፊ · ጥያቄ 11 — Trade imbalance: when imports win, jobs move abroad",
+ "source": "Grade 12 national (university entrance) exam, Geography, 2017 E.C., Question 11 — verbatim from the series manifest series/2017_geography.json (internal only)",
+ "question": {
+  "n": 11,
+  "stem": "How does trade imbalance negatively affect the economy of nations?",
+  "options": {
+   "A": "By increasing consumption of domestic products",
+   "B": "By enhancing reliance on export of goods and services",
+   "C": "By encouraging job outsourcing to foreign countries",
+   "D": "By attracting labor migration to these countries"
+  },
+  "key": null,
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "optAB",
+   "optCD",
+   "pause",
+   "trap",
+   "define",
+   "deficit",
+   "jobs",
+   "debt",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "tt_scale",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 11 (Question)",
+  "trap": "ወጥመዱ፦ export ወይስ import?",
+  "define": "የንግድ ሚዛን (Balance of trade)",
+  "jobs": "ሥራዎች ወደ ውጭ (Job outsourcing)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "የንግድ ሚዛን ሲዛባ፦ ሥራዎች ወደ ውጭ አገር ይሄዳሉ ወይስ በወጪ ንግድ (export) ላይ ያለው ጥገኝነት ይጨምራል?",
+   "tts": "የንግድ ሚዛን ሲዛባ፣ ሥራዎች ወደ ውጭ ይሄዳሉ፣ ወይስ በወጪ ንግድ ላይ ያለው ጥገኝነት ይጨምራል?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ጂኦግራፊ — ጥያቄ 11። ጥያቄ በጥያቄ እንቀጥላለን!",
+   "tts": "የሁለት ሺህ አስራ ሰባት ማትሪክ፣ ጂኦግራፊ፣ ጥያቄ ቁጥር አስራ አንድ። ጥያቄ በጥያቄ እንቀጥላለን።"
+  },
+  "q1": {
+   "sub": "የንግድ ሚዛን መዛባት (trade imbalance) የአገሮችን ኢኮኖሚ በአሉታዊ መልኩ (negatively) የሚጎዳው እንዴት ነው?",
+   "tts": "የንግድ ሚዛን መዛባት፣ የአገሮችን ኢኮኖሚ፣ በአሉታዊ መልኩ የሚጎዳው እንዴት ነው?"
+  },
+  "optAB": {
+   "sub": "A · የአገር ውስጥ ምርቶችን (domestic products) ፍጆታ በመጨመር · B · በወጪ ንግድ (export) ላይ ያለውን ጥገኝነት በማሳደግ",
+   "tts": "ኤ፣ የአገር ውስጥ ምርቶችን ፍጆታ በመጨመር። ቢ፣ በወጪ ንግድ ላይ ያለውን ጥገኝነት በማሳደግ።"
+  },
+  "optCD": {
+   "sub": "C · ሥራዎች ወደ ውጭ አገራት እንዲዛወሩ (job outsourcing) በማበረታታት · D · የሰው ኃይል ፍልሰትን (labor migration) ወደ እነዚህ አገሮች በመሳብ",
+   "tts": "ሲ፣ ሥራዎች ወደ ውጭ አገራት እንዲዛወሩ በማበረታታት። ዲ፣ የሰው ኃይል ፍልሰትን ወደ እነዚህ አገሮች በመሳብ።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (B)፦ 'በ export ላይ ጥገኝነት' ችግር ይመስላል — ግን ጎጂው የንግድ ሚዛን መዛባት በአብዛኛው ገቢ ንግድ (import) ሲበዛ ነው",
+   "tts": "ወጥመዱ፣ ቢ ነው። በወጪ ንግድ ላይ መደገፍ ችግር ይመስላል። ግን ጎጂው መዛባት፣ በአብዛኛው ገቢ ንግድ ሲበዛ ነው።"
+  },
+  "define": {
+   "sub": "የንግድ ሚዛን (balance of trade) = ወጪ ንግድ (exports) − ገቢ ንግድ (imports)",
+   "tts": "የንግድ ሚዛን ማለት፣ በወጪ ንግድና በገቢ ንግድ መካከል ያለው ልዩነት ነው።"
+  },
+  "deficit": {
+   "sub": "ገቢ ንግድ ከወጪ ንግድ ሲበልጥ → የንግድ ጉድለት (trade deficit) · ሚዛኑ ወደ import ያዘነብላል",
+   "tts": "ገቢ ንግድ ከወጪ ንግድ ሲበልጥ፣ የንግድ ጉድለት ይፈጠራል። ሚዛኑ ወደ ገቢ ንግድ ያዘነብላል።"
+  },
+  "jobs": {
+   "sub": "ርካሽ የውጭ ዕቃ ገበያውን ሲሞላ → የአገር ውስጥ ፋብሪካዎች ይዳከማሉ፣ ምርታቸውን ወደ ውጭ ያዛውራሉ → ሥራ ይጠፋል (outsourcing)",
+   "tts": "ርካሽ የውጭ ዕቃ ገበያውን ሲሞላ፣ የአገር ውስጥ ፋብሪካዎች ይዳከማሉ። ምርትና ሥራም ወደ ውጭ ይዛወራሉ።"
+  },
+  "debt": {
+   "sub": "ሌሎች ጉዳቶች፦ የውጭ ምንዛሬ (foreign currency) እጥረት · የውጭ ዕዳ (external debt) መጨመር",
+   "tts": "ሌላው ጉዳት፣ የውጭ ምንዛሬ እጥረትና፣ የውጭ ዕዳ መጨመር ነው።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ C · By encouraging job outsourcing to foreign countries",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ሲ ነው።"
+  },
+  "why": {
+   "sub": "A ✗ ጉድለት ሲኖር የሚበዛው የውጭ ዕቃ ፍጆታ ነው · B ✗ ጥገኝነቱ በ import ላይ ነው እንጂ በ export ላይ አይደለም · D ✗ ሠራተኛን መሳብ የሚያድግ ኢኮኖሚ ምልክት ነው",
+   "tts": "የሚበዛው የውጭ ዕቃ ፍጆታ ነው። ጥገኝነቱ በገቢ ንግድ ላይ ነው። ሠራተኛን መሳብ የሚያድግ ኢኮኖሚ ምልክት ነው።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ 'trade imbalance' ሲባል ሚዛኑን አስቡ — import ሲበዛ ገንዘብና ሥራ ወደ ውጭ ይፈሳሉ",
+   "tts": "የፈተና ምክር። ሚዛኑን አስቡ። ገቢ ንግድ ሲበዛ፣ ገንዘብና ሥራ ወደ ውጭ ይፈሳሉ።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ import > export · ፋብሪካዎች ይዳከማሉ · ሥራ ወደ ውጭ → C",
+   "tts": "ገቢ ንግድ ከወጪ ንግድ ይበልጣል። ፋብሪካዎች ይዳከማሉ። ሥራ ወደ ውጭ ይሄዳል፣ መልሱ ሲ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 12 — በአፍሪካ ከፍተኛው የገቢ ልዩነት (income inequality) የት ነው?",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 11፦ የንግድ ሚዛን መዛባት ኢኮኖሚን እንዴት ይጎዳል?",
+   "tts": "ጥያቄ አስራ አንድ። የንግድ ሚዛን መዛባት፣ ኢኮኖሚን እንዴት ይጎዳል?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_scale": {
+   "sub": "import > export → ሚዛኑ ያዘነብላል → ፋብሪካና ሥራ ወደ ውጭ (outsourcing)",
+   "tts": "ገቢ ንግድ ሲበዛ ሚዛኑ ያዘነብላል። ፋብሪካና ሥራ ወደ ውጭ ይሄዳሉ!"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ ሚዛኑ ወደ import ሲያዘነብል ሥራ ወደ ውጭ ይፈሳል",
+   "tts": "አስታውሱ። ገቢ ንግድ ሲበዛ፣ ሥራ ወደ ውጭ ይፈሳል!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 12 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

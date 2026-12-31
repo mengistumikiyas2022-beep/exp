@@ -1,0 +1,167 @@
+{
+ "episode": "2017_maths_natural_q11_local_extrema",
+ "series": "2017_maths_natural",
+ "question_no": 11,
+ "title_am": "2017 ማትሪክ ሒሳብ (Natural) · ጥያቄ 11 — Local minimum and maximum of x³ − 3x² + 3",
+ "source": "Grade 12 national (university entrance) exam, Mathematics (Natural Science), 2017 E.C., Question 11 — verbatim from the series manifest series/2017_maths_natural.json (internal only)",
+ "question": {
+  "n": 11,
+  "stem": "Consider the function $f(x) = x^3 - 3x^2 + 3$ on $(-2, 3)$. Then which of the following point is local minimum and local maximum of $f(x)$ respectively?",
+  "options": {
+   "A": "$(-2, -27)$ and $(0, 3)$",
+   "B": "$(0, 3)$ and $(2, -1)$",
+   "C": "$(3, 3)$ and $(-2, -27)$",
+   "D": "$(2, -1)$ and $(0, 3)$"
+  },
+  "key": "D",
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "q2",
+   "opts1",
+   "opts2",
+   "pause",
+   "trap",
+   "deriv",
+   "crit",
+   "test0",
+   "test2",
+   "values",
+   "order",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "tt_crit",
+   "test0",
+   "test2",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 11 እና ወጥመዱ (Question & trap)",
+  "deriv": "Critical points (f′ = 0)",
+  "test0": "Second derivative test",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "(0, 3) እና (2, −1) — የትኛው minimum፣ የትኛው maximum? 🤔",
+   "tts": "ለዚህ ኩብ ፈንክሽን፣ የትኛው ነጥብ ሚኒመም፣ የትኛውስ ማክሲመም ነው?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ሒሳብ (Natural) — ጥያቄ 11። Local extrema!",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ሒሳብ፣ የተፈጥሮ ሳይንስ፣ ጥያቄ ቁጥር አስራ አንድ።"
+  },
+  "q1": {
+   "sub": "f(x) = x³ − 3x² + 3 በ (−2, 3) ላይ",
+   "tts": "ፈንክሽኑ፣ ኤክስ ኪዩብ ሲቀነስ ሶስት ኤክስ ስኩዌር፣ ሲደመር ሶስት ነው።"
+  },
+  "q2": {
+   "sub": "የ f(x) local minimum እና local maximum ነጥቦች በቅደም ተከተል የትኞቹ ናቸው?",
+   "tts": "ከአሉታዊ ሁለት እስከ ሶስት ባለው ክፍተት፣ ሎካል ሚኒመሙና ማክሲመሙ በቅደም ተከተል የትኞቹ ናቸው?"
+  },
+  "opts1": {
+   "sub": "A (−2, −27) እና (0, 3) · B (0, 3) እና (2, −1)",
+   "tts": "ምርጫ ኤ፣ አሉታዊ ሁለት አሉታዊ ሃያ ሰባት፣ እና ዜሮ ሶስት። ምርጫ ቢ፣ ዜሮ ሶስት፣ እና ሁለት አሉታዊ አንድ።"
+  },
+  "opts2": {
+   "sub": "C (3, 3) እና (−2, −27) · D (2, −1) እና (0, 3)",
+   "tts": "ምርጫ ሲ፣ ሶስት ሶስት፣ እና አሉታዊ ሁለት አሉታዊ ሃያ ሰባት። ምርጫ ዲ፣ ሁለት አሉታዊ አንድ፣ እና ዜሮ ሶስት።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ፦ B እና D አንድ አይነት ነጥቦች አሏቸው — የሚለያዩት በቅደም ተከተል (respectively) ብቻ ነው",
+   "tts": "ወጥመዱ እዚህ ነው። ምርጫ ቢ እና ዲ፣ አንድ አይነት ነጥቦች አሏቸው። የሚለያዩት በቅደም ተከተል ብቻ ነው።"
+  },
+  "deriv": {
+   "sub": "f′(x) = 3x² − 6x = 3x(x − 2)",
+   "tts": "ደሪቫቲቩ፣ ሶስት ኤክስ ስኩዌር ሲቀነስ ስድስት ኤክስ ነው። ይህም ሶስት ኤክስ ጊዜ ኤክስ ሲቀነስ ሁለት ነው።"
+  },
+  "crit": {
+   "sub": "f′(x) = 0 → x = 0 ወይም x = 2 · ሁለቱም በ (−2, 3) ውስጥ ናቸው",
+   "tts": "ደሪቫቲቩ ዜሮ የሚሆነው፣ ኤክስ ዜሮ ወይም ሁለት ሲሆን ነው። ሁለቱም ክፍተቱ ውስጥ ናቸው።"
+  },
+  "test0": {
+   "sub": "f″(x) = 6x − 6 · f″(0) = −6 < 0 → x = 0 local maximum",
+   "tts": "ሁለተኛው ደሪቫቲቭ ስድስት ኤክስ ሲቀነስ ስድስት ነው። በዜሮ ላይ አሉታዊ ስለሆነ፣ ማክሲመም ነው።"
+  },
+  "test2": {
+   "sub": "f″(2) = 12 − 6 = 6 > 0 → x = 2 local minimum",
+   "tts": "በሁለት ላይ ደግሞ አዎንታዊ ስድስት ስለሆነ፣ ሚኒመም ነው።"
+  },
+  "values": {
+   "sub": "f(0) = 3 → (0, 3) · f(2) = 8 − 12 + 3 = −1 → (2, −1)",
+   "tts": "ኤፍ ኦፍ ዜሮ ሶስት ነው። ኤፍ ኦፍ ሁለት ደግሞ፣ ስምንት ሲቀነስ አስራ ሁለት ሲደመር ሶስት፣ አሉታዊ አንድ ነው።"
+  },
+  "order": {
+   "sub": "ጥያቄው፦ minimum መጀመሪያ፣ maximum ሁለተኛ → (2, −1) እና (0, 3)",
+   "tts": "ጥያቄው መጀመሪያ ሚኒመሙን፣ ቀጥሎ ማክሲመሙን ይጠይቃል።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ D · local min (2, −1) እና local max (0, 3)",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ዲ ነው።"
+  },
+  "why": {
+   "sub": "A ✗ x = −2 ክፍተቱ ውስጥ የለም፣ f(−2) = −17 · B ✗ ቅደም ተከተሉ ተገልብጧል · C ✗ x = 3 ክፍተቱ ውስጥ የለም",
+   "tts": "ምርጫ ኤ ጫፉ ላይ ነው እሴቱም ስህተት ነው። ምርጫ ቢ ቅደም ተከተሉን ገልብጧል። ምርጫ ሲ ከክፍተቱ ውጭ ነው።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ f′ = 0 → f″ ምልክት (− → max · + → min) · 'respectively' ን አትርሱ",
+   "tts": "የፈተና ምክር። ደሪቫቲቩን ዜሮ አድርጉ፣ ሁለተኛውን ደሪቫቲቭ ፈትሹ። ቅደም ተከተሉንም አትርሱ።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ x = 0 → max (0, 3) · x = 2 → min (2, −1) · min መጀመሪያ → D",
+   "tts": "ዜሮ ላይ ማክሲመም፣ ሁለት ላይ ሚኒመም ነው። ሚኒመም ስለሚቀድም መልሱ ዲ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 12 — የ grouped frequency table class midpoint",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 11፦ f(x) = x³ − 3x² + 3 · local min እና local max በቅደም ተከተል?",
+   "tts": "ጥያቄ አስራ አንድ። ሚኒመሙና ማክሲመሙ፣ በቅደም ተከተል የትኞቹ ናቸው?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_crit": {
+   "sub": "f′(x) = 3x(x − 2) = 0 → x = 0 ወይም x = 2",
+   "tts": "ደሪቫቲቩ ዜሮ የሚሆነው፣ በዜሮና በሁለት ነው።"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ f″ < 0 → max · f″ > 0 → min!",
+   "tts": "አስታውሱ። ሁለተኛው ደሪቫቲቭ አሉታዊ ሲሆን፣ ማክሲመም ነው!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 12 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}

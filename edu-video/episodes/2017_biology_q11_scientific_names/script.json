@@ -1,0 +1,152 @@
+{
+ "episode": "2017_biology_q11_scientific_names",
+ "series": "2017_biology",
+ "question_no": 11,
+ "title_am": "2017 ማትሪክ ባዮሎጂ · ጥያቄ 11 — Writing scientific names (binomial nomenclature)",
+ "source": "Grade 12 national (university entrance) exam, Biology, 2017 E.C., Question 11 — verbatim from the series manifest series/2017_biology.json (internal only)",
+ "question": {
+  "n": 11,
+  "stem": "A biology teacher provided common names of three organisms: human being, dog and housefly, to his students to write the correct scientific names of each organism. In which of the following ways should the students write the correct scientific names, respectively?",
+  "options": {
+   "A": "Homo Sapiens, Canis Familiaris and Musca Domestica",
+   "B": "Homo sapiens, Canis familiaris and Musca domestica",
+   "C": "homo sapiens, Canis familiaris and Musca domestica",
+   "D": "Homo sapiens, Canis familiaris and musca domestica"
+  },
+  "key": "B",
+  "images": [],
+  "verbatim": true,
+  "status": "todo"
+ },
+ "voice_ref_cue": "intro",
+ "timelines": {
+  "youtube": [
+   "hook",
+   "intro",
+   "q1",
+   "q2",
+   "opts1",
+   "opts2",
+   "pause",
+   "trap",
+   "binomial",
+   "genus",
+   "species",
+   "italic",
+   "answer",
+   "why",
+   "tip",
+   "recap",
+   "next",
+   "outro"
+  ],
+  "tiktok": [
+   "hook",
+   "tt_q",
+   "tt_pause",
+   "genus",
+   "species",
+   "answer",
+   "tt_tip",
+   "tt_cta"
+  ]
+ },
+ "chapters": {
+  "hook": "መግቢያ (Intro)",
+  "q1": "ጥያቄ 11 እና ወጥመዱ (Question & trap)",
+  "binomial": "Binomial nomenclature",
+  "genus": "Genus እና species (Capital or small?)",
+  "answer": "መልስ (Answer)",
+  "tip": "የፈተና ምክር እና ማጠቃለያ (Tip & recap)"
+ },
+ "cues": {
+  "hook": {
+   "sub": "Homo sapiens ወይስ Homo Sapiens? capital letter የት ይገባል? 🤔",
+   "tts": "ሳይንሳዊ ስም ስንጽፍ፣ ሁለተኛው ቃል በትልቅ ፊደል ይጀምራል ወይስ በትንሽ?"
+  },
+  "intro": {
+   "sub": "የ2017 ማትሪክ ባዮሎጂ — ጥያቄ 11። Scientific names!",
+   "tts": "እንኳን ደህና መጣችሁ! የሁለት ሺህ አስራ ሰባት ማትሪክ ባዮሎጂ፣ ጥያቄ ቁጥር አስራ አንድ።"
+  },
+  "q1": {
+   "sub": "ተማሪዎች የሶስት organisms ሳይንሳዊ ስሞችን እንዲጽፉ ተጠየቁ፦ human being · dog · housefly",
+   "tts": "ተማሪዎች፣ የሰው፣ የውሻና የቤት ዝንብ ሳይንሳዊ ስሞችን እንዲጽፉ ተጠየቁ።"
+  },
+  "q2": {
+   "sub": "ትክክለኛዎቹ scientific names በቅደም ተከተል እንዴት ይጻፋሉ?",
+   "tts": "ትክክለኛዎቹ ሳይንሳዊ ስሞች፣ በቅደም ተከተል እንዴት ይጻፋሉ?"
+  },
+  "opts1": {
+   "sub": "A Homo Sapiens, Canis Familiaris and Musca Domestica · B Homo sapiens, Canis familiaris and Musca domestica",
+   "tts": "ኤ፣ ሁሉም ቃላት በትልቅ ፊደል ይጀምራሉ። ቢ፣ የመጀመሪያው ቃል ብቻ በትልቅ ፊደል ይጀምራል።"
+  },
+  "opts2": {
+   "sub": "C homo sapiens, Canis familiaris and Musca domestica · D Homo sapiens, Canis familiaris and musca domestica",
+   "tts": "ሲ፣ ሆሞ በትንሽ ፊደል ተጽፏል። ዲ፣ ሙስካ በትንሽ ፊደል ተጽፏል።"
+  },
+  "pause": {
+   "sub": "ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…",
+   "tts": "እስኪ ቪዲዮውን ለአፍታ አቁሙና፣ መልሳችሁን አስቡ። ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "trap": {
+   "sub": "ወጥመዱ (A)፦ ስም ስለሆነ ሁለቱም ቃላት በ capital letter መጀመር አለባቸው?",
+   "tts": "ወጥመዱ እዚህ ነው። ስም ስለሆነ፣ ሁለቱም ቃላት በትልቅ ፊደል መጀመር ያለባቸው ይመስላል።"
+  },
+  "binomial": {
+   "sub": "Binomial nomenclature (Carolus Linnaeus)፦ ሳይንሳዊ ስም = Genus + species",
+   "tts": "ሳይንሳዊ ስም፣ ሁለት ቃላት አሉት። ይህን ስርዓት ያስተዋወቀው፣ ካርለስ ሊኒየስ ነው።"
+  },
+  "genus": {
+   "sub": "1ኛ ቃል = Genus → በ capital letter ይጀምራል · Homo · Canis · Musca",
+   "tts": "የመጀመሪያው ቃል ጂነስ ነው። ሁልጊዜ በትልቅ ፊደል ይጀምራል።"
+  },
+  "species": {
+   "sub": "2ኛ ቃል = species (specific epithet) → ሙሉ በሙሉ በትንሽ ፊደል · sapiens · familiaris · domestica",
+   "tts": "ሁለተኛው ቃል ስፒሺስ ነው። ሙሉ በሙሉ በትንሽ ፊደል ይጻፋል።"
+  },
+  "italic": {
+   "sub": "በታተመ ጽሑፍ italic (Homo sapiens) · በእጅ ሲጻፍ ሁለቱም ቃላት ለየብቻ underline",
+   "tts": "በታተመ ጽሑፍ፣ ስሙ ያጋደሉ ፊደላት ይሆናል። በእጅ ስንጽፍ ደግሞ፣ ከስሩ እናሰምርበታለን።"
+  },
+  "answer": {
+   "sub": "ትክክለኛው መልስ፦ B · Homo sapiens, Canis familiaris and Musca domestica",
+   "tts": "ስለዚህ፣ ትክክለኛው መልስ፣ ቢ ነው።"
+  },
+  "why": {
+   "sub": "A ✗ species በ capital (Sapiens) · C ✗ genus በትንሽ (homo) · D ✗ genus በትንሽ (musca)",
+   "tts": "ኤ ስፒሺሱን በትልቅ ፊደል ጀምሯል። ሲ ሆሞን በትንሽ ፊደል ጀምሯል። ዲ ሙስካን በትንሽ ፊደል ጀምሯል።"
+  },
+  "tip": {
+   "sub": "የፈተና ምክር፦ Genus → Capital · species → small · ሁለቱም italic",
+   "tts": "የፈተና ምክር። ጂነስ በትልቅ፣ ስፒሺስ በትንሽ ፊደል። ይህን ብቻ አስታውሱ።"
+  },
+  "recap": {
+   "sub": "ማጠቃለያ፦ Genus → Capital · species → small → B",
+   "tts": "ጂነስ በትልቅ ፊደል፣ ስፒሺስ በትንሽ ፊደል ይጻፋል። መልሱ ቢ።"
+  },
+  "next": {
+   "sub": "ቀጣይ ክፍል፦ ጥያቄ 12 — የ Gymnospermae እና Angiospermae ምሳሌዎች",
+   "tts": "በሚቀጥለው ክፍል፣ ጥያቄ ቁጥር አስራ ሁለትን እንፈታለን። እንዳያመልጣችሁ!"
+  },
+  "outro": {
+   "sub": "መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!",
+   "tts": "መልሳችሁን በኮሜንት ጻፉልን። ሰብስክራይብ አድርጉ፣ ለጓደኞቻችሁም አጋሩ።"
+  },
+  "tt_q": {
+   "sub": "ጥያቄ 11፦ የሰው፣ የውሻ እና የዝንብ scientific names እንዴት ይጻፋሉ?",
+   "tts": "ጥያቄ አስራ አንድ። የሰው፣ የውሻና የዝንብ ሳይንሳዊ ስሞች፣ እንዴት ይጻፋሉ?"
+  },
+  "tt_pause": {
+   "sub": "3… 2… 1…",
+   "tts": "ሶስት፣ ሁለት፣ አንድ።"
+  },
+  "tt_tip": {
+   "sub": "አስታውሱ፦ Genus → Capital · species → small!",
+   "tts": "አስታውሱ። ጂነስ በትልቅ፣ ስፒሺስ በትንሽ ፊደል!"
+  },
+  "tt_cta": {
+   "sub": "ጥያቄ 12 ይቀጥላል — follow አድርጉ!",
+   "tts": "ጥያቄ አስራ ሁለት ይቀጥላል። ፎሎው አድርጉ!"
+  }
+ }
+}
