@@ -53,30 +53,47 @@ def fetch(repo):
 STYLE = ("high quality 3D animated children's film still, soft warm lighting, glossy Pixar-like render, "
          "rich colour, shallow depth of field, cute expressive characters")
 
-# stage 1: key frames
+# stage 1: key frames. Runs in its own Python process: memory that Z-Image leaves on the GPUs
+# (it is spread over both T4s) is only certainly released when that process ends, and on Dec 31
+# the clips ran out of memory with GPU 0 still full after "del".
+KEYS_SRC = r"""
+import json, sys, time, traceback, gc, torch
+from diffusers import ZImagePipeline
+zsrc, cfg = sys.argv[1], json.load(open(sys.argv[2]))
+OUT, keys, DT = cfg["out"], cfg["keys"], getattr(torch, cfg["dtype"])
+res = {"keys": []}
+def save(): json.dump(res, open(OUT + "/keys_log.json", "w"), indent=1)
+t = time.time(); zp = None
+if torch.cuda.device_count() > 1:
+    try: zp = ZImagePipeline.from_pretrained(zsrc, torch_dtype=DT, device_map="balanced"); res["zimage_mode"] = "balanced"
+    except Exception as e: traceback.print_exc(); res["zimage_balanced_error"] = str(e)[:300]; gc.collect(); torch.cuda.empty_cache()
+if zp is None:
+    zp = ZImagePipeline.from_pretrained(zsrc, torch_dtype=DT); zp.enable_model_cpu_offload(); res["zimage_mode"] = "cpu_offload"
+res["zimage_load_sec"] = round(time.time() - t); save(); print(res, flush=True)
+for k in keys:
+    t = time.time()
+    try:
+        g = torch.Generator("cpu").manual_seed(k.get("seed", 7))
+        im = zp(prompt=k["prompt"] + ". " + cfg["style"], width=k.get("w", cfg["w"]), height=k.get("h", cfg["h"]),
+                num_inference_steps=9, guidance_scale=0.0, generator=g).images[0]
+        im.save(OUT + "/keys/" + k["name"] + ".png")
+        res["keys"].append({"name": k["name"], "ok": True, "sec": round(time.time() - t)})
+    except Exception as e:
+        traceback.print_exc(); res["keys"].append({"name": k["name"], "ok": False, "error": str(e)[:300]})
+        gc.collect(); torch.cuda.empty_cache()
+    print(res["keys"][-1], flush=True); save()
+"""
 keys = JOBS.get("keys", [])[:JOBS.get("test_keys", 999)]
 if keys:
-    from diffusers import ZImagePipeline
-    zsrc = fetch("Tongyi-MAI/Z-Image-Turbo"); t = time.time()
-    zp = None
-    if NGPU > 1:
-        try: zp = ZImagePipeline.from_pretrained(zsrc, torch_dtype=DT, device_map="balanced"); log["zimage_mode"] = "balanced"
-        except Exception as e: traceback.print_exc(); log["zimage_balanced_error"] = str(e)[:300]; free()
-    if zp is None:
-        zp = ZImagePipeline.from_pretrained(zsrc, torch_dtype=DT); zp.enable_model_cpu_offload(); log["zimage_mode"] = "cpu_offload"
-    log["zimage_load_sec"] = round(time.time() - t); save(); print(log, flush=True)
-    for k in keys:
-        t = time.time()
-        try:
-            g = torch.Generator("cpu").manual_seed(k.get("seed", 7))
-            im = zp(prompt=f"{k['prompt']}. {STYLE}", width=k.get("w", JOBS.get("key_w", 1024)), height=k.get("h", JOBS.get("key_h", 576)),
-                    num_inference_steps=9, guidance_scale=0.0, generator=g).images[0]
-            im.save(f"{OUT}/keys/{k['name']}.png")
-            log["keys"].append({"name": k["name"], "ok": True, "sec": round(time.time() - t)})
-        except Exception as e:
-            traceback.print_exc(); log["keys"].append({"name": k["name"], "ok": False, "error": str(e)[:300]}); free()
-        print(log["keys"][-1], flush=True); save()
-    del zp; free()
+    zsrc = fetch("Tongyi-MAI/Z-Image-Turbo")
+    open("/tmp/keys_stage.py", "w").write(KEYS_SRC)
+    json.dump({"out": OUT, "keys": keys, "dtype": str(DT).split(".")[-1], "style": STYLE,
+               "w": JOBS.get("key_w", 1024), "h": JOBS.get("key_h", 576)}, open("/tmp/keys_cfg.json", "w"))
+    r = subprocess.run([sys.executable, "/tmp/keys_stage.py", zsrc, "/tmp/keys_cfg.json"])
+    try: log.update(json.load(open(f"{OUT}/keys_log.json")))
+    except Exception as e: log["keys_stage_error"] = f"exit {r.returncode}: {e}"
+    log["keys_stage_exit"] = r.returncode; save()
+log["gpu_free_gib_before_clips"] = [round(torch.cuda.mem_get_info(i)[0] / 2**30, 2) for i in range(NGPU)]; save()
 
 # stage 2: clips
 NEG = ("blurry, low quality, distorted, deformed, extra limbs, static, frozen, text, watermark, ugly, "
