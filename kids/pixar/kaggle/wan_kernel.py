@@ -110,7 +110,21 @@ if clips:
     wp.vae.to(torch.float32)
     try: wp.vae.enable_tiling()
     except Exception: pass
-    wp.enable_model_cpu_offload()
+    PE = {}
+    if NGPU > 1:
+        # Two T4s: the text encoder (umt5-xxl, ~11 GB) and the video transformer (~10 GB) can't share
+        # one 15 GB card, and model offload still ran out of memory. So encode every prompt once on
+        # GPU 1, drop the encoder, and keep the transformer and VAE resident on GPU 0.
+        wp.text_encoder.to("cuda:1")
+        with torch.no_grad():
+            for j in clips:
+                pe, npe = wp.encode_prompt(prompt=j["prompt"], negative_prompt=NEG, do_classifier_free_guidance=True,
+                                           num_videos_per_prompt=1, device=torch.device("cuda:1"))
+                PE[j["name"]] = (pe.to("cpu"), npe.to("cpu"))
+        wp.text_encoder = None; free()
+        wp.transformer.to("cuda:0"); wp.vae.to("cuda:0"); log["wan_mode"] = "split_2gpu"
+    else:
+        wp.enable_model_cpu_offload(); log["wan_mode"] = "cpu_offload"
     log["wan_load_sec"] = round(time.time() - t); save()
     # Sizes to try, biggest first; on a T4 the first may run out of memory, then the next is used and
     # remembered for the rest of the run. Each entry: width, height, frames (24 fps).
@@ -125,14 +139,16 @@ if clips:
             try:
                 img = load_image(src).convert("RGB").resize((W, H))
                 g = torch.Generator("cpu").manual_seed(j.get("seed", 42))
-                fr = wp(image=img, prompt=j["prompt"], negative_prompt=NEG, generator=g, width=W, height=H,
+                tx = ({"prompt_embeds": PE[j["name"]][0].to("cuda:0"), "negative_prompt_embeds": PE[j["name"]][1].to("cuda:0")}
+                      if j["name"] in PE else {"prompt": j["prompt"], "negative_prompt": NEG})
+                fr = wp(image=img, **tx, generator=g, width=W, height=H,
                         num_frames=j.get("frames", F), num_inference_steps=j.get("steps", JOBS.get("steps", 30)),
                         guidance_scale=5.0).frames[0]
                 export_to_video(fr, f"{OUT}/{j['name']}.mp4", fps=24)
                 log["clips"].append({"name": j["name"], "ok": True, "sec": round(time.time() - t), "size": [W, H, F], "tried": errs})
                 break
             except torch.OutOfMemoryError as e:
-                errs.append([W, H, F, str(e)[:160]]); LADDER.pop(0)
+                traceback.print_exc(); errs.append([W, H, F, str(e)[:160]]); LADDER.pop(0)
             except Exception as e:
                 traceback.print_exc(); log["clips"].append({"name": j["name"], "ok": False, "error": str(e)[:300], "tried": errs}); free(); break
             free()  # outside the except block, so the failed step's tensors can really be released
