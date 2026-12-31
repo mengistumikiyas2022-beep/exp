@@ -1,0 +1,32 @@
+{
+ "title": "Bubu and the kite",
+ "title_am": "ቡቡና ካይቱ",
+ "lesson": "When we do wrong, we say sorry and help fix it.",
+ "segments": [
+  {"clip": "c_k01_wide", "still": "k01_wide", "line": "በአበባ መንደር ፀሐይ ደምቃ ወጣች።"},
+  {"clip": "c_kids_v1", "still": "kids_v1", "line": "አበባ፣ ዳዊትና ዮናስ ለመጫወት ወጡ።"},
+  {"clip": "c_chombe_v1", "still": "chombe_v1", "line": "ጮምቤም እየዘለለ መጣ!"},
+  {"clip": "c_abeba_kite_v1", "still": "abeba_kite_v1", "line": "አበባ ቀይና ቢጫ ካይቷን ወደ ሰማይ አበረረች።"},
+  {"clip": "c_bubu_v1", "still": "bubu_v1", "line": "ቡቡ ግን ካይቱን አይቶ በተንኮል ሳቀ።"},
+  {"clip": "c_k02_run", "still": "k02_run", "line": "\"የኔ ነው!\" ብሎ ገመዱን ይዞ ሮጠ።"},
+  {"clip": "c_k03_stuck", "still": "k03_stuck", "line": "ወይኔ! ካይቱ ዛፉ ላይ ተያዘ።"},
+  {"clip": "c_k04_cry", "still": "k04_cry", "line": "አበባ በጣም አዘነች፤ አለቀሰች።"},
+  {"clip": "c_k05_guilty", "still": "k05_guilty", "line": "ቡቡ አበባን አየ፤ ልቡ አዘነ።"},
+  {"clip": "c_k10_chombe", "still": "k10_chombe", "line": "ጮምቤ በቀስታ \"ቡቡ፣ ስናጠፋ ይቅርታ እንጠይቃለን\" አለው።"},
+  {"clip": "c_bubu_sorry_v1", "still": "bubu_sorry_v1", "line": "\"አበባ፣ ይቅርታ!\""},
+  {"still": "k04_cry", "move": "in", "dur": 4.0, "line": "\"እሺ ቡቡ፤ ግን ካይቴን ማን ያወርዳል?\""},
+  {"clip": "c_k06_lift", "still": "k06_lift", "line": "ጮምቤ ቡቡን ወደ ላይ አነሳው።"},
+  {"still": "k06_lift", "move": "up", "dur": 4.0, "line": "\"ትንሽ ብቻ... ደረስኩበት!\""},
+  {"clip": "c_k07_giveback", "still": "k07_giveback", "line": "ቡቡ ካይቱን ለአበባ መለሰላት።"},
+  {"still": "k07_giveback", "move": "in", "dur": 4.0, "line": "\"አመሰግናለሁ ቡቡ!\""},
+  {"clip": "c_k08_cheer", "still": "k08_cheer", "line": "ሁሉም በደስታ ጮኹ!"},
+  {"clip": "c_k09_dance", "still": "k09_dance", "line": "ይቅርታ ማለት ጓደኝነትን ያጠነክራል።", "chorus": true},
+  {"clip": "c_chombe_v1", "still": "chombe_v1", "speed": 0.9, "line": "ይቅርታ፣ አመሰግናለሁ፣", "chorus": true},
+  {"clip": "c_k08_cheer", "still": "k08_cheer", "speed": 0.9, "line": "እንዋደዳለን፣ እንጫወታለን!", "chorus": true},
+  {"clip": "c_kids_v1", "still": "kids_v1", "speed": 0.9, "line": "ይቅርታ፣ አመሰግናለሁ፣", "chorus": true},
+  {"clip": "c_k09_dance", "still": "k09_dance", "speed": 0.85, "line": "እንዋደዳለን፣ እንጫወታለን!", "chorus": true},
+  {"still": "k01_wide", "move": "out", "dur": 4.0, "line": "ካይቱም እንደገና ወደ ሰማይ በረረ።"},
+  {"clip": "c_k10_chombe", "still": "k10_chombe", "line": "በሚቀጥለው ታሪክ እንገናኝ!"}
+ ],
+ "short": [5, 6, 7, 10, 12, 14, 16, 17, 19]
+}
