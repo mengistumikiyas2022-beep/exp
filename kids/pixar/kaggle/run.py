@@ -8,7 +8,7 @@ open(f"{d}/wan_kernel.py", "w").write(src)
 slug = f"{user}/chombe-wan"
 json.dump({"id": slug, "title": "chombe-wan", "code_file": "wan_kernel.py", "language": "python",
            "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
-           "machine_shape": "NvidiaTeslaT4", "dataset_sources": [], "competition_sources": [],
+           "machine_shape": "NvidiaTeslaT4", "dataset_sources": [f"{user}/chombe-zimage", f"{user}/chombe-wan5b"], "competition_sources": [],
            "kernel_sources": []}, open(f"{d}/kernel-metadata.json", "w"))
 subprocess.run(["kaggle", "kernels", "push", "-p", d], check=True)
 t0 = time.time()

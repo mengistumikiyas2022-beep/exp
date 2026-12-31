@@ -1,0 +1,36 @@
+# One-time: copy the two model folders from ModelScope (the makers' official hub) into private
+# Kaggle datasets in Mike's own account, so the Kaggle GPU job reads them from local disk instead of
+# downloading ~45 GB from ModelScope at 100-300 kB/s (the Dec 31 test lost 3 hours that way).
+# Posts nothing. Needs the KAGGLE_USERNAME and KAGGLE_KEY secrets Mike already added.
+name: chombe-stage-weights
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/chombe-kids]
+    paths: [".github/workflows/chombe-stage-weights.yml", "kids/pixar/kaggle/stage_weights.py"]
+permissions: { contents: read }
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { repo: "Tongyi-MAI/Z-Image-Turbo", slug: "chombe-zimage" }
+          - { repo: "Wan-AI/Wan2.2-TI2V-5B-Diffusers", slug: "chombe-wan5b" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/chombe-kids }
+      - name: Free disk
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          sudo mkdir -p /mnt/w && sudo chown $USER /mnt/w; df -h / /mnt
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Download from ModelScope and upload to Kaggle
+        env: { KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}", K: "${{ secrets.KAGGLE_KEY }}", REPO: "${{ matrix.repo }}", SLUG: "${{ matrix.slug }}" }
+        run: |
+          case "$K" in KGAT_*) export KAGGLE_API_TOKEN="$K" ;; *) export KAGGLE_KEY="$K" ;; esac
+          pip install -q -U kaggle modelscope
+          python kids/pixar/kaggle/stage_weights.py | tee -a $GITHUB_STEP_SUMMARY

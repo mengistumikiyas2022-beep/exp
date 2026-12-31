@@ -22,8 +22,24 @@ print("gpu", torch.cuda.get_device_name(0), "dtype", DT, flush=True)
 log = {"setup_sec": round(time.time() - T0), "keys": [], "clips": []}
 def save(): json.dump(log, open(f"{OUT}/log.json", "w"), indent=1)
 
+LOCAL = {"Tongyi-MAI/Z-Image-Turbo": "chombe-zimage", "Wan-AI/Wan2.2-TI2V-5B-Diffusers": "chombe-wan5b"}
+def local(repo):
+    """Rebuild a model folder from the private Kaggle dataset staged by chombe-stage-weights."""
+    import glob
+    for m in glob.glob("/kaggle/input/**/manifest.json", recursive=True):
+        base = os.path.dirname(m)
+        if json.load(open(m)).get("repo") == repo:
+            dst = f"/kaggle/temp/models/{LOCAL[repo]}"
+            for name, rel in json.load(open(m))["files"].items():
+                q = os.path.join(dst, rel); os.makedirs(os.path.dirname(q), exist_ok=True)
+                if not os.path.exists(q): os.symlink(os.path.join(base, name), q)
+            return dst
+    return None
+
 def fetch(repo):
-    t = time.time(); p = snapshot_download(repo, cache_dir=CACHE)
+    t = time.time(); p = local(repo)
+    log.setdefault("source", {})[repo] = "kaggle dataset" if p else "modelscope"
+    if not p: p = snapshot_download(repo, cache_dir=CACHE)
     log.setdefault("downloads", {})[repo] = round(time.time() - t); save(); return p
 
 STYLE = ("high quality 3D animated children's film still, soft warm lighting, glossy Pixar-like render, "
