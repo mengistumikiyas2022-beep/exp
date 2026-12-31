@@ -1,0 +1,6 @@
+0:00 መግቢያ (Intro)
+0:17 ጥያቄ 10 እና ወጥመዱ (Question & trap)
+1:03 n እና l (Shell & subshell)
+1:21 m_l እና m_s
+1:47 መልስ (Answer)
+2:02 የፈተና ምክር እና ማጠቃለያ (Tip & recap)

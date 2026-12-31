@@ -1,0 +1,83 @@
+{
+ "ep": "2017_chemistry_q10_5s_quantum",
+ "youtube_main": {
+  "file": "out/2017_chemistry_q10_5s_quantum/2017_chemistry_q10_5s_quantum_youtube_16x9.mp4",
+  "thumbnail": "out/2017_chemistry_q10_5s_quantum/2017_chemistry_q10_5s_quantum_thumbnail.png",
+  "captions": "out/2017_chemistry_q10_5s_quantum/2017_chemistry_q10_5s_quantum_youtube_am.srt",
+  "seconds": 154.0,
+  "title": "2017 ማትሪክ ኬሚስትሪ ጥያቄ 10 | የ 5s Orbital Quantum Numbers (n, l, m_l, m_s) በአማርኛ",
+  "description": "የ2017 ማትሪክ ኬሚስትሪ ጥያቄ 10 — የ 5s orbital quantum numbers የትኞቹ ናቸው? D ‘l = 0’ ብሎ በትክክል ይጀምራል፤ ግን m_l = −1 ከ l = 0 ጋር ይሄዳል? n (shell)፣ l (subshell ፊደል)፣ m_l (ከ −l እስከ +l) እና m_s (spin) ን በአኒሜሽን፣ በአማርኛ ደረጃ በደረጃ እናያለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Chemistry · Question 10 — the four quantum numbers of a 5s orbital and why l = 0 allows only m_l = 0.\n\n📌 ጥያቄው (exact exam wording)\nWhat are the quantum numbers for the 5s orbital?\nA. n=5,\\ l=0,\\ m_l=0,\\ m_s=\\pm(1)/(2)\nB. n=5,\\ l=2,\\ m_l=-2,\\ m_s=\\pm(1)/(2)\nC. n=5,\\ l=1,\\ m_l=-2,\\ m_s=\\pm(1)/(2)\nD. n=5,\\ l=0,\\ m_l=-1,\\ m_s=\\pm(1)/(2)\n\n⏸️ መልሱን ከማየታችሁ በፊት ቪዲዮውን አቁሙና ገምቱ — መልሳችሁን comment ላይ ጻፉ 👇\n\n⏱️ Chapters\n0:00 መግቢያ (Intro)\n0:17 ጥያቄ 10 እና ወጥመዱ (Question & trap)\n1:03 n እና l (Shell & subshell)\n1:21 m_l እና m_s\n1:47 መልስ (Answer)\n2:02 የፈተና ምክር እና ማጠቃለያ (Tip & recap)\n\n🧠 በዚህ ቪዲዮ የምትማሩት\n• n (principal quantum number) = የ shell ቁጥር፦ 5s → n = 5\n• l ን ከፊደሉ አግኙ፦ s = 0 · p = 1 · d = 2 · f = 3\n• m_l ከ −l እስከ +l ይሄዳል፦ l = 0 → m_l = 0 ብቻ (አንድ ክብ s orbital)፤ l = 1 → −1, 0, +1\n• m_s = +½ ወይም −½ — የ electron spin፤ ለማንኛውም orbital ተመሳሳይ ነው\n\n▶️ ቀጣይ ክፍል፦ ጥያቄ 11\n🔔 Subscribe አድርጉና ደወሉን ተጫኑ — ሙሉውን ፈተና ጥያቄ በጥያቄ እንፈታለን፤ አንዱም እንዳያመልጣችሁ!\n📚 ሙሉ ተከታታይ፦ https://www.youtube.com/playlist?list=PLZs19jdUw81Q\n\n#ማትሪክ #EntranceExam #Chemistry #Grade12 #Ethiopia #ኬሚስትሪ #QuantumNumbers #EUEE",
+  "tags": [
+   "2017 ማትሪክ",
+   "ማትሪክ ኬሚስትሪ",
+   "2017 entrance exam",
+   "2017 entrance exam chemistry",
+   "grade 12 chemistry",
+   "grade 12 entrance exam",
+   "ethiopian entrance exam",
+   "ethiopian national exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "quantum numbers",
+   "5s orbital",
+   "azimuthal quantum number",
+   "magnetic quantum number",
+   "spin quantum number",
+   "atomic structure",
+   "chemistry in amharic",
+   "ኬሚስትሪ በአማርኛ",
+   "matric chemistry"
+  ],
+  "category_id": "27",
+  "language": "am",
+  "playlist": "PLZs19jdUw81Q"
+ },
+ "youtube_short": {
+  "file": "out/2017_chemistry_q10_5s_quantum/2017_chemistry_q10_5s_quantum_tiktok_9x16.mp4",
+  "seconds": 50.7,
+  "title": "5s orbital፦ m_l = 0 ወይስ −1? 🤔 2017 ማትሪክ ኬሚስትሪ ጥያቄ 10 #Shorts",
+  "description": "2017 ማትሪክ ኬሚስትሪ ጥያቄ 10 — የ 5s orbital quantum numbers የትኞቹ ናቸው? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Chemistry #Grade12 #Ethiopia #Shorts",
+  "tags": [
+   "2017 ማትሪክ",
+   "ማትሪክ ኬሚስትሪ",
+   "2017 entrance exam",
+   "2017 entrance exam chemistry",
+   "grade 12 chemistry",
+   "grade 12 entrance exam",
+   "ethiopian entrance exam",
+   "ethiopian national exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "quantum numbers",
+   "5s orbital",
+   "azimuthal quantum number",
+   "magnetic quantum number",
+   "spin quantum number",
+   "atomic structure",
+   "chemistry in amharic",
+   "ኬሚስትሪ በአማርኛ",
+   "matric chemistry"
+  ],
+  "category_id": "27",
+  "language": "am"
+ },
+ "tiktok": {
+  "file": "out/2017_chemistry_q10_5s_quantum/2017_chemistry_q10_5s_quantum_tiktok_9x16.mp4",
+  "seconds": 50.7,
+  "caption": "5s orbital፦ l = 0 ወይስ 2? m_l = 0 ወይስ −1? 🤯 የ2017 ማትሪክ ኬሚስትሪ ጥያቄ 10 — comment ላይ ጻፉ 👇 ጥያቄ 11 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #chemistry #ኬሚስትሪ #habesha #studytok"
+ },
+ "checks": [
+  "Short is 3 min or less",
+  "Short is vertical",
+  "Shorts title length",
+  "TikTok caption length",
+  "TikTok length",
+  "description length",
+  "public-copy rule (description)",
+  "public-copy rule (short_desc)",
+  "public-copy rule (short_title)",
+  "public-copy rule (tiktok)",
+  "public-copy rule (title)",
+  "title length"
+ ]
+}

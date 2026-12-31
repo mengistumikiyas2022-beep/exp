@@ -1,0 +1,83 @@
+{
+ "ep": "2017_maths_natural_q10_relative_complement",
+ "youtube_main": {
+  "file": "out/2017_maths_natural_q10_relative_complement/2017_maths_natural_q10_relative_complement_youtube_16x9.mp4",
+  "thumbnail": "out/2017_maths_natural_q10_relative_complement/2017_maths_natural_q10_relative_complement_thumbnail.png",
+  "captions": "out/2017_maths_natural_q10_relative_complement/2017_maths_natural_q10_relative_complement_youtube_am.srt",
+  "seconds": 164.5,
+  "title": "2017 ማትሪክ ሒሳብ ጥያቄ 10 | Relative Complement B \\ A | Sets በአማርኛ",
+  "description": "የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) ጥያቄ 10 — A = {x | 1 ≤ x ≤ 10} እና B = {x | −1 ≤ x ≤ 10} ከሆኑ፣ የ A relative complement ከ B አንጻር (B \\ A) ምንድን ነው? C እና D የሚለያዩት በአንድ ምልክት ብቻ ነው፦ ≤ ወይስ ＜… ቁጥር 1 ይቀራል ወይስ ይወጣል? number line ላይ A ን ከ B አንስተን፣ ጫፎቹን አንድ በአንድ ፈትሸን፣ በአኒሜሽን በአማርኛ እናያለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Natural Science) · Question 10 — the relative complement B \\ A of two intervals, worked out on a number line with closed and open endpoints, explained step by step in Amharic.\n\n📌 ጥያቄው (exact exam wording)\nLet A = {x|1 ≤ x ≤ 10} and B = {x|-1 ≤ x ≤ 10} be two sets of real numbers. What is the relative complement of A with respect to B?\nA. {x|-1 ≤ x ≤ 0}\nB. \\emptyset\nC. {x|-1 ≤ x ≤ 1}\nD. {x|-1 ≤ x ＜ 1}\n\n⏸️ መልሱን ከማየታችሁ በፊት ቪዲዮውን አቁሙና ገምቱ — መልሳችሁን comment ላይ ጻፉ 👇\n\n⏱️ Chapters\n0:00 መግቢያ (Intro)\n0:18 ጥያቄ 10 እና ወጥመዱ (Question & trap)\n1:11 Relative complement ምንድን ነው?\n1:20 Number line ላይ (On the number line)\n1:56 መልስ (Answer)\n2:11 የፈተና ምክር እና ማጠቃለያ (Tip & recap)\n\n🧠 በዚህ ቪዲዮ የምትማሩት\n• relative complement of A with respect to B፦ B \\ A = {x | x ∈ B እና x ∉ A}\n• intervals በ number line ላይ፦ ● ጫፉ ይካተታል፣ ○ ጫፉ አይካተትም\n• A ን ከ B ማንሳት፦ [−1, 10] − [1, 10] = [−1, 1)\n• ጫፎችን መፈተሽ፦ 1 ∈ A ስለሆነ ይወጣል፣ −1 ∉ A ስለሆነ ይቀራል\n• ∅ የሚሆነው A \\ B ነው (A ⊂ B) — ቅደም ተከተሉ ወሳኝ ነው\n\n▶️ ቀጣይ ክፍል፦ ጥያቄ 11\n🔔 Subscribe አድርጉና ደወሉን ተጫኑ — ሙሉውን ፈተና ጥያቄ በጥያቄ እንፈታለን፤ አንዱም እንዳያመልጣችሁ!\n📚 ሙሉ ተከታታይ፦ https://www.youtube.com/playlist?list=PLc3EZanmpZVg\n\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #ሒሳብ #Sets #EUEE",
+  "tags": [
+   "2017 ማትሪክ",
+   "ማትሪክ ሒሳብ",
+   "2017 entrance exam",
+   "2017 entrance exam maths",
+   "grade 12 maths",
+   "grade 12 entrance exam",
+   "ethiopian entrance exam",
+   "ethiopian national exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "relative complement",
+   "set difference",
+   "sets and intervals",
+   "number line intervals",
+   "open and closed intervals",
+   "ስብስብ በአማርኛ",
+   "ሒሳብ በአማርኛ",
+   "የ12ኛ ክፍል ፈተና",
+   "natural science maths"
+  ],
+  "category_id": "27",
+  "language": "am",
+  "playlist": "PLc3EZanmpZVg"
+ },
+ "youtube_short": {
+  "file": "out/2017_maths_natural_q10_relative_complement/2017_maths_natural_q10_relative_complement_tiktok_9x16.mp4",
+  "seconds": 48.4,
+  "title": "≤ ወይስ <? ወጥመድ! 2017 ማትሪክ ሒሳብ ጥያቄ 10 · Sets #Shorts",
+  "description": "2017 ማትሪክ ሒሳብ ጥያቄ 10 — A = [1, 10]፣ B = [−1, 10]፦ B \\ A ምንድን ነው? A፣ B፣ C ወይስ D? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+  "tags": [
+   "2017 ማትሪክ",
+   "ማትሪክ ሒሳብ",
+   "2017 entrance exam",
+   "2017 entrance exam maths",
+   "grade 12 maths",
+   "grade 12 entrance exam",
+   "ethiopian entrance exam",
+   "ethiopian national exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "relative complement",
+   "set difference",
+   "sets and intervals",
+   "number line intervals",
+   "open and closed intervals",
+   "ስብስብ በአማርኛ",
+   "ሒሳብ በአማርኛ",
+   "የ12ኛ ክፍል ፈተና",
+   "natural science maths"
+  ],
+  "category_id": "27",
+  "language": "am"
+ },
+ "tiktok": {
+  "file": "out/2017_maths_natural_q10_relative_complement/2017_maths_natural_q10_relative_complement_tiktok_9x16.mp4",
+  "seconds": 48.4,
+  "caption": "ከ B ውስጥ A ን ስናወጣ ቁጥር 1 ይቀራል ወይስ ይወጣል? 🤔 የ2017 ማትሪክ ሒሳብ ጥያቄ 10 — relative complement በ number line! A፣ B፣ C ወይስ D? comment ላይ ጻፉ 👇 ጥያቄ 11 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok"
+ },
+ "checks": [
+  "Short is 3 min or less",
+  "Short is vertical",
+  "Shorts title length",
+  "TikTok caption length",
+  "TikTok length",
+  "description length",
+  "public-copy rule (description)",
+  "public-copy rule (short_desc)",
+  "public-copy rule (short_title)",
+  "public-copy rule (tiktok)",
+  "public-copy rule (title)",
+  "title length"
+ ]
+}
