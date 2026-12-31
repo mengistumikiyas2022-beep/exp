@@ -18,5 +18,90 @@
   "file": "tt_pause.wav",
   "dur": 2.1,
   "hash": "67b1fb623d"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 9.17,
+  "hash": "5e7cf7479e"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 8.82,
+  "hash": "59748ad2bb"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 5.51,
+  "hash": "a22e02d0e9"
+ },
+ "q2": {
+  "file": "q2.wav",
+  "dur": 6.79,
+  "hash": "90824bcfcd"
+ },
+ "opts": {
+  "file": "opts.wav",
+  "dur": 9.8,
+  "hash": "315daf34aa"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.89,
+  "hash": "a069143d54"
+ },
+ "rbc": {
+  "file": "rbc.wav",
+  "dur": 9.18,
+  "hash": "05d3c87427"
+ },
+ "heme": {
+  "file": "heme.wav",
+  "dur": 11.2,
+  "hash": "d2c3824faf"
+ },
+ "anemia": {
+  "file": "anemia.wav",
+  "dur": 8.62,
+  "hash": "8d95b7c1c4"
+ },
+ "foods": {
+  "file": "foods.wav",
+  "dur": 7.99,
+  "hash": "d6351843ee"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 11.18,
+  "hash": "47fcb430e2"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 9.94,
+  "hash": "08ede03037"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 7.76,
+  "hash": "d411ab23cf"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 8.1,
+  "hash": "b13571c60c"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 7.05,
+  "hash": "3d5fa2fe7e"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 5.05,
+  "hash": "21105f746c"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.58,
+  "hash": "3dd11913f2"
  }
 }
