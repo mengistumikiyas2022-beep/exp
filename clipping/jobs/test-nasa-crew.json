@@ -1,0 +1,14 @@
+{
+  "id": "test-nasa-crew",
+  "note": "Pipeline test on NASA public-domain footage. Not for posting.",
+  "source": "nasa:Artemis II crew interview",
+  "language": "en",
+  "whisper_model": "small",
+  "max_source_minutes": 20,
+  "max_clips": 3,
+  "min_len": 18,
+  "max_len": 50,
+  "styles": ["clean-white", "punch-red", "bold-yellow"],
+  "hashtags": ["nasa", "space", "artemis"],
+  "credit": "Source: NASA (public domain)."
+}

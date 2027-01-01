@@ -1,0 +1,14 @@
+{
+  "id": "test-jfk-moon",
+  "note": "Pipeline test on a public-domain source (US government film, 1962). Not for posting.",
+  "source": "archive:kennedy rice university moon speech 1962",
+  "language": "en",
+  "whisper_model": "small",
+  "max_source_minutes": 20,
+  "max_clips": 3,
+  "min_len": 18,
+  "max_len": 50,
+  "styles": ["bold-yellow", "clean-white", "punch-red"],
+  "hashtags": ["history", "space", "jfk"],
+  "credit": "Source: John F. Kennedy, Rice University, Sept 12 1962 (public domain)."
+}
