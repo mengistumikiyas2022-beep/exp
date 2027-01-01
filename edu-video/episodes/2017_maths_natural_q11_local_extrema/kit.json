@@ -1,0 +1,87 @@
+{
+ "series": "2017_maths_natural",
+ "n": 11,
+ "topic_title": "Local minimum and maximum of a cubic (second derivative test)",
+ "playlist_hook": "local min እና local max — 'respectively' ን አትርሱ! የትኛው ይቀድማል?",
+ "titles": [
+  "2017 ማትሪክ ሒሳብ ጥያቄ 11 | Local Minimum እና Maximum | Calculus በአማርኛ",
+  "Respectively ወጥመድ! Min ወይስ Max ይቀድማል? 2017 ማትሪክ ሒሳብ Q11",
+  "Grade 12 Maths 2017 Q11 | Local Extrema & 2nd Derivative Test (Amharic)"
+ ],
+ "desc_hook": "የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) ጥያቄ 11 — f(x) = x³ − 3x² + 3 በ (−2, 3) ላይ፦ local minimum እና local maximum ነጥቦቹ በቅደም ተከተል (respectively) የትኞቹ ናቸው? ሁለት ምርጫዎች አንድ አይነት ነጥቦች አሏቸው፤ የሚለያዩት በቅደም ተከተል ብቻ ነው… f′(x) = 0 ን ፈትተን፣ second derivative test ሰርተን፣ tangent line በ graph ላይ ሲንሸራተት በአኒሜሽን በአማርኛ እናያለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Natural Science) · Question 11 — critical points, the second derivative test and the order of the answer, explained step by step in Amharic.",
+ "learn": [
+  "critical points፦ f′(x) = 3x² − 6x = 3x(x − 2) = 0 → x = 0 ወይም x = 2",
+  "open interval (−2, 3)፦ ጫፎቹ x = −2 እና x = 3 ክፍተቱ ውስጥ አይካተቱም",
+  "second derivative test፦ f″ < 0 → local max (∩)፣ f″ > 0 → local min (∪)",
+  "f(0) = 3 እና f(2) = 8 − 12 + 3 = −1 → ነጥቦቹን ማግኘት",
+  "'respectively'፦ ጥያቄው የጠየቀውን ቅደም ተከተል ጠብቁ"
+ ],
+ "next": "ጥያቄ 12",
+ "hashtags": [
+  "#ማትሪክ",
+  "#EntranceExam",
+  "#Maths",
+  "#Grade12",
+  "#Ethiopia",
+  "#ሒሳብ",
+  "#Calculus",
+  "#EUEE"
+ ],
+ "tags": [
+  "2017 ማትሪክ",
+  "ማትሪክ ሒሳብ",
+  "2017 entrance exam",
+  "2017 entrance exam maths",
+  "grade 12 maths",
+  "grade 12 entrance exam",
+  "ethiopian entrance exam",
+  "ethiopian national exam",
+  "matric exam ethiopia",
+  "EUEE",
+  "local maximum and minimum",
+  "local extrema",
+  "second derivative test",
+  "critical points",
+  "calculus in amharic",
+  "ሒሳብ በአማርኛ",
+  "የ12ኛ ክፍል ፈተና",
+  "natural science maths"
+ ],
+ "pinned": "🧠 ቪዲዮውን ከማየታችሁ በፊት የመረጣችሁት የትኛው ነበር? A፣ B፣ C ወይስ D? 👇\nትክክል የመለሳችሁ ❤️ ስጡ። የተሳሳታችሁም አትጨነቁ — «f″ < 0 → max፣ f″ > 0 → min፣ 'respectively' ን አትርሱ» የሚለውን አስታውሱ!\nቀጣዩ፦ ጥያቄ 12 🔔",
+ "poll_text": "📝 2017 ማትሪክ ሒሳብ (Natural) · ጥያቄ 11\nf(x) = x³ − 3x² + 3 በ (−2, 3) ላይ፦ local minimum እና local maximum በቅደም ተከተል የትኞቹ ናቸው? 🤔 ምረጡና መልሱን በቪዲዮው እዩ 👇",
+ "poll_opts": [
+  "A · (−2, −27) and (0, 3)",
+  "B · (0, 3) and (2, −1)",
+  "C · (3, 3) and (−2, −27)",
+  "D · (2, −1) and (0, 3)"
+ ],
+ "reply": "ጥሩ ሙከራ ነው! 💪 ቪዲዮው ላይ ጥያቄው የትኛውን መጀመሪያ እንደሚጠይቅ ተከታተሉ — minimum ወይስ maximum? 😉",
+ "shorts_title": "Min ወይስ Max ይቀድማል? ወጥመድ! 2017 ማትሪክ ሒሳብ ጥያቄ 11 #Shorts",
+ "shorts_desc": "2017 ማትሪክ ሒሳብ ጥያቄ 11 — f(x) = x³ − 3x² + 3፦ local min እና local max በቅደም ተከተል? A፣ B፣ C ወይስ D? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+ "tiktok": "(0, 3) እና (2, −1) — የትኛው minimum፣ የትኛው maximum? ቅደም ተከተሉስ? 🤔 የ2017 ማትሪክ ሒሳብ ጥያቄ 11 — second derivative test በ graph! A፣ B፣ C ወይስ D? comment ላይ ጻፉ 👇 ጥያቄ 12 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok",
+ "telegram": "📚 የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) — ጥያቄ 11 ተፈታ!\n\n“Consider the function f(x) = x³ − 3x² + 3 on (−2, 3). Then which of the following point is local minimum and local maximum of f(x) respectively?”\nA. (−2, −27) and (0, 3)\nB. (0, 3) and (2, −1)\nC. (3, 3) and (−2, −27)\nD. (2, −1) and (0, 3)\nf′(x) = 0 ን ፈትተን፣ second derivative test ሰርተን፣ ቅደም ተከተሉን እንፈትሻለን — በአኒሜሽን፣ በአማርኛ እዩ 👇\n▶️ [LINK]\n\n🔔 ሁሉንም የ2017 ሒሳብ ጥያቄዎች አንድ በአንድ እንፈታለን — ቻናሉን subscribe አድርጉ፣ ለጓደኞቻችሁም አጋሩ!",
+ "thumbs": [
+  {
+   "img": "thumb_A_trap.png",
+   "file": "thumb_A_trap.png",
+   "first": true,
+   "title": "A · የትኛው ይቀድማል? MIN · MAX",
+   "caption": "'f(x) = x³ − 3x² + 3', 'የትኛው ይቀድማል?' and 'MIN · MAX', next to a white card with the cubic on (−2, 3): the hill and the valley each carry a yellow '?', neither is named min or max.",
+   "alt": "Thumbnail A: exam banner '2017 ማትሪክ | ENTRANCE EXAM | ሒሳብ · MATHS NATURAL | Q11', 'f(x) = x³ − 3x² + 3', 'የትኛው ይቀድማል?', 'MIN · MAX', a cubic graph with a question mark at each turning point"
+  },
+  {
+   "img": "thumb_B_versus.png",
+   "file": "thumb_B_versus.png",
+   "title": "B · (0, 3) ⇄ (2, −1) MIN, MAX?",
+   "caption": "'(0, 3)' and '(2, −1)' tiles with a yellow swap arrow between them, above 'MIN, MAX?': which order? Left open.",
+   "alt": "Thumbnail B: exam banner, '(0, 3) ⇄ (2, −1)' tiles and 'MIN, MAX?'"
+  },
+  {
+   "img": "thumb_C_grid.png",
+   "file": "thumb_C_grid.png",
+   "title": "C · የትኛው ትክክል? LOCAL MIN & MAX",
+   "caption": "Exam-paper feel: 'f(x) = x³ − 3x² + 3', 'የትኛው ትክክል?', LOCAL MIN & MAX and four answer tiles with a question mark, none highlighted.",
+   "alt": "Thumbnail C: exam banner, 'f(x) = x³ − 3x² + 3', 'የትኛው ትክክል?', LOCAL MIN & MAX and A B C D tiles with a question mark"
+  }
+ ]
+}
