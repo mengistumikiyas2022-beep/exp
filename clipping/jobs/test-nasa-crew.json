@@ -8,7 +8,36 @@
   "max_clips": 3,
   "min_len": 18,
   "max_len": 50,
-  "styles": ["clean-white", "punch-red", "bold-yellow"],
-  "hashtags": ["nasa", "space", "artemis"],
-  "credit": "Source: NASA (public domain)."
+  "styles": [
+    "clean-white",
+    "punch-red",
+    "bold-yellow"
+  ],
+  "hashtags": [
+    "nasa",
+    "space",
+    "artemis"
+  ],
+  "credit": "Source: NASA (public domain).",
+  "redo": true,
+  "picks": [
+    {
+      "start": 372.3,
+      "end": 408.4,
+      "hook": "Scared of heights... on a spacewalk",
+      "title": "Astronaut: \"The hardest thing I've ever done\""
+    },
+    {
+      "start": 479.9,
+      "end": 531.3,
+      "hook": "What coming home from space feels like",
+      "title": "Reentry from space: pink, red, maroon, then black"
+    },
+    {
+      "start": 541.5,
+      "end": 565.8,
+      "hook": "The first minute back on Earth",
+      "title": "\"They could have taken an arm and I wouldn't have noticed\""
+    }
+  ]
 }

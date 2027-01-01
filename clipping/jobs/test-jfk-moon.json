@@ -8,7 +8,36 @@
   "max_clips": 3,
   "min_len": 18,
   "max_len": 50,
-  "styles": ["bold-yellow", "clean-white", "punch-red"],
-  "hashtags": ["history", "space", "jfk"],
-  "credit": "Source: John F. Kennedy, Rice University, Sept 12 1962 (public domain)."
+  "styles": [
+    "bold-yellow",
+    "clean-white",
+    "punch-red"
+  ],
+  "hashtags": [
+    "history",
+    "space",
+    "jfk"
+  ],
+  "credit": "Source: John F. Kennedy, Rice University, Sept 12 1962 (public domain).",
+  "redo": true,
+  "picks": [
+    {
+      "start": 562.2,
+      "end": 615.0,
+      "hook": "Why the Moon? JFK's answer",
+      "title": "\"We choose to go to the Moon\" \u2013 JFK's most famous 50 seconds"
+    },
+    {
+      "start": 415.5,
+      "end": 436.7,
+      "hook": "The promise JFK made about space",
+      "title": "JFK vowed space would never be filled with weapons"
+    },
+    {
+      "start": 1087.8,
+      "end": 1120.4,
+      "hook": "Why climb Everest? Because it is there",
+      "title": "JFK ends his Moon speech with Mallory's Everest answer"
+    }
+  ]
 }

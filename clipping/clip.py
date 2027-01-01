@@ -168,6 +168,8 @@ def auto_picks(tr, src, job):
     med = sorted(loud)[len(loud) // 2]
     cands = []
     for i, first in enumerate(segs):
+        if i and not re.search(r"[.!?]$", segs[i - 1]["text"]):
+            continue                                         # only start where a sentence starts
         words = []
         for j in range(i, len(segs)):
             words += segs[j]["words"]
@@ -207,6 +209,20 @@ def hook_from(text, max_words=7):
 
 
 # ------------------------------------------------------------------ 4. render
+def active_area(src, start, dur, info):
+    """Crops black bars (old 4:3 films inside a 16:9 frame). Returns (w, h, x, y)."""
+    r = subprocess.run(["ffmpeg", "-v", "info", "-ss", f"{start:.2f}", "-t", f"{min(dur, 12):.2f}", "-i", str(src),
+                        "-vf", "fps=2,cropdetect=limit=24:round=2:reset=0", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    found = re.findall(r"crop=(\d+):(\d+):(\d+):(\d+)", r.stderr)
+    if not found:
+        return info["w"], info["h"], 0, 0
+    w, h, x, y = map(int, found[-1])
+    if w < info["w"] * 0.5 or h < info["h"] * 0.5:   # a dark scene, not bars
+        return info["w"], info["h"], 0, 0
+    return w, h, x, y
+
+
 def face_track(src, start, end, info):
     """x centre of the main face every 0.5 s, or None when no face is steady enough to crop on."""
     import cv2
@@ -222,15 +238,16 @@ def face_track(src, start, end, info):
             continue
         small = cv2.resize(frame, (640, int(640 * frame.shape[0] / frame.shape[1])))
         faces = cascade.detectMultiScale(cv2.cvtColor(small, cv2.COLOR_BGR2GRAY), 1.15, 6, minSize=(40, 40))
-        if len(faces):
-            x, y, w, h = max(faces, key=lambda f: f[2] * f[3])
+        big = [f for f in faces if f[3] >= 0.16 * small.shape[0]]
+        if big:
+            x, y, w, h = max(big, key=lambda f: f[2] * f[3])
             xs.append((x + w / 2) * frame.shape[1] / 640)
             hits += 1
         else:
             xs.append(None)
         t += 0.5
     cap.release()
-    if not xs or hits / len(xs) < 0.5:
+    if not xs or hits / len(xs) < 0.6:
         return None
     last = next(x for x in xs if x is not None)
     filled = []
@@ -311,17 +328,26 @@ def render(src, info, pick, words, style, out_path, job):
     dur = b - a
     ass = WORK / (out_path.stem + ".ass")
     captions(words, a, b, style, pick.get("hook") if job.get("hook_text", True) else None, ass)
-    cw = int(info["h"] * 9 / 16) // 2 * 2
-    xs = face_track(src, a, b, info) if cw < info["w"] and cw >= 520 and job.get("layout", "auto") != "fit" else None
-    if xs and job.get("layout", "auto") in ("auto", "crop"):
+    aw, ah, ax, ay = active_area(src, a, dur, info)
+    bars = f"crop={aw}:{ah}:{ax}:{ay}," if (aw, ah) != (info["w"], info["h"]) else ""
+    cw = int(ah * 9 / 16) // 2 * 2
+    layout = job.get("layout", "auto")
+    xs = None
+    if layout != "fit" and cw < aw and cw >= 520:
+        xs = face_track(src, a, b, info)
+        if xs:
+            xs = [min(max(x - ax, 0), aw) for x in xs]
+    if xs and layout in ("auto", "crop"):
         mode = "crop"
-        vf = (f"crop={cw}:{info['h']}:'{crop_expr(xs, cw, info['w'])}':0,scale={W}:{H}:flags=lanczos,setsar=1,"
+        vf = (f"{bars}crop={cw}:{ah}:'{crop_expr(xs, cw, aw)}':0,scale={W}:{H}:flags=lanczos,setsar=1,"
               f"ass={ass}")
     else:
         mode = "fit"
-        vf = (f"split[bg][fg];[bg]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=28:2,"
-              f"eq=brightness=-0.12[bgb];[fg]scale={W}:-2:flags=lanczos[fgs];[bgb][fgs]overlay=0:(H-h)/2-140,"
-              f"setsar=1,ass={ass}")
+        ratio = float(job.get("fit_aspect", 1.5))          # show at most 3:2 of the picture, so it fills more
+        fw = min(aw, int(ah * ratio) // 2 * 2)
+        vf = (f"{bars}crop={fw}:{ah},split[bg][fg];[bg]scale={W}:{H}:force_original_aspect_ratio=increase,"
+              f"crop={W}:{H},boxblur=28:2,eq=brightness=-0.12[bgb];[fg]scale={W}:-2:flags=lanczos[fgs];"
+              f"[bgb][fgs]overlay=0:(H-h)/2-160,setsar=1,ass={ass}")
     sh(["ffmpeg", "-y", "-v", "error", "-ss", f"{a:.2f}", "-t", f"{dur:.2f}", "-i", str(src),
         "-filter_complex" if mode == "fit" else "-vf", vf,
         "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,afade=t=in:d=0.08", "-r", "30",
