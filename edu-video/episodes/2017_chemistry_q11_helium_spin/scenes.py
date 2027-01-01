@@ -392,6 +392,12 @@ class Q11(QAScene):
             self.play(Indicate(row[1], color=C_ACC, scale_factor=1.3), run_time=0.4)
         self.tail(c)
 
+    def build_question(self, *a, **k):
+        card = super().build_question(*a, **k)
+        if not PORTRAIT:   # long stem + 4 two-line rows: leave room for a two-line subtitle under row D
+            card.scale(0.93, about_edge=UP)
+        return card
+
     def reset_rows(self):
         for r in self.opts:
             r.set_opacity(1)
@@ -410,12 +416,12 @@ class Q11(QAScene):
                   run_time=c.t(0.06))
         c.until(self.on(c, 2, 0.3))          # "ሁለቱም ኤሌክትሮኖች፣ አንድ ኦርቢታል ውስጥ ናቸው"
         chip1 = self.row_chip(3, [self.mini_box(), am("አንድ orbital", sz, color=INK, weight=BOLD),
-                                  check_mark(r=0.13)], color=C_ACC, cover=0.6)
+                                  check_mark(r=0.13)], color=C_ACC, cover=0.0 if not PORTRAIT else 0.6)
         self.sfx("pop", -12)
         self.play(FadeIn(chip1, shift=LEFT * 0.2), run_time=0.4)
         c.until(self.on(c, 5, 0.7))          # "ታዲያ አራቱም ቁጥሮች አንድ ናቸው?"
         chip2 = self.row_chip(3, [mt(r"n,\,l,\,m_l", sz + 8, C_ACC), am("አንድ", sz, color=INK, weight=BOLD),
-                                  lat("·", sz, color=DIM), mt(r"m_s=\,?", sz + 8, C_BAD)], color=C_ACC, cover=0.6)
+                                  lat("·", sz, color=DIM), mt(r"m_s=\,?", sz + 8, C_BAD)], color=C_ACC, cover=0.0 if not PORTRAIT else 0.6)
         self.sfx("whoosh", -12)
         self.play(FadeOut(chip1, shift=UP * 0.15), FadeIn(chip2, shift=UP * 0.15), run_time=0.4)
         c.until(self.on(c, 6, 0.8))

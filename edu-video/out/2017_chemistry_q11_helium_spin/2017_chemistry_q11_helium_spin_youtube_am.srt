@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:09,820
+የ helium ሁለተኛው electron — ተመሳሳይ spin ወይስ ተቃራኒ spin?
+
+2
+00:00:10,066 --> 00:00:19,746
+የ2017 ማትሪክ ኬሚስትሪ — ጥያቄ 11። Helium እና Pauli!
+
+3
+00:00:19,999 --> 00:00:29,669
+ለ helium atom ሁለቱ electrons ስለተሰጡት quantum numbers ትክክለኛው የትኛው ነው?
+
+4
+00:00:29,933 --> 00:00:40,103
+A Magnetic quantum numbers are different · B Same orbital, opposite spin
+
+5
+00:00:40,366 --> 00:00:50,306
+C Same orbital, same spin · D Both have the same four quantum numbers
+
+6
+00:00:50,566 --> 00:00:58,156
+ቪዲዮውን አቁሙና መልሳችሁን አስቡ… 3… 2… 1…
+
+7
+00:00:58,400 --> 00:01:09,620
+ወጥመዱ (D)፦ ሁለቱም አንድ orbital ውስጥ ናቸው — ታዲያ አራቱም quantum numbers አንድ ናቸው?
+
+8
+00:01:09,866 --> 00:01:18,226
+He፦ Z = 2 → 1s² · ሁለቱም electrons 1s orbital ውስጥ
+
+9
+00:01:18,466 --> 00:01:26,766
+1s → n = 1, l = 0, m_l = 0 — ለሁለቱም electrons አንድ ነው
+
+10
+00:01:27,033 --> 00:01:38,023
+Pauli exclusion principle፦ በአንድ atom ውስጥ ሁለት electrons አራቱንም quantum numbers ሊጋሩ አይችሉም
+
+11
+00:01:38,266 --> 00:01:46,626
+ስለዚህ m_s ይለያል → (1, 0, 0, +½) እና (1, 0, 0, −½) ↑↓
+
+12
+00:01:46,875 --> 00:01:54,365
+1s [↑↓] — አንድ orbital ቢበዛ 2 electrons ይይዛል፣ በተቃራኒ spin
+
+13
+00:01:54,642 --> 00:01:58,272
+ትክክለኛው መልስ፦ B · same orbital, opposite spin quantum number
+
+14
+00:01:58,533 --> 00:02:10,573
+A  ሁለቱም m_l = 0 (1s) · C  same spin → Pauli ይጥሳል · D  አራቱም አንድ → Pauli ይጥሳል
+
+15
+00:02:10,833 --> 00:02:21,813
+የፈተና ምክር፦ አንድ orbital ውስጥ → n, l, m_l አንድ · m_s ተቃራኒ (↑↓)
+
+16
+00:02:22,077 --> 00:02:28,757
+ማጠቃለያ፦ He 1s² · same orbital · opposite spin → B
+
+17
+00:02:29,010 --> 00:02:37,110
+ቀጣይ ክፍል፦ ጥያቄ 12 — electrons በመጋራት የሚፈጠረው bond
+
+18
+00:02:37,365 --> 00:02:45,445
+መልሳችሁን comment ላይ ጻፉ፣ subscribe አድርጉ፣ ለጓደኞቻችሁ አጋሩ!
