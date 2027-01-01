@@ -83,5 +83,30 @@
   "file": "tip.wav",
   "dur": 9.71,
   "hash": "2cdf59af54"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 8.68,
+  "hash": "caebd0d279"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 8.1,
+  "hash": "80eb1e61f9"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 5.58,
+  "hash": "5eb9493c54"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 5.13,
+  "hash": "68dbab4c44"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.6,
+  "hash": "bbe9ec0a13"
  }
 }
