@@ -16,60 +16,60 @@
  "clips": [
   {
    "file": "clipping/out/test-nasa-crew/clip01.mp4",
-   "start": 95.53,
-   "end": 127.83,
-   "seconds": 32.3,
-   "layout": "crop",
+   "start": 372.3,
+   "end": 408.4,
+   "seconds": 36.1,
+   "layout": "fit",
    "style": "clean-white",
    "channel": null,
-   "score": 8.97,
-   "spoken": "How does the human body perform? How do we resupply this International Space Station? These are lessons that will be critical on the moon as we look forward. And then if you step back in time, how do we build a large cadence like we had in the space shuttle to service things in low Earth orbit? Looking back from that to Skylab, our first efforts to live off of the planet. And then Apollo, of course. Apollo to me changed the entire direction of our nation and in many ways of the entire world, just achieving the truly unthinkable in the 1960s. Apollo inspired an entire planet.",
-   "title": "How does the human body perform?",
+   "score": null,
+   "spoken": "But I'm kind of scared of heights. You can see me there on the bottom. I'm stuck out on one of these things. Alex took this picture with a fisheye lens, 10 .5 millimeter. So the earth isn't quite that curved. You can see it's a little bent. But man, what a fascinating view. We're outside for about six and a half hours. You got a little drink bag of water. And before we even go out the hatch, it's four hours in that suit. So it's a very long day. This is the hardest thing I've ever done mentally, physically. It doesn't matter. This is the hardest thing I've ever done. I've landed on a Navy ship over 500 times, a bunch of them at night, but this takes a cake for difficulty. And also takes a cake for just ridiculously cool thing to get to go do.",
+   "title": "Astronaut: \"The hardest thing I've ever done\"",
    "description": "Source: NASA (public domain).\n#nasa #space #artemis",
    "tags": [
     "nasa",
     "space",
     "artemis"
    ],
-   "tiktok_caption": "How does the human body perform? #nasa #space #artemis"
+   "tiktok_caption": "Astronaut: \"The hardest thing I've ever done\" #nasa #space #artemis"
   },
   {
    "file": "clipping/out/test-nasa-crew/clip02.mp4",
-   "start": 360.72,
-   "end": 396.1,
-   "seconds": 35.4,
+   "start": 479.9,
+   "end": 531.3,
+   "seconds": 51.4,
    "layout": "fit",
    "style": "punch-red",
    "channel": null,
-   "score": 6.12,
-   "spoken": "First one was with Alex Gerst. And that was great. Two rookies going out the door. First time in the space station program, we had done that. And if you want to up the gains and up the nerves a good bit, that was it for me. But I'm kind of scared of heights. You can see me there on the bottom. I'm stuck out on one of these things. Alex took this picture with a fisheye lens, 10 .5 millimeter. So the earth isn't quite that curved. You can see it's a little bent. But man, what a fascinating view. We're outside for about six and a half hours. You got a little drink bag of water. And before we even go out the hatch, it's four hours in that suit. So it's a very long day. This is the hardest thing I've ever done mentally, physically.",
-   "title": "First one was with Alex Gerst",
+   "score": null,
+   "spoken": "I think they saved the best for last. If you're a roller coaster enthusiast, they definitely saved the best for last. We get in our little spacecraft and you undock from the space station and we look out the window and there's just stuff coming off of it. Like crazy. And I was like, nah, it's amazing to look out there. It was part of our spacecraft a few minutes ago and now it's disintegrating. And then as you really start hitting the thick part of the atmosphere, the window turns from pink to red to maroon and eventually to black. You can't see anything anymore. And so really amazing. And then the parachute comes out. You're still supersonic. You've just been at about five Gs. And then the parachute comes out and then it's just crazy mayhem. And you feel like you're tumbling and flipping around and you are tumbling and flipping around and spinning around. And then it all starts to quiet down and you're just kind of coming down on the parachutes real nice and you ride your way down. And then the last hit is the landing in Kazakhstan and it's a really hard hit.",
+   "title": "Reentry from space: pink, red, maroon, then black",
    "description": "Source: NASA (public domain).\n#nasa #space #artemis",
    "tags": [
     "nasa",
     "space",
     "artemis"
    ],
-   "tiktok_caption": "First one was with Alex Gerst. #nasa #space #artemis"
+   "tiktok_caption": "Reentry from space: pink, red, maroon, then black #nasa #space #artemis"
   },
   {
    "file": "clipping/out/test-nasa-crew/clip03.mp4",
-   "start": 480.14,
-   "end": 498.68,
-   "seconds": 18.5,
+   "start": 541.5,
+   "end": 565.8,
+   "seconds": 24.3,
    "layout": "fit",
    "style": "bold-yellow",
    "channel": null,
-   "score": 7.11,
-   "spoken": "I think they saved the best for last. If you're a roller coaster enthusiast, they definitely saved the best for last. We get in our little spacecraft and you undock from the space station and we look out the window and there's just stuff coming off of it. Like crazy. And I was like, nah, it's amazing to look out there. It was part of our spacecraft a few minutes ago and now it's disintegrating.",
-   "title": "I think they saved the best for",
+   "score": null,
+   "spoken": "The rescue forces open our hatch almost immediately. You feel this cold air of Kazakhstan come in. Great feeling. And then they start pulling you out one by one. I was the last one to get pulled out. And you get, as you're going out, like I wanted to touch the outside of that spacecraft and get my hands all charred and black from all that. So I did that and then they put you in a seat and there's more adrenaline than you could ever imagine right there in that moment. So there's, I mean, they probably could have taken an arm from me and I wouldn't even have noticed.",
+   "title": "\"They could have taken an arm and I wouldn't have noticed\"",
    "description": "Source: NASA (public domain).\n#nasa #space #artemis",
    "tags": [
     "nasa",
     "space",
     "artemis"
    ],
-   "tiktok_caption": "I think they saved the best for... #nasa #space #artemis"
+   "tiktok_caption": "\"They could have taken an arm and I wouldn't have noticed\" #nasa #space #artemis"
   }
  ]
 }

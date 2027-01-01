@@ -16,60 +16,60 @@
  "clips": [
   {
    "file": "clipping/out/test-jfk-moon/clip01.mp4",
-   "start": 876.63,
-   "end": 910.11,
-   "seconds": 33.5,
-   "layout": "crop",
+   "start": 562.2,
+   "end": 615.0,
+   "seconds": 52.8,
+   "layout": "fit",
    "style": "bold-yellow",
    "channel": null,
-   "score": 5.27,
-   "spoken": "outlays for salaries and expenses to $60 million a year, to invest some $200 million in plant and laboratory facilities, and to direct or contract for new space efforts over $1 billion from this center in this city. To be sure, all this costs us all a good deal of money. This year's space budget is three times what it was in January 1961. And it is greater than the space budget of the previous eight years combined.",
-   "title": "outlays for salaries and expenses to $60",
+   "score": null,
+   "spoken": "But why some say the moon? Why choose this as our goal? And they may well ask why climb the highest mountain? Why 35 years ago fly the Atlantic? Why does rice play Texas? We choose to go to the moon. We choose to go to the moon. We choose to go to the moon in this decade and do the other thing, not because they are easy, but because they are hard. Because that goal will serve to organize and measure the best of our energies and skills. Because that challenge is one that we're willing to accept. One we are unwilling to postpone and one we intend to win and the others too.",
+   "title": "\"We choose to go to the Moon\" – JFK's most famous 50 seconds",
    "description": "Source: John F. Kennedy, Rice University, Sept 12 1962 (public domain).\n#history #space #jfk",
    "tags": [
     "history",
     "space",
     "jfk"
    ],
-   "tiktok_caption": "outlays for salaries and expenses to $60... #history #space #jfk"
+   "tiktok_caption": "\"We choose to go to the Moon\" – JFK's most famous 50 seconds #history #space #jfk"
   },
   {
    "file": "clipping/out/test-jfk-moon/clip02.mp4",
-   "start": 1090.19,
-   "end": 1119.41,
-   "seconds": 29.2,
-   "layout": "crop",
+   "start": 415.5,
+   "end": 436.7,
+   "seconds": 21.2,
+   "layout": "fit",
    "style": "clean-white",
    "channel": null,
-   "score": 3.81,
-   "spoken": "explorer, George Mallory, who was to die on Mount Everest, was asked why did he want to climb it. He said because it is there, well, space is there, and we're going to climb it, and the moon and the planets are there, and new hopes for knowledge and peace are there, and therefore, as we set sail, we ask God's blessing on the most hazardous and dangerous and greatest adventure on which man has ever embarked.",
-   "title": "explorer, George Mallory, who was to die",
+   "score": null,
+   "spoken": "We have vowed that we shall not see space filled with weapons of mass destruction, but with instruments of knowledge and understanding. Yet the vows of this nation can only be fulfilled if we in this nation are first and therefore we intend to be first.",
+   "title": "JFK vowed space would never be filled with weapons",
    "description": "Source: John F. Kennedy, Rice University, Sept 12 1962 (public domain).\n#history #space #jfk",
    "tags": [
     "history",
     "space",
     "jfk"
    ],
-   "tiktok_caption": "explorer, George Mallory, who was to die... #history #space #jfk"
+   "tiktok_caption": "JFK vowed space would never be filled with weapons #history #space #jfk"
   },
   {
    "file": "clipping/out/test-jfk-moon/clip03.mp4",
-   "start": 1180.78,
-   "end": 1199.36,
-   "seconds": 18.6,
+   "start": 1087.8,
+   "end": 1120.4,
+   "seconds": 32.6,
    "layout": "fit",
    "style": "punch-red",
    "channel": null,
-   "score": 2.5,
-   "spoken": "give meaning to our brief years. To thee we turn, for thy benediction. We give thee thanks, O God, for the rights with which thou hast endowed us, for the freedoms which Americans have secured and cherished and shared, for the love of truth and the dreams of adventure.",
-   "title": "give meaning to our brief years. To",
+   "score": null,
+   "spoken": "Many years ago, the great British explorer, George Mallory, who was to die on Mount Everest, was asked why did he want to climb it. He said because it is there, well, space is there, and we're going to climb it, and the moon and the planets are there, and new hopes for knowledge and peace are there, and therefore, as we set sail, we ask God's blessing on the most hazardous and dangerous and greatest adventure on which man has ever embarked. Thank you.",
+   "title": "JFK ends his Moon speech with Mallory's Everest answer",
    "description": "Source: John F. Kennedy, Rice University, Sept 12 1962 (public domain).\n#history #space #jfk",
    "tags": [
     "history",
     "space",
     "jfk"
    ],
-   "tiktok_caption": "give meaning to our brief years. To... #history #space #jfk"
+   "tiktok_caption": "JFK ends his Moon speech with Mallory's Everest answer #history #space #jfk"
   }
  ]
 }
