@@ -1,0 +1,11 @@
+{
+ "keys": [
+  {
+   "name": "k02_run",
+   "ok": true,
+   "sec": 152
+  }
+ ],
+ "zimage_mode": "balanced",
+ "zimage_load_sec": 138
+}
