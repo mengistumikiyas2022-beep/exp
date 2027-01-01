@@ -6,7 +6,7 @@ name: clipping
 on:
   push:
     branches: [claude/clipping]
-    paths: ["clipping/jobs/**.json", "clipping/clip.py"]
+    paths: ["clipping/jobs/**.json", "clipping/clip.py", ".github/workflows/clipping.yml"]
 
 concurrency:
   group: clipping
