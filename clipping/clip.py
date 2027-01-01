@@ -283,7 +283,7 @@ def captions(words, start, end, style, hook, path):
 ScriptType: v4.00+
 PlayResX: {W}
 PlayResY: {H}
-WrapStyle: 2
+WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -298,9 +298,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     if hook:
         lines.append(f"Dialogue: 1,{ass_time(0)},{ass_time(3.2)},Hook,,0,0,0,,{{\\fad(150,250)}}{esc(hook.upper())}")
     # chunks of up to 3 words, broken at pauses and punctuation
+    max_chars = int((W - 120) / (0.68 * st["size"]))      # what fits on one line at this size
     chunks, cur = [], []
     for w in ws:
-        if cur and (len(cur) == 3 or w["s"] - cur[-1]["e"] > 0.45 or re.search(r"[.!?,]$", cur[-1]["w"])):
+        longer = len(" ".join(x["w"] for x in cur + [w])) > max_chars
+        if cur and (len(cur) == 3 or longer or w["s"] - cur[-1]["e"] > 0.45 or re.search(r"[.!?,]$", cur[-1]["w"])):
             chunks.append(cur)
             cur = []
         cur.append(w)
@@ -312,14 +314,18 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         for wi, w in enumerate(ch):
             a = w["s"] - start
             b = (ch[wi + 1]["s"] if wi + 1 < len(ch) else c_end) - start
+            n = len(" ".join(x["w"] for x in ch))
+            sc = min(100, int(100 * max_chars / n))          # shrink a long word so it stays inside the frame
             parts = []
             for k, x in enumerate(ch):
                 word = esc(re.sub(r"[.,!?;:]+$", "", x["w"]).upper())
                 if k == wi:
-                    parts.append(f"{{\\c{st['hi']}&\\fscx112\\fscy112\\t(0,90,\\fscx100\\fscy100)}}{word}{{\\c{st['main']}&}}")
+                    pop = int(sc * 1.12)
+                    parts.append(f"{{\\c{st['hi']}&\\fscx{pop}\\fscy{pop}\\t(0,90,\\fscx{sc}\\fscy{sc})}}{word}"
+                                 f"{{\\c{st['main']}&\\fscx{sc}\\fscy{sc}}}")
                 else:
                     parts.append(word)
-            lines.append(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},Cap,,0,0,0,,{' '.join(parts)}")
+            lines.append(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},Cap,,0,0,0,,{{\\fscx{sc}\\fscy{sc}}}{' '.join(parts)}")
     path.write_text(head + "\n".join(lines) + "\n", encoding="utf-8")
 
 
