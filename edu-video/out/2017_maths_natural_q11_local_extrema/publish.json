@@ -1,0 +1,81 @@
+{
+ "ep": "2017_maths_natural_q11_local_extrema",
+ "youtube_main": {
+  "file": "out/2017_maths_natural_q11_local_extrema/2017_maths_natural_q11_local_extrema_youtube_16x9.mp4",
+  "thumbnail": "out/2017_maths_natural_q11_local_extrema/2017_maths_natural_q11_local_extrema_thumbnail.png",
+  "captions": "out/2017_maths_natural_q11_local_extrema/2017_maths_natural_q11_local_extrema_youtube_am.srt",
+  "seconds": 185.0,
+  "title": "2017 ማትሪክ ሒሳብ ጥያቄ 11 | Local Minimum እና Maximum | Calculus በአማርኛ",
+  "description": "የ2017 ማትሪክ ሒሳብ (የተፈጥሮ ሳይንስ) ጥያቄ 11 — f(x) = x³ − 3x² + 3 በ (−2, 3) ላይ፦ local minimum እና local maximum ነጥቦቹ በቅደም ተከተል (respectively) የትኞቹ ናቸው? ሁለት ምርጫዎች አንድ አይነት ነጥቦች አሏቸው፤ የሚለያዩት በቅደም ተከተል ብቻ ነው… f′(x) = 0 ን ፈትተን፣ second derivative test ሰርተን፣ tangent line በ graph ላይ ሲንሸራተት በአኒሜሽን በአማርኛ እናያለን።\nGrade 12 National Exam (EUEE) 2017 E.C. · Maths (Natural Science) · Question 11 — critical points, the second derivative test and the order of the answer, explained step by step in Amharic.\n\n📌 ጥያቄው (exact exam wording)\nConsider the function f(x) = x³ - 3x² + 3 on (-2, 3). Then which of the following point is local minimum and local maximum of f(x) respectively?\nA. (-2, -27) and (0, 3)\nB. (0, 3) and (2, -1)\nC. (3, 3) and (-2, -27)\nD. (2, -1) and (0, 3)\n\n⏸️ መልሱን ከማየታችሁ በፊት ቪዲዮውን አቁሙና ገምቱ — መልሳችሁን comment ላይ ጻፉ 👇\n\n⏱️ Chapters\n0:00 መግቢያ (Intro)\n0:19 ጥያቄ 11 እና ወጥመዱ (Question & trap)\n1:18 Critical points (f′ = 0)\n1:39 Second derivative test\n2:14 መልስ (Answer)\n2:29 የፈተና ምክር እና ማጠቃለያ (Tip & recap)\n\n🧠 በዚህ ቪዲዮ የምትማሩት\n• critical points፦ f′(x) = 3x² − 6x = 3x(x − 2) = 0 → x = 0 ወይም x = 2\n• open interval (−2, 3)፦ ጫፎቹ x = −2 እና x = 3 ክፍተቱ ውስጥ አይካተቱም\n• second derivative test፦ f″ ＜ 0 → local max (∩)፣ f″ ＞ 0 → local min (∪)\n• f(0) = 3 እና f(2) = 8 − 12 + 3 = −1 → ነጥቦቹን ማግኘት\n• 'respectively'፦ ጥያቄው የጠየቀውን ቅደም ተከተል ጠብቁ\n\n▶️ ቀጣይ ክፍል፦ ጥያቄ 12\n🔔 Subscribe አድርጉና ደወሉን ተጫኑ — ሙሉውን ፈተና ጥያቄ በጥያቄ እንፈታለን፤ አንዱም እንዳያመልጣችሁ!\n📚 ሙሉ ተከታታይ፦ https://www.youtube.com/playlist?list=PLc3EZanmpZVg\n\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #ሒሳብ #Calculus #EUEE",
+  "tags": [
+   "2017 ማትሪክ",
+   "ማትሪክ ሒሳብ",
+   "2017 entrance exam",
+   "2017 entrance exam maths",
+   "grade 12 maths",
+   "grade 12 entrance exam",
+   "ethiopian entrance exam",
+   "ethiopian national exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "local maximum and minimum",
+   "local extrema",
+   "second derivative test",
+   "critical points",
+   "calculus in amharic",
+   "ሒሳብ በአማርኛ",
+   "የ12ኛ ክፍል ፈተና",
+   "natural science maths"
+  ],
+  "category_id": "27",
+  "language": "am",
+  "playlist": "PLc3EZanmpZVg"
+ },
+ "youtube_short": {
+  "file": "out/2017_maths_natural_q11_local_extrema/2017_maths_natural_q11_local_extrema_tiktok_9x16.mp4",
+  "seconds": 55.4,
+  "title": "Min ወይስ Max ይቀድማል? ወጥመድ! 2017 ማትሪክ ሒሳብ ጥያቄ 11 #Shorts",
+  "description": "2017 ማትሪክ ሒሳብ ጥያቄ 11 — f(x) = x³ − 3x² + 3፦ local min እና local max በቅደም ተከተል? A፣ B፣ C ወይስ D? 👇\nሙሉ ማብራሪያው በቻናላችን ላይ ነው (Related video ▶️)።\n#ማትሪክ #EntranceExam #Maths #Grade12 #Ethiopia #Shorts",
+  "tags": [
+   "2017 ማትሪክ",
+   "ማትሪክ ሒሳብ",
+   "2017 entrance exam",
+   "2017 entrance exam maths",
+   "grade 12 maths",
+   "grade 12 entrance exam",
+   "ethiopian entrance exam",
+   "ethiopian national exam",
+   "matric exam ethiopia",
+   "EUEE",
+   "local maximum and minimum",
+   "local extrema",
+   "second derivative test",
+   "critical points",
+   "calculus in amharic",
+   "ሒሳብ በአማርኛ",
+   "የ12ኛ ክፍል ፈተና",
+   "natural science maths"
+  ],
+  "category_id": "27",
+  "language": "am"
+ },
+ "tiktok": {
+  "file": "out/2017_maths_natural_q11_local_extrema/2017_maths_natural_q11_local_extrema_tiktok_9x16.mp4",
+  "seconds": 55.4,
+  "caption": "(0, 3) እና (2, −1) — የትኛው minimum፣ የትኛው maximum? ቅደም ተከተሉስ? 🤔 የ2017 ማትሪክ ሒሳብ ጥያቄ 11 — second derivative test በ graph! A፣ B፣ C ወይስ D? comment ላይ ጻፉ 👇 ጥያቄ 12 ይቀጥላል — follow አድርጉ!\n#ethiopia #ethiopiantiktok #ማትሪክ #matric #entranceexam #grade12 #maths #ሒሳብ #habesha #studytok"
+ },
+ "checks": [
+  "Short is 3 min or less",
+  "Short is vertical",
+  "Shorts title length",
+  "TikTok caption length",
+  "TikTok length",
+  "description length",
+  "public-copy rule (description)",
+  "public-copy rule (short_desc)",
+  "public-copy rule (short_title)",
+  "public-copy rule (tiktok)",
+  "public-copy rule (title)",
+  "title length"
+ ]
+}
