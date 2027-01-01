@@ -1,8 +1,8 @@
 {
- "w": 960,
- "h": 544,
+ "w": 832,
+ "h": 480,
  "steps": 30,
- "budget_sec": 5400,
+ "budget_sec": 14400,
  "keys": [
   {
    "name": "k02_run",
@@ -64,7 +64,7 @@
   {
    "name": "c_k02_run",
    "key": "k02_run",
-   "prompt": "the goat gallops forward playfully, kite bouncing behind, camera tracks alongside",
+   "prompt": "the little goat trots along the path from left to right, kite bobbing behind him on its string, camera pans smoothly alongside him",
    "seed": 12
   },
   {
@@ -152,9 +152,7 @@
    "seed": 27
   }
  ],
- "test_keys": 1,
- "test_clips": 1,
  "key_w": 1024,
  "key_h": 576,
- "_rev": 5
+ "_rev": 6
 }

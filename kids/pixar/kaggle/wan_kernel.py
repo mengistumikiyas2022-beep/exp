@@ -97,7 +97,11 @@ log["gpu_free_gib_before_clips"] = [round(torch.cuda.mem_get_info(i)[0] / 2**30,
 
 # stage 2: clips
 NEG = ("blurry, low quality, distorted, deformed, extra limbs, static, frozen, text, watermark, ugly, "
-       "jitter, flicker, off-model, extra eyes, morphing faces")
+       "jitter, flicker, off-model, extra eyes, morphing faces, melting, character runs into the camera, "
+       "face fills the frame, character leaves the frame, sudden zoom")
+# Added to every clip prompt: the first test (Jan 1) had Bubu run into the lens and melt by the last second.
+MOTION = ("smooth gentle motion, the character stays fully in frame at the same distance from the camera, "
+          "keeps the same face, body and colours throughout, steady camera, Pixar-quality animation")
 clips = JOBS.get("clips", JOBS.get("jobs", []))[:JOBS.get("test_clips", 999)]
 if clips:
     from diffusers import WanImageToVideoPipeline
@@ -118,7 +122,7 @@ if clips:
         wp.text_encoder.to("cuda:1")
         with torch.no_grad():
             for j in clips:
-                pe, npe = wp.encode_prompt(prompt=j["prompt"], negative_prompt=NEG, do_classifier_free_guidance=True,
+                pe, npe = wp.encode_prompt(prompt=f"{j['prompt']}, {MOTION}", negative_prompt=NEG, do_classifier_free_guidance=True,
                                            num_videos_per_prompt=1, device=torch.device("cuda:1"))
                 PE[j["name"]] = (pe.to("cpu"), npe.to("cpu"))
         wp.text_encoder = None; free()
@@ -128,7 +132,7 @@ if clips:
     log["wan_load_sec"] = round(time.time() - t); save()
     # Sizes to try, biggest first; on a T4 the first may run out of memory, then the next is used and
     # remembered for the rest of the run. Each entry: width, height, frames (24 fps).
-    LADDER = [tuple(x) for x in JOBS.get("ladder", [[960, 544, 121], [832, 480, 81], [704, 400, 81]])]
+    LADDER = [tuple(x) for x in JOBS.get("ladder", [[832, 480, 81], [704, 400, 81]])]
     for j in clips:
         if time.time() - T0 > JOBS.get("budget_sec", 4.5 * 3600):
             log["clips"].append({"name": j["name"], "ok": False, "error": "skipped: time budget"}); save(); continue
@@ -140,7 +144,7 @@ if clips:
                 img = load_image(src).convert("RGB").resize((W, H))
                 g = torch.Generator("cpu").manual_seed(j.get("seed", 42))
                 tx = ({"prompt_embeds": PE[j["name"]][0].to("cuda:0"), "negative_prompt_embeds": PE[j["name"]][1].to("cuda:0")}
-                      if j["name"] in PE else {"prompt": j["prompt"], "negative_prompt": NEG})
+                      if j["name"] in PE else {"prompt": f"{j['prompt']}, {MOTION}", "negative_prompt": NEG})
                 fr = wp(image=img, **tx, generator=g, width=W, height=H,
                         num_frames=j.get("frames", F), num_inference_steps=j.get("steps", JOBS.get("steps", 30)),
                         guidance_scale=5.0).frames[0]
