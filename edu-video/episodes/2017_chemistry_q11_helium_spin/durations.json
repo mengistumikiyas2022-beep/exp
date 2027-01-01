@@ -93,5 +93,30 @@
   "file": "next.wav",
   "dur": 8.1,
   "hash": "80eb1e61f9"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 7.0,
+  "hash": "45f0aa8dee"
+ },
+ "tt_shared": {
+  "file": "tt_shared.wav",
+  "dur": 6.17,
+  "hash": "22f4397e6b"
+ },
+ "tt_pauli": {
+  "file": "tt_pauli.wav",
+  "dur": 5.68,
+  "hash": "c4eb26b78b"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 5.47,
+  "hash": "7669cb088f"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.6,
+  "hash": "bbe9ec0a13"
  }
 }
