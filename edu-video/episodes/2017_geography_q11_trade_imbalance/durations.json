@@ -53,5 +53,60 @@
   "file": "define.wav",
   "dur": 7.88,
   "hash": "67b5d8b339"
+ },
+ "deficit": {
+  "file": "deficit.wav",
+  "dur": 9.69,
+  "hash": "173f047f44"
+ },
+ "jobs": {
+  "file": "jobs.wav",
+  "dur": 10.97,
+  "hash": "6e76edf783"
+ },
+ "debt": {
+  "file": "debt.wav",
+  "dur": 6.31,
+  "hash": "77ac2bfeeb"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 11.65,
+  "hash": "ad2c77b86f"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 8.15,
+  "hash": "eebf591176"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 9.1,
+  "hash": "584716a98e"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 8.1,
+  "hash": "80eb1e61f9"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 7.3,
+  "hash": "611ecfbf76"
+ },
+ "tt_scale": {
+  "file": "tt_scale.wav",
+  "dur": 7.02,
+  "hash": "a8bcafd298"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 5.14,
+  "hash": "006d6eccaa"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.6,
+  "hash": "bbe9ec0a13"
  }
 }
