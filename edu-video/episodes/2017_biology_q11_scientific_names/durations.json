@@ -18,5 +18,95 @@
   "file": "tt_pause.wav",
   "dur": 2.1,
   "hash": "67b1fb623d"
+ },
+ "hook": {
+  "file": "hook.wav",
+  "dur": 8.09,
+  "hash": "d5db9f8736"
+ },
+ "intro": {
+  "file": "intro.wav",
+  "dur": 9.39,
+  "hash": "9b540d3085"
+ },
+ "q1": {
+  "file": "q1.wav",
+  "dur": 7.96,
+  "hash": "403dbd64d9"
+ },
+ "q2": {
+  "file": "q2.wav",
+  "dur": 6.78,
+  "hash": "b145eb01ed"
+ },
+ "opts1": {
+  "file": "opts1.wav",
+  "dur": 9.52,
+  "hash": "1da26fd057"
+ },
+ "opts2": {
+  "file": "opts2.wav",
+  "dur": 6.5,
+  "hash": "40575adf21"
+ },
+ "trap": {
+  "file": "trap.wav",
+  "dur": 9.41,
+  "hash": "af7f640d2e"
+ },
+ "binomial": {
+  "file": "binomial.wav",
+  "dur": 8.81,
+  "hash": "5345af0366"
+ },
+ "genus": {
+  "file": "genus.wav",
+  "dur": 6.59,
+  "hash": "61a54cb6be"
+ },
+ "species": {
+  "file": "species.wav",
+  "dur": 6.37,
+  "hash": "f87e5db9e8"
+ },
+ "italic": {
+  "file": "italic.wav",
+  "dur": 9.43,
+  "hash": "aa57c05868"
+ },
+ "why": {
+  "file": "why.wav",
+  "dur": 10.58,
+  "hash": "d9f8a6b113"
+ },
+ "tip": {
+  "file": "tip.wav",
+  "dur": 7.78,
+  "hash": "5b8bf2a2f3"
+ },
+ "recap": {
+  "file": "recap.wav",
+  "dur": 6.42,
+  "hash": "b303c6074f"
+ },
+ "next": {
+  "file": "next.wav",
+  "dur": 8.1,
+  "hash": "80eb1e61f9"
+ },
+ "tt_q": {
+  "file": "tt_q.wav",
+  "dur": 8.0,
+  "hash": "7c56316329"
+ },
+ "tt_tip": {
+  "file": "tt_tip.wav",
+  "dur": 5.05,
+  "hash": "d9de516db2"
+ },
+ "tt_cta": {
+  "file": "tt_cta.wav",
+  "dur": 4.6,
+  "hash": "bbe9ec0a13"
  }
 }
