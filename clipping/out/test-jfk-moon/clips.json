@@ -1,0 +1,75 @@
+{
+ "job": "test-jfk-moon",
+ "source": {
+  "kind": "archive",
+  "id": "president-john-f.-kennedy-09-12-1962",
+  "title": "Speech by President John F. Kennedy",
+  "url": "https://archive.org/download/president-john-f.-kennedy-09-12-1962/President%20John%20F.%20Kennedy%2009-12-1962.ia.mp4",
+  "licence": "https://creativecommons.org/publicdomain/mark/1.0/"
+ },
+ "source_info": {
+  "w": 1920,
+  "h": 1080,
+  "dur": 1282.197583,
+  "fps": 23.976023976023978
+ },
+ "clips": [
+  {
+   "file": "clipping/out/test-jfk-moon/clip01.mp4",
+   "start": 876.63,
+   "end": 910.11,
+   "seconds": 33.5,
+   "layout": "crop",
+   "style": "bold-yellow",
+   "channel": null,
+   "score": 5.27,
+   "spoken": "outlays for salaries and expenses to $60 million a year, to invest some $200 million in plant and laboratory facilities, and to direct or contract for new space efforts over $1 billion from this center in this city. To be sure, all this costs us all a good deal of money. This year's space budget is three times what it was in January 1961. And it is greater than the space budget of the previous eight years combined.",
+   "title": "outlays for salaries and expenses to $60",
+   "description": "Source: John F. Kennedy, Rice University, Sept 12 1962 (public domain).\n#history #space #jfk",
+   "tags": [
+    "history",
+    "space",
+    "jfk"
+   ],
+   "tiktok_caption": "outlays for salaries and expenses to $60... #history #space #jfk"
+  },
+  {
+   "file": "clipping/out/test-jfk-moon/clip02.mp4",
+   "start": 1090.19,
+   "end": 1119.41,
+   "seconds": 29.2,
+   "layout": "crop",
+   "style": "clean-white",
+   "channel": null,
+   "score": 3.81,
+   "spoken": "explorer, George Mallory, who was to die on Mount Everest, was asked why did he want to climb it. He said because it is there, well, space is there, and we're going to climb it, and the moon and the planets are there, and new hopes for knowledge and peace are there, and therefore, as we set sail, we ask God's blessing on the most hazardous and dangerous and greatest adventure on which man has ever embarked.",
+   "title": "explorer, George Mallory, who was to die",
+   "description": "Source: John F. Kennedy, Rice University, Sept 12 1962 (public domain).\n#history #space #jfk",
+   "tags": [
+    "history",
+    "space",
+    "jfk"
+   ],
+   "tiktok_caption": "explorer, George Mallory, who was to die... #history #space #jfk"
+  },
+  {
+   "file": "clipping/out/test-jfk-moon/clip03.mp4",
+   "start": 1180.78,
+   "end": 1199.36,
+   "seconds": 18.6,
+   "layout": "fit",
+   "style": "punch-red",
+   "channel": null,
+   "score": 2.5,
+   "spoken": "give meaning to our brief years. To thee we turn, for thy benediction. We give thee thanks, O God, for the rights with which thou hast endowed us, for the freedoms which Americans have secured and cherished and shared, for the love of truth and the dreams of adventure.",
+   "title": "give meaning to our brief years. To",
+   "description": "Source: John F. Kennedy, Rice University, Sept 12 1962 (public domain).\n#history #space #jfk",
+   "tags": [
+    "history",
+    "space",
+    "jfk"
+   ],
+   "tiktok_caption": "give meaning to our brief years. To... #history #space #jfk"
+  }
+ ]
+}

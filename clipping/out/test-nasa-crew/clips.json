@@ -1,0 +1,75 @@
+{
+ "job": "test-nasa-crew",
+ "source": {
+  "kind": "nasa",
+  "id": "jsc2023m000093_Artemis_II_Reid_Wiseman_Resource_Reel",
+  "title": "jsc2023m000093_Artemis_II_Reid_Wiseman_Resource_Reel",
+  "url": "http://images-assets.nasa.gov/video/jsc2023m000093_Artemis_II_Reid_Wiseman_Resource_Reel/jsc2023m000093_Artemis_II_Reid_Wiseman_Resource_Reel~orig.mp4",
+  "licence": "NASA media, public domain (US government work)"
+ },
+ "source_info": {
+  "w": 1920,
+  "h": 1080,
+  "dur": 575.491583,
+  "fps": 59.94005994005994
+ },
+ "clips": [
+  {
+   "file": "clipping/out/test-nasa-crew/clip01.mp4",
+   "start": 95.53,
+   "end": 127.83,
+   "seconds": 32.3,
+   "layout": "crop",
+   "style": "clean-white",
+   "channel": null,
+   "score": 8.97,
+   "spoken": "How does the human body perform? How do we resupply this International Space Station? These are lessons that will be critical on the moon as we look forward. And then if you step back in time, how do we build a large cadence like we had in the space shuttle to service things in low Earth orbit? Looking back from that to Skylab, our first efforts to live off of the planet. And then Apollo, of course. Apollo to me changed the entire direction of our nation and in many ways of the entire world, just achieving the truly unthinkable in the 1960s. Apollo inspired an entire planet.",
+   "title": "How does the human body perform?",
+   "description": "Source: NASA (public domain).\n#nasa #space #artemis",
+   "tags": [
+    "nasa",
+    "space",
+    "artemis"
+   ],
+   "tiktok_caption": "How does the human body perform? #nasa #space #artemis"
+  },
+  {
+   "file": "clipping/out/test-nasa-crew/clip02.mp4",
+   "start": 360.72,
+   "end": 396.1,
+   "seconds": 35.4,
+   "layout": "fit",
+   "style": "punch-red",
+   "channel": null,
+   "score": 6.12,
+   "spoken": "First one was with Alex Gerst. And that was great. Two rookies going out the door. First time in the space station program, we had done that. And if you want to up the gains and up the nerves a good bit, that was it for me. But I'm kind of scared of heights. You can see me there on the bottom. I'm stuck out on one of these things. Alex took this picture with a fisheye lens, 10 .5 millimeter. So the earth isn't quite that curved. You can see it's a little bent. But man, what a fascinating view. We're outside for about six and a half hours. You got a little drink bag of water. And before we even go out the hatch, it's four hours in that suit. So it's a very long day. This is the hardest thing I've ever done mentally, physically.",
+   "title": "First one was with Alex Gerst",
+   "description": "Source: NASA (public domain).\n#nasa #space #artemis",
+   "tags": [
+    "nasa",
+    "space",
+    "artemis"
+   ],
+   "tiktok_caption": "First one was with Alex Gerst. #nasa #space #artemis"
+  },
+  {
+   "file": "clipping/out/test-nasa-crew/clip03.mp4",
+   "start": 480.14,
+   "end": 498.68,
+   "seconds": 18.5,
+   "layout": "fit",
+   "style": "bold-yellow",
+   "channel": null,
+   "score": 7.11,
+   "spoken": "I think they saved the best for last. If you're a roller coaster enthusiast, they definitely saved the best for last. We get in our little spacecraft and you undock from the space station and we look out the window and there's just stuff coming off of it. Like crazy. And I was like, nah, it's amazing to look out there. It was part of our spacecraft a few minutes ago and now it's disintegrating.",
+   "title": "I think they saved the best for",
+   "description": "Source: NASA (public domain).\n#nasa #space #artemis",
+   "tags": [
+    "nasa",
+    "space",
+    "artemis"
+   ],
+   "tiktok_caption": "I think they saved the best for... #nasa #space #artemis"
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+[    7.0-   11.4] And now, ladies and gentlemen, the President of the United States.
+[   54.8-   64.6] President Pitzer, Mr. Vice President, Governor, Congressman Thomas, Senator Wiley, and Congressman
+[   64.6-   72.1] Miller, Mr. Webb, Mr. Bell, scientists, distinguished guests, ladies and gentlemen.
+[   72.1-   79.2] I appreciate your President having made me an honorary visiting professor, and I will
+[   79.2-   85.5] assure you that my first lecture will be very brief. I am delighted to be here, and
+[   85.5-   90.0] I'm particularly delighted to be here on this occasion. We meet at a college
+[   91.2-   97.4] noted for knowledge, in a city noted for progress, in a state noted for strength,
+[   97.4-  104.4] and we stand in need of all three. For we meet in an hour of change and challenge,
+[  105.0-  112.2] in a decade of hope and fear, in an age of both knowledge and ignorance. The greater
+[  112.2-  118.3] our knowledge increases, the greater our ignorance unfolds. Despite the striking
+[  118.3-  124.3] fact that most of the scientists that the world has ever known are alive and
+[  124.3-  131.1] working today, despite the fact that this nation's own scientific manpower is
+[  131.6-  138.6] doubling every 12 years in a rate of growth, more than three times that of our
+[  138.6-  146.5] population as a whole. Despite that, the vast stretches of the unknown and the
+[  146.5-  155.1] unanswered, and the unfinished, still far outstrip our collective comprehension. No
+[  155.1-  162.9] man can fully grasp how far and how fast we have come, but condense, if you will,
+[  164.0-  171.1] the 50,000 years of man's recorded history in a time span of but a half
+[  171.1-  178.7] a century. Stated in these terms, we know very little about the first 40 years except
+[  178.7-  183.7] at the end of them, advanced man had learned to use the skins of animals to
+[  183.7-  190.3] cover them. Then about 10 years ago, under this standard, man emerged from his
+[  190.3-  197.3] caves to construct other kinds of shelter. Only five years ago, man learned to
+[  197.3-  203.8] write and use a cart with wheels. Christianity began less than two years
+[  203.8-  211.5] ago. The printing press came this year, and then less than two months ago, during
+[  211.5-  218.2] this whole 50-year span of human history, the steam engine provided a new source of
+[  218.2-  225.6] power. Newton explored the meaning of gravity. Last month, electric lights and
+[  225.6-  232.7] telephones and automobiles and airplanes became available. Only last week did we
+[  232.7-  239.1] develop penicillin and television and nuclear power. And now, if America's new
+[  239.1-  245.3] spacecraft succeeds in reaching Venus, we will have literally reached the
+[  245.3-  252.3] stars before midnight tonight. This is a breathtaking pace, and such a pace
+[  252.3-  260.2] cannot help but create new ills as it dispels old. New ignorance, new problems,
+[  261.0-  268.3] new dangers, surely the opening vistas of space, promised high costs and hard
+[  268.3-  275.4] chips, as well as high reward. So it is not surprising that some would have us
+[  275.4-  281.8] stay where we are a little longer, to rest, to wait. But this city of
+[  281.8-  287.6] Houston, this state of Texas, this country of the United States was not built by
+[  287.6-  301.6] those who waited and rested and wished to look behind them. This country was
+[  301.6-  308.5] conquered by those who move forward, and so will space. William Bradford,
+[  309.5-  316.2] speaking in 1630 of the founding of the Plymouth Bay Colony, said that all
+[  316.2-  321.7] great and honorable actions are accompanied with great difficulties, and
+[  321.7-  328.6] both must be enterprise and overcome with answerable courage. If this
+[  328.6-  333.9] capsule history of our progress teaches us anything, it is that man and his
+[  333.9-  339.2] quest for knowledge and progress is determined and cannot be deterred. The
+[  339.2-  345.8] exploration of space will go ahead, whether we join in it or not. And it
+[  345.8-  352.3] is one of the great adventures of all time. And no nation, which expects to be
+[  352.3-  357.6] the leader of other nations, can expect to stay behind in this race for
+[  357.6-  364.1] space. Those who came before us made certain that this country rode the
+[  364.1-  369.3] first waves of the industrial revolution, the first waves of modern
+[  369.3-  374.7] invention, and the first wave of nuclear power. And this generation
+[  374.7-  381.1] does not intend to founder in the backwash of the coming age of space. We
+[  381.1-  398.5] mean to be a part of it. We mean to lead it. For the eyes of the world, now
+[  398.5-  405.1] looking to space, to the moon and to the planets beyond. And we have vowed
+[  406.0-  412.9] that we shall not see it governed by a hostile flag of conquest, but by a
+[  412.9-  418.6] manner of freedom and peace. We have vowed that we shall not see space
+[  419.5-  423.5] filled with weapons of mass destruction, but with instruments of
+[  423.5-  430.4] knowledge and understanding. Yet the vows of this nation can only be
+[  430.4-  436.5] fulfilled if we in this nation are first and therefore we intend to be
+[  436.5-  450.3] first. In short, our leadership in science and industry, our hopes for
+[  450.3-  456.6] peace and security, our obligations to ourselves as well as others all
+[  456.6-  462.4] require us to make this effort to solve these mysteries, to solve them
+[  462.4-  467.4] for the good of all men and to become the world's leading space
+[  467.4-  473.7] faring nation. We set sail on this new sea because there is new
+[  473.7-  479.7] knowledge to be gained and new rights to be won, and they must be won and
+[  479.7-  485.8] used for the progress of all people. For space science, like nuclear
+[  485.8-  491.6] science and all technology, has no conscience of its own. Whether it
+[  491.6-  497.2] will become a force for good or ill depends on man. And only if the
+[  497.2-  504.1] United States occupies a position of preeminence can we help decide
+[  505.0-  511.0] whether this new ocean will be a sea of peace or a new terrifying
+[  511.0-  517.6] theater of war. I do not say that we should or will go unprotected
+[  518.5-  522.7] against the hostile misuse of space any more than we go
+[  522.7-  529.2] unprotected against the hostile use of land or sea. But I do say that
+[  529.2-  534.5] space can be explored and mastered without feeding the fires of war,
+[  535.4-  539.1] without repeating the mistakes that man has made in extending his
+[  539.1-  546.1] writ around this globe of ours. There is no strife, no prejudice, no
+[  546.1-  551.5] national conflict in outer space as yet. Its hazards are hostile to
+[  551.5-  557.4] us all. Its conquest deserves the best of all mankind. And its
+[  557.4-  562.8] opportunity for peaceful cooperation may never come again. But
+[  562.8-  568.6] why some say the moon? Why choose this as our goal? And they
+[  568.6-  574.0] may well ask why climb the highest mountain? Why 35 years
+[  574.0-  579.7] ago fly the Atlantic? Why does rice play Texas? We choose to
+[  579.7-  590.9] go to the moon. We choose to go to the moon. We choose to go to
+[  590.9-  595.1] the moon in this decade and do the other thing, not because they
+[  595.1-  600.3] are easy, but because they are hard. Because that goal will
+[  600.3-  604.4] serve to organize and measure the best of our energies and
+[  604.4-  608.3] skills. Because that challenge is one that we're willing to
+[  608.3-  613.5] accept. One we are unwilling to postpone and one we intend to
+[  613.5-  623.5] win and the others too. It is for these reasons that I regard the
+[  623.5-  628.6] decision last year to shift our efforts in space from low to
+[  628.6-  632.3] high gear as among the most important decisions that will be
+[  632.3-  636.7] made during my incumbency in the office of the presidency. In
+[  636.7-  640.8] the last 24 hours, we have seen facilities now being
+[  640.8-  645.7] created for the greatest and most complex exploration in man's
+[  645.7-  650.8] history. We have felt the ground shake and the air shattered by
+[  650.8-  656.0] the testing of a Saturn, C-1 booster rocket. Many times as
+[  656.0-  661.1] powerful as the Atlas which launched John Glenn, generating
+[  661.1-  665.3] power equivalents to 10,000 automobiles with their accelerator
+[  665.3-  670.9] on the floor. We have seen the site where five F-1 rocket
+[  670.9-  676.4] engines, each one as powerful as all eight engines of the Saturn
+[  676.4-  682.0] combined, will be clustered together to make the advanced Saturn
+[  682.0-  686.3] missile assembled in a new building to be built at Cape
+[  686.3-  692.5] Canaveral as tall as a 48-story structure, as wide as a city
+[  692.5-  697.8] block, and as long as two lengths of this field. Within
+[  697.8-  702.9] these last 19 months, at least 45 satellites have circled the
+[  702.9-  706.7] earth. Some 40 of them were made in the United States of
+[  706.7-  711.6] America, and they were far more sophisticated and supplied far
+[  711.6-  714.7] more knowledge to the people of the world than those of the
+[  714.7-  726.3] Soviet Union. The Marinus spacecraft now in its way to
+[  726.3-  730.6] Venus is the most intricate instrument in the history of
+[  730.6-  735.6] space science. The accuracy of that shot is comparable to firing
+[  735.6-  739.5] a missile from Cape Canaveral and dropping it in this stadium
+[  739.5-  744.0] between the 40-yard lines. Transit satellites are helping our
+[  744.0-  748.7] ships at sea to steer a safer course. Tireless satellites
+[  748.7-  752.1] have given us unprecedented warnings of hurricanes and
+[  752.1-  755.8] storms, and will do the same for forest fires and ice
+[  755.8-  760.5] birds. We have had our failures, but so have others, even if
+[  760.5-  764.5] they do not admit them, and they may be less public. To be
+[  764.5-  773.6] sure, to be sure we are behind, and will be behind for some
+[  773.6-  778.7] time in manned flight. But we do not intend to stay behind,
+[  778.9-  790.7] and in this decade, we shall make up and move ahead. The
+[  790.7-  794.6] growth of our science and education will be enriched by
+[  794.6-  798.0] new knowledge of our universe and environment, by new
+[  798.0-  802.2] techniques of learning and mapping and observation, by new
+[  802.2-  806.3] tools and computers for industry, medicine and the home as
+[  806.3-  809.7] well as the school. Technical institutions such as
+[  809.7-  814.9] Rice will reap the harvest of these gains. And finally, the
+[  814.9-  819.1] space effort itself, while still in its infancy, has
+[  819.1-  822.9] already created a great number of new companies and tens and
+[  822.9-  828.0] thousands of new jobs. Space and related industries are
+[  828.0-  831.3] generating new demands in investment and skilled
+[  831.3-  836.9] personnel. And this city and this state and this region will
+[  836.9-  840.9] share greatly in this growth. What was once the furthest
+[  840.9-  844.8] outpost on the old frontier of the West will be the
+[  844.8-  848.5] furthest outpost on the new frontier of science and
+[  848.5-  858.1] space. Houston, your city of Houston, with its manned
+[  858.1-  862.7] spacecraft center, will become the heart of a large
+[  862.7-  866.4] scientific and engineering community. During the next
+[  866.4-  869.6] five years, the National Aeronautic and Space
+[  869.6-  872.8] Administration expects to double the number of
+[  872.8-  876.6] scientists and engineers in this area to increase its
+[  876.6-  880.5] outlays for salaries and expenses to $60 million a
+[  880.5-  884.5] year, to invest some $200 million in plant and
+[  884.5-  889.0] laboratory facilities, and to direct or contract for new
+[  889.0-  893.6] space efforts over $1 billion from this center in this
+[  893.6-  897.9] city. To be sure, all this costs us all a good deal of
+[  897.9-  902.2] money. This year's space budget is three times what
+[  902.2-  907.4] it was in January 1961. And it is greater than the
+[  907.4-  910.1] space budget of the previous eight years combined.
+[  911.2-  917.1] That budget now stands at $5,400 million a year, a
+[  917.1-  920.5] staggering sum, though somewhat less than we pay
+[  920.5-  924.3] for cigarettes and cigars every year. Space
+[  924.3-  933.3] expenditures, space expenditures will soon rise
+[  933.3-  938.3] some more, from 40 cents per person per week to more
+[  938.3-  941.7] than 50 cents a week for every man, woman and
+[  941.7-  945.1] child in the United States. For we have given this
+[  945.1-  949.5] program a high national priority, even though I
+[  949.5-  953.0] realize that this is in some measure an act of faith
+[  953.4-  957.5] and vision, for we do not now know what benefits
+[  957.5-  961.0] await us. But if I were to say, my fellow
+[  961.0-  966.6] citizens, that we shall send to the moon 240,000
+[  966.6-  970.9] miles away from the control station in Houston, a
+[  970.9-  975.6] giant rocket, more than 300 feet tall, the length of
+[  975.6-  980.0] this football field, made of new metal alloys, some
+[  980.0-  983.3] of which have not yet been invented, capable of
+[  983.3-  987.0] standing heat and stresses, several times more than
+[  987.0-  990.2] have ever been experienced, fitted together with
+[  990.2-  993.9] a precision better than the finest watch, carrying
+[  993.9-  996.9] all the equipment needed for propulsion, guidance,
+[  996.9- 1001.6] control, communications, food and survival, on an
+[ 1001.6- 1006.6] untried mission to an unknown celestial body and then
+[ 1006.6- 1010.3] return it safely to Earth, reentering the atmosphere
+[ 1010.3- 1014.8] at speeds of over 25,000 miles per hour, causing
+[ 1014.8- 1017.2] heat about half that on the temperature of the
+[ 1017.2- 1020.8] sun, almost as hot as it is here today, and do all
+[ 1020.8- 1024.8] this, and do all this, and do it right, and do it
+[ 1024.8- 1028.6] first, before this decade is out, then we must be
+[ 1028.6- 1041.3] bold. I'm the one who's doing all the work, so we
+[ 1041.3- 1045.5] get going to stay cool for a minute. However, I
+[ 1045.5- 1048.4] think we're going to do it, and I think that we
+[ 1048.4- 1051.0] must pay what needs to be paid. I don't think we
+[ 1051.0- 1052.7] ought to waste any money, but I think we ought to
+[ 1052.7- 1055.5] do the job. And this will be done in the decade
+[ 1055.5- 1058.3] of the 60th. It may be done while some of you
+[ 1058.3- 1060.5] are still here at school at this college and
+[ 1060.5- 1063.3] university. It will be done during the terms
+[ 1063.3- 1065.4] of office of some of the people who sit here
+[ 1065.4- 1068.1] on this platform, but it will be done, and it
+[ 1068.1- 1070.9] will be done before the end of this decade. And
+[ 1070.9- 1073.3] I am delighted that this university is playing
+[ 1073.3- 1076.7] a part in putting a man on the moon as part of
+[ 1076.7- 1079.1] a great national effort of the United States
+[ 1079.1- 1090.2] of America. Many years ago, the great British
+[ 1090.2- 1094.7] explorer, George Mallory, who was to die on
+[ 1094.7- 1097.2] Mount Everest, was asked why did he want to
+[ 1097.2- 1099.5] climb it. He said because it is there,
+[ 1100.4- 1102.7] well, space is there, and we're going to
+[ 1102.7- 1105.3] climb it, and the moon and the planets are
+[ 1105.3- 1107.8] there, and new hopes for knowledge and
+[ 1107.8- 1110.5] peace are there, and therefore, as we set
+[ 1110.5- 1114.2] sail, we ask God's blessing on the most
+[ 1114.2- 1117.0] hazardous and dangerous and greatest
+[ 1117.0- 1119.4] adventure on which man has ever embarked.
+[ 1119.9- 1166.2] Thank you. Please remain standing, God
+[ 1166.2- 1169.7] of all space, who has set the stars in
+[ 1169.7- 1173.4] their courses, and who does also dwell in
+[ 1173.4- 1176.5] the human heart. God of the light years,
+[ 1177.3- 1180.8] infinite beyond infinity, who does also
+[ 1180.8- 1184.4] give meaning to our brief years. To thee
+[ 1184.4- 1188.1] we turn, for thy benediction. We give thee
+[ 1188.1- 1190.0] thanks, O God, for the rights with which
+[ 1190.0- 1193.0] thou hast endowed us, for the freedoms
+[ 1193.0- 1194.9] which Americans have secured and
+[ 1194.9- 1197.9] cherished and shared, for the love of
+[ 1197.9- 1199.4] truth and the dreams of adventure.
