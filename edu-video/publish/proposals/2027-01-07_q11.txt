@@ -1,0 +1,8 @@
+2027-01-07T16:00:00Z 2017_chemistry_q11_helium_spin | 2017 ማትሪክ ኬሚስትሪ ጥያቄ 11 | Pauli Exclusion Principle — የ Helium ሁለቱ Electrons Quantum Numbers በአማርኛ
+2027-01-07T18:00:00Z 2017_biology_q11_scientific_names | 2017 ማትሪክ ባዮሎጂ ጥያቄ 11 | ሳይንሳዊ ስም እንዴት ይጻፋል — Homo Sapiens ወይስ Homo sapiens? በአማርኛ
+2027-01-08T09:30:00Z 2017_maths_natural_q11_local_extrema | 2017 ማትሪክ ሒሳብ ጥያቄ 11 | Local Minimum እና Maximum | Calculus በአማርኛ
+2027-01-08T13:30:00Z 2017_maths_social_q11_sphere_area | 2017 ማትሪክ ሒሳብ ጥያቄ 11 | Surface Area of a Sphere 4πr² | የኳስ ቆዳ በአማርኛ (Social)
+2027-01-08T16:00:00Z 2017_sat_q11_repealed | 2017 ማትሪክ SAT ጥያቄ 11 | REPEALED ተመሳሳይ ቃል (Synonym) በአማርኛ
+2027-01-08T18:00:00Z 2017_economics_q11_education_signal | 2017 ማትሪክ ኢኮኖሚክስ ጥያቄ 11 | Signaling vs Screening | ትምህርት ለአሠሪው ምን ይነግራል?
+2027-01-09T09:30:00Z 2017_geography_q11_trade_imbalance | 2017 ማትሪክ ጂኦግራፊ ጥያቄ 11 | Trade Imbalance ኢኮኖሚን እንዴት ይጎዳል? | Grade 12
+2027-01-09T13:30:00Z 2017_history_q11_ottoman_mediterranean | 2017 ማትሪክ ታሪክ ጥያቄ 11 | ኦቶማኖች የአውሮፓን የበላይነት እንዴት ቀነሱ? | Grade 12 History
