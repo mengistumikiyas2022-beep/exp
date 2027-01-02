@@ -404,12 +404,11 @@ def _lesson_ids():
 
 
 def _series_q(ep):
+    """('2017_physics', 9) from '2017_physics_q09_diode_iv'. From the name alone, because the upload job
+    checks out only publish/, not the episode folders."""
     import re
-    k = ROOT / "episodes" / ep / "kit.json"
-    m = re.search(r"_q(\d+)_", ep)
-    if not (k.exists() and m):
-        return None, None
-    return json.loads(k.read_text()).get("series"), int(m.group(1))
+    m = re.match(r"(.+)_q(\d+)_", ep)
+    return (m.group(1), int(m.group(2))) if m else (None, None)
 
 
 def link_block(desc, prev_url, next_url, playlist, all_url):
