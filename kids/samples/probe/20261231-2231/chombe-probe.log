@@ -1,0 +1,52 @@
+[{"stream_name":"stdout","time":25.668153206,"data":"{'cpus': 4, 'free_gb /kaggle/input': 20.9, 'free_gb /kaggle/temp': \"[Errno 2] No such file or directory: '/kaggle/temp'\", 'free_gb /kaggle/working': 20.9, 'free_gb /tmp': 2683.8, 'ram_gb': 33.7, 'single_stream': {'file': '/kaggle/input/datasets/mikiyasmengistu/chombe-zimage/016_diffusion_pytorch_model-00002-of-00003.safetensors', 'gb': 9.97, 'sec': 24, 'mb_s': 409.2}}\n"}
+,{"stream_name":"stdout","time":105.55711604,"data":"{'file': '015_diffusion_pytorch_model-00001-of-00003.safetensors', 'gb': 9.97, 'sec': 80}\n"}
+,{"stream_name":"stdout","time":105.557178196,"data":"{'file': '007_model-00002-of-00003.safetensors', 'gb': 4.98, 'sec': 53}\n"}
+,{"stream_name":"stdout","time":105.557184738,"data":"{'file': '015_diffusion_pytorch_model-00001-of-00005.safetensors', 'gb': 4.98, 'sec': 70}\n"}
+,{"stream_name":"stdout","time":105.557190181,"data":"{'file': '017_diffusion_pytorch_model-00003-of-00005.safetensors', 'gb': 4.97, 'sec': 52}\n"}
+,{"stream_name":"stdout","time":105.55805871,"data":"{'file': '006_model-00001-of-00003.safetensors', 'gb': 4.94, 'sec': 70}\n"}
+,{"stream_name":"stdout","time":105.558082862,"data":"{'file': '018_diffusion_pytorch_model-00004-of-00005.safetensors', 'gb': 4.85, 'sec': 68}\n"}
+,{"stream_name":"stdout","time":105.558088677,"data":"{'file': '016_diffusion_pytorch_model-00002-of-00005.safetensors', 'gb': 4.85, 'sec': 69}\n"}
+,{"stream_name":"stdout","time":105.558093956,"data":"{'file': '017_diffusion_pytorch_model-00003-of-00003.safetensors', 'gb': 4.67, 'sec': 29}\n"}
+,{"stream_name":"stdout","time":105.558099056,"data":"{'file': '007_model-00002-of-00003.safetensors', 'gb': 3.99, 'sec': 29}\n"}
+,{"stream_name":"stdout","time":105.558104022,"data":"{'file': '006_model-00001-of-00003.safetensors', 'gb': 3.96, 'sec': 19}\n"}
+,{"stream_name":"stdout","time":105.558109033,"data":"{'file': '022_diffusion_pytorch_model.safetensors', 'gb': 2.82, 'sec': 21}\n"}
+,{"stream_name":"stdout","time":105.558115836,"data":"{'file': '008_model-00003-of-00003.safetensors', 'gb': 1.44, 'sec': 16}\n"}
+,{"stream_name":"stdout","time":105.558125556,"data":"{'file': '019_diffusion_pytorch_model-00005-of-00005.safetensors', 'gb': 0.35, 'sec': 3}\n"}
+,{"stream_name":"stdout","time":105.558129191,"data":"{'file': '020_diffusion_pytorch_model.safetensors', 'gb': 0.17, 'sec': 1}\n"}
+,{"stream_name":"stdout","time":105.558132634,"data":"{'file': '008_model-00003-of-00003.safetensors', 'gb': 0.1, 'sec': 1}\n"}
+,{"stream_name":"stdout","time":105.558136302,"data":"{'file': '012_tokenizer.json', 'gb': 0.02, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558139913,"data":"{'file': '011_tokenizer.json', 'gb': 0.01, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558143456,"data":"{'file': '011_spiece.model', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558146863,"data":"{'file': '013_vocab.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558150329,"data":"{'file': '010_merges.txt', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.55815363,"data":"{'file': '002_i2v_input.JPG', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558157129,"data":"{'file': '020_diffusion_pytorch_model.safetensors.index.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558160602,"data":"{'file': '013_tokenizer_config.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558163999,"data":"{'file': '018_diffusion_pytorch_model.safetensors.index.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558167416,"data":"{'file': '009_model.safetensors.index.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558170864,"data":"{'file': '009_model.safetensors.index.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558183449,"data":"{'file': '012_tokenizer_config.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558186428,"data":"{'file': '010_special_tokens_map.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.55818911,"data":"{'file': 'manifest.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558191796,"data":"{'file': '021_config.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558194426,"data":"{'file': 'manifest.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558197039,"data":"{'file': '005_config.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558199667,"data":"{'file': '004_scheduler_config.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.55820239,"data":"{'file': '019_config.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558204999,"data":"{'file': '004_config.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558208797,"data":"{'file': '003_model_index.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558211465,"data":"{'file': '014_config.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558214207,"data":"{'file': '014_config.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558216811,"data":"{'file': '002_model_index.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558219433,"data":"{'file': '001_configuration.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558222076,"data":"{'file': '005_generation_config.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558224842,"data":"{'file': '003_scheduler_config.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":105.558227521,"data":"{'file': '001_configuration.json', 'gb': 0.0, 'sec': 0}\n"}
+,{"stream_name":"stdout","time":129.236582566,"data":"{\"cpus\": 4, \"free_gb /kaggle/input\": 20.9, \"free_gb /kaggle/temp\": \"[Errno 2] No such file or directory: '/kaggle/temp'\", \"free_gb /kaggle/working\": 20.9, \"free_gb /tmp\": 2683.8, \"ram_gb\": 33.7, \"single_stream\": {\"file\": \"/kaggle/input/datasets/mikiyasmengistu/chombe-zimage/016_diffusion_pytorch_model-00002-of-00003.safetensors\", \"gb\": 9.97, \"sec\": 24, \"mb_s\": 409.2}, \"parallel_8\": {\"files\": 43, \"gb\": 57.1, \"sec\": 80, \"mb_s\": 714.4}, \"reread_first\": {\"sec\": 24, \"mb_s\": 421.3}, \"files\": [{\"file\": \"015_diffusion_pytorch_model-00001-of-00003.safetensors\", \"gb\": 9.97, \"sec\": 80}, {\"file\": \"007_model-00002-of-00003.safetensors\", \"gb\": 4.98, \"sec\": 53}, {\"file\": \"015_diffusion_pytorch_model-00001-of-00005.safetensors\", \"gb\": 4.98, \"sec\": 70}, {\"file\": \"017_diffusion_pytorch_model-00003-of-00005.safetensors\", \"gb\": 4.97, \"sec\": 52}, {\"file\": \"006_model-00001-of-00003.safetensors\", \"gb\": 4.94, \"sec\": 70}, {\"file\": \"018_diffusion_pytorch_model-00004-of-00005.safetensors\", \"gb\": 4.85, \"sec\": 68}, {\"file\": \"016_diffusion_pytorch_model-00002-of-00005.safetensors\", \"gb\": 4.85, \"sec\": 69}, {\"file\": \"017_diffusion_pytorch_model-00003-of-00003.safetensors\", \"gb\": 4.67, \"sec\": 29}, {\"file\": \"007_model-00002-of-00003.safetensors\", \"gb\": 3.99, \"sec\": 29}, {\"file\": \"006_model-00001-of-00003.safetensors\", \"gb\": 3.96, \"sec\": 19}, {\"file\": \"022_diffusion_pytorch_model.safetensors\", \"gb\": 2.82, \"sec\": 21}, {\"file\": \"008_model-00003-of-00003.safetensors\", \"gb\": 1.44, \"sec\": 16}, {\"file\": \"019_diffusion_pytorch_model-00005-of-00005.safetensors\", \"gb\": 0.35, \"sec\": 3}, {\"file\": \"020_diffusion_pytorch_model.safetensors\", \"gb\": 0.17, \"sec\": 1}, {\"file\": \"008_model-00003-of-00003.safetensors\", \"gb\": 0.1, \"sec\": 1}, {\"file\": \"012_tokenizer.json\", \"gb\": 0.02, \"sec\": 0}, {\"file\": \"011_tokenizer.json\", \"gb\": 0.01, \"sec\": 0}, {\"file\": \"011_spiece.model\", \"gb\": 0.0, \"sec\": 0}, {\"file\": \"013_vocab.json\", \"gb\": 0.0, \"sec\": 0}, {\"file\": \"010_merges.txt\", \"gb\": 0.0, \"sec\": 0}, {\"file\": \"002_i2v_input.JPG\"\n"}
+,{"stream_name":"stderr","time":132.036628606,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":132.036664202,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":132.388757654,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":132.388795104,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":134.147934268,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":135.29481072,"data":"[NbConvertApp] Writing 286056 bytes to __results__.html\n"}
+]

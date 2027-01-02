@@ -1,0 +1,248 @@
+{
+ "setup_sec": 80,
+ "gpus": 2,
+ "dtype": "torch.bfloat16",
+ "keys": [
+  {
+   "name": "k02_run",
+   "ok": true,
+   "sec": 136
+  },
+  {
+   "name": "k03_stuck",
+   "ok": true,
+   "sec": 142
+  },
+  {
+   "name": "k04_cry",
+   "ok": true,
+   "sec": 154
+  },
+  {
+   "name": "k05_guilty",
+   "ok": true,
+   "sec": 148
+  },
+  {
+   "name": "w2_wide",
+   "ok": true,
+   "sec": 158
+  },
+  {
+   "name": "w2_dawit",
+   "ok": true,
+   "sec": 149
+  },
+  {
+   "name": "w2_lift",
+   "ok": true,
+   "sec": 154
+  },
+  {
+   "name": "w2_giveback",
+   "ok": true,
+   "sec": 157
+  },
+  {
+   "name": "w2_cheer",
+   "ok": true,
+   "sec": 158
+  },
+  {
+   "name": "w2_dance",
+   "ok": true,
+   "sec": 158
+  },
+  {
+   "name": "w2_abeba",
+   "ok": true,
+   "sec": 149
+  }
+ ],
+ "clips": [
+  {
+   "name": "c_k02_run",
+   "ok": true,
+   "sec": 850,
+   "size": [
+    832,
+    480,
+    81
+   ],
+   "tried": []
+  },
+  {
+   "name": "c_k03_stuck",
+   "ok": true,
+   "sec": 857,
+   "size": [
+    832,
+    480,
+    81
+   ],
+   "tried": []
+  },
+  {
+   "name": "c_k04_cry",
+   "ok": true,
+   "sec": 856,
+   "size": [
+    832,
+    480,
+    81
+   ],
+   "tried": []
+  },
+  {
+   "name": "c_k05_guilty",
+   "ok": true,
+   "sec": 857,
+   "size": [
+    832,
+    480,
+    81
+   ],
+   "tried": []
+  },
+  {
+   "name": "c_bubu_v1",
+   "ok": true,
+   "sec": 856,
+   "size": [
+    832,
+    480,
+    81
+   ],
+   "tried": []
+  },
+  {
+   "name": "c_kids_v1",
+   "ok": true,
+   "sec": 857,
+   "size": [
+    832,
+    480,
+    81
+   ],
+   "tried": []
+  },
+  {
+   "name": "c_abeba_kite_v1",
+   "ok": true,
+   "sec": 858,
+   "size": [
+    832,
+    480,
+    81
+   ],
+   "tried": []
+  },
+  {
+   "name": "c_bubu_sorry_v1",
+   "ok": true,
+   "sec": 857,
+   "size": [
+    832,
+    480,
+    81
+   ],
+   "tried": []
+  },
+  {
+   "name": "c_w2_wide",
+   "ok": true,
+   "sec": 855,
+   "size": [
+    832,
+    480,
+    81
+   ],
+   "tried": []
+  },
+  {
+   "name": "c_w2_dawit",
+   "ok": true,
+   "sec": 858,
+   "size": [
+    832,
+    480,
+    81
+   ],
+   "tried": []
+  },
+  {
+   "name": "c_w2_lift",
+   "ok": true,
+   "sec": 856,
+   "size": [
+    832,
+    480,
+    81
+   ],
+   "tried": []
+  },
+  {
+   "name": "c_w2_giveback",
+   "ok": true,
+   "sec": 855,
+   "size": [
+    832,
+    480,
+    81
+   ],
+   "tried": []
+  },
+  {
+   "name": "c_w2_cheer",
+   "ok": true,
+   "sec": 857,
+   "size": [
+    832,
+    480,
+    81
+   ],
+   "tried": []
+  },
+  {
+   "name": "c_w2_dance",
+   "ok": true,
+   "sec": 856,
+   "size": [
+    832,
+    480,
+    81
+   ],
+   "tried": []
+  },
+  {
+   "name": "c_w2_abeba",
+   "ok": true,
+   "sec": 857,
+   "size": [
+    832,
+    480,
+    81
+   ],
+   "tried": []
+  }
+ ],
+ "source": {
+  "Tongyi-MAI/Z-Image-Turbo": "kaggle dataset",
+  "Wan-AI/Wan2.2-TI2V-5B-Diffusers": "kaggle dataset"
+ },
+ "downloads": {
+  "Tongyi-MAI/Z-Image-Turbo": 157,
+  "Wan-AI/Wan2.2-TI2V-5B-Diffusers": 153
+ },
+ "zimage_mode": "balanced",
+ "zimage_load_sec": 144,
+ "keys_stage_exit": 0,
+ "gpu_free_gib_before_clips": [
+  14.46,
+  14.46
+ ],
+ "wan_dtype": "torch.float16",
+ "wan_mode": "split_2gpu",
+ "wan_load_sec": 161,
+ "total_sec": 15236
+}

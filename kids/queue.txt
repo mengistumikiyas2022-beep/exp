@@ -1,0 +1,3 @@
+# One Chombe Kids episode folder per line. Pushing a change here makes its narration and video.
+# run 2: remake ለ, ሎ and the hello line
+fidel_le

@@ -1,0 +1,8 @@
+{"shots": [
+ {"clip": "kids/samples/pixar/got/wan_wave_v1.mp4", "lines": ["hello"], "sub_at": 0.4,
+  "audio": [["sparkle", 0.0], ["hello", 0.45]]},
+ {"clip": "kids/samples/pixar/got/wan_board_v1.mp4", "speed": 0.85, "lines": ["today"], "sub_at": 0.2,
+  "audio": [["today", 0.2], ["ding", 2.2], ["le", 2.35]]},
+ {"clip": "kids/samples/pixar/got/wan_talk_v1.mp4", "lines": ["bye"], "sub_at": 0.5,
+  "audio": [["bye", 0.55], ["boing", 1.6], ["cheer", 2.4]]}
+]}

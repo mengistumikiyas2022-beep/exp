@@ -1,0 +1,103 @@
+# Chombe Kids: makes the Amharic narration for the episodes listed in kids/queue.txt
+# (one episode folder per line), checks it with the automatic listener, saves the audio
+# back to this branch, renders the full 1080p episode and thumbnail, and attaches them to a
+# GitHub release named chombe-<episode> so nothing lives only on a temporary computer.
+# Nothing here posts anywhere: YouTube uploads are a separate step that waits for a yes.
+name: chombe-kids
+
+on:
+  push:
+    branches: [claude/chombe-kids]
+    paths:
+      - "kids/queue.txt"
+  workflow_dispatch:
+
+concurrency:
+  group: chombe-kids
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/chombe-kids
+
+      - name: Read the queue
+        id: q
+        run: |
+          eps=$(grep -v '^\s*#' kids/queue.txt | tr -s ' \n' ' ' | xargs)
+          echo "eps=$eps" >> "$GITHUB_OUTPUT"
+          echo "Queued: $eps"
+
+      - uses: actions/setup-python@v5
+        if: steps.q.outputs.eps != ''
+        with:
+          python-version: "3.11"
+
+      - name: Install tools (CPU)
+        if: steps.q.outputs.eps != ''
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libcairo2-dev pkg-config ffmpeg > /dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q omnivoice soundfile librosa transformers accelerate pycairo scipy numpy
+          mkdir -p ~/.fonts && cp kids/assets/fonts/*.ttf ~/.fonts/ && fc-cache -f > /dev/null
+
+      - uses: actions/cache@v4
+        if: steps.q.outputs.eps != ''
+        with:
+          path: ~/.cache/huggingface
+          key: hf-chombe-voice-v1
+
+      - name: Narrate and check
+        if: steps.q.outputs.eps != ''
+        env:
+          HF_HUB_DISABLE_XET: "1"
+        run: |
+          for ep in ${{ steps.q.outputs.eps }}; do
+            echo "::group::$ep narration"
+            python kids/pipeline/tts.py "kids/episodes/$ep"
+            ok=0
+            for try in 1 2 3; do
+              if python kids/pipeline/qa_asr.py "kids/episodes/$ep"; then ok=1; break; fi
+              python kids/pipeline/tts.py "kids/episodes/$ep" --retry-flagged
+            done
+            [ $ok = 1 ] || python kids/pipeline/qa_asr.py "kids/episodes/$ep" || echo "Some lines still flagged in $ep (see qa_asr.json)"
+            echo "::endgroup::"
+          done
+
+      - name: Save the narration
+        if: always() && steps.q.outputs.eps != ''
+        run: |
+          git config user.name "chombe-kids"
+          git config user.email "actions@users.noreply.github.com"
+          git add kids/assets/voice || true
+          for ep in ${{ steps.q.outputs.eps }}; do
+            git add "kids/episodes/$ep" 2>/dev/null || true
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m "Chombe narration for: ${{ steps.q.outputs.eps }}"
+            for i in 1 2 3; do git pull --rebase -q origin claude/chombe-kids && git push origin HEAD:claude/chombe-kids && break; sleep 5; done
+          fi
+
+      - name: Render and keep
+        if: steps.q.outputs.eps != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for ep in ${{ steps.q.outputs.eps }}; do
+            echo "::group::$ep render"
+            python kids/pipeline/build.py "kids/episodes/$ep" --out "kids/out/$ep"
+            python kids/pipeline/short.py "kids/episodes/$ep" --out "kids/out/$ep"
+            tag="chombe-$ep"
+            gh release view "$tag" > /dev/null 2>&1 || gh release create "$tag" --prerelease --target claude/chombe-kids \
+              --title "Chombe Kids: $ep" --notes "Rendered episode for review. Not posted anywhere."
+            gh release upload "$tag" kids/out/$ep/*.mp4 kids/out/$ep/*_thumb.png kids/out/$ep/*_timeline.json \
+              kids/episodes/$ep/qa_asr.json --clobber
+            echo "::endgroup::"
+          done

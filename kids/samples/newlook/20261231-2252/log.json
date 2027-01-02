@@ -1,0 +1,31 @@
+{
+ "setup_sec": 59,
+ "gpus": 2,
+ "dtype": "torch.bfloat16",
+ "keys": [
+  {
+   "name": "k02_run",
+   "ok": true,
+   "sec": 163
+  }
+ ],
+ "clips": [
+  {
+   "name": "c_k02_run",
+   "ok": false,
+   "error": "CUDA out of memory. Tried to allocate 1.09 GiB. GPU 0 has a total capacity of 14.56 GiB of which 544.81 MiB is free. Including non-PyTorch memory, this process has 14.03 GiB memory in use. Of the allocated memory 13.83 GiB is allocated by PyTorch, and 73.23 MiB is reserved by PyTorch but unallocated"
+  }
+ ],
+ "source": {
+  "Tongyi-MAI/Z-Image-Turbo": "kaggle dataset",
+  "Wan-AI/Wan2.2-TI2V-5B-Diffusers": "kaggle dataset"
+ },
+ "downloads": {
+  "Tongyi-MAI/Z-Image-Turbo": 146,
+  "Wan-AI/Wan2.2-TI2V-5B-Diffusers": 140
+ },
+ "zimage_mode": "balanced",
+ "zimage_load_sec": 145,
+ "wan_load_sec": 99,
+ "total_sec": 830
+}

@@ -1,0 +1,27 @@
+{
+ "hello": {
+  "tts": "ሰላም ልጆች! እኔ ቾምቤ ነኝ።",
+  "sub": "ሰላም ልጆች! እኔ ቾምቤ ነኝ።",
+  "en": "Hello kids! I'm Chombe."
+ },
+ "today": {
+  "tts": "ዛሬ ለ የሚለውን ፊደል እንማራለን።",
+  "sub": "ዛሬ «ለ»ን እንማራለን።",
+  "en": "Today we learn the letter ለ."
+ },
+ "le": {
+  "tts": "ለ።",
+  "sub": "ለ",
+  "en": "le"
+ },
+ "cow": {
+  "tts": "ላም! ላሟ ወተት ትሰጠናለች።",
+  "sub": "ላም! ላሟ ወተት ትሰጠናለች።",
+  "en": "Cow! The cow gives us milk."
+ },
+ "bye": {
+  "tts": "ጎበዞች! ቻው ቻው!",
+  "sub": "ጎበዞች! ቻው ቻው!",
+  "en": "Well done! Bye bye!"
+ }
+}

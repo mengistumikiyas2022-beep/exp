@@ -1,0 +1,90 @@
+name: kids-film3
+# Renders "The Race" v3 (kids/clay2: one-piece skinned puppets, real sky meadow, recorded sound, Amharic narrator)
+# on free runners, adds the lens pass, mixes the soundtrack and commits the review mp4 to this branch.
+# Posts nothing anywhere. Input: kids/clay2/film3_render.txt -> "<film.json> <WxH> <samples> <jobs> <tag> <tufts>"
+# Poses are held on twos, so only even frames are rendered; each is copied to the next odd frame.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/chombe-kids]
+    paths: [kids/clay2/film3_render.txt]
+permissions:
+  contents: write
+concurrency: { group: kids-film3, cancel-in-progress: true }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      chunks: ${{ steps.p.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          read SHOT RES SAMPLES JOBS TAG TUFTS < kids/clay2/film3_render.txt
+          python3 - "$SHOT" "$JOBS" >> "$GITHUB_OUTPUT" <<'PY'
+          import sys, json
+          film, j = json.load(open(sys.argv[1])), int(sys.argv[2])
+          ev = list(range(0, sum(s['frames'] for s in film['shots']), 2))
+          # contiguous runs, so each job builds only the one or two shots it renders
+          n = -(-len(ev) // j)
+          print("chunks=" + json.dumps([{"i": i, "frames": ",".join(str(f) for f in ev[i*n:(i+1)*n])} for i in range(j) if ev[i*n:(i+1)*n]]))
+          PY
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(needs.plan.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 > /dev/null
+          pip install -q bpy==5.3.1 numpy soundfile
+      - name: Render
+        run: |
+          read SHOT RES SAMPLES JOBS TAG TUFTS < kids/clay2/film3_render.txt
+          nproc
+          python kids/clay2/film3.py frames "$SHOT" "${{ matrix.chunk.frames }}" frames --res $RES --samples $SAMPLES --tufts $TUFTS 2>&1 | grep -E "^frame|Error|Traceback|line [0-9]+" || true
+          ls frames | wc -l
+      - uses: actions/upload-artifact@v4
+        with: { name: "f-${{ matrix.chunk.i }}", path: frames, retention-days: 5 }
+  cut:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 > /dev/null
+          pip install -q numpy opencv-python-headless soundfile bpy==5.3.1
+      - uses: actions/download-artifact@v4
+        with: { pattern: "f-*", path: frames, merge-multiple: true }
+      - name: Lens pass, sound and cut
+        run: |
+          read SHOT RES SAMPLES JOBS TAG TUFTS < kids/clay2/film3_render.txt
+          NAME=$(basename "$SHOT" .json)${TAG:+_$TAG}
+          ls frames | wc -l
+          python kids/pixar3d/lens.py frames lensed --scale 1920x1080
+          mkdir -p kids/samples/clay
+          python kids/clay2/film3_audio.py "$SHOT" soundtrack.wav
+          python kids/clay/film_cut.py "$SHOT" lensed soundtrack.wav "kids/samples/clay/${NAME}.mp4"
+          ls -la kids/samples/clay/${NAME}.mp4
+          python3 - "$SHOT" > stills.txt <<'PY'
+          import sys, json
+          st = 0
+          for s in json.load(open(sys.argv[1]))['shots']:
+              print(st + s['frames'] // 2 // 2 * 2); st += s['frames']
+          PY
+          for f in $(cat stills.txt); do P=$(printf "lensed/f%05d.png" $f); [ -f "$P" ] && ffmpeg -y -loglevel error -i "$P" -vf scale=1280:-1 "kids/samples/clay/${NAME}_f$f.jpg"; done
+          git config user.name "chombe-bot"; git config user.email "actions@users.noreply.github.com"
+          git add kids/samples/clay
+          git commit -m "Kids clay film v3: ${NAME}" && git pull --rebase -q origin claude/chombe-kids && git push origin HEAD:claude/chombe-kids

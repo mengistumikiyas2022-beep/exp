@@ -1,0 +1,61 @@
+{
+ "keys": [
+  {
+   "name": "k02_run",
+   "ok": true,
+   "sec": 136
+  },
+  {
+   "name": "k03_stuck",
+   "ok": true,
+   "sec": 142
+  },
+  {
+   "name": "k04_cry",
+   "ok": true,
+   "sec": 154
+  },
+  {
+   "name": "k05_guilty",
+   "ok": true,
+   "sec": 148
+  },
+  {
+   "name": "w2_wide",
+   "ok": true,
+   "sec": 158
+  },
+  {
+   "name": "w2_dawit",
+   "ok": true,
+   "sec": 149
+  },
+  {
+   "name": "w2_lift",
+   "ok": true,
+   "sec": 154
+  },
+  {
+   "name": "w2_giveback",
+   "ok": true,
+   "sec": 157
+  },
+  {
+   "name": "w2_cheer",
+   "ok": true,
+   "sec": 158
+  },
+  {
+   "name": "w2_dance",
+   "ok": true,
+   "sec": 158
+  },
+  {
+   "name": "w2_abeba",
+   "ok": true,
+   "sec": 149
+  }
+ ],
+ "zimage_mode": "balanced",
+ "zimage_load_sec": 144
+}

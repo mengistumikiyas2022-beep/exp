@@ -1,0 +1,27 @@
+{
+ "hello": {
+  "file": "hello.wav",
+  "dur": 2.78,
+  "hash": "d68a778315"
+ },
+ "today": {
+  "file": "today.wav",
+  "dur": 3.42,
+  "hash": "5b579d6aa7"
+ },
+ "le": {
+  "file": "le.wav",
+  "dur": 0.9,
+  "hash": "fe288ef292"
+ },
+ "cow": {
+  "file": "cow.wav",
+  "dur": 2.71,
+  "hash": "fdc276f4b0"
+ },
+ "bye": {
+  "file": "bye.wav",
+  "dur": 1.96,
+  "hash": "531a4f7553"
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "setup_sec": 53,
+ "keys": [
+  {
+   "name": "k02_run",
+   "ok": false,
+   "error": "CUDA out of memory. Tried to allocate 1.46 GiB. GPU 0 has a total capacity of 14.56 GiB of which 700.81 MiB is free. Including non-PyTorch memory, this process has 13.88 GiB memory in use. Of the allocated memory 13.38 GiB is allocated by PyTorch, and 383.05 MiB is reserved by PyTorch but unallocate"
+  },
+  {
+   "name": "k03_stuck",
+   "ok": false,
+   "error": "CUDA out of memory. Tried to allocate 48.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 32.81 MiB is free. Including non-PyTorch memory, this process has 14.53 GiB memory in use. Of the allocated memory 14.09 GiB is allocated by PyTorch, and 319.07 MiB is reserved by PyTorch but unallocate"
+  },
+  {
+   "name": "k04_cry",
+   "ok": false,
+   "error": "CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 8.81 MiB is free. Including non-PyTorch memory, this process has 14.55 GiB memory in use. Of the allocated memory 14.15 GiB is allocated by PyTorch, and 282.57 MiB is reserved by PyTorch but unallocated"
+  },
+  {
+   "name": "k05_guilty",
+   "ok": false,
+   "error": "CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 8.81 MiB is free. Including non-PyTorch memory, this process has 14.55 GiB memory in use. Of the allocated memory 14.15 GiB is allocated by PyTorch, and 282.57 MiB is reserved by PyTorch but unallocated"
+  },
+  {
+   "name": "w2_wide",
+   "ok": false,
+   "error": "CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 8.81 MiB is free. Including non-PyTorch memory, this process has 14.55 GiB memory in use. Of the allocated memory 14.15 GiB is allocated by PyTorch, and 282.57 MiB is reserved by PyTorch but unallocated"
+  },
+  {
+   "name": "w2_dawit",
+   "ok": false,
+   "error": "CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 8.81 MiB is free. Including non-PyTorch memory, this process has 14.55 GiB memory in use. Of the allocated memory 14.15 GiB is allocated by PyTorch, and 282.57 MiB is reserved by PyTorch but unallocated"
+  },
+  {
+   "name": "w2_lift",
+   "ok": false,
+   "error": "CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 8.81 MiB is free. Including non-PyTorch memory, this process has 14.55 GiB memory in use. Of the allocated memory 14.15 GiB is allocated by PyTorch, and 282.57 MiB is reserved by PyTorch but unallocated"
+  },
+  {
+   "name": "w2_giveback",
+   "ok": false,
+   "error": "CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 8.81 MiB is free. Including non-PyTorch memory, this process has 14.55 GiB memory in use. Of the allocated memory 14.15 GiB is allocated by PyTorch, and 282.57 MiB is reserved by PyTorch but unallocated"
+  },
+  {
+   "name": "w2_cheer",
+   "ok": false,
+   "error": "CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 8.81 MiB is free. Including non-PyTorch memory, this process has 14.55 GiB memory in use. Of the allocated memory 14.15 GiB is allocated by PyTorch, and 282.57 MiB is reserved by PyTorch but unallocated"
+  },
+  {
+   "name": "w2_dance",
+   "ok": false,
+   "error": "CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 8.81 MiB is free. Including non-PyTorch memory, this process has 14.55 GiB memory in use. Of the allocated memory 14.15 GiB is allocated by PyTorch, and 282.57 MiB is reserved by PyTorch but unallocated"
+  },
+  {
+   "name": "w2_abeba",
+   "ok": false,
+   "error": "CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 8.81 MiB is free. Including non-PyTorch memory, this process has 14.55 GiB memory in use. Of the allocated memory 14.15 GiB is allocated by PyTorch, and 282.57 MiB is reserved by PyTorch but unallocated"
+  }
+ ],
+ "clips": [
+  {
+   "name": "c_k02_run",
+   "ok": false,
+   "error": "skipped: time budget"
+  },
+  {
+   "name": "c_k03_stuck",
+   "ok": false,
+   "error": "skipped: time budget"
+  },
+  {
+   "name": "c_k04_cry",
+   "ok": false,
+   "error": "skipped: time budget"
+  },
+  {
+   "name": "c_k05_guilty",
+   "ok": false,
+   "error": "skipped: time budget"
+  },
+  {
+   "name": "c_bubu_v1",
+   "ok": false,
+   "error": "skipped: time budget"
+  },
+  {
+   "name": "c_kids_v1",
+   "ok": false,
+   "error": "skipped: time budget"
+  },
+  {
+   "name": "c_abeba_kite_v1",
+   "ok": false,
+   "error": "skipped: time budget"
+  },
+  {
+   "name": "c_bubu_sorry_v1",
+   "ok": false,
+   "error": "skipped: time budget"
+  },
+  {
+   "name": "c_w2_wide",
+   "ok": false,
+   "error": "skipped: time budget"
+  },
+  {
+   "name": "c_w2_dawit",
+   "ok": false,
+   "error": "skipped: time budget"
+  },
+  {
+   "name": "c_w2_lift",
+   "ok": false,
+   "error": "skipped: time budget"
+  },
+  {
+   "name": "c_w2_giveback",
+   "ok": false,
+   "error": "skipped: time budget"
+  },
+  {
+   "name": "c_w2_cheer",
+   "ok": false,
+   "error": "skipped: time budget"
+  },
+  {
+   "name": "c_w2_dance",
+   "ok": false,
+   "error": "skipped: time budget"
+  },
+  {
+   "name": "c_w2_abeba",
+   "ok": false,
+   "error": "skipped: time budget"
+  }
+ ],
+ "source": {
+  "Tongyi-MAI/Z-Image-Turbo": "kaggle dataset",
+  "Wan-AI/Wan2.2-TI2V-5B-Diffusers": "kaggle dataset"
+ },
+ "downloads": {
+  "Tongyi-MAI/Z-Image-Turbo": 0,
+  "Wan-AI/Wan2.2-TI2V-5B-Diffusers": 0
+ },
+ "wan_load_sec": 9596,
+ "total_sec": 20002
+}

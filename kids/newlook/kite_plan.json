@@ -1,0 +1,153 @@
+{
+ "title": "Bubu and the kite",
+ "title_am": "ቡቡና ካይቱ",
+ "lesson": "When we do wrong, we say sorry and help fix it.",
+ "segments": [
+  {
+   "clip": "c_w2_wide",
+   "still": "w2_wide",
+   "line": "በአበባ መንደር ፀሐይ ደምቃ ወጣች።"
+  },
+  {
+   "clip": "c_kids_v1",
+   "still": "kids_v1",
+   "line": "አበባ፣ ዳዊትና ዮናስ ለመጫወት ወጡ።"
+  },
+  {
+   "clip": "c_bubu_v1",
+   "still": "bubu_v1",
+   "speed": 0.9,
+   "line": "ቡቡ ፍየሉም አብሯቸው ሊጫወት መጣ።"
+  },
+  {
+   "clip": "c_abeba_kite_v1",
+   "still": "abeba_kite_v1",
+   "line": "አበባ ቀይና ቢጫ ካይቷን ወደ ሰማይ አበረረች።"
+  },
+  {
+   "clip": "c_bubu_v1",
+   "still": "bubu_v1",
+   "line": "ቡቡ ግን ካይቱን አይቶ በተንኮል ሳቀ።"
+  },
+  {
+   "clip": "c_k02_run",
+   "still": "k02_run",
+   "line": "\"የኔ ነው!\" ብሎ ገመዱን ይዞ ሮጠ።"
+  },
+  {
+   "clip": "c_k03_stuck",
+   "still": "k03_stuck",
+   "line": "ወይኔ! ካይቱ ዛፉ ላይ ተያዘ።"
+  },
+  {
+   "clip": "c_k04_cry",
+   "still": "k04_cry",
+   "line": "አበባ በጣም አዘነች፤ አለቀሰች።"
+  },
+  {
+   "clip": "c_k05_guilty",
+   "still": "k05_guilty",
+   "line": "ቡቡ አበባን አየ፤ ልቡ አዘነ።"
+  },
+  {
+   "clip": "c_w2_dawit",
+   "still": "w2_dawit",
+   "line": "ዳዊት በቀስታ \"ቡቡ፣ ስናጠፋ ይቅርታ እንጠይቃለን\" አለው።"
+  },
+  {
+   "clip": "c_bubu_sorry_v1",
+   "still": "bubu_sorry_v1",
+   "line": "\"አበባ፣ ይቅርታ!\""
+  },
+  {
+   "still": "k04_cry",
+   "move": "in",
+   "dur": 4.0,
+   "line": "\"እሺ ቡቡ፤ ግን ካይቴን ማን ያወርዳል?\""
+  },
+  {
+   "clip": "c_w2_lift",
+   "still": "w2_lift",
+   "line": "ዳዊት ቡቡን ትከሻው ላይ አስቀመጠው።"
+  },
+  {
+   "still": "w2_lift",
+   "move": "up",
+   "dur": 4.0,
+   "line": "\"ትንሽ ብቻ... ደረስኩበት!\""
+  },
+  {
+   "clip": "c_w2_giveback",
+   "still": "w2_giveback",
+   "line": "ቡቡ ካይቱን ለአበባ መለሰላት።"
+  },
+  {
+   "still": "w2_giveback",
+   "move": "in",
+   "dur": 4.0,
+   "line": "\"አመሰግናለሁ ቡቡ!\""
+  },
+  {
+   "clip": "c_w2_cheer",
+   "still": "w2_cheer",
+   "line": "ሁሉም በደስታ ጮኹ!"
+  },
+  {
+   "clip": "c_w2_dance",
+   "still": "w2_dance",
+   "line": "ይቅርታ ማለት ጓደኝነትን ያጠነክራል።",
+   "chorus": true
+  },
+  {
+   "clip": "c_abeba_kite_v1",
+   "still": "abeba_kite_v1",
+   "speed": 0.9,
+   "line": "ይቅርታ፣ አመሰግናለሁ፣",
+   "chorus": true
+  },
+  {
+   "clip": "c_w2_cheer",
+   "still": "w2_cheer",
+   "speed": 0.9,
+   "line": "እንዋደዳለን፣ እንጫወታለን!",
+   "chorus": true
+  },
+  {
+   "clip": "c_kids_v1",
+   "still": "kids_v1",
+   "speed": 0.9,
+   "line": "ይቅርታ፣ አመሰግናለሁ፣",
+   "chorus": true
+  },
+  {
+   "clip": "c_w2_dance",
+   "still": "w2_dance",
+   "speed": 0.85,
+   "line": "እንዋደዳለን፣ እንጫወታለን!",
+   "chorus": true
+  },
+  {
+   "still": "w2_wide",
+   "move": "out",
+   "dur": 4.0,
+   "line": "ካይቱም እንደገና ወደ ሰማይ በረረ።"
+  },
+  {
+   "clip": "c_w2_abeba",
+   "still": "w2_abeba",
+   "line": "በሚቀጥለው ታሪክ እንገናኝ!"
+  }
+ ],
+ "short": [
+  5,
+  6,
+  7,
+  10,
+  12,
+  14,
+  16,
+  17,
+  19
+ ],
+ "cast_note": "Chombe (the blue fluffy creature) is retired, Mike Dec 31 09:45Z. Cast: Bubu, Abeba, Dawit, Yonas."
+}

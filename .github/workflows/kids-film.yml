@@ -1,0 +1,83 @@
+name: kids-film
+# Renders a multi-shot code-made clay film (kids/clay/film.py) on free runners, adds the lens pass,
+# muxes the audio and commits the review mp4 to this branch. Posts nothing anywhere.
+# Input: kids/clay/film_render.txt  ->  "<film.json> <WxH> <samples> <jobs> <tag>"
+# Poses are held on twos, so only even frames are rendered; each is copied to the next odd frame.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/chombe-kids]
+    paths: [kids/clay/film_render.txt]
+permissions:
+  contents: write
+concurrency: { group: kids-film, cancel-in-progress: true }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      chunks: ${{ steps.p.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          read SHOT RES SAMPLES JOBS TAG < kids/clay/film_render.txt
+          python3 - "$SHOT" "$JOBS" >> "$GITHUB_OUTPUT" <<'PY'
+          import sys, json
+          film, j = json.load(open(sys.argv[1])), int(sys.argv[2])
+          ev = list(range(0, sum(s['frames'] for s in film['shots']), 2))
+          # interleaved, so every job gets a fair share of the slow (busy) and quick shots
+          print("chunks=" + json.dumps([{"i": i, "frames": ",".join(str(f) for f in ev[i::j])} for i in range(j) if ev[i::j]]))
+          PY
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(needs.plan.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 > /dev/null
+          pip install -q bpy==5.3.1 numpy soundfile
+      - name: Render
+        run: |
+          read SHOT RES SAMPLES JOBS TAG < kids/clay/film_render.txt
+          nproc
+          python kids/clay/film.py frames "$SHOT" "${{ matrix.chunk.frames }}" frames --res $RES --samples $SAMPLES 2>&1 | grep -E "^frame|Error:|Traceback|line [0-9]+" || true
+          ls frames | wc -l
+      - uses: actions/upload-artifact@v4
+        with: { name: "f-${{ matrix.chunk.i }}", path: frames, retention-days: 3 }
+  cut:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q numpy opencv-python-headless soundfile bpy==5.3.1
+      - uses: actions/download-artifact@v4
+        with: { pattern: "f-*", path: frames, merge-multiple: true }
+      - name: Lens pass and cut
+        run: |
+          read SHOT RES SAMPLES JOBS TAG < kids/clay/film_render.txt
+          NAME=$(basename "$SHOT" .json)${TAG:+_$TAG}
+          ls frames | wc -l
+          sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 > /dev/null
+          python kids/pixar3d/lens.py frames lensed --scale 1920x1080
+          mkdir -p kids/samples/clay
+          python kids/clay/film_audio.py "$SHOT" soundtrack.wav
+          python kids/clay/film_cut.py "$SHOT" lensed soundtrack.wav "kids/samples/clay/${NAME}.mp4"
+          for f in 80 236 334 438 600 780 904 1046 1140 1216 1396; do P=$(printf "lensed/f%05d.png" $f); [ -f "$P" ] && ffmpeg -y -loglevel error -i "$P" -vf scale=1280:-1 "kids/samples/clay/${NAME}_f$f.jpg"; done
+          git config user.name "chombe-bot"; git config user.email "actions@users.noreply.github.com"
+          git add kids/samples/clay
+          git commit -m "Kids clay film: ${NAME}" && git pull --rebase -q origin claude/chombe-kids && git push origin HEAD:claude/chombe-kids

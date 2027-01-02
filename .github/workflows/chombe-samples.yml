@@ -1,0 +1,47 @@
+# Chombe Kids voice samples: the same five lines in several free Amharic voices,
+# so the voice can be chosen by ear. Saves the audio back to this branch. Posts nothing.
+name: chombe-samples
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/chombe-kids]
+    paths: ["kids/samples/lines.json", "kids/samples/voices/*/script.json"]
+concurrency: { group: chombe-samples, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  edge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/chombe-kids }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q edge-tts
+      - run: python kids/pipeline/edge_voices.py
+      - name: Save
+        run: |
+          git config user.name chombe-kids; git config user.email actions@users.noreply.github.com
+          git add kids/samples/voices && git commit -qm "Chombe sample voices (Edge)" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin claude/chombe-kids && git push -q origin HEAD:claude/chombe-kids && break; sleep 7; done
+  omni:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      matrix: { v: [omni_child, omni_teacher, omni_boy] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/chombe-kids }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q omnivoice soundfile librosa transformers accelerate
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: hf-chombe-voice-v1 }
+      - run: python kids/pipeline/tts.py kids/samples/voices/${{ matrix.v }}
+        env: { HF_HUB_DISABLE_XET: "1" }
+      - name: Save
+        run: |
+          git config user.name chombe-kids; git config user.email actions@users.noreply.github.com
+          git add kids/samples/voices kids/assets/voice && git commit -qm "Chombe sample voices (${{ matrix.v }})" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin claude/chombe-kids && git push -q origin HEAD:claude/chombe-kids && break; sleep $((i*5)); done

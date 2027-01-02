@@ -1,0 +1,52 @@
+{
+ "setup_sec": 58,
+ "gpus": 2,
+ "dtype": "torch.bfloat16",
+ "keys": [
+  {
+   "name": "k02_run",
+   "ok": true,
+   "sec": 153
+  }
+ ],
+ "clips": [
+  {
+   "name": "c_k02_run",
+   "ok": false,
+   "error": "out of memory at every size",
+   "tried": [
+    [
+     960,
+     544,
+     121,
+     "CUDA out of memory. Tried to allocate 108.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 32.81 MiB is free. Including non-PyTorch memory, this process"
+    ],
+    [
+     832,
+     480,
+     81,
+     "CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 30.81 MiB is free. Including non-PyTorch memory, this process "
+    ],
+    [
+     704,
+     400,
+     81,
+     "CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 30.81 MiB is free. Including non-PyTorch memory, this process "
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "Tongyi-MAI/Z-Image-Turbo": "kaggle dataset",
+  "Wan-AI/Wan2.2-TI2V-5B-Diffusers": "kaggle dataset"
+ },
+ "downloads": {
+  "Tongyi-MAI/Z-Image-Turbo": 250,
+  "Wan-AI/Wan2.2-TI2V-5B-Diffusers": 152
+ },
+ "zimage_mode": "balanced",
+ "zimage_load_sec": 140,
+ "wan_dtype": "torch.float16",
+ "wan_load_sec": 143,
+ "total_sec": 913
+}

@@ -1,0 +1,241 @@
+{
+ "cpus": 4,
+ "free_gb /kaggle/input": 20.9,
+ "free_gb /kaggle/temp": "[Errno 2] No such file or directory: '/kaggle/temp'",
+ "free_gb /kaggle/working": 20.9,
+ "free_gb /tmp": 2683.8,
+ "ram_gb": 33.7,
+ "single_stream": {
+  "file": "/kaggle/input/datasets/mikiyasmengistu/chombe-zimage/016_diffusion_pytorch_model-00002-of-00003.safetensors",
+  "gb": 9.97,
+  "sec": 24,
+  "mb_s": 409.2
+ },
+ "parallel_8": {
+  "files": 43,
+  "gb": 57.1,
+  "sec": 80,
+  "mb_s": 714.4
+ },
+ "reread_first": {
+  "sec": 24,
+  "mb_s": 421.3
+ },
+ "files": [
+  {
+   "file": "015_diffusion_pytorch_model-00001-of-00003.safetensors",
+   "gb": 9.97,
+   "sec": 80
+  },
+  {
+   "file": "007_model-00002-of-00003.safetensors",
+   "gb": 4.98,
+   "sec": 53
+  },
+  {
+   "file": "015_diffusion_pytorch_model-00001-of-00005.safetensors",
+   "gb": 4.98,
+   "sec": 70
+  },
+  {
+   "file": "017_diffusion_pytorch_model-00003-of-00005.safetensors",
+   "gb": 4.97,
+   "sec": 52
+  },
+  {
+   "file": "006_model-00001-of-00003.safetensors",
+   "gb": 4.94,
+   "sec": 70
+  },
+  {
+   "file": "018_diffusion_pytorch_model-00004-of-00005.safetensors",
+   "gb": 4.85,
+   "sec": 68
+  },
+  {
+   "file": "016_diffusion_pytorch_model-00002-of-00005.safetensors",
+   "gb": 4.85,
+   "sec": 69
+  },
+  {
+   "file": "017_diffusion_pytorch_model-00003-of-00003.safetensors",
+   "gb": 4.67,
+   "sec": 29
+  },
+  {
+   "file": "007_model-00002-of-00003.safetensors",
+   "gb": 3.99,
+   "sec": 29
+  },
+  {
+   "file": "006_model-00001-of-00003.safetensors",
+   "gb": 3.96,
+   "sec": 19
+  },
+  {
+   "file": "022_diffusion_pytorch_model.safetensors",
+   "gb": 2.82,
+   "sec": 21
+  },
+  {
+   "file": "008_model-00003-of-00003.safetensors",
+   "gb": 1.44,
+   "sec": 16
+  },
+  {
+   "file": "019_diffusion_pytorch_model-00005-of-00005.safetensors",
+   "gb": 0.35,
+   "sec": 3
+  },
+  {
+   "file": "020_diffusion_pytorch_model.safetensors",
+   "gb": 0.17,
+   "sec": 1
+  },
+  {
+   "file": "008_model-00003-of-00003.safetensors",
+   "gb": 0.1,
+   "sec": 1
+  },
+  {
+   "file": "012_tokenizer.json",
+   "gb": 0.02,
+   "sec": 0
+  },
+  {
+   "file": "011_tokenizer.json",
+   "gb": 0.01,
+   "sec": 0
+  },
+  {
+   "file": "011_spiece.model",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "013_vocab.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "010_merges.txt",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "002_i2v_input.JPG",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "020_diffusion_pytorch_model.safetensors.index.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "013_tokenizer_config.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "018_diffusion_pytorch_model.safetensors.index.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "009_model.safetensors.index.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "009_model.safetensors.index.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "012_tokenizer_config.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "010_special_tokens_map.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "manifest.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "021_config.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "manifest.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "005_config.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "004_scheduler_config.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "019_config.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "004_config.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "003_model_index.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "014_config.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "014_config.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "002_model_index.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "001_configuration.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "005_generation_config.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "003_scheduler_config.json",
+   "gb": 0.0,
+   "sec": 0
+  },
+  {
+   "file": "001_configuration.json",
+   "gb": 0.0,
+   "sec": 0
+  }
+ ]
+}

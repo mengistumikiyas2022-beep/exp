@@ -1,0 +1,158 @@
+{
+ "w": 832,
+ "h": 480,
+ "steps": 30,
+ "budget_sec": 14400,
+ "keys": [
+  {
+   "name": "k02_run",
+   "prompt": "Bubu, a caramel-brown baby goat with a cream muzzle, small curved horns, a tiny goatee and a red-and-green knitted scarf runs away mischievously along the cobblestone path holding a kite string in his mouth, the red and yellow kite trailing behind, a sunny Ethiopian hillside village with round thatched tukuls, pastel pink and mint houses with teal doors, purple jacaranda trees, pink bougainvillea, yellow Meskel daisies, eucalyptus hills and a cobblestone path",
+   "seed": 12
+  },
+  {
+   "name": "k03_stuck",
+   "prompt": "A red and yellow kite tangled high in the purple branches of a big jacaranda tree, its string hanging down, low angle, a sunny Ethiopian hillside village with round thatched tukuls, pastel pink and mint houses with teal doors, purple jacaranda trees, pink bougainvillea, yellow Meskel daisies, eucalyptus hills and a cobblestone path",
+   "seed": 13
+  },
+  {
+   "name": "k04_cry",
+   "prompt": "Close-up of Abeba, a 6-year-old Ethiopian girl with curly hair puffs tied with yellow ribbons, in a white habesha dress with a colourful tibeb border crying, big tears on her cheeks, looking up sadly at a tree, soft background of a sunny Ethiopian hillside village with round thatched tukuls, pastel pink and mint houses with teal doors, purple jacaranda trees, pink bougainvillea, yellow Meskel daisies, eucalyptus hills and a cobblestone path",
+   "seed": 14
+  },
+  {
+   "name": "k05_guilty",
+   "prompt": "Close-up of Bubu, a caramel-brown baby goat with a cream muzzle, small curved horns, a tiny goatee and a red-and-green knitted scarf looking guilty and sad, ears drooping, head low, soft blurred village background",
+   "seed": 15
+  },
+  {
+   "name": "w2_wide",
+   "prompt": "Wide establishing shot of a sunny Ethiopian hillside village with round thatched tukuls, pastel pink and mint houses with teal doors, purple jacaranda trees, pink bougainvillea, yellow Meskel daisies, eucalyptus hills and a cobblestone path. Abeba, a 6-year-old Ethiopian girl with curly hair puffs tied with yellow ribbons, in a white habesha dress with a colourful tibeb border flies a red and yellow kite while Dawit, a 7-year-old Ethiopian boy with short curly hair in an orange t-shirt and blue shorts and Yonas, a small 5-year-old Ethiopian boy in a green striped shirt and beige shorts with a gap-tooth smile run beside her and Bubu, a caramel-brown baby goat with a cream muzzle, small curved horns, a tiny goatee and a red-and-green knitted scarf trots behind",
+   "seed": 21
+  },
+  {
+   "name": "w2_dawit",
+   "prompt": "Medium close-up of Dawit, a 7-year-old Ethiopian boy with short curly hair in an orange t-shirt and blue shorts kneeling down and talking kindly to Bubu, a caramel-brown baby goat with a cream muzzle, small curved horns, a tiny goatee and a red-and-green knitted scarf, hand on the goat's back, soft village background",
+   "seed": 22
+  },
+  {
+   "name": "w2_lift",
+   "prompt": "Dawit, a 7-year-old Ethiopian boy with short curly hair in an orange t-shirt and blue shorts holds Bubu, a caramel-brown baby goat with a cream muzzle, small curved horns, a tiny goatee and a red-and-green knitted scarf up high on his shoulders so the goat can reach a red and yellow kite stuck in a purple jacaranda tree, Abeba, a 6-year-old Ethiopian girl with curly hair puffs tied with yellow ribbons, in a white habesha dress with a colourful tibeb border and Yonas, a small 5-year-old Ethiopian boy in a green striped shirt and beige shorts with a gap-tooth smile watch hopefully",
+   "seed": 23
+  },
+  {
+   "name": "w2_giveback",
+   "prompt": "Bubu, a caramel-brown baby goat with a cream muzzle, small curved horns, a tiny goatee and a red-and-green knitted scarf gently gives the red and yellow kite back to Abeba, a 6-year-old Ethiopian girl with curly hair puffs tied with yellow ribbons, in a white habesha dress with a colourful tibeb border, who smiles through her tears, Dawit, a 7-year-old Ethiopian boy with short curly hair in an orange t-shirt and blue shorts and Yonas, a small 5-year-old Ethiopian boy in a green striped shirt and beige shorts with a gap-tooth smile smiling beside them, a sunny Ethiopian hillside village with round thatched tukuls, pastel pink and mint houses with teal doors, purple jacaranda trees, pink bougainvillea, yellow Meskel daisies, eucalyptus hills and a cobblestone path",
+   "seed": 24
+  },
+  {
+   "name": "w2_cheer",
+   "prompt": "Abeba, a 6-year-old Ethiopian girl with curly hair puffs tied with yellow ribbons, in a white habesha dress with a colourful tibeb border, Dawit, a 7-year-old Ethiopian boy with short curly hair in an orange t-shirt and blue shorts, Yonas, a small 5-year-old Ethiopian boy in a green striped shirt and beige shorts with a gap-tooth smile and Bubu, a caramel-brown baby goat with a cream muzzle, small curved horns, a tiny goatee and a red-and-green knitted scarf jump and cheer together joyfully, the red and yellow kite flying high in the blue sky above a sunny Ethiopian hillside village with round thatched tukuls, pastel pink and mint houses with teal doors, purple jacaranda trees, pink bougainvillea, yellow Meskel daisies, eucalyptus hills and a cobblestone path",
+   "seed": 25
+  },
+  {
+   "name": "w2_dance",
+   "prompt": "Abeba, a 6-year-old Ethiopian girl with curly hair puffs tied with yellow ribbons, in a white habesha dress with a colourful tibeb border, Dawit, a 7-year-old Ethiopian boy with short curly hair in an orange t-shirt and blue shorts and Yonas, a small 5-year-old Ethiopian boy in a green striped shirt and beige shorts with a gap-tooth smile dance in a circle holding hands with Bubu, a caramel-brown baby goat with a cream muzzle, small curved horns, a tiny goatee and a red-and-green knitted scarf among yellow Meskel daisies, petals in the air, a sunny Ethiopian hillside village with round thatched tukuls, pastel pink and mint houses with teal doors, purple jacaranda trees, pink bougainvillea, yellow Meskel daisies, eucalyptus hills and a cobblestone path",
+   "seed": 26
+  },
+  {
+   "name": "w2_abeba",
+   "prompt": "Close-up of Abeba, a 6-year-old Ethiopian girl with curly hair puffs tied with yellow ribbons, in a white habesha dress with a colourful tibeb border smiling warmly and waving at the camera, holding her red and yellow kite, soft bokeh of purple jacaranda flowers",
+   "seed": 27
+  }
+ ],
+ "clips": [
+  {
+   "name": "c_k02_run",
+   "key": "k02_run",
+   "prompt": "the little goat trots along the path from left to right, kite bobbing behind him on its string, camera pans smoothly alongside him",
+   "seed": 12
+  },
+  {
+   "name": "c_k03_stuck",
+   "key": "k03_stuck",
+   "prompt": "the kite flutters stuck in the branches, leaves sway in the breeze, slow tilt up",
+   "seed": 13
+  },
+  {
+   "name": "c_k04_cry",
+   "key": "k04_cry",
+   "prompt": "the girl sobs softly, tears roll down, her lip trembles, gentle slow push in",
+   "seed": 14
+  },
+  {
+   "name": "c_k05_guilty",
+   "key": "k05_guilty",
+   "prompt": "the little goat lowers his head and slowly looks up with sorry eyes, ears droop",
+   "seed": 15
+  },
+  {
+   "name": "c_bubu_v1",
+   "image": "https://raw.githubusercontent.com/mengistumikiyas2022-beep/exp/claude/chombe-kids/kids/assets/newlook/bubu_v1.jpg",
+   "prompt": "the little goat grins cheekily and wiggles his head, scarf flutters",
+   "seed": 5
+  },
+  {
+   "name": "c_kids_v1",
+   "image": "https://raw.githubusercontent.com/mengistumikiyas2022-beep/exp/claude/chombe-kids/kids/assets/newlook/kids_v1.jpg",
+   "prompt": "the three children laugh and wave at the camera, breeze in the flowers",
+   "seed": 5
+  },
+  {
+   "name": "c_abeba_kite_v1",
+   "image": "https://raw.githubusercontent.com/mengistumikiyas2022-beep/exp/claude/chombe-kids/kids/assets/newlook/abeba_kite_v1.jpg",
+   "prompt": "the girl runs holding the kite string, the kite rises into the sky",
+   "seed": 5
+  },
+  {
+   "name": "c_bubu_sorry_v1",
+   "image": "https://raw.githubusercontent.com/mengistumikiyas2022-beep/exp/claude/chombe-kids/kids/assets/newlook/bubu_sorry_v1.jpg",
+   "prompt": "the goat says sorry, bows his head shyly then looks up hopefully",
+   "seed": 5
+  },
+  {
+   "name": "c_w2_wide",
+   "key": "w2_wide",
+   "prompt": "slow camera push in over the village, the kite flutters, children run and laugh",
+   "seed": 21
+  },
+  {
+   "name": "c_w2_dawit",
+   "key": "w2_dawit",
+   "prompt": "the boy speaks gently and nods, the goat listens with big eyes",
+   "seed": 22
+  },
+  {
+   "name": "c_w2_lift",
+   "key": "w2_lift",
+   "prompt": "the boy stretches up, the goat reaches and grabs the kite string, the children gasp",
+   "seed": 23
+  },
+  {
+   "name": "c_w2_giveback",
+   "key": "w2_giveback",
+   "prompt": "the goat steps forward and hands over the kite, the girl's face brightens into a big smile",
+   "seed": 24
+  },
+  {
+   "name": "c_w2_cheer",
+   "key": "w2_cheer",
+   "prompt": "everyone jumps up and down cheering, arms in the air, kite dances in the sky",
+   "seed": 25
+  },
+  {
+   "name": "c_w2_dance",
+   "key": "w2_dance",
+   "prompt": "the friends spin around in a circle dancing happily, petals swirl, camera circles them",
+   "seed": 26
+  },
+  {
+   "name": "c_w2_abeba",
+   "key": "w2_abeba",
+   "prompt": "the girl smiles, blinks and waves goodbye happily",
+   "seed": 27
+  }
+ ],
+ "key_w": 1024,
+ "key_h": 576,
+ "_rev": 6
+}

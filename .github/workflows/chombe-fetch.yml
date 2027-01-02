@@ -1,0 +1,30 @@
+# Fetch test clips and pictures made on Hugging Face Spaces (that host is unreachable
+# from the build machine) and save them to this branch. Posts nothing.
+name: chombe-fetch
+on:
+  push:
+    branches: [claude/chombe-kids]
+    paths: ["kids/samples/pixar/fetch.txt"]
+concurrency: { group: chombe-fetch, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/chombe-kids }
+      - name: Download
+        run: |
+          mkdir -p kids/samples/pixar/got
+          while read -r name url; do
+            [ -z "$name" ] && continue; case "$name" in \#*) continue;; esac
+            [ -f "kids/samples/pixar/got/$name" ] && continue
+            case "$url" in https://*.hf.space/*) ;; *) echo "skip $name"; continue;; esac
+            curl -sSfL --retry 3 -o "kids/samples/pixar/got/$name" "$url" || echo "FAILED $name"
+          done < kids/samples/pixar/fetch.txt
+          ls -la kids/samples/pixar/got
+      - name: Save
+        run: |
+          git config user.name chombe-kids; git config user.email actions@users.noreply.github.com
+          git add kids/samples/pixar/got && git commit -qm "Chombe pixar test media" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin claude/chombe-kids && git push -q origin HEAD:claude/chombe-kids && break; sleep 7; done

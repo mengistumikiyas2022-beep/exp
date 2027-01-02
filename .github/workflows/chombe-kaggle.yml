@@ -1,0 +1,38 @@
+# Make Chombe clips on a free Kaggle GPU (Mike's own Kaggle account) and save them here.
+# Needs repo secrets KAGGLE_USERNAME and KAGGLE_KEY, which Mike adds himself. Posts nothing.
+name: chombe-kaggle
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/chombe-kids]
+    paths: ["kids/pixar/kaggle/jobs.json"]
+concurrency: { group: chombe-kaggle, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  kaggle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/chombe-kids }
+      - name: Check the Kaggle key is set
+        env: { U: "${{ secrets.KAGGLE_USERNAME }}", K: "${{ secrets.KAGGLE_KEY }}" }
+        run: |
+          if [ -z "$U" ] || [ -z "$K" ]; then echo "Kaggle secrets not added yet; nothing to do."; exit 0; fi
+          echo "HAVE_KAGGLE=1" >> $GITHUB_ENV
+      - uses: actions/setup-python@v5
+        if: env.HAVE_KAGGLE == '1'
+        with: { python-version: "3.11" }
+      - name: Run on Kaggle
+        if: env.HAVE_KAGGLE == '1'
+        env: { KAGGLE_USERNAME: "${{ secrets.KAGGLE_USERNAME }}", K: "${{ secrets.KAGGLE_KEY }}" }
+        run: |
+          # new Kaggle tokens start with KGAT_ and go in KAGGLE_API_TOKEN; old keys go in KAGGLE_KEY
+          case "$K" in KGAT_*) export KAGGLE_API_TOKEN="$K" ;; *) export KAGGLE_KEY="$K" ;; esac
+          pip install -q -U kaggle && python kids/pixar/kaggle/run.py
+      - name: Save
+        if: env.HAVE_KAGGLE == '1'
+        run: |
+          git config user.name chombe-kids; git config user.email actions@users.noreply.github.com
+          git add kids/samples/newlook && git commit -qm "Chombe new-look test from Kaggle" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin claude/chombe-kids && git push -q origin HEAD:claude/chombe-kids && break; sleep 7; done

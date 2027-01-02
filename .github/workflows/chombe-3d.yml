@@ -1,0 +1,56 @@
+name: chombe-3d
+# Renders the Chombe Kids 3D (Blender) sample on free runners. Posts nothing anywhere.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/chombe-kids]
+    paths: [kids/samples/render3d.txt]
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libcairo2-dev libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 > /dev/null
+          pip install -q bpy==5.3.1 numpy soundfile opencv-python-headless pycairo
+          mkdir -p ~/.fonts && cp kids/assets/fonts/*.ttf ~/.fonts/ && fc-cache -f > /dev/null
+      - name: Render frames
+        run: |
+          read VOICE RES SAMPLES < kids/samples/render3d.txt
+          FIRST=$(( ${{ matrix.chunk }} * 30 )); LAST=$(( FIRST + 29 ))
+          python kids/pipeline/blender3d.py render $VOICE $FIRST $LAST frames --res $RES --samples $SAMPLES 2>&1 | grep -E "^frame|Error|Traceback" || true
+          ls frames | wc -l
+      - uses: actions/upload-artifact@v4
+        with: { name: "frames-${{ matrix.chunk }}", path: frames, retention-days: 3 }
+  mux:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev > /dev/null
+          pip install -q numpy soundfile opencv-python-headless pycairo
+          mkdir -p ~/.fonts && cp kids/assets/fonts/*.ttf ~/.fonts/ && fc-cache -f > /dev/null
+      - uses: actions/download-artifact@v4
+        with: { pattern: "frames-*", path: frames, merge-multiple: true }
+      - name: Mux and publish to a prerelease
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          read VOICE RES SAMPLES < kids/samples/render3d.txt
+          ls frames | wc -l
+          python kids/pipeline/blender3d.py mux $VOICE frames chombe_3d_sample.mp4
+          ffmpeg -y -loglevel error -i frames/f00090.png -vf scale=1280:-1 chombe_3d_still.png
+          gh release view chombe-samples > /dev/null 2>&1 || gh release create chombe-samples --prerelease --target claude/chombe-kids --title "Chombe Kids style samples (not for posting)" --notes "Private review samples."
+          gh release upload chombe-samples chombe_3d_sample.mp4 chombe_3d_still.png --clobber
