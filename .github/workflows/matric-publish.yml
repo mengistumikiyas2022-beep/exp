@@ -12,6 +12,7 @@ on:
     paths:
       - "edu-video/publish/requests/**.json"
       - "edu-video/publish/check.txt"   # touch to run a read-only channel listing
+      - "edu-video/publish/links.txt"   # touch to refresh previous/next-lesson links in descriptions now
   # No schedule here any more: youtube-hub.yml runs every 2 hours and uploads Matric's approved posts too.
   workflow_dispatch:
 
@@ -75,6 +76,18 @@ jobs:
           [ -n "${series// }" ] && python3 publish/youtube.py ensure-playlists $series
           python3 publish/run.py --pending ${{ steps.due.outputs.hours }}
 
+      - name: Previous/next-lesson links in descriptions
+        if: always()
+        continue-on-error: true
+        working-directory: edu-video
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_TV_CLIENT_JSON: ${{ secrets.YT_TV_CLIENT_JSON }}
+          HUB_CHANNEL: matric
+        run: python3 -c "import sys;sys.path.insert(0,'publish');import run;run.refresh_description_links()"
+
       - name: List the channel's videos and playlists (read-only)
         if: always()
         continue-on-error: true
@@ -88,7 +101,7 @@ jobs:
         run: python3 publish/youtube.py list
 
       - name: Save the record of what went up
-        if: always() && steps.due.outputs.eps != ''
+        if: always()
         run: |
           git config user.name "matric-publish"
           git config user.email "actions@users.noreply.github.com"

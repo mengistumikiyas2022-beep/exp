@@ -1,0 +1,514 @@
+{
+ "approved": {
+  "by": null,
+  "message_id": null,
+  "at": null
+ },
+ "note": "Lesson Shorts, 6 a day (Addis 7:00, 9:30, 11:00, 14:30, 20:00, 22:00), each at least a day after its lesson.",
+ "items": [
+  {
+   "ep": "2017_chemistry_q01_soda_lime_glass",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-03T04:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_economics_q01_aggregate_demand",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-03T06:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_english_q01_find_the_evidence",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-03T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_history_q01_primary_source",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-03T11:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_natural_q01_power_function",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-03T17:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_social_q01_secant_angle",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-03T19:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_physics_q01_effort",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-04T04:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_sat_q01_analogy_password",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-04T06:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_biology_q02_resolution",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-04T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_chemistry_q02_galvanic_cell",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-04T11:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_economics_q02_government_spending",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-04T17:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_english_q02_writer_tone",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-04T19:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_geography_q02_mineral_refill",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-05T04:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_history_q02_homo_valleys",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-05T06:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_natural_q02_chain_rule",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-05T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_social_q02_factor_theorem",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-05T11:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_physics_q02_wave_types",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-05T17:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_sat_q02_analogy_teacher",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-05T19:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_biology_q03_common_organelles",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-06T04:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_chemistry_q03_nylon_fibre",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-06T06:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_economics_q03_aggregate_supply",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-06T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_english_q03_would_rather",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-06T11:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_geography_q03_gold_fence",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-06T17:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_history_q03_punt_egypt",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-06T19:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_natural_q03_scalar_vector",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-07T04:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_social_q03_cartesian_product",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-07T06:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_physics_q03_apparent_weight",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-07T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_sat_q03_analogy_den",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-07T11:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_biology_q04_potato_osmosis",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-07T17:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_chemistry_q04_ostwald_platinum",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-07T19:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_natural_q04_mean_deviation",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-08T04:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_physics_q04_wheel_axle",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-08T06:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_geography_q06_population_theories",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-08T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_history_q06_aksum_christianity",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-08T11:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_biology_q07_saliva_starch_test",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-08T17:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_chemistry_q07_kc_direction",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-08T19:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_economics_q07_pollution_tax",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-09T04:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_english_q07_there_reference",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-09T06:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_geography_q07_antinatalist_success",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-09T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_history_q07_kaaba_inherit",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-09T11:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_natural_q07_favorable_outcomes",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-09T17:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_social_q07_sqrt_domain",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-09T19:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_physics_q07_p_type",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-10T04:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_sat_q07_humorous",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-10T06:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_biology_q08_exhaled_air",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-10T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_chemistry_q08_wavelength_nm",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-10T11:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_economics_q08_free_rider",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-10T17:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_english_q08_so_reference",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-10T19:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_geography_q08_poverty_meaning",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-11T04:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_history_q08_zagwe_succession",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-11T06:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_natural_q08_log_sqrt48",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-11T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_social_q08_mantissa",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-11T11:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_physics_q08_plastic_insulator",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-11T17:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_sat_q08_invincible",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-11T19:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_biology_q09_cobalt_limewater",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-12T04:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_chemistry_q09_absorb_orbit",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-12T06:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_economics_q09_positive_externality",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-12T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_english_q09_blame_homeless",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-12T11:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_geography_q09_conflict_poverty",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-12T17:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_history_q09_gult_system",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-12T19:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_natural_q09_polynomial_ops",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-13T04:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_social_q09_salary_series",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-13T06:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_physics_q09_diode_iv",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-13T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_sat_q09_fondly",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-13T11:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_biology_q10_iron_rbc",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-13T17:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_chemistry_q10_5s_quantum",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-13T19:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_economics_q10_asymmetric_information",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-14T04:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_geography_q10_globalization_tariffs",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-14T06:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_history_q10_sultanates_relations",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-14T08:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_natural_q10_relative_complement",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-14T11:30:00Z"
+   }
+  },
+  {
+   "ep": "2017_maths_social_q10_invertible_det",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-14T17:00:00Z"
+   }
+  },
+  {
+   "ep": "2017_sat_q10_subordinate",
+   "youtube_short": {
+    "privacy": "private",
+    "publish_at": "2027-01-14T19:00:00Z"
+   }
+  }
+ ]
+}

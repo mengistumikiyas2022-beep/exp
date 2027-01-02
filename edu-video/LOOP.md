@@ -230,3 +230,8 @@ Next n per subject = smallest question without `"status": "done"` and without an
   contact sheets, status/cover update and kit image staging.
 - 2026-11-20 · `qa_kit.lat()` renders Latin text without ligatures and `find_word()` indexes ligature-free text directly,
   so highlights never drift on words like "finds"/"fleeing".
+- 2027-01-02 · Advanced features on (Mike's screenshot): descriptions now carry clickable ⏮️ previous / ⏭️ next question
+  links (only once that video is public), the series playlist and the channel's playlists page
+  (`youtube.py refresh-links`, run after every upload run within the day's API quota and on a push of publish/links.txt);
+  a lesson's Short links its full lesson. Proposal `proposals/2027-01-03_lesson_shorts.json`: 72 lesson Shorts,
+  6 a day, waiting on Mike's yes. A/B testing (Test & compare) and a Short's Related video are Studio-only (no API).

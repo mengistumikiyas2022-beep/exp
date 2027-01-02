@@ -93,6 +93,27 @@ def description(kit, q, chapters, playlist=None):
             "\n\n" + " ".join(kit["hashtags"]))
 
 
+def lesson_video_id(ep_name):
+    """The long lesson's video id from publish/published.jsonl, once it has been uploaded."""
+    led, vid = Path(__file__).with_name("published.jsonl"), None
+    for x in led.read_text().splitlines() if led.exists() else []:
+        r = json.loads(x) if x.strip() else {}
+        if r.get("ok") and r.get("ep") == ep_name and r.get("target") == "youtube_main":
+            vid = (r.get("result") or {}).get("video_id") or vid
+    return vid
+
+
+def with_lesson_link(desc, ep_name):
+    """A lesson's Short points to the full lesson: a link line before the hashtags."""
+    vid = lesson_video_id(ep_name)
+    if not vid or vid in desc:
+        return desc
+    lines = desc.rstrip().split("\n")
+    at = len(lines) - 1 if lines[-1].lstrip().startswith("#") else len(lines)
+    lines.insert(at, f"▶️ ሙሉ ትምህርቱ፦ https://youtu.be/{vid}")
+    return "\n".join(lines)
+
+
 def tags_fit(tags):
     kept, n = [], 0
     for t in tags:
@@ -149,7 +170,7 @@ def build(ep_name: str) -> dict:
     title = safe(kit["titles"][0])
     playlist = playlist_for(kit.get("series"))
     desc = description(kit, q, chapters_txt.read_text().strip(), playlist)
-    short_title, short_desc = kit["shorts_title"], kit["shorts_desc"]
+    short_title, short_desc = kit["shorts_title"], with_lesson_link(kit["shorts_desc"], ep_name)
     tiktok_caption = kit["tiktok"]
     tt_len, (tw, th) = duration(tt_mp4), size_wh(tt_mp4)
 

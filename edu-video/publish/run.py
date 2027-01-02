@@ -209,6 +209,24 @@ def backfill_captions():
             print(f"captions for {ep} failed: {str(e)[:200]}")
 
 
+def refresh_description_links(cap=3000):
+    """After the uploads: previous/next-lesson links in descriptions, within what is left of today's API quota."""
+    try:
+        sys.path.insert(0, str(HERE.parents[1] / "youtube-hub"))
+        import hub
+        left = hub.QUOTA_BUDGET - hub.quota_used_today() - 1500  # keep room for the next run's uploads
+    except Exception:
+        left = 1500
+    if min(cap, left) < 200:
+        print("description links: skipped, daily API quota nearly used")
+        return
+    res = youtube.refresh_links(min(cap, left), dry_run=False)
+    print(f"description links: {len(res['updated'])} updated, {res['units']} units")
+    if res["updated"] or res["skipped"]:
+        record({"ep": "_description_links", "target": "links", "ok": True, "at": res["at"],
+                "result": {"units": res["units"], "updated": len(res["updated"]), "skipped": res["skipped"][:20]}})
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("request", nargs="?")
@@ -232,6 +250,8 @@ def main():
             for ep, target, res in results:
                 print(f"\n== {ep} / {target}  ({name})")
                 print(json.dumps(res, ensure_ascii=False, indent=1)[:4000])
+        if not a.dry_run:
+            refresh_description_links()
         sys.exit(1 if failed else 0)
     if a.request:
         req = json.loads(Path(a.request).read_text())

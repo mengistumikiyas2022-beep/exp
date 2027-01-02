@@ -386,6 +386,114 @@ def covers(action, series_names=()):
                 print("  refused:", img.name, msg[msg.find('"message"'):][:160].replace("\n", " "))
 
 
+# ---------- description links ----------
+LINK_PREV, LINK_NEXT, LINK_ALL = "⏮️ ያለፈው ጥያቄ፦ ", "⏭️ ቀጣዩ ጥያቄ፦ ", "🗂️ ሁሉም የትምህርት ዓይነቶች፦ "
+BY_HAND_IDS = {"2017_biology_q01_gene_bank": "no1tXO76kLk", "2017_history_q01_primary_source": "6IKE1n7Xf5Q"}
+
+
+def _lesson_ids():
+    """{ep: video_id} for every long lesson on the channel (ledger, plus the two posted by hand)."""
+    ids = dict(BY_HAND_IDS)
+    led = Path(__file__).with_name("published.jsonl")
+    for x in led.read_text().splitlines() if led.exists() else []:
+        r = json.loads(x) if x.strip() else {}
+        vid = (r.get("result") or {}).get("video_id")
+        if r.get("ok") and r.get("target") == "youtube_main" and vid:
+            ids[r["ep"]] = vid
+    return ids
+
+
+def _series_q(ep):
+    import re
+    k = ROOT / "episodes" / ep / "kit.json"
+    m = re.search(r"_q(\d+)_", ep)
+    if not (k.exists() and m):
+        return None, None
+    return json.loads(k.read_text()).get("series"), int(m.group(1))
+
+
+def link_block(desc, prev_url, next_url, playlist, all_url):
+    """desc with one links block after the 'next lesson' line: previous / next lesson, the series playlist,
+    every subject. Lines this function wrote before are replaced, so running it again changes nothing."""
+    lines = [ln for ln in desc.split("\n") if not ln.startswith((LINK_PREV, LINK_NEXT, LINK_ALL))]
+    block = []
+    if prev_url:
+        block.append(LINK_PREV + prev_url)
+    if next_url:
+        block.append(LINK_NEXT + next_url)
+    if playlist and not any(("list=" + playlist) in ln for ln in lines):
+        block.append(f"📚 ሙሉ ተከታታይ፦ https://www.youtube.com/playlist?list={playlist}")
+    if all_url:
+        block.append(LINK_ALL + all_url)
+    at = next((i for i, ln in enumerate(lines) if ln.startswith("▶️")), None)
+    if at is None:  # no 'next lesson' line: put the links before the hashtags
+        at = max((i for i, ln in enumerate(lines) if ln.strip()), default=len(lines) - 1)
+        lines[at:at] = block + [""]
+    else:
+        lines[at + 1:at + 1] = block
+    return "\n".join(lines)
+
+
+def refresh_links(max_units=4000, dry_run=True):
+    """Every long lesson's description gets clickable links to the previous and next question of its subject
+    (only once that video is public), its playlist and the channel's playlists page.
+    videos.update costs 50 units; stops before max_units. Returns a summary for the ledger."""
+    import datetime as dt
+    cfg = json.loads(Path(__file__).with_name("config.json").read_text()).get("playlists", {})
+    ids = _lesson_ids()
+    by_series = {}
+    for ep, vid in ids.items():
+        s, q = _series_q(ep)
+        if s:
+            by_series.setdefault(s, {})[q] = (ep, vid)
+    tok = access_token()
+    vids, live = list(ids.values()), {}
+    for i in range(0, len(vids), 50):
+        r, _ = _call("GET", f"{API}/videos?part=snippet,status&id={','.join(vids[i:i+50])}", tok)
+        for v in r["items"]:
+            live[v["id"]] = v
+    units = (len(vids) + 49) // 50
+    ch = next((v["snippet"]["channelId"] for v in live.values()), None)
+    all_url = f"https://www.youtube.com/channel/{ch}/playlists" if ch else None
+    public = {v for v, x in live.items() if x["status"].get("privacyStatus") == "public"}
+    url = lambda v: f"https://youtu.be/{v}"  # noqa: E731
+    updated, skipped = [], []
+    for s, qs in sorted(by_series.items()):
+        for q, (ep, vid) in sorted(qs.items()):
+            v = live.get(vid)
+            if not v:
+                skipped.append(f"{ep}: not on the channel")
+                continue
+            prev = qs.get(q - 1, (None, None))[1]
+            nxt = qs.get(q + 1, (None, None))[1]
+            sn = v["snippet"]
+            desc = link_block(sn.get("description", ""), url(prev) if prev in public else None,
+                              url(nxt) if nxt in public else None, cfg.get(s), all_url)
+            if desc == sn.get("description", ""):
+                continue
+            if len(desc) > 5000:
+                skipped.append(f"{ep}: description would pass 5000 characters")
+                continue
+            if units + 50 > max_units:
+                skipped.append(f"{ep}: left for the next run (quota)")
+                continue
+            body = {"id": vid, "snippet": {k: sn[k] for k in ("title", "categoryId", "tags", "defaultLanguage",
+                                                                "defaultAudioLanguage") if k in sn}}
+            body["snippet"]["description"] = desc
+            if dry_run:
+                updated.append(ep)
+                print(f"--- {ep} ({vid})\n{desc}\n")
+                continue
+            try:
+                _call("PUT", f"{API}/videos?part=snippet", tok, body)
+                units += 50
+                updated.append(ep)
+            except SystemExit as e:
+                skipped.append(f"{ep}: {str(e)[:160]}")
+    return {"units": units, "updated": updated, "skipped": skipped,
+            "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
+
+
 if __name__ == "__main__":
     if len(sys.argv) in (3, 4) and sys.argv[1] == "auth":
         auth(sys.argv[2], sys.argv[3] if len(sys.argv) == 4 else None)
@@ -393,6 +501,14 @@ if __name__ == "__main__":
         print(json.dumps(ensure_playlists(sys.argv[2:], dry_run=False), ensure_ascii=False, indent=1))
     elif len(sys.argv) > 2 and sys.argv[1] == "covers":
         covers(sys.argv[2], sys.argv[3:])
+    elif len(sys.argv) > 1 and sys.argv[1] == "refresh-links":
+        res = refresh_links(int(sys.argv[2]) if len(sys.argv) > 2 else 4000, dry_run="--dry-run" in sys.argv)
+        print(json.dumps(res, ensure_ascii=False, indent=1))
+        if "--dry-run" not in sys.argv and (res["updated"] or res["skipped"]):
+            with Path(__file__).with_name("published.jsonl").open("a") as f:
+                f.write(json.dumps({"ep": "_description_links", "target": "links", "ok": True, "result": {
+                    "units": res["units"], "updated": len(res["updated"]), "skipped": res["skipped"][:20]},
+                    "at": res["at"]}, ensure_ascii=False) + "\n")
     elif sys.argv[1:] == ["list"]:
         list_uploads()
         print("\nPlaylists:")
