@@ -48,14 +48,14 @@ def eye(ctx, x, y, rx, ry, blink, look, lw):
         ctx.restore()
 
 def goat(ctx, x, y, s, t, facing=1, phase=None, blink=0.0, look=(0.4, 0), mouth='smile', tilt=0.0, hop=0.0,
-         brow=0.0, string_in_mouth=False):
+         brow=0.0, string_in_mouth=False, eyes=1.0, stride=0.5, tongue=False):
     """Bubu: a caramel goat with a red-and-green scarf. Origin at his feet. Returns his mouth point."""
     shadow(ctx, x, y, 95 * s * max(0.6, 1 - hop / 200))
     ctx.save(); ctx.translate(x, y - hop); ctx.scale(s * facing, s)
     CA, LI, DK, HO = 'C98A4B', 'F0CC9C', 'A2662F', '4A2E1A'
     lw = 4.0
     ph = phase if phase is not None else 0.0
-    amp = 0.5 if phase is not None else 0.0
+    amp = stride if phase is not None else 0.0
     def leg(px, p, far):
         ctx.save(); ctx.translate(px, -78); ctx.rotate(math.sin(p) * amp)
         rrect(ctx, -10, 0, 20, 66, 10); paint(ctx, DK if far else CA, lw)
@@ -90,8 +90,8 @@ def goat(ctx, x, y, s, t, facing=1, phase=None, blink=0.0, look=(0.4, 0), mouth=
     for i, (dx, r) in enumerate(((-14, 12), (-2, 14), (10, 11))):
         ell(ctx, dx, -42 - (i % 2) * 4, r, r * 0.9); paint(ctx, LI, 3)
     # eyes
-    eye(ctx, 2, -8, 13, 17, blink, look, 3.5)
-    eye(ctx, 24, -6, 11, 15, blink, look, 3.5)
+    eye(ctx, 2 - (eyes - 1) * 6, -8 - (eyes - 1) * 10, 13 * eyes, 17 * eyes, blink, look, 3.5)
+    eye(ctx, 24 + (eyes - 1) * 8, -6 - (eyes - 1) * 10, 11 * eyes, 15 * eyes, blink, look, 3.5)
     if brow:
         ctx.set_line_width(5); ctx.set_source_rgba(*INK); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
         ctx.move_to(-10, -30 - brow * 4); ctx.line_to(12, -26 + brow * 6); ctx.stroke()
@@ -105,6 +105,8 @@ def goat(ctx, x, y, s, t, facing=1, phase=None, blink=0.0, look=(0.4, 0), mouth=
         ctx.move_to(30, 28); ctx.line_to(60, 26); ctx.line_to(56, 32); ctx.line_to(33, 33); ctx.close_path(); paint(ctx, 'FFFFFF', 0, False)
     else:
         ctx.move_to(30, 28); ctx.curve_to(38, 38, 52, 38, 60, 26); ctx.stroke()
+    if tongue:
+        ell(ctx, 58, 34, 12, 7, 0.5); paint(ctx, 'E06A6A', 3)
     # near ear (floppy, flaps with hops)
     ell(ctx, -30, 2, 32, 14, 0.9 + math.sin(t * 9) * 0.08 * (1 if hop else 0.3)); paint(ctx, CA, lw)
     ell(ctx, -30, 2, 22, 7, 0.9); paint(ctx, 'E8A48C', 0, False)
